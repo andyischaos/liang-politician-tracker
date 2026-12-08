@@ -13,7 +13,7 @@ import {
 const original = dataset.events[0];
 describe("response timing from the December 4 New York calendar-day reference", () => {
   it.each([
-    ["2026-12-04", "early", "Same day as Dec 4"],
+    ["2026-12-04", "early", "Same day as Liang’s death"],
     ["2026-12-05", "middle", "1 day after Dec 4"],
     ["2026-12-06", "middle", "2 days after Dec 4"],
     ["2026-12-07", "late", "3 days after Dec 4"],
@@ -31,7 +31,7 @@ describe("response timing from the December 4 New York calendar-day reference", 
       expect(timing.elapsedLabel).toBe(elapsed);
       expect(timing.compactLabel).toBe(
         date === "2026-12-04"
-          ? "Same day"
+          ? "Same day as Liang’s death"
           : elapsed.replace("Dec 4", "Liang’s death"),
       );
       expect(timing.timeText).toBeNull();

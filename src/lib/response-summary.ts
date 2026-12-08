@@ -125,13 +125,13 @@ export function responseTiming(
       calendarDays === null
         ? "Reference date unknown"
         : calendarDays === 0
-          ? "Same day"
+          ? "Same day as Liang’s death"
           : `${Math.abs(calendarDays)} ${Math.abs(calendarDays) === 1 ? "day" : "days"} ${calendarDays < 0 ? "before" : "after"} Liang’s death`,
     elapsedLabel:
       calendarDays === null
         ? "Reference date not set"
         : calendarDays === 0
-          ? "Same day as Dec 4"
+          ? "Same day as Liang’s death"
           : calendarDays < 0
             ? `${Math.abs(calendarDays)} ${calendarDays === -1 ? "day" : "days"} before Dec 4`
             : `${calendarDays} ${calendarDays === 1 ? "day" : "days"} after Dec 4`,

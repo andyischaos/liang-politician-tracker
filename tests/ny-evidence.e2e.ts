@@ -7,7 +7,7 @@ test("the NY evidence keeps source dates accessible without counting attendance 
   const search = page.getByLabel("Search politicians or offices");
   await search.fill("Julie Menin");
   const card = page.locator(".politician-row");
-  await expect(card.locator("time")).toHaveText("Same day");
+  await expect(card.locator("time")).toHaveText("Same day as Liang’s death");
   await expect(card.locator("time")).toHaveAttribute("datetime", "2026-12-04");
   await expect(card.locator("time")).toHaveAttribute("title", /Dec 4, 2026/);
   await search.fill("Nicole Malliotakis");
@@ -33,3 +33,33 @@ test("the NY evidence keeps source dates accessible without counting attendance 
     }),
   ).toBeVisible();
 });
+
+for (const width of [360, 390, 1280]) {
+  test(`zero-day timing identifies Liang’s death and fits at ${width}px`, async ({
+    page,
+  }) => {
+    await page.setViewportSize({ width, height: 900 });
+    await page.goto("./");
+    await page.getByLabel("Search politicians or offices").fill("Andy Kim");
+    const card = page.locator(".politician-row");
+    const time = card.locator("time");
+    await expect(time).toHaveText("Same day as Liang’s death");
+    await expect(time).toHaveAttribute("datetime", "2026-12-04");
+    await expect(card.locator(".card-response-timing")).toHaveClass(
+      /timing-early/,
+    );
+    const bounds = await time.boundingBox();
+    const row = await card.boundingBox();
+    expect(bounds!.x).toBeGreaterThanOrEqual(row!.x);
+    expect(bounds!.x + bounds!.width).toBeLessThanOrEqual(row!.x + row!.width);
+    expect(
+      await page.evaluate(
+        () => document.documentElement.scrollWidth <= innerWidth,
+      ),
+    ).toBe(true);
+    await page.getByRole("link", { name: "Andy Kim", exact: true }).click();
+    await expect(
+      page.getByRole("dialog").locator(".event-timing-note"),
+    ).toContainText("Same day as Liang’s death");
+  });
+}

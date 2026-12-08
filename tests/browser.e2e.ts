@@ -459,7 +459,7 @@ test("politician cards show optional name markers, structured actions and fixed 
   await expect(card.locator(".card-action-summary")).toContainText(
     "Public statement",
   );
-  await expect(card.locator("time")).toHaveText("Same day");
+  await expect(card.locator("time")).toHaveText("Same day as Liang’s death");
   await expect(card.locator("time")).toHaveAttribute("title", /Dec 4, 2026/);
   expect(
     await card.locator("time").evaluate((time) => getComputedStyle(time).color),

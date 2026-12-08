@@ -48,7 +48,7 @@ describe("partial New York evidence checkpoint", () => {
     expect(first.id).toBe("menin-dec4-primary-statement");
     expect(first.evidence).toBe("primary");
     expect(responseTiming(first, "2026-12-04").elapsedLabel).toBe(
-      "Same day as Dec 4",
+      "Same day as Liang’s death",
     );
     expect(responseTiming(first, "2026-12-04").band).toBe("early");
     expect(
