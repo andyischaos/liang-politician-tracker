@@ -447,7 +447,7 @@ describe("completed bounded New York evidence batch", () => {
 });
 
 describe("final bounded respondent biography review", () => {
-  it("adds the two remaining markers while retaining all supported mixed heritage and existing responses", () => {
+  it("retains sourced mixed heritage and existing responses independently of optional markers", () => {
     const osse = dataset.people.find((person) => person.id === "chi-osse")!;
     const wong = dataset.people.find((person) => person.id === "phil-wong")!;
     expect(osse.identity.category).toBe("asian");
@@ -465,7 +465,7 @@ describe("final bounded respondent biography review", () => {
     expect(wong.identity.sourceIds).toContain(
       "heritage-phil-wong-singtao-2026",
     );
-    expect(hasAsianTag(osse)).toBe(true);
+    expect(hasAsianTag(osse)).toBe(false);
     expect(hasAsianTag(wong)).toBe(true);
     expect(responseStatus(osse.id, dataset)).toBe("documented");
     expect(responseStatus(wong.id, dataset)).toBe("documented");
@@ -475,7 +475,7 @@ describe("final bounded respondent biography review", () => {
         { ...emptyFilters, identity: "asian" },
         dataset,
       ),
-    ).toHaveLength(28);
+    ).toHaveLength(27);
     expect(summarize(dataset)).toMatchObject({
       people: 50,
       documented: 37,

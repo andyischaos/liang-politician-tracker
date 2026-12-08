@@ -19,28 +19,30 @@ const samples = [...marked]
   .slice(0, 3);
 
 for (const width of [390, 1280]) {
-  test(`newly cited respondent markers retain their source facts at ${width}px`, async ({
+  test(`respondent source facts are retained independently of markers at ${width}px`, async ({
     page,
   }) => {
     await page.setViewportSize({ width, height: 900 });
     await page.goto("./");
-    await page.getByRole("button", { name: "Asian only", exact: true }).click();
-    await expect(page.locator("#list-title span")).toHaveText(
-      String(marked.length),
-    );
-    for (const { name, components } of [
+    for (const { name, components, tagged } of [
       {
         name: "Chi Ossé",
         components: ["Chinese", "Black", "Haitian-American"],
+        tagged: false,
       },
-      { name: "Phil Wong", components: ["Chinese heritage"] },
+      { name: "Phil Wong", components: ["Chinese heritage"], tagged: true },
     ]) {
       await page.getByLabel("Search politicians or offices").fill(name);
       const card = page.locator(".politician-row");
       await expect(card).toHaveCount(1);
-      await expect(card.locator("h3 .asian-marker")).toHaveText("Asian");
+      await expect(card.locator("h3 .asian-marker")).toHaveCount(
+        tagged ? 1 : 0,
+      );
       await expect(card.locator(".response-badge")).toHaveText("Responded");
       await page.getByRole("link", { name, exact: true }).click();
+      await expect(
+        page.getByRole("dialog").locator("#profile-name .asian-marker"),
+      ).toHaveCount(tagged ? 1 : 0);
       for (const text of components)
         await expect(
           page.getByRole("dialog").locator(".profile-facts"),
@@ -51,6 +53,13 @@ for (const width of [390, 1280]) {
         ),
       ).toBe(true);
       await page.keyboard.press("Escape");
+      const toggle = page.getByRole("button", {
+        name: "Asian only",
+        exact: true,
+      });
+      await toggle.click();
+      await expect(card).toHaveCount(tagged ? 1 : 0);
+      await toggle.click();
     }
   });
 }
