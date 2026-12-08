@@ -6,7 +6,9 @@ Use the website's **Submit a data point** or **Report a specific error** form. N
 
 A datapoint can add a missing politician, add a public reaction to an existing profile, propose a correction to one reaction, or submit sourced profile information without claiming a response exists.
 
-Give the public office, represented jurisdiction, dated office status and source. Ancestry needs explicit biographical evidence; missing evidence stays unknown. For reactions, distinguish statements, completed actions and commitments. Supply the actual event date and source timezone; leave exact time blank if unknown. Use HTTPS evidence links, not image uploads.
+The visitor form asks only **five questions**: politician name, position, what happened, when and one evidence link. Choose all supported response categories under “what”; to add a missing profile without claiming a response, choose the profile-only option there. An existing name can prefill the position. Reports have four questions and no irrelevant reaction date.
+
+Write the actual date under “when”; include an exact time/timezone only if known, or explicitly say the date is unknown. Use a public HTTPS evidence link, not an upload. Visitors do not have to research ancestry, jurisdiction, office level or verification metadata.
 
 Submissions, reports and evidence stay nonpublic until moderator approval. The form confirms persistence only after the server saves it. A retry of the same immutable proposal is idempotent. Do not submit personal contact details, minors' names, graphic content or allegations based on missing records.
 
@@ -20,7 +22,9 @@ The generated deployment code is stored in **macOS Keychain** on the deployment 
 
 The server checks the code and issues a signed one-hour session held only in page memory. Reloading or signing out discards it. Changing the server-side code invalidates existing sessions.
 
-Review the evidence, public office, jurisdiction, explicit ancestry documentation, dates/timezone and wording. Then:
+The private queue preserves the visitor's short form exactly as submitted. In the moderator-only verification editor, match an existing politician or verify a new profile's office, jurisdiction, dated status and source. Nothing defaults a missing politician to New York, to non-Asian, or to the current date. An unverified identity can stay explicitly unverified; supported identity labels need biographical evidence.
+
+Verify the response date, categories, original wording and whether it is a statement, completed action or commitment. A date-only entry may keep an unknown timezone and no exact timestamp; an exact time requires a source timezone. Unknown submitted dates must be resolved from evidence before publishing a reaction. You may correct the proposed title, summary and categories without changing the original private submission. Then:
 
 - **Approve and publish:** publish the exact immutable datapoint and its public review reason.
 - **Reject:** keep an unsupported proposal out of the public record.
@@ -30,7 +34,7 @@ Review the evidence, public office, jurisdiction, explicit ancestry documentatio
 
 Profile corrections are made by approving a newly sourced profile, not by using a report to delete every fact about a politician. Reports are never published as responses. A rejected or superseded original is not automatically restored when its replacement is disputed.
 
-Approval uses the stored content hash and atomic database updates. Competing corrections cannot both supersede an original. Pending corrections never overwrite admitted information. Review notes for admitted records are public; do not put confidential text in them.
+Approval uses the original stored content hash and atomic database updates, and records the moderator-enriched public snapshot separately. The original visitor data never becomes the publication automatically. Competing corrections cannot both supersede a community or starter reaction. Pending corrections never overwrite admitted information. Review notes for admitted records are public; do not put confidential text in them.
 
 ## Development
 

@@ -9,13 +9,11 @@ import {
 describe("private proposal and admitted-public data boundaries", () => {
   it("does not accept pending queue or passcode data as a public record shape", () => {
     expect(
-      publicDataSchema
-        .strict()
-        .safeParse({
-          records: [],
-          suppressedStarterIds: [],
-          pending: [{ reason: "nonpublic" }],
-        }).success,
+      publicDataSchema.strict().safeParse({
+        records: [],
+        suppressedStarterIds: [],
+        pending: [{ reason: "nonpublic" }],
+      }).success,
     ).toBe(false);
     expect(
       visitorSubmissionSchema.safeParse({

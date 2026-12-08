@@ -1,64 +1,12 @@
-import {
-  useEffect,
-  useRef,
-  useState,
-  type ChangeEvent,
-  type FormEvent,
-} from "react";
-import {
-  AlertCircle,
-  Check,
-  Flag,
-  LoaderCircle,
-  LockKeyhole,
-  Send,
-} from "lucide-react";
+import { useEffect, useRef, useState, type FormEvent } from "react";
+import { AlertCircle, Check, Flag, LockKeyhole, Send } from "lucide-react";
 import { visitorSubmissionSchema } from "../../shared/private-review";
-import { identityLabels, officeLabels } from "../lib/tracker";
-import { regions } from "../lib/regions";
+import {
+  responseActions,
+  type ResponseAction,
+} from "../../shared/response-actions";
 import type { Dataset } from "../lib/schema";
 import { reviewConnected, submitPrivately } from "../lib/review-api";
-
-const emptyForm = {
-  politicianId: "",
-  name: "",
-  office: "",
-  region: "NY",
-  level: "local",
-  officeStatus: "unverified",
-  asOf: "",
-  profileSource: "",
-  identityCategory: "unverified",
-  heritage: "",
-  identitySource: "",
-  campaignYear: "",
-  title: "",
-  content: "",
-  reactionKind: "statement",
-  date: "",
-  time: "",
-  timeZone: "America/New_York",
-  sourceUrl: "",
-  dateNote: "",
-  evidenceUrls: "",
-  replacesId: "",
-  inclusion: "",
-  website: "",
-};
-const timezones = [
-  "America/New_York",
-  "America/Chicago",
-  "America/Denver",
-  "America/Los_Angeles",
-  "America/Anchorage",
-  "Pacific/Honolulu",
-  "UTC",
-];
-const urls = (text: string) =>
-  text
-    .split(/\r?\n/)
-    .map((value) => value.trim())
-    .filter(Boolean);
 
 export function Contributions({
   defaultName,
@@ -70,50 +18,36 @@ export function Contributions({
   data: Dataset;
 }) {
   const [kind, setKind] = useState<"datapoint" | "report">("datapoint");
-  const [form, setForm] = useState(emptyForm);
+  const [name, setName] = useState("");
+  const [position, setPosition] = useState("");
+  const [personId, setPersonId] = useState("");
+  const [actions, setActions] = useState<ResponseAction[]>([]);
   const [profileOnly, setProfileOnly] = useState(false);
-  const [includesStatement, setIncludesStatement] = useState(false);
-  const [target, setTarget] = useState("");
+  const [when, setWhen] = useState("");
+  const [evidence, setEvidence] = useState("");
   const [reason, setReason] = useState("");
-  const [reportEvidence, setReportEvidence] = useState("");
-  const [consent, setConsent] = useState(false);
+  const [website, setWebsite] = useState("");
+  const [target, setTarget] = useState("");
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
   const [receipt, setReceipt] = useState("");
   const submissionId = useRef(crypto.randomUUID());
-  function choosePolitician(id: string) {
-    const person = data.people.find((person) => person.id === id);
+  function changed() {
     submissionId.current = crypto.randomUUID();
-    if (!person) {
-      setForm(emptyForm);
-      return;
-    }
-    const office = person.offices[0];
-    setForm((current) => ({
-      ...current,
-      politicianId: id,
-      name: person.name,
-      office: office.title,
-      region: office.region,
-      level: office.level,
-      officeStatus: office.status,
-      asOf: office.asOf,
-      profileSource:
-        data.sources.find((source) => source.id === office.sourceIds[0])?.url ??
-        "",
-      identityCategory: person.identity.category,
-      heritage: person.identity.heritage,
-      identitySource:
-        data.sources.find(
-          (source) => source.id === person.identity.sourceIds[0],
-        )?.url ?? "",
-      inclusion: person.inclusion,
-      campaignYear: office.campaignYear ? String(office.campaignYear) : "",
-    }));
+    setReceipt("");
+  }
+  function chooseName(value: string) {
+    const person = data.people.find(
+      (person) => person.name.toLowerCase() === value.trim().toLowerCase(),
+    );
+    setName(value);
+    setPersonId(person?.id ?? "");
+    if (person) setPosition(person.offices[0].title);
+    else if (personId) setPosition("");
+    changed();
   }
   useEffect(() => {
-    const person = data.people.find((person) => person.name === defaultName);
-    if (person) choosePolitician(person.id);
+    if (defaultName) chooseName(defaultName);
   }, [defaultName]);
   useEffect(() => {
     if (reportId) {
@@ -122,111 +56,62 @@ export function Contributions({
       setReceipt("");
     }
   }, [reportId]);
-  function update(key: keyof typeof emptyForm, value: string) {
-    setForm((current) => ({ ...current, [key]: value }));
-    submissionId.current = crypto.randomUUID();
-    setReceipt("");
+  function selectAction(action: ResponseAction, selected: boolean) {
+    setProfileOnly(false);
+    setActions((current) =>
+      selected
+        ? [...current, action]
+        : current.filter((value) => value !== action),
+    );
+    changed();
   }
-  const field = (key: keyof typeof emptyForm) => ({
-    value: form[key],
-    onChange: (
-      event: ChangeEvent<
-        HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement
-      >,
-    ) => update(key, event.target.value),
-  });
   async function submit(event: FormEvent) {
     event.preventDefault();
     setError("");
     setReceipt("");
-    if (!consent) {
-      setError(
-        "Confirm that your submission contains public-source evidence and no personal contact details.",
-      );
-      return;
-    }
-    const raw =
-      kind === "datapoint"
-        ? {
-            id: submissionId.current,
-            kind,
-            website: form.website,
-            data: {
-              politicianId: form.politicianId || undefined,
-              replacesId: form.replacesId || undefined,
-              profile: {
-                name: form.name,
-                office: form.office,
-                region: form.region,
-                level: form.level,
-                officeStatus: form.officeStatus,
-                asOf: form.asOf,
-                sourceUrl: form.profileSource,
-                identityCategory: form.identityCategory,
-                heritage: form.heritage,
-                identitySourceUrl: form.identitySource || undefined,
-                campaignYear: form.campaignYear
-                  ? Number(form.campaignYear)
-                  : undefined,
-              },
-              reaction: profileOnly
-                ? null
-                : {
-                    title: form.title,
-                    content: form.content,
-                    kind: form.reactionKind,
-                    publicStatement:
-                      form.reactionKind === "statement" || includesStatement,
-                    date: form.date,
-                    time: form.time || undefined,
-                    timeZone: form.timeZone,
-                    sourceUrl: form.sourceUrl,
-                    evidenceUrls: urls(form.evidenceUrls),
-                    dateNote: form.dateNote,
-                  },
-              inclusion: form.inclusion,
-            },
-          }
-        : {
-            id: submissionId.current,
-            kind,
-            website: form.website,
-            data: {
-              targetId: target,
-              politicianName:
-                data.people.find(
-                  (person) =>
-                    `profile-${person.id}` === target ||
-                    data.events.some(
-                      (event) =>
-                        event.personId === person.id &&
-                        (event.communityId ?? event.id) === target,
-                    ),
-                )?.name ?? defaultName,
+    const parsed = visitorSubmissionSchema.safeParse({
+      version: 2,
+      id: submissionId.current,
+      kind,
+      website,
+      data:
+        kind === "datapoint"
+          ? {
+              politicianId: personId || undefined,
+              name,
+              position,
+              actions,
+              profileOnly,
+              when: profileOnly ? null : when,
+              evidenceUrl: evidence,
+            }
+          : {
+              politicianId: personId || undefined,
+              name,
+              position,
+              targetId:
+                target || (personId ? `profile-${personId}` : undefined),
               reason,
-              evidenceUrls: urls(reportEvidence),
+              evidenceUrl: evidence,
             },
-          };
-    const parsed = visitorSubmissionSchema.safeParse(raw);
+    });
     if (!parsed.success) {
-      setError(
-        parsed.error.issues
-          .map((issue) => `${issue.path.join(".")}: ${issue.message}`)
-          .join(" "),
-      );
+      setError(parsed.error.issues.map((issue) => issue.message).join(" "));
       return;
     }
     setBusy(true);
     try {
       const saved = await submitPrivately(parsed.data);
       setReceipt(`${saved.message} Reference ${saved.id.slice(0, 8)}.`);
-      setForm(emptyForm);
-      setReason("");
-      setReportEvidence("");
-      setTarget("");
-      setConsent(false);
+      setName("");
+      setPosition("");
+      setPersonId("");
+      setActions([]);
       setProfileOnly(false);
-      setIncludesStatement(false);
+      setWhen("");
+      setEvidence("");
+      setReason("");
+      setTarget("");
       submissionId.current = crypto.randomUUID();
     } catch (error) {
       setError(
@@ -238,6 +123,9 @@ export function Contributions({
       setBusy(false);
     }
   }
+  const reportedEvent = data.events.find(
+    (event) => (event.communityId ?? event.id) === target,
+  );
   return (
     <section
       id="contribute"
@@ -248,16 +136,15 @@ export function Contributions({
         <span className="eyebrow">Help build the record</span>
         <h2 id="contribute-title">Have a data point?</h2>
         <p>
-          No GitHub account needed. Submit a form here; only a moderator can see
-          it before approval. Evidence links only—no image uploads or contact
-          details.
+          Five quick questions. No account needed. A moderator checks the
+          evidence and adds any missing profile details before publication.
         </p>
       </div>
       {!reviewConnected && (
         <p className="service-warning" role="status">
           <AlertCircle size={20} />
-          Private forms are being connected. Nothing is saved or sent to public
-          GitHub Issues while this service is unavailable.
+          The private form service is unavailable. Nothing is saved or sent to
+          public GitHub Issues.
         </p>
       )}
       <div className="contribution-options" aria-label="Submission type">
@@ -267,12 +154,12 @@ export function Contributions({
           onClick={() => {
             setKind("datapoint");
             setError("");
+            changed();
           }}
         >
           <Send size={20} />
           <span>
-            Submit a data point
-            <small>For a missing or existing politician</small>
+            Submit a data point<small>Existing or missing politician</small>
           </span>
         </button>
         <button
@@ -281,381 +168,198 @@ export function Contributions({
           onClick={() => {
             setKind("report");
             setError("");
+            changed();
           }}
         >
           <Flag size={20} />
           <span>
             Report a specific error
-            <small>Ask a moderator to review one claim</small>
+            <small>Four questions · no reaction date needed</small>
           </span>
         </button>
       </div>
-      <form className="direct-form" onSubmit={submit}>
+      <form
+        className="quick-form"
+        onSubmit={submit}
+        aria-label={
+          kind === "datapoint"
+            ? "Five-question data point form"
+            : "Four-question error report form"
+        }
+      >
         <div className="honeypot" aria-hidden="true">
           <label>
             Website
-            <input tabIndex={-1} autoComplete="off" {...field("website")} />
+            <input
+              tabIndex={-1}
+              autoComplete="off"
+              value={website}
+              onChange={(event) => setWebsite(event.target.value)}
+            />
           </label>
         </div>
-        {kind === "datapoint" ? (
-          <>
-            <label>
-              Politician
-              <select
-                value={form.politicianId}
-                onChange={(event) => choosePolitician(event.target.value)}
-              >
-                <option value="">Add a missing politician</option>
-                {data.people.map((person) => (
-                  <option value={person.id} key={person.id}>
-                    {person.name}
-                  </option>
-                ))}
-              </select>
+        {target && kind === "report" && (
+          <p className="form-context">
+            Reviewing:{" "}
+            {reportedEvent?.title ?? "the selected politician profile"}.{" "}
+            <button
+              type="button"
+              className="text-link"
+              onClick={() => {
+                setTarget("");
+                changed();
+              }}
+            >
+              Clear selection
+            </button>
+          </p>
+        )}
+        <div className="quick-form-grid">
+          <div className="visitor-question">
+            <label htmlFor="visitor-name">
+              <span aria-hidden="true">1</span>Politician’s name
             </label>
-            <fieldset>
-              <legend>Profile</legend>
-              <div className="form-grid">
-                <label>
-                  Public name
-                  <input
-                    required
-                    minLength={2}
-                    maxLength={100}
-                    {...field("name")}
-                  />
-                </label>
-                <label>
-                  State or jurisdiction
-                  <select {...field("region")}>
-                    <option value="US">National office</option>
-                    {Object.entries(regions)
-                      .filter(([id]) => id !== "US")
-                      .sort((a, b) => a[1].localeCompare(b[1]))
-                      .map(([id, name]) => (
-                        <option key={id} value={id}>
-                          {name}
-                        </option>
-                      ))}
-                  </select>
-                </label>
-                <label className="span-two">
-                  Office or campaign title
-                  <input
-                    required
-                    minLength={2}
-                    maxLength={250}
-                    {...field("office")}
-                  />
-                </label>
-                <label>
-                  Office level
-                  <select {...field("level")}>
-                    <option value="local">Local</option>
-                    <option value="state">State</option>
-                    <option value="federal">Federal / national</option>
-                  </select>
-                </label>
-                <label>
-                  Office status
-                  <select {...field("officeStatus")}>
-                    {Object.entries(officeLabels).map(([id, label]) => (
-                      <option key={id} value={id}>
-                        {label}
-                      </option>
-                    ))}
-                  </select>
-                </label>
-                {["candidate", "past-candidate"].includes(
-                  form.officeStatus,
-                ) && (
-                  <label>
-                    Campaign election year
-                    <input
-                      required
-                      type="number"
-                      min={1900}
-                      max={2100}
-                      {...field("campaignYear")}
-                    />
-                  </label>
-                )}
-                <label>
-                  Profile information accurate as of
-                  <input required type="date" {...field("asOf")} />
-                </label>
-                <label>
-                  Office / profile source URL
-                  <input
-                    required
-                    type="url"
-                    pattern="https://.*"
-                    maxLength={1000}
-                    {...field("profileSource")}
-                  />
-                </label>
-                <label>
-                  Documented descent
-                  <select {...field("identityCategory")}>
-                    {Object.entries(identityLabels).map(([id, name]) => (
-                      <option key={id} value={id}>
-                        {name}
-                      </option>
-                    ))}
-                  </select>
-                  <small>Unknown stays unknown, not non-Asian.</small>
-                </label>
-                <label>
-                  Heritage description
-                  <input maxLength={500} {...field("heritage")} />
-                </label>
-                <label className="span-two">
-                  Ancestry source URL{" "}
-                  {form.identityCategory === "unverified"
-                    ? "(optional)"
-                    : "(required)"}
-                  <input
-                    type="url"
-                    required={form.identityCategory !== "unverified"}
-                    pattern="https://.*"
-                    maxLength={1000}
-                    {...field("identitySource")}
-                  />
-                </label>
-                <label className="span-two">
-                  Why include this public official?
-                  <textarea
-                    required
-                    minLength={10}
-                    maxLength={1000}
-                    rows={2}
-                    {...field("inclusion")}
-                  />
-                </label>
-              </div>
-            </fieldset>
-            <label className="checkbox-field">
-              <input
-                type="checkbox"
-                checked={profileOnly}
-                onChange={(event) => {
-                  setProfileOnly(event.target.checked);
-                  if (event.target.checked)
-                    setForm((current) => ({ ...current, replacesId: "" }));
-                  submissionId.current = crypto.randomUUID();
-                }}
-              />
-              I am adding profile information only; I am not claiming a response
-              exists.
+            <input
+              id="visitor-name"
+              list="known-politicians"
+              required
+              minLength={2}
+              maxLength={100}
+              value={name}
+              onChange={(event) => chooseName(event.target.value)}
+              placeholder="Choose an existing name or type a new one"
+              autoComplete="off"
+            />
+            <datalist id="known-politicians">
+              {data.people.map((person) => (
+                <option value={person.name} key={person.id} />
+              ))}
+            </datalist>
+          </div>
+          <div className="visitor-question">
+            <label htmlFor="visitor-position">
+              <span aria-hidden="true">2</span>Position or office
             </label>
-            {!profileOnly && (
-              <fieldset>
-                <legend>Reaction and evidence</legend>
-                <div className="form-grid">
-                  <label className="span-two">
-                    Short factual title
-                    <input
-                      required
-                      minLength={5}
-                      maxLength={180}
-                      {...field("title")}
-                    />
-                  </label>
-                  <label className="span-two">
-                    What did they say or do?
-                    <textarea
-                      required
-                      minLength={20}
-                      maxLength={5000}
-                      rows={4}
-                      {...field("content")}
-                    />
-                  </label>
-                  <label>
-                    Reaction type
-                    <select {...field("reactionKind")}>
-                      <option value="statement">Public statement</option>
-                      <option value="action">Documented action</option>
-                      <option value="commitment">
-                        Announced commitment, not completed
-                      </option>
-                    </select>
-                  </label>
-                  {form.reactionKind !== "statement" && (
-                    <label className="checkbox-field span-two">
+            <input
+              id="visitor-position"
+              required
+              minLength={2}
+              maxLength={250}
+              value={position}
+              onChange={(event) => {
+                setPosition(event.target.value);
+                changed();
+              }}
+              placeholder="For example: U.S. Senator for New Jersey"
+            />
+          </div>
+          {kind === "datapoint" ? (
+            <>
+              <fieldset className="visitor-question question-full action-question">
+                <legend>
+                  <span aria-hidden="true">3</span>What did they do?{" "}
+                  <small>Choose all that apply.</small>
+                </legend>
+                <div className="action-choice-grid">
+                  {responseActions.map((action) => (
+                    <label
+                      key={action.id}
+                      className={actions.includes(action.id) ? "checked" : ""}
+                    >
                       <input
                         type="checkbox"
-                        checked={includesStatement}
-                        onChange={(event) => {
-                          setIncludesStatement(event.target.checked);
-                          submissionId.current = crypto.randomUUID();
-                        }}
+                        checked={actions.includes(action.id)}
+                        onChange={(event) =>
+                          selectAction(action.id, event.target.checked)
+                        }
                       />
-                      The cited evidence also documents an explicit public
-                      statement, not just attendance or an action.
+                      {action.label}
                     </label>
-                  )}
-                  <label>
-                    Reaction date
-                    <input
-                      required
-                      type="date"
-                      min="2026-11-25"
-                      {...field("date")}
-                    />
-                  </label>
-                  <label>
-                    Exact time, if known
-                    <input type="time" {...field("time")} />
-                    <small>
-                      Leave blank if the source only establishes a day.
-                    </small>
-                  </label>
-                  <label>
-                    Source timezone
-                    <select {...field("timeZone")}>
-                      {timezones.map((zone) => (
-                        <option key={zone} value={zone}>
-                          {zone.replaceAll("_", " ")}
-                        </option>
-                      ))}
-                    </select>
-                  </label>
-                  <label className="span-two">
-                    How are the date and time supported?
-                    <textarea
-                      required
-                      minLength={5}
-                      maxLength={1500}
-                      rows={2}
-                      {...field("dateNote")}
-                    />
-                  </label>
-                  <label className="span-two">
-                    Main public evidence URL
-                    <input
-                      required
-                      type="url"
-                      pattern="https://.*"
-                      maxLength={1000}
-                      {...field("sourceUrl")}
-                    />
-                  </label>
-                  <label className="span-two">
-                    Additional evidence URLs (optional; up to 5, one per line)
-                    <textarea
-                      maxLength={5000}
-                      rows={2}
-                      {...field("evidenceUrls")}
-                    />
-                  </label>
-                  {form.politicianId && (
-                    <label className="span-two">
-                      Does this correct an existing reaction?
-                      <select {...field("replacesId")}>
-                        <option value="">
-                          No—add a new datapoint and keep existing information
-                        </option>
-                        {data.events
-                          .filter(
-                            (event) => event.personId === form.politicianId,
-                          )
-                          .map((event) => (
-                            <option
-                              key={event.id}
-                              value={event.communityId ?? event.id}
-                            >
-                              {event.title}
-                            </option>
-                          ))}
-                      </select>
-                      <small>
-                        A correction replaces only that datapoint, and only
-                        after approval.
-                      </small>
-                    </label>
-                  )}
+                  ))}
                 </div>
+                <label className="profile-only-choice">
+                  <input
+                    type="checkbox"
+                    checked={profileOnly}
+                    onChange={(event) => {
+                      setProfileOnly(event.target.checked);
+                      if (event.target.checked) setActions([]);
+                      changed();
+                    }}
+                  />
+                  Only add this politician—I have no response to report.
+                </label>
               </fieldset>
-            )}
-          </>
-        ) : (
-          <>
-            <label>
-              Which published information is incorrect?
-              <select
-                required
-                value={target}
-                onChange={(event) => {
-                  setTarget(event.target.value);
-                  submissionId.current = crypto.randomUUID();
-                }}
-              >
-                <option value="">Choose one profile or reaction</option>
-                {data.people.map((person) => (
-                  <optgroup key={person.id} label={person.name}>
-                    <option value={`profile-${person.id}`}>
-                      {person.name} — profile
-                    </option>
-                    {data.events
-                      .filter((event) => event.personId === person.id)
-                      .map((event) => (
-                        <option
-                          key={event.id}
-                          value={event.communityId ?? event.id}
-                        >
-                          {person.name} — {event.title}
-                        </option>
-                      ))}
-                  </optgroup>
-                ))}
-              </select>
-            </label>
-            <label>
-              Explain the specific error
+              <div className="visitor-question">
+                <label htmlFor="visitor-when">
+                  <span aria-hidden="true">4</span>When?
+                </label>
+                <input
+                  id="visitor-when"
+                  required={!profileOnly}
+                  disabled={profileOnly}
+                  maxLength={200}
+                  value={when}
+                  onChange={(event) => {
+                    setWhen(event.target.value);
+                    changed();
+                  }}
+                  placeholder="2026-12-05; add time / timezone only if known"
+                  aria-describedby="visitor-when-note"
+                />
+                <small id="visitor-when-note">
+                  {profileOnly
+                    ? "Not needed for a profile-only proposal."
+                    : "Date unknown? Say so. Do not invent a time."}
+                </small>
+              </div>
+            </>
+          ) : (
+            <div className="visitor-question question-full">
+              <label htmlFor="visitor-error">
+                <span aria-hidden="true">3</span>What is wrong?
+              </label>
               <textarea
+                id="visitor-error"
                 required
-                minLength={20}
+                minLength={10}
                 maxLength={2000}
-                rows={4}
+                rows={3}
                 value={reason}
                 onChange={(event) => {
                   setReason(event.target.value);
-                  submissionId.current = crypto.randomUUID();
+                  changed();
                 }}
+                placeholder="Point out the specific error and what the evidence supports."
               />
+            </div>
+          )}
+          <div className="visitor-question">
+            <label htmlFor="visitor-evidence">
+              <span aria-hidden="true">{kind === "datapoint" ? "5" : "4"}</span>
+              Evidence link
             </label>
-            <label>
-              Supporting evidence URLs (optional; up to 5)
-              <textarea
-                maxLength={5000}
-                rows={2}
-                value={reportEvidence}
-                onChange={(event) => {
-                  setReportEvidence(event.target.value);
-                  submissionId.current = crypto.randomUUID();
-                }}
-              />
-            </label>
-            <p className="small-note">
-              This report goes only to moderation. It does not automatically
-              remove information or publish an accusation.
-            </p>
-          </>
-        )}
-        <label className="checkbox-field">
-          <input
-            required
-            type="checkbox"
-            checked={consent}
-            onChange={(event) => setConsent(event.target.checked)}
-          />
-          <span>
-            I used public-source evidence and included no personal contact
-            details, minors' identities or graphic content. I understand the
-            proposal stays nonpublic until moderator approval.
-          </span>
-        </label>
+            <input
+              id="visitor-evidence"
+              type="url"
+              required
+              pattern="https://.*"
+              maxLength={1000}
+              value={evidence}
+              onChange={(event) => {
+                setEvidence(event.target.value);
+                changed();
+              }}
+              placeholder="https://official-statement-or-news-report…"
+            />
+          </div>
+        </div>
+        <p className="quick-form-note">
+          <LockKeyhole size={15} />
+          Only moderators can see this submission before approval. Use
+          public-source evidence; no personal contact details, minors’
+          identities or graphic content. Reports never cause automatic removals.
+        </p>
         {error && (
           <p className="form-error" role="alert">
             <AlertCircle size={18} />
@@ -673,8 +377,8 @@ export function Contributions({
           type="submit"
           disabled={!reviewConnected || busy}
         >
-          {busy ? <LoaderCircle size={17} /> : <LockKeyhole size={17} />}Send
-          for private review
+          <Send size={17} />
+          {busy ? "Sending…" : "Send for private review"}
         </button>
       </form>
     </section>

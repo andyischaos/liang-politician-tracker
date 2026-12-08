@@ -18,16 +18,19 @@ import type { PublishedData } from "../shared/private-review";
 import { regions } from "./lib/regions";
 import {
   emptyFilters,
-  eventsFor,
   filterPeople,
   formatDate,
-  identityLabels,
-  officeLabels,
-  responseStatus,
   summarize,
   statementCounts,
   type Filters,
 } from "./lib/tracker";
+import {
+  compactIdentityLabel,
+  responseActionSummary,
+  responseCardStatus,
+  responseTiming,
+  timingBandLabels,
+} from "./lib/response-summary";
 import { StateMap } from "./components/StateMap";
 import { ProfileDialog } from "./components/ProfileDialog";
 import { Contributions } from "./components/Contributions";
@@ -315,8 +318,11 @@ export default function TrackerApp() {
             </div>
             <div className="politician-list" aria-label="Politician records">
               {visible.map((person) => {
-                const status = responseStatus(person.id, data);
-                const events = eventsFor(person.id, data.events);
+                const status = responseCardStatus(person.id, data);
+                const actions = responseActionSummary(person.id, data.events);
+                const timing = status.earliest
+                  ? responseTiming(status.earliest, data.meta.deathDate)
+                  : null;
                 const office =
                   person.offices.find(
                     (office) =>
@@ -339,21 +345,56 @@ export default function TrackerApp() {
                     <p className="person-office">{office.title}</p>
                     <div className="person-tags">
                       <span className="descent-tag">
-                        {identityLabels[person.identity.category]}
+                        {compactIdentityLabel(person)}
                       </span>
-                      <span className={`research-tag ${status}`}>
-                        <i />
-                        {status === "documented"
-                          ? `${events.length} sourced ${events.length === 1 ? "entry" : "entries"}`
-                          : status === "not-researched"
-                            ? "Not yet researched"
-                            : "No response found · reviewed"}
-                      </span>
+                      <strong
+                        className={`response-badge ${status.responded ? "responded" : "unrecorded"}`}
+                      >
+                        {status.label}
+                      </strong>
                     </div>
-                    <span className="person-asof">
-                      {officeLabels[office.status]} · as of{" "}
-                      {formatDate(office.asOf)}
-                    </span>
+                    {status.responded ? (
+                      <>
+                        <div
+                          className="card-action-summary"
+                          aria-label="Recorded response categories"
+                        >
+                          {actions.map((action) => (
+                            <span key={action.id}>
+                              {action.label}
+                              {action.commitmentOnly ? " (announced)" : ""}
+                            </span>
+                          ))}
+                        </div>
+                        {timing && (
+                          <div
+                            className={`card-response-timing timing-${timing.band}`}
+                          >
+                            <span className="timing-caption">
+                              Earliest documented here:
+                            </span>
+                            <time
+                              dateTime={
+                                status.earliest.occurredAt ?? timing.date
+                              }
+                            >
+                              {timing.dateText}
+                              {timing.timeText ? ` · ${timing.timeText}` : ""}
+                            </time>
+                            <span className="timing-delay">
+                              {timing.elapsedLabel}{" "}
+                              <span>· {timingBandLabels[timing.band]}</span>
+                            </span>
+                            <small>{timing.precision}</small>
+                          </div>
+                        )}
+                      </>
+                    ) : (
+                      <div className="card-response-timing timing-none">
+                        <span>{status.note}</span>
+                        <small>No response date recorded</small>
+                      </div>
+                    )}
                   </article>
                 );
               })}
@@ -393,8 +434,8 @@ export default function TrackerApp() {
               </nav>
             )}
             <div className="panel-footnote">
-              <strong>Missing research ≠ silence.</strong> Open a name for
-              evidence and dates.
+              Delays use Dec 4. Earliest documented ≠ first response. Open a
+              name for evidence.
             </div>
           </section>
 
@@ -609,13 +650,26 @@ export default function TrackerApp() {
             </p>
             <h3>Direct forms, nonpublic review.</h3>
             <p>
-              No GitHub sign-in is needed to submit a data point or report an
-              error. Proposals and evidence links enter a nonpublic moderation
-              queue. A shared code is checked on the server and gives moderators
-              a short-lived session. Only approved datapoints become public.
-              Reports do not automatically remove information. Corrections never
-              overwrite an admitted record before approval. No IP votes or file
-              uploads.
+              No GitHub sign-in is needed. Visitors answer only name, position,
+              what happened, when and one evidence link. Reports need no
+              reaction date. Moderators verify and fill missing metadata before
+              publication. Proposals and evidence links enter a nonpublic
+              moderation queue. A shared code is checked on the server and gives
+              moderators a short-lived session. Only approved datapoints become
+              public. Reports do not automatically remove information.
+              Corrections never overwrite an admitted record before approval. No
+              IP votes or file uploads.
+            </p>
+            <p>
+              Card timing uses December 4, 2026 (Liang's death) as the
+              calendar-day reference: December 4 is the same day and December 5
+              is one day later. Exact timestamps are converted to
+              America/New_York. Day-only sources with an unverified timezone are
+              labeled “Source date”; no New York midnight is invented. Blue
+              means on/before December 4, yellow December 5–6, red December 7 or
+              later, and black means no response recorded. This is the earliest
+              evidence documented here, not a definitive first response or proof
+              that someone never spoke.
             </p>
             <p>
               <a

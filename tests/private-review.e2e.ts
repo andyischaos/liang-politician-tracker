@@ -33,6 +33,8 @@ function submission(personId = `local-test-${crypto.randomUUID()}`) {
         content:
           "Fictional text present only in this isolated local test database.",
         kind: "statement",
+        actions: ["statement"],
+        dateBasis: "new-york",
         date: "2026-12-05",
         time: "14:30",
         timeZone: "America/New_York",
@@ -262,4 +264,217 @@ test("login, URL, source, origin, rate and link-only restrictions are enforced",
   expect(
     (await post("/v1/login", { passcode: LOCAL_CODE }, sharedNetwork)).status,
   ).toBe(429);
+});
+
+test("five-question proposals need moderator enrichment, and only the enriched snapshot is published", async () => {
+  const id = crypto.randomUUID();
+  const proposal = {
+    version: 2,
+    id,
+    kind: "datapoint",
+    website: "",
+    data: {
+      name: "Local-only Five-question Official",
+      position: "Test-only representative",
+      actions: ["statement", "meeting"],
+      profileOnly: false,
+      when: "2026-12-05; no exact time",
+      evidenceUrl: `https://example.org/private-intake-${id}`,
+    },
+  };
+  expect((await post("/v1/submissions", proposal)).status).toBe(201);
+  expect((await fetch(`${API}/v1/moderation`)).status).toBe(401);
+  expect(await (await fetch(`${API}/v1/public`)).text()).not.toContain(id);
+  const token = await login();
+  const queue = await pending(token);
+  const stored = queue.find((item) => item.id === id)!;
+  expect(stored).toBeDefined();
+  expect(stored.submission.data).not.toHaveProperty("profile");
+  expect(
+    (
+      await post(
+        `/v1/moderation/${id}`,
+        {
+          action: "approve",
+          contentHash: stored.contentHash,
+          reason: "A test cannot publish unresolved metadata.",
+        },
+        { Authorization: `Bearer ${token}` },
+      )
+    ).status,
+  ).toBe(400);
+  const approval = {
+    profile: {
+      name: proposal.data.name,
+      office: proposal.data.position,
+      region: "CA",
+      level: "state",
+      officeStatus: "unverified",
+      asOf: "2026-12-05",
+      sourceUrl: "https://example.org/verified-profile",
+      identityCategory: "unverified",
+      heritage: "",
+    },
+    reaction: {
+      title: "Test-only enriched response",
+      content:
+        "A moderator-reviewed local fixture, not a real politician's response.",
+      kind: "statement",
+      actions: ["statement", "meeting"],
+      date: "2026-12-05",
+      timeZone: "",
+      dateBasis: "source-date",
+      sourceUrl: "https://example.org/verified-response",
+      evidenceUrls: [],
+      dateNote: "The evidence establishes a day only.",
+    },
+    inclusion:
+      "Local isolated test profile enriched only by an authenticated moderator.",
+  };
+  const invalid = structuredClone(approval);
+  invalid.profile.region = "";
+  expect(
+    (
+      await post(
+        `/v1/moderation/${id}`,
+        {
+          action: "approve",
+          contentHash: stored.contentHash,
+          reason: "Missing state must not default to New York.",
+          approval: invalid,
+        },
+        { Authorization: `Bearer ${token}` },
+      )
+    ).status,
+  ).toBe(400);
+  expect(
+    (
+      await post(
+        `/v1/moderation/${id}`,
+        {
+          action: "approve",
+          contentHash: stored.contentHash,
+          reason:
+            "A local moderator verified the profile and source categories.",
+          approval,
+        },
+        { Authorization: `Bearer ${token}` },
+      )
+    ).status,
+  ).toBe(200);
+  const published = await (await fetch(`${API}/v1/public`)).json();
+  const record = published.records.find(
+    (record: { id: string }) => record.id === id,
+  );
+  expect(record.profile.region).toBe("CA");
+  expect(record.profile.identityCategory).toBe("unverified");
+  expect(record.occurredAt).toBeNull();
+  expect(record.reaction.actions).toEqual(["statement", "meeting"]);
+  expect(JSON.stringify(record)).not.toContain(proposal.data.evidenceUrl);
+  expect(JSON.stringify(record)).not.toContain(proposal.data.when);
+});
+
+test("short error reports have no reaction datetime and remain nonpublic", async () => {
+  const marker = `Nonpublic brief correction ${crypto.randomUUID()}`;
+  const report = {
+    version: 2,
+    id: crypto.randomUUID(),
+    kind: "report",
+    website: "",
+    data: {
+      name: "Andy Kim",
+      position: "U.S. Senator for New Jersey",
+      targetId: "kim-dec4-statement",
+      reason: marker,
+      evidenceUrl: "https://example.org/correction",
+    },
+  };
+  expect((await post("/v1/submissions", report)).status).toBe(201);
+  expect(await (await fetch(`${API}/v1/public`)).text()).not.toContain(marker);
+  const token = await login();
+  expect((await pending(token)).some((item) => item.id === report.id)).toBe(
+    true,
+  );
+  expect((await decide(report.id, token, "resolve")).status).toBe(200);
+});
+
+test("competing short-form corrections cannot both replace a sourced starter reaction", async () => {
+  const token = await login();
+  const proposed = () => ({
+    version: 2,
+    id: crypto.randomUUID(),
+    kind: "datapoint",
+    website: "",
+    data: {
+      politicianId: "andy-kim",
+      name: "Andy Kim",
+      position: "U.S. Senator for New Jersey",
+      actions: ["statement"],
+      profileOnly: false,
+      when: "2026-12-05",
+      evidenceUrl: "https://example.org/corrected-statement",
+    },
+  });
+  const first = proposed(),
+    second = proposed();
+  expect((await post("/v1/submissions", first)).status).toBe(201);
+  expect((await post("/v1/submissions", second)).status).toBe(201);
+  const queue = await pending(token);
+  const approval = {
+    politicianId: "andy-kim",
+    replacesId: "kim-dec4-statement",
+    profile: {
+      name: "Andy Kim",
+      office: "U.S. Senator for New Jersey",
+      region: "NJ",
+      level: "federal",
+      officeStatus: "current",
+      asOf: "2026-12-05",
+      sourceUrl: "https://example.org/test-profile",
+      identityCategory: "unverified",
+      heritage: "",
+    },
+    reaction: {
+      title: "Test-only correction of one starter response",
+      content:
+        "Fictional isolated source correction used only by the local integration suite.",
+      actions: ["statement"],
+      kind: "statement",
+      date: "2026-12-05",
+      dateBasis: "source-date",
+      timeZone: "",
+      sourceUrl: "https://example.org/corrected-statement",
+      evidenceUrls: [],
+      dateNote: "The test fixture supplies a day only.",
+    },
+    inclusion:
+      "Test-only moderator verification of one corrected reaction, not other accepted records.",
+  };
+  const results = await Promise.all(
+    [first, second].map((proposal) =>
+      post(
+        `/v1/moderation/${proposal.id}`,
+        {
+          action: "approve",
+          contentHash: queue.find((item) => item.id === proposal.id)!
+            .contentHash,
+          reason: "A local moderator reviewed this one starter correction.",
+          approval,
+        },
+        { Authorization: `Bearer ${token}` },
+      ),
+    ),
+  );
+  expect(results.map((response) => response.status).sort()).toEqual([200, 409]);
+  const published = await (await fetch(`${API}/v1/public`)).json();
+  expect(published.suppressedStarterIds).toContain("kim-dec4-statement");
+  expect(published.suppressedStarterIds).not.toContain(
+    "mamdani-dec2-statement",
+  );
+  expect(
+    published.records.filter(
+      (record: { id: string }) =>
+        record.id === first.id || record.id === second.id,
+    ),
+  ).toHaveLength(1);
 });

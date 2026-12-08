@@ -16,6 +16,12 @@ We prefer primary statements and official records, with reliable reporting when 
 
 Event dates are separate from article publication dates and social-post display dates. A day-only entry does not imply midnight. Precise submitted times require a known timezone; impossible or ambiguous daylight-saving times need clarification. “Earliest documented here” does not establish a person's first response.
 
+The card's days-before/after reference is **December 4, 2026**, the day Liang died. December 4 is “same day,” December 5 is one day after, and December 2 is two days before—not a negative delay. Exact timestamps are converted to `America/New_York` before applying day boundaries. Blue dates are on/before December 4, yellow dates December 5–6, and red dates December 7 onward; the date, elapsed-day text and window label accompany the color. Black means no response record, not a proven lifelong nonresponse.
+
+Where only a source calendar day is established and the display timezone is unverified, the card explicitly says “Source date · time / timezone unverified.” The date-only comparison uses that reported day provisionally; it does not invent a New York timestamp. Missing dates in private submissions are left unresolved until moderator verification, never filled with the submission or build date.
+
+Cards use a shared multi-select taxonomy: public statement/condolences, investigation/accountability request, family assistance, meeting/visit, vigil/rally, and policy/official action. Only source-supported assignments are seeded. Categories are deduplicated per politician, and commitment-only categories are marked “announced” rather than completed. Detailed narratives, action/statement distinctions and evidence remain in the full profile.
+
 ## Research states
 
 - **Documented response:** at least one source-linked statement, action or commitment is in the record. This does not rate its adequacy or speed.
@@ -48,8 +54,10 @@ The maximum is recalculated from the current state counts; legend endpoints and 
 
 Visitors submit direct forms without a GitHub account or contact details. Proposals, reports and evidence links stay in a nonpublic D1 database. No pending queue is exported into public source, GitHub Issues, static JSON, frontend bundles or workflow artifacts.
 
+The visitor datapoint form has at most five questions (name, position, what, when, evidence), with structured multi-select actions. Error reports have four questions and no reaction datetime requirement. Missing profile metadata is deliberately deferred to the authenticated moderator, not guessed to satisfy a publication schema.
+
 Moderation requires a server-verified shared code and signed short-lived session; hiding an interface or checking a frontend constant is not authentication. Requests are origin checked, inputs are validated and modest hourly spam limits use keyed network tokens without storing raw IPs. There are no public IP votes, automatic thresholds or file uploads.
 
-Only a moderator can admit an immutable datapoint. Content-hash and transactional state checks bind approval to reviewed content and prevent competing corrections from overwriting newer decisions. The public API returns only admitted information and explicit starter-event withdrawals. Admission is an editorial decision, not independent fact-checking.
+Only a moderator can admit a datapoint. The original short submission is immutable; the moderator prepares a separate validated, sourced publication snapshot and can correct/enrich metadata and response details before approval. Content-hash and transactional state checks bind the decision to reviewed content and prevent competing corrections from overwriting newer decisions. The public API returns only admitted snapshots and explicit starter-event withdrawals. Admission is an editorial decision, not independent fact-checking.
 
 Reports create nonpublic review items, not public accusations or automatic removals. Reviewing one disputed datapoint preserves a politician's other accepted information. Build timestamps are never substituted for source-research dates.

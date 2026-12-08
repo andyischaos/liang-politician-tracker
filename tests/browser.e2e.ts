@@ -169,9 +169,7 @@ test("direct forms need no GitHub account and moderation does not show a public 
   page,
 }) => {
   await page.goto("./#contribute");
-  await expect(page.locator("#contribute")).toContainText(
-    "No GitHub account needed",
-  );
+  await expect(page.locator("#contribute")).toContainText("No account needed");
   await expect(
     page.getByRole("button", { name: /Submit a data point/ }),
   ).toBeVisible();
@@ -221,28 +219,26 @@ test("a visitor can save a direct form while its content stays out of the public
   page,
 }) => {
   await page.goto("./#contribute");
+  await expect(page.locator(".visitor-question")).toHaveCount(5);
   await page
-    .getByRole("combobox", { name: "Politician", exact: true })
-    .selectOption("andy-kim");
-  const marker = `NONPUBLIC-BROWSER-FIXTURE-${Date.now()}`;
-  await page.getByLabel("Short factual title", { exact: true }).fill(marker);
+    .getByRole("combobox", { name: "Politician’s name", exact: true })
+    .fill("Andy Kim");
+  await expect(
+    page.getByRole("textbox", { name: "Position or office", exact: true }),
+  ).toHaveValue("U.S. Senator · New Jersey");
+  const marker = `https://example.org/nonpublic-browser-fixture-${Date.now()}`;
   await page
-    .getByLabel("What did they say or do?", { exact: true })
-    .fill(
-      "This fictional local browser test must stay in the isolated private test queue.",
-    );
-  await page.getByLabel("Reaction date", { exact: true }).fill("2026-12-05");
-  await page
-    .getByLabel("How are the date and time supported?", { exact: true })
-    .fill(
-      "The isolated test fixture establishes only a date, not an exact time.",
-    );
-  await page
-    .getByLabel("Main public evidence URL", { exact: true })
-    .fill("https://example.org/browser-fixture");
-  await page
-    .getByRole("checkbox", { name: /I used public-source evidence/ })
+    .getByRole("checkbox", {
+      name: "Public statement / condolences",
+      exact: true,
+    })
     .check();
+  await page
+    .getByRole("textbox", { name: "When?", exact: true })
+    .fill("2026-12-05; time unknown");
+  await page
+    .getByRole("textbox", { name: "Evidence link", exact: true })
+    .fill(marker);
   await page
     .getByRole("button", { name: "Send for private review", exact: true })
     .click();
@@ -255,4 +251,117 @@ test("a visitor can save a direct form while its content stays out of the public
     await fetch("http://127.0.0.1:8787/v1/public")
   ).text();
   expect(published).not.toContain(marker);
+  await page.getByRole("button", { name: /Report a specific error/ }).click();
+  await expect(page.locator(".visitor-question")).toHaveCount(4);
+  await expect(page.getByLabel("When?", { exact: true })).toHaveCount(0);
 });
+
+test("politician cards show supported short identities, structured actions and fixed timing colors", async ({
+  page,
+}) => {
+  await page.goto("./");
+  const search = page.getByLabel("Search politicians or offices");
+  await search.fill("Andy Kim");
+  let card = page.locator(".politician-row");
+  await expect(card.locator(".descent-tag")).toHaveText("Asian");
+  await expect(card.locator(".response-badge")).toHaveText("Responded");
+  await expect(card.locator(".card-action-summary")).toContainText(
+    "Public statement",
+  );
+  await expect(card.locator("time")).toHaveText("Dec 4, 2026");
+  await expect(card).toContainText("Same day as Dec 4");
+  expect(
+    await card.locator("time").evaluate((time) => getComputedStyle(time).color),
+  ).toBe("rgb(23, 71, 162)");
+  await search.fill("Donald Trump");
+  card = page.locator(".politician-row");
+  await expect(card.locator(".descent-tag")).toHaveText("not-Asian");
+  await expect(card).toContainText("Official action (announced)");
+  await expect(card).toContainText("2 days after Dec 4");
+  expect(
+    await card.locator("time").evaluate((time) => getComputedStyle(time).color),
+  ).toBe("rgb(119, 83, 0)");
+  await search.fill("Grace Meng");
+  await expect(card.locator(".response-badge")).toHaveText(
+    "No response recorded",
+  );
+  await expect(card).toContainText("Not yet researched");
+  await expect(card.locator("time")).toHaveCount(0);
+  expect(
+    await card
+      .locator(".timing-none")
+      .evaluate((node) => getComputedStyle(node).color),
+  ).toBe("rgb(24, 24, 24)");
+  if (process.env.ARTIFACT_DIR) {
+    await page.setViewportSize({ width: 1440, height: 900 });
+    await search.fill("");
+    await page.getByRole("button", { name: /Open filters/ }).click();
+    await page
+      .getByRole("dialog")
+      .getByRole("combobox", { name: "Response research", exact: true })
+      .selectOption("documented");
+    await page
+      .getByRole("button", { name: "Show 10 politicians", exact: true })
+      .click();
+    await page.locator(".politician-panel").screenshot({
+      path: path.join(process.env.ARTIFACT_DIR, "tracker-response-cards.png"),
+    });
+  }
+});
+
+for (const width of [390, 1280]) {
+  for (const reducedMotion of ["no-preference", "reduce"] as const) {
+    test(`the five-question form fits at ${width}px with motion preference ${reducedMotion}`, async ({
+      browser,
+    }) => {
+      const context = await browser.newContext({
+        viewport: { width, height: 900 },
+        reducedMotion,
+      });
+      const page = await context.newPage();
+      await page.goto(
+        "http://127.0.0.1:4173/liang-politician-tracker/#contribute",
+      );
+      await expect(page.locator(".visitor-question")).toHaveCount(5);
+      expect(
+        await page
+          .locator(".quick-form-grid")
+          .evaluate((node) => getComputedStyle(node).display),
+      ).toBe("grid");
+      expect(
+        await page.evaluate(
+          () => document.documentElement.scrollWidth <= innerWidth,
+        ),
+      ).toBe(true);
+      for (const input of await page
+        .locator(".visitor-question > input, .visitor-question > textarea")
+        .all()) {
+        const bounds = await input.boundingBox();
+        const parent = await input.evaluate((node) => {
+          const box = node.parentElement!.getBoundingClientRect();
+          return { left: box.left, right: box.right };
+        });
+        expect(bounds!.x).toBeGreaterThanOrEqual(parent.left - 1);
+        expect(bounds!.x + bounds!.width).toBeLessThanOrEqual(parent.right + 1);
+      }
+      if (process.env.ARTIFACT_DIR && reducedMotion === "no-preference") {
+        await page.locator("#contribute").screenshot({
+          path: path.join(
+            process.env.ARTIFACT_DIR,
+            width === 390
+              ? "tracker-form-mobile.png"
+              : "tracker-form-desktop.png",
+          ),
+        });
+      }
+      await page
+        .getByRole("button", { name: /Report a specific error/ })
+        .click();
+      await expect(page.locator(".visitor-question")).toHaveCount(4);
+      await expect(
+        page.getByRole("textbox", { name: "When?", exact: true }),
+      ).toHaveCount(0);
+      await context.close();
+    });
+  }
+}

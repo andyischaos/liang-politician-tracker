@@ -2,9 +2,10 @@ import { z } from "zod";
 import { Temporal } from "@js-temporal/polyfill";
 import {
   decisionSchema,
-  visitorSubmissionSchema,
+  dataPointSchema,
+  storedSubmissionSchema,
   type ModerationItem,
-  type VisitorSubmission,
+  type DataPoint,
 } from "../shared/private-review";
 import { regions } from "../src/lib/regions";
 import starterEvents from "../data/events.json";
@@ -30,6 +31,7 @@ type Row = {
   reviewed_at: string | null;
   review_note: string;
   operation_id: string | null;
+  approval_json: string | null;
 };
 class RequestError extends Error {
   constructor(
@@ -195,10 +197,9 @@ async function row(env: Env, id: string) {
     .bind(id)
     .first<Row>();
 }
-function occurrence(submission: VisitorSubmission) {
-  if (submission.kind !== "datapoint" || !submission.data.reaction?.time)
-    return null;
-  const reaction = submission.data.reaction;
+function occurrence(data: DataPoint) {
+  if (!data.reaction?.time) return null;
+  const reaction = data.reaction;
   try {
     return Temporal.PlainDateTime.from(`${reaction.date}T${reaction.time}`)
       .toZonedDateTime(reaction.timeZone, { disambiguation: "reject" })
@@ -211,20 +212,50 @@ function occurrence(submission: VisitorSubmission) {
     );
   }
 }
+function approvedData(value: Row): DataPoint | null {
+  if (value.approval_json)
+    return dataPointSchema.parse(JSON.parse(value.approval_json));
+  const legacy = storedSubmissionSchema.parse(JSON.parse(value.payload_json));
+  return legacy.kind === "datapoint" && !("version" in legacy)
+    ? legacy.data
+    : null;
+}
+function validateDataPoint(data: DataPoint) {
+  if (!(data.profile.region in regions))
+    throw new RequestError(
+      400,
+      "Choose a sourced state or jurisdiction before approving.",
+    );
+  const today = new Date().toISOString().slice(0, 10);
+  if (
+    data.profile.asOf > today ||
+    (data.reaction &&
+      (data.reaction.date < "2026-11-25" || data.reaction.date > today))
+  ) {
+    throw new RequestError(
+      400,
+      "Use verified dates that are not in the future. Reactions must be on or after November 25, 2026.",
+    );
+  }
+  const instant = occurrence(data);
+  if (instant && Date.parse(instant) > Date.now() + 300_000)
+    throw new RequestError(400, "The reaction time cannot be in the future.");
+}
 function moderatorItem(value: Row): ModerationItem {
   return {
     id: value.id,
     kind: value.kind,
     state: value.state,
     contentHash: value.content_hash,
-    submission: visitorSubmissionSchema.parse(JSON.parse(value.payload_json)),
+    submission: storedSubmissionSchema.parse(JSON.parse(value.payload_json)),
+    approval: approvedData(value),
     createdAt: value.created_at,
     reviewedAt: value.reviewed_at,
     reviewNote: value.review_note,
   };
 }
 async function submit(request: Request, env: Env) {
-  const parsed = visitorSubmissionSchema.safeParse(await body(request));
+  const parsed = storedSubmissionSchema.safeParse(await body(request));
   if (!parsed.success)
     throw new RequestError(
       400,
@@ -233,23 +264,7 @@ async function submit(request: Request, env: Env) {
   const submission = parsed.data;
   await rateLimit(request, env, "submit", 8);
   if (submission.kind === "datapoint") {
-    if (!(submission.data.profile.region in regions))
-      throw new RequestError(400, "Choose a recognized state or jurisdiction.");
-    const today = new Date().toISOString().slice(0, 10);
-    if (
-      submission.data.profile.asOf > today ||
-      (submission.data.reaction &&
-        (submission.data.reaction.date < "2026-11-25" ||
-          submission.data.reaction.date > today))
-    ) {
-      throw new RequestError(
-        400,
-        "Use dates that are not in the future. Reaction dates must be on or after November 25, 2026.",
-      );
-    }
-    const instant = occurrence(submission);
-    if (instant && Date.parse(instant) > Date.now() + 300_000)
-      throw new RequestError(400, "The reaction time cannot be in the future.");
+    if (!("version" in submission)) validateDataPoint(submission.data);
     if (submission.data.replacesId) {
       const starter = starterEvents.find(
         (event) => event.id === submission.data.replacesId,
@@ -261,7 +276,9 @@ async function submit(request: Request, env: Env) {
         (!starter && original?.state !== "admitted") ||
         (starter && starter.personId !== submission.data.politicianId) ||
         (original && original.politician_id !== submission.data.politicianId) ||
-        !submission.data.reaction
+        ("version" in submission
+          ? submission.data.profileOnly
+          : !submission.data.reaction)
       ) {
         throw new RequestError(
           409,
@@ -269,7 +286,7 @@ async function submit(request: Request, env: Env) {
         );
       }
     }
-    if (!submission.data.politicianId) {
+    if (!("version" in submission) && !submission.data.politicianId) {
       const slug = submission.data.profile.name
         .normalize("NFKD")
         .replace(/\p{Diacritic}/gu, "")
@@ -279,22 +296,25 @@ async function submit(request: Request, env: Env) {
       submission.data.politicianId = `${slug || "politician"}-${submission.data.profile.region.toLowerCase()}`;
     }
   } else {
+    const targetId = submission.data.targetId;
     const starter =
-      starterEvents.some((event) => event.id === submission.data.targetId) ||
-      [...starterPeople, ...morePeople].some(
-        (person) => `profile-${person.id}` === submission.data.targetId,
-      );
-    const communityProfile = submission.data.targetId.startsWith("profile-")
+      targetId &&
+      (starterEvents.some((event) => event.id === targetId) ||
+        [...starterPeople, ...morePeople].some(
+          (person) => `profile-${person.id}` === targetId,
+        ));
+    const communityProfile = targetId?.startsWith("profile-")
       ? await env.DB.prepare(
           "SELECT id FROM submissions WHERE politician_id=? AND state='admitted' AND kind='datapoint' LIMIT 1",
         )
-          .bind(submission.data.targetId.slice("profile-".length))
+          .bind(targetId.slice("profile-".length))
           .first()
       : null;
     if (
+      targetId &&
       !starter &&
       !communityProfile &&
-      (await row(env, submission.data.targetId))?.state !== "admitted"
+      (await row(env, targetId))?.state !== "admitted"
     ) {
       throw new RequestError(
         400,
@@ -311,7 +331,9 @@ async function submit(request: Request, env: Env) {
     .bind(
       submission.id,
       submission.kind,
-      submission.kind === "datapoint" ? submission.data.politicianId! : null,
+      submission.kind === "datapoint"
+        ? (submission.data.politicianId ?? null)
+        : null,
       submission.kind === "datapoint"
         ? (submission.data.replacesId ?? null)
         : null,
@@ -352,16 +374,14 @@ async function publicData(env: Env) {
   ).all<{ event_id: string }>();
   return json({
     records: result.results.map((value) => {
-      const submission = visitorSubmissionSchema.parse(
-        JSON.parse(value.payload_json),
-      );
-      if (submission.kind !== "datapoint")
-        throw new Error("Published data invariant failed");
+      const approval = approvedData(value);
+      if (!approval)
+        throw new Error("Published data has no moderator-approved profile.");
       return {
-        ...submission.data,
+        ...approval,
         politicianId: value.politician_id,
         id: value.id,
-        occurredAt: occurrence(submission),
+        occurredAt: occurrence(approval),
         createdAt: value.created_at,
         reviewedAt: value.reviewed_at,
         reviewNote: value.review_note,
@@ -419,7 +439,7 @@ async function decide(request: Request, env: Env, id: string) {
       409,
       "The reviewed content changed. Refresh before deciding.",
     );
-  const submission = visitorSubmissionSchema.parse(
+  const submission = storedSubmissionSchema.parse(
     JSON.parse(current.payload_json),
   );
   const operation = crypto.randomUUID(),
@@ -431,6 +451,11 @@ async function decide(request: Request, env: Env, id: string) {
         "Only a pending error report can withdraw its target.",
       );
     const target = submission.data.targetId;
+    if (!target)
+      throw new RequestError(
+        400,
+        "This report does not name one published datapoint. Resolve it after reviewing, or submit a sourced correction.",
+      );
     const starter = starterEvents.some((event) => event.id === target);
     const original = starter ? null : await row(env, target);
     if (!starter && original?.state !== "admitted")
@@ -495,30 +520,85 @@ async function decide(request: Request, env: Env, id: string) {
         : decision.action === "resolve"
           ? "resolved"
           : "pending";
+  let approval = approvedData(current);
+  if (decision.action === "approve") {
+    approval = decision.approval ?? approval;
+    if (!approval)
+      throw new RequestError(
+        400,
+        "Complete the moderator-only profile and reaction fields before approving. Visitor metadata is not inferred.",
+      );
+    validateDataPoint(approval);
+    if (approval.reaction && !approval.reaction.actions?.length)
+      throw new RequestError(
+        400,
+        "Choose the source-supported action categories before approving.",
+      );
+    if (!approval.politicianId) {
+      const slug = approval.profile.name
+        .normalize("NFKD")
+        .replace(/\p{Diacritic}/gu, "")
+        .toLowerCase()
+        .replace(/[^a-z0-9]+/g, "-")
+        .replace(/^-|-$/g, "");
+      approval.politicianId = `${slug || "politician"}-${approval.profile.region.toLowerCase()}-${current.id.slice(0, 8)}`;
+    }
+    if (approval.replacesId) {
+      const starter = starterEvents.find(
+        (event) => event.id === approval!.replacesId,
+      );
+      const original = starter ? null : await row(env, approval.replacesId);
+      if (
+        !approval.reaction ||
+        (starter && starter.personId !== approval.politicianId) ||
+        (!starter &&
+          (!original || original.politician_id !== approval.politicianId))
+      ) {
+        throw new RequestError(
+          400,
+          "A correction must contain a verified reaction for the same politician as its target.",
+        );
+      }
+    }
+  }
+  const replacesId =
+    decision.action === "approve"
+      ? (approval?.replacesId ?? null)
+      : current.replaces_id;
   const seed =
-    current.replaces_id &&
-    starterEvents.some((event) => event.id === current.replaces_id);
+    replacesId && starterEvents.some((event) => event.id === replacesId);
+  const approvalJson = approval ? JSON.stringify(approval) : null;
   const statements = [
     env.DB.prepare(
-      `UPDATE submissions SET state=?,reviewed_at=?,review_note=?,operation_id=?
+      `UPDATE submissions SET state=?,reviewed_at=?,review_note=?,operation_id=?,approval_json=?,politician_id=?,replaces_id=?
       WHERE id=? AND state=? AND content_hash=?
-      AND (? != 'approve' OR replaces_id IS NULL OR ?=1 OR EXISTS (
-        SELECT 1 FROM submissions original WHERE original.id=submissions.replaces_id
-        AND (original.state='admitted' OR (original.state='superseded' AND original.replaced_by=submissions.id))))`,
+      AND (? != 'approve' OR ? IS NULL
+        OR (?=1 AND NOT EXISTS (SELECT 1 FROM suppressed_starter_events WHERE event_id=? AND decision_id != ?))
+        OR (?=0 AND EXISTS (SELECT 1 FROM submissions original WHERE original.id=?
+          AND (original.state='admitted' OR (original.state='superseded' AND original.replaced_by=?)))))`,
     ).bind(
       next,
       now,
       decision.reason,
       operation,
+      approvalJson,
+      approval?.politicianId ?? current.politician_id,
+      replacesId,
       id,
       expected,
       decision.contentHash,
       decision.action,
+      replacesId,
       seed ? 1 : 0,
+      replacesId,
+      id,
+      seed ? 1 : 0,
+      replacesId,
+      id,
     ),
     env.DB.prepare(
-      `INSERT INTO moderation_log(id,submission_id,action,content_hash,reason,at)
-      SELECT ?,id,?,?,?,? FROM submissions WHERE id=? AND operation_id=?`,
+      `INSERT INTO moderation_log(id,submission_id,action,content_hash,reason,at,approval_json)
+      SELECT ?,id,?,?,?,?,approval_json FROM submissions WHERE id=? AND operation_id=?`,
     ).bind(
       operation,
       decision.action,
@@ -529,20 +609,20 @@ async function decide(request: Request, env: Env, id: string) {
       operation,
     ),
   ];
-  if (decision.action === "approve" && current.replaces_id) {
+  if (decision.action === "approve" && replacesId) {
     if (seed)
       statements.push(
         env.DB.prepare(
           `INSERT OR IGNORE INTO suppressed_starter_events(event_id,decision_id)
-      SELECT replaces_id,? FROM submissions WHERE id=? AND operation_id=?`,
-        ).bind(operation, id, operation),
+      SELECT replaces_id,id FROM submissions WHERE id=? AND operation_id=?`,
+        ).bind(id, operation),
       );
     else
       statements.push(
         env.DB.prepare(
           `UPDATE submissions SET state='superseded',replaced_by=?
       WHERE id=? AND state='admitted' AND EXISTS (SELECT 1 FROM submissions WHERE id=? AND operation_id=?)`,
-        ).bind(id, current.replaces_id, id, operation),
+        ).bind(id, replacesId, id, operation),
       );
   }
   const result = await env.DB.batch(statements);

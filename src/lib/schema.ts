@@ -1,4 +1,5 @@
 import { z } from "zod";
+import { responseActionListSchema } from "../../shared/response-actions";
 
 export const isoDate = z
   .string()
@@ -84,13 +85,15 @@ export const eventSchema = z
     dateNote: z.string().min(1),
     kind: z.enum(["statement", "action", "commitment"]),
     publicStatement: z.boolean().optional(),
+    actions: responseActionListSchema.optional(),
+    dateBasis: z.enum(["new-york", "source-date"]).optional(),
     title: z.string().min(1),
     summary: z.string().min(1),
     evidence: z.enum(["primary", "reported", "community"]),
     sourceIds,
     originalUrl: z.url().startsWith("https://").optional(),
     communityId: id.optional(),
-    occurredAt: z.string().optional(),
+    occurredAt: z.iso.datetime({ offset: true }).optional(),
     timeZone: z.string().optional(),
     additionalEvidenceUrls: z.array(z.url().startsWith("https://")).optional(),
     review: z

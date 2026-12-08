@@ -1,5 +1,6 @@
 import { z } from "zod";
 import { profileSchema, reactionSchema } from "./profile-input";
+import { responseActionListSchema } from "./response-actions";
 
 export const safeId = z
   .string()
@@ -30,7 +31,7 @@ export const errorReportSchema = z
     evidenceUrls: z.array(evidenceUrl).max(5),
   })
   .strict();
-export const visitorSubmissionSchema = z.discriminatedUnion("kind", [
+export const legacySubmissionSchema = z.discriminatedUnion("kind", [
   z
     .object({
       id: z.uuid(),
@@ -47,6 +48,80 @@ export const visitorSubmissionSchema = z.discriminatedUnion("kind", [
       website: z.literal(""),
     })
     .strict(),
+]);
+const visitorWho = {
+  politicianId: safeId.optional(),
+  name: z.string().trim().min(2, "Enter the politician's name.").max(100),
+  position: z
+    .string()
+    .trim()
+    .min(2, "Enter their position or office.")
+    .max(250),
+};
+export const visitorSubmissionSchema = z.discriminatedUnion("kind", [
+  z
+    .object({
+      version: z.literal(2),
+      id: z.uuid(),
+      kind: z.literal("datapoint"),
+      website: z.literal(""),
+      data: z
+        .object({
+          ...visitorWho,
+          replacesId: safeId.optional(),
+          actions: responseActionListSchema,
+          profileOnly: z.boolean(),
+          when: z.string().trim().max(200).nullable(),
+          evidenceUrl,
+        })
+        .strict()
+        .superRefine((data, context) => {
+          if (
+            data.profileOnly &&
+            (data.actions.length > 0 || data.replacesId)
+          ) {
+            context.addIssue({
+              code: "custom",
+              message:
+                "A profile-only proposal must not claim response actions or replace a reaction.",
+            });
+          } else if (
+            !data.profileOnly &&
+            (!data.actions.length || !data.when || data.when.length < 3)
+          ) {
+            context.addIssue({
+              code: "custom",
+              message:
+                "Choose what happened and enter when it happened, or explicitly say the date is unknown.",
+            });
+          }
+        }),
+    })
+    .strict(),
+  z
+    .object({
+      version: z.literal(2),
+      id: z.uuid(),
+      kind: z.literal("report"),
+      website: z.literal(""),
+      data: z
+        .object({
+          ...visitorWho,
+          targetId: safeId.optional(),
+          reason: z
+            .string()
+            .trim()
+            .min(10, "Briefly explain the specific error.")
+            .max(2000),
+          evidenceUrl,
+        })
+        .strict(),
+    })
+    .strict(),
+]);
+export const storedSubmissionSchema = z.union([
+  visitorSubmissionSchema,
+  legacySubmissionSchema,
 ]);
 export const publishedRecordSchema = dataPointSchema
   .extend({
@@ -67,7 +142,8 @@ export const moderationItemSchema = z.object({
   kind: z.enum(["datapoint", "report"]),
   state: z.enum(["pending", "admitted", "rejected", "superseded", "resolved"]),
   contentHash: z.string().regex(/^[a-f0-9]{64}$/),
-  submission: visitorSubmissionSchema,
+  submission: storedSubmissionSchema,
+  approval: dataPointSchema.nullable(),
   createdAt: z.iso.datetime(),
   reviewedAt: z.iso.datetime().nullable(),
   reviewNote: z.string(),
@@ -83,9 +159,12 @@ export const decisionSchema = z
     ]),
     contentHash: z.string().regex(/^[a-f0-9]{64}$/),
     reason: z.string().trim().min(10).max(1000),
+    approval: dataPointSchema.optional(),
   })
   .strict();
 export type VisitorSubmission = z.infer<typeof visitorSubmissionSchema>;
+export type StoredSubmission = z.infer<typeof storedSubmissionSchema>;
+export type DataPoint = z.infer<typeof dataPointSchema>;
 export type PublishedRecord = z.infer<typeof publishedRecordSchema>;
 export type ModerationItem = z.infer<typeof moderationItemSchema>;
 export type PublishedData = z.infer<typeof publicDataSchema>;

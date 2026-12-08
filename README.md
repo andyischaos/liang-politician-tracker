@@ -10,6 +10,8 @@ The desktop overview puts Liang's portrait, the project's purpose, a zoomable US
 
 Use the site's **Submit a data point** or **Report a specific error** form. No GitHub account or email address is needed. A datapoint can add a missing politician, supply a new response, or propose a correction.
 
+The datapoint form has **five questions**: politician name, position, what they did (multi-select), when, and one evidence link. Reports have four and do not ask for a reaction date. Moderators verify and fill profile metadata separately; visitors are not asked to supply ancestry, state, office level or verification records.
+
 Submissions and evidence links stay in a **nonpublic** database until moderator approval. Reports are never published as datapoints and do not automatically remove information. No uploads, public pending pool, public submission issues or browser-only storage are used.
 
 Read [CONTRIBUTING.md](CONTRIBUTING.md) for the short maintainer review process and [METHODOLOGY.md](METHODOLOGY.md) for evidence standards.
@@ -19,6 +21,8 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md) for the short maintainer review process 
 The source-backed starter contains 41 politicians associated with eleven states plus national roles, 16 sourced entries for 10 politicians, and 31 politicians whose responses are not yet researched. It is not an exhaustive roster, a ranking or a list of people proved silent.
 
 The state map goes from gray to yellow according to the number of **distinct politicians with a sourced public statement** in the current search/filter view. Each person counts once per represented jurisdiction, not once per post. An entry about an action or commitment counts only when the cited evidence explicitly includes public remarks; attendance alone does not count. Zero is not evidence of silence.
+
+Cards show **Responded** or the qualified **No response recorded**, fixed response categories, and the earliest response documented by this project. Timing is measured in New York calendar days from **December 4, 2026**, with earlier responses labeled days before. Dates on/before Dec 4 are blue, Dec 5–6 yellow, Dec 7 onward red, and missing response records black. Exact times are shown only when supported; day-only source displays keep their uncertainty label.
 
 The initial source reading was assisted by Copilot on **December 7, 2026**; human review of those starter records is pending. Each profile links office, ancestry and response evidence separately. Community submissions are distinguished by a maintainer's GitHub review and timestamp.
 
@@ -51,7 +55,7 @@ pnpm test:e2e
 - Cloudflare **Workers Free + D1** accepts forms and stores a genuinely nonpublic queue. No R2, file uploads or paid service is required.
 - `/moderate/` is a public page shell; queue reads and review actions require a server-verified one-hour session. The shared moderation code is a server-side secret, never a frontend constant or browser-storage guard.
 - The public API returns only admitted datapoints and explicitly withdrawn starter IDs. It never exports pending/rejected proposals, reports, contact information, raw IP addresses or moderator credentials.
-- Immutable submissions and content-hash checks prevent unreviewed content changes. Approval of a correction replaces only that datapoint, with transactional checks against competing decisions.
+- Original visitor submissions stay immutable. Authenticated moderators prepare a separate verified publication snapshot; its profile metadata and structured action categories are validated before approval. Content-hash and transactional checks prevent stale/competing corrections from overwriting other accepted information.
 - The Pages workflow builds `main` and supplies the public `REVIEW_API_URL` repository variable. Runtime public-record refreshes do not require a Git commit or publish private workflow artifacts.
 
 The live API is https://liang-private-review.liang-politician-tracker.workers.dev. See [CONTRIBUTING.md](CONTRIBUTING.md) for private moderation, local testing, free-tier deployment and secure code retrieval. No billing setup has been activated.

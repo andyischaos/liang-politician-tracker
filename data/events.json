@@ -1,6 +1,8 @@
 [
   {
     "id": "mamdani-dec2-statement",
+    "actions": ["statement"],
+    "dateBasis": "new-york",
     "personId": "zohran-kwame-mamdani",
     "date": "2026-12-02",
     "dateNote": "ABC News reports the statement was released Wednesday, December 2. Exact time not established.",
@@ -13,6 +15,8 @@
   },
   {
     "id": "mamdani-dec4-visit",
+    "actions": ["meeting"],
+    "dateBasis": "new-york",
     "personId": "zohran-kwame-mamdani",
     "date": "2026-12-04",
     "dateNote": "AP and WABC place the family meeting on Friday, December 4. This is the event date, not the articles' December 5 publication date.",
@@ -25,6 +29,8 @@
   },
   {
     "id": "mamdani-dec4-condolences",
+    "actions": ["statement"],
+    "dateBasis": "new-york",
     "personId": "zohran-kwame-mamdani",
     "date": "2026-12-04",
     "dateNote": "AP attributes this statement to Friday, December 4. TheWrap's embed displays December 5; its display timezone was not established. No exact time is claimed.",
@@ -38,6 +44,8 @@
   },
   {
     "id": "kim-dec4-statement",
+    "actions": ["statement"],
+    "dateBasis": "source-date",
     "personId": "andy-kim",
     "date": "2026-12-04",
     "dateNote": "December 4 is the post date displayed by TheWrap's embed. The local timezone and exact time were not independently established.",
@@ -51,6 +59,8 @@
   },
   {
     "id": "jeffries-dec5-statement",
+    "actions": ["statement", "accountability"],
+    "dateBasis": "source-date",
     "personId": "hakeem-jeffries",
     "date": "2026-12-05",
     "dateNote": "December 5 is the post date displayed by TheWrap's embed; it is not an independently established New York local date or exact time.",
@@ -64,6 +74,8 @@
   },
   {
     "id": "jeffries-dec5-visas",
+    "actions": ["family-assistance"],
+    "dateBasis": "source-date",
     "personId": "hakeem-jeffries",
     "date": "2026-12-05",
     "dateNote": "Displayed post date in TheWrap; the start of the office's assistance is not established by this source.",
@@ -77,6 +89,8 @@
   },
   {
     "id": "torres-dec5-statement",
+    "actions": ["statement", "accountability"],
+    "dateBasis": "source-date",
     "personId": "ritchie-torres",
     "date": "2026-12-05",
     "dateNote": "December 5 is the post date displayed by TheWrap's embed. Exact time and display timezone not independently checked.",
@@ -90,6 +104,8 @@
   },
   {
     "id": "williams-dec4-statement",
+    "actions": ["statement"],
+    "dateBasis": "new-york",
     "personId": "jumaane-williams",
     "date": "2026-12-04",
     "dateNote": "Date printed on the Public Advocate's primary statement. No exact time is supplied.",
@@ -102,6 +118,8 @@
   },
   {
     "id": "gonzalez-dec4-statement",
+    "actions": ["statement"],
+    "dateBasis": "new-york",
     "personId": "eric-gonzalez",
     "date": "2026-12-04",
     "dateNote": "AP's December 5 article attributes the statement to Friday, December 4.",
@@ -114,6 +132,8 @@
   },
   {
     "id": "gonzalez-dec4-commitment",
+    "actions": ["official-action"],
+    "dateBasis": "new-york",
     "publicStatement": true,
     "personId": "eric-gonzalez",
     "date": "2026-12-04",
@@ -127,6 +147,8 @@
   },
   {
     "id": "schumer-dec4-casework",
+    "actions": ["family-assistance"],
+    "dateBasis": "new-york",
     "publicStatement": true,
     "personId": "chuck-schumer",
     "date": "2026-12-04",
@@ -140,6 +162,8 @@
   },
   {
     "id": "zhuang-dec5-rally",
+    "actions": ["rally", "statement"],
+    "dateBasis": "new-york",
     "publicStatement": true,
     "personId": "susan-zhuang",
     "date": "2026-12-05",
@@ -153,6 +177,8 @@
   },
   {
     "id": "menin-dec5-rally",
+    "actions": ["rally"],
+    "dateBasis": "new-york",
     "personId": "julie-menin",
     "date": "2026-12-05",
     "dateNote": "Gothamist's same-day report identifies the Saturday rally.",
@@ -165,6 +191,8 @@
   },
   {
     "id": "mamdani-dec6-visas",
+    "actions": ["family-assistance"],
+    "dateBasis": "new-york",
     "personId": "zohran-kwame-mamdani",
     "date": "2026-12-06",
     "dateNote": "The Hill's December 7 article places the phone call and mayor's account on Sunday, December 6.",
@@ -178,6 +206,8 @@
   },
   {
     "id": "trump-dec6-visas",
+    "actions": ["family-assistance"],
+    "dateBasis": "new-york",
     "personId": "donald-trump",
     "date": "2026-12-06",
     "dateNote": "The Hill reports the mayor's Sunday, December 6 account and the family's acknowledgment, published December 7.",
@@ -190,6 +220,8 @@
   },
   {
     "id": "trump-dec6-offer",
+    "actions": ["official-action"],
+    "dateBasis": "new-york",
     "publicStatement": true,
     "personId": "donald-trump",
     "date": "2026-12-06",

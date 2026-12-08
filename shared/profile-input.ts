@@ -1,4 +1,5 @@
 import { z } from "zod";
+import { responseActionListSchema } from "./response-actions";
 
 const date = z
   .string()
@@ -72,25 +73,28 @@ export const reactionSchema = z
     content: z.string().trim().min(20).max(5000),
     kind: z.enum(["statement", "action", "commitment"]),
     publicStatement: z.boolean().optional(),
+    actions: responseActionListSchema.optional(),
+    dateBasis: z.enum(["new-york", "source-date"]).optional(),
     date,
     time: z
       .string()
       .regex(/^\d{2}:\d{2}$/)
       .optional(),
-    timeZone: z
-      .string()
-      .min(1)
-      .max(80)
-      .refine((value) => {
-        try {
-          new Intl.DateTimeFormat("en-US", { timeZone: value });
-          return true;
-        } catch {
-          return false;
-        }
-      }, "Choose a recognized timezone."),
+    timeZone: z.string().max(80),
     sourceUrl: httpsUrl,
     evidenceUrls: z.array(httpsUrl).max(5),
     dateNote: z.string().trim().min(5).max(1500),
   })
-  .strict();
+  .strict()
+  .superRefine((reaction, context) => {
+    if (!reaction.time && !reaction.timeZone) return;
+    try {
+      new Intl.DateTimeFormat("en-US", { timeZone: reaction.timeZone });
+    } catch {
+      context.addIssue({
+        code: "custom",
+        path: ["timeZone"],
+        message: "An exact time needs a recognized source timezone.",
+      });
+    }
+  });

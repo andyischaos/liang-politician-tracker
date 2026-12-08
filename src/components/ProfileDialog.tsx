@@ -20,6 +20,8 @@ import {
   statusLabels,
 } from "../lib/tracker";
 import { regions } from "../lib/regions";
+import { actionLabel } from "../../shared/response-actions";
+import { responseTiming } from "../lib/response-summary";
 
 type Props = {
   person: Person;
@@ -168,103 +170,116 @@ export function ProfileDialog({
         </p>
       )}
       <div className="timeline">
-        {events.map((event) => (
-          <article className="timeline-entry" key={event.id}>
-            <span
-              className={`timeline-marker ${event.kind}`}
-              aria-hidden="true"
-            />
-            <div className="event-meta">
-              <time dateTime={event.occurredAt ?? event.date}>
-                {formatDate(event.date)}
-                {event.occurredAt &&
-                  ` · ${new Intl.DateTimeFormat("en-US", { hour: "numeric", minute: "2-digit", timeZone: event.timeZone, timeZoneName: "short" }).format(new Date(event.occurredAt))}`}
-              </time>
-              <span>
-                {event.kind === "commitment"
-                  ? "Announced commitment"
-                  : event.kind}
-              </span>
-            </div>
-            <h4>{event.title}</h4>
-            <p>{event.summary}</p>
-            {(event.kind === "statement" || event.publicStatement) && (
-              <small className="statement-note">
-                Includes a sourced public statement; this politician counts once
-                on the map.
-              </small>
-            )}
-            <div className="source-chips">
-              {event.sourceIds.map((id) => {
-                const source = data.sources.find((item) => item.id === id);
-                return (
-                  source && (
-                    <a
-                      key={id}
-                      href={source.url}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
-                      {source.publisher} <ArrowUpRight size={12} />
-                    </a>
-                  )
-                );
-              })}
-              {event.originalUrl && (
-                <a
-                  href={event.originalUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
+        {events.map((event) => {
+          const timing = responseTiming(event, data.meta.deathDate);
+          return (
+            <article className="timeline-entry" key={event.id}>
+              <span
+                className={`timeline-marker ${event.kind}`}
+                aria-hidden="true"
+              />
+              <div className="event-meta">
+                <time
+                  className={`event-date timing-${timing.band}`}
+                  dateTime={event.occurredAt ?? timing.date}
                 >
-                  Original post (not directly checked){" "}
-                  <ArrowUpRight size={12} />
-                </a>
+                  {timing.dateText}
+                  {timing.timeText ? ` · ${timing.timeText}` : ""}
+                </time>
+                <span>
+                  {event.kind === "commitment"
+                    ? "Announced commitment"
+                    : event.kind}
+                </span>
+              </div>
+              <h4>{event.title}</h4>
+              <p className="event-timing-note">
+                {timing.elapsedLabel} · {timing.precision}
+              </p>
+              <div className="card-action-summary">
+                {event.actions?.map((action) => (
+                  <span key={action}>{actionLabel(action)}</span>
+                ))}
+              </div>
+              <p>{event.summary}</p>
+              {(event.kind === "statement" || event.publicStatement) && (
+                <small className="statement-note">
+                  Includes a sourced public statement; this politician counts
+                  once on the map.
+                </small>
               )}
-              {event.additionalEvidenceUrls?.map((url, index) => (
-                <a
-                  href={url}
-                  key={url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  Additional evidence {index + 1} <ArrowUpRight size={12} />
-                </a>
-              ))}
-            </div>
-            <details className="event-provenance">
-              <summary>
-                <FileText size={13} /> Evidence & date notes
-              </summary>
-              <p>
-                <strong>
-                  {event.evidence === "community"
-                    ? "Manually admitted visitor submission; not independent fact-checking"
-                    : event.evidence === "primary"
-                      ? "Primary source read"
-                      : "Attributed news reporting"}
+              <div className="source-chips">
+                {event.sourceIds.map((id) => {
+                  const source = data.sources.find((item) => item.id === id);
+                  return (
+                    source && (
+                      <a
+                        key={id}
+                        href={source.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        {source.publisher} <ArrowUpRight size={12} />
+                      </a>
+                    )
+                  );
+                })}
+                {event.originalUrl && (
+                  <a
+                    href={event.originalUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Original post (not directly checked){" "}
+                    <ArrowUpRight size={12} />
+                  </a>
+                )}
+                {event.additionalEvidenceUrls?.map((url, index) => (
+                  <a
+                    href={url}
+                    key={url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Additional evidence {index + 1} <ArrowUpRight size={12} />
+                  </a>
+                ))}
+              </div>
+              <details className="event-provenance">
+                <summary>
+                  <FileText size={13} /> Evidence & date notes
+                </summary>
+                <p>
+                  <strong>
+                    {event.evidence === "community"
+                      ? "Manually admitted visitor submission; not independent fact-checking"
+                      : event.evidence === "primary"
+                        ? "Primary source read"
+                        : "Attributed news reporting"}
+                    .
+                  </strong>{" "}
+                  {event.dateNote}
+                </p>
+                <p>
+                  {event.review.reviewer} · checked{" "}
+                  {formatDate(event.review.checkedOn)} ·{" "}
+                  {event.review.humanReviewed
+                    ? "Human review recorded"
+                    : "Human review pending"}
                   .
-                </strong>{" "}
-                {event.dateNote}
-              </p>
-              <p>
-                {event.review.reviewer} · checked{" "}
-                {formatDate(event.review.checkedOn)} ·{" "}
-                {event.review.humanReviewed
-                  ? "Human review recorded"
-                  : "Human review pending"}
-                .
-              </p>
-            </details>
-            {onReport && (
-              <button
-                className="text-link report-point"
-                onClick={() => onReport(event.communityId ?? event.id)}
-              >
-                <Flag size={12} /> Report an error in this datapoint
-              </button>
-            )}
-          </article>
-        ))}
+                </p>
+              </details>
+              {onReport && (
+                <button
+                  className="text-link report-point"
+                  onClick={() => onReport(event.communityId ?? event.id)}
+                >
+                  <Flag size={12} /> Report an error in this datapoint
+                </button>
+              )}
+            </article>
+          );
+        })}
       </div>
       {status === "not-researched" && (
         <div className="empty-research">

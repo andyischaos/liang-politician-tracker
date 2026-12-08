@@ -92,6 +92,8 @@ export function withPublishedData(
         summary: reaction.content,
         kind: reaction.kind,
         publicStatement: reaction.publicStatement,
+        actions: reaction.actions,
+        dateBasis: reaction.dateBasis,
         evidence: "community",
         dateNote: reaction.dateNote,
         occurredAt: record.occurredAt ?? undefined,
