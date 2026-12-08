@@ -228,10 +228,7 @@ export default function TrackerApp() {
             <span className="eyebrow">
               Remembering Jacky. Recording the response.
             </span>
-            <h1>
-              A public record of politicians’
-              <br className="desktop-break" /> responses. Not assumptions.
-            </h1>
+            <h1>A public record of politicians’ responses. Not assumptions.</h1>
             <p>
               Track sourced statements, actions and research gaps after Jacky
               Jie Cai Liang’s death.
@@ -270,7 +267,25 @@ export default function TrackerApp() {
               <h2 id="list-title">
                 Politicians <span>{results.length}</span>
               </h2>
-              <span className="directory-order">New York first · A–Z</span>
+              <span className="sr-only" role="status">
+                {results.length} politicians ·{" "}
+                {filters.region
+                  ? regions[filters.region]
+                  : "All states + national roles"}
+              </span>
+              {Object.values(filters).some(Boolean) ? (
+                <button
+                  className="directory-reset"
+                  onClick={() => {
+                    setFilters(emptyFilters);
+                    setPage(1);
+                  }}
+                >
+                  Clear filters <X size={12} />
+                </button>
+              ) : (
+                <span className="directory-order">New York first · A–Z</span>
+              )}
             </div>
             <div className="search-bar">
               <Search size={16} />
@@ -304,26 +319,6 @@ export default function TrackerApp() {
               >
                 Responded only
               </button>
-            </div>
-            <div className="list-context">
-              <span role="status">
-                {filters.region
-                  ? regions[filters.region]
-                  : "All states + national roles"}
-              </span>
-              {Object.values(filters).some(Boolean) ? (
-                <button
-                  className="text-link"
-                  onClick={() => {
-                    setFilters(emptyFilters);
-                    setPage(1);
-                  }}
-                >
-                  Clear filters <X size={11} />
-                </button>
-              ) : (
-                <span>Source-linked · not exhaustive</span>
-              )}
             </div>
             <div className="politician-list" aria-label="Politician records">
               {visible.map((person) => {
@@ -364,27 +359,26 @@ export default function TrackerApp() {
                         {compactIdentityLabel(person)}
                       </span>
                       <p className="person-office">{office.title}</p>
-                      <div className="person-tags">
+                      <div
+                        className="person-tags card-action-summary"
+                        aria-label="Response status and recorded actions"
+                      >
                         <strong
                           id={`card-status-${person.id}`}
                           className={`response-badge ${status.responded ? "responded" : "unrecorded"}`}
                         >
                           {status.label}
                         </strong>
+                        {status.responded &&
+                          actions.map((action) => (
+                            <span key={action.id}>
+                              {action.label}
+                              {action.commitmentOnly ? " (announced)" : ""}
+                            </span>
+                          ))}
                       </div>
                       {status.responded ? (
                         <>
-                          <div
-                            className="card-action-summary"
-                            aria-label="Recorded response categories"
-                          >
-                            {actions.map((action) => (
-                              <span key={action.id}>
-                                {action.label}
-                                {action.commitmentOnly ? " (announced)" : ""}
-                              </span>
-                            ))}
-                          </div>
                           {timing ? (
                             <div
                               id={`card-timing-${person.id}`}
@@ -458,10 +452,6 @@ export default function TrackerApp() {
                 </button>
               </nav>
             )}
-            <div className="panel-footnote">
-              Days from Dec 4. Earliest documented ≠ first response. Open any
-              card for dates & evidence.
-            </div>
           </section>
 
           <section
@@ -470,7 +460,7 @@ export default function TrackerApp() {
             aria-labelledby="map-panel-title"
           >
             <div className="panel-heading">
-              <h2 id="map-panel-title">Explore the US</h2>
+              <h2 id="map-panel-title">Check your politicians</h2>
               <div className="region-field">
                 <label className="sr-only" htmlFor="state-selector">
                   Choose a state or jurisdiction
@@ -497,11 +487,6 @@ export default function TrackerApp() {
               counts={counts}
               onSelect={(value) => updateFilter("region", value)}
             />
-            <div className="map-footnote">
-              Alaska & Hawaii are insets. DC, national and territorial roles are
-              in the selector. Each politician with a sourced public statement
-              counts once. Attendance alone does not count.
-            </div>
           </section>
         </main>
         <div className="overview-footer">
@@ -586,7 +571,6 @@ export default function TrackerApp() {
               bounded checks were attempted but access or coverage gaps remain;
               it is not a negative finding.
             </p>
-            <h3>Sources, dates and identities.</h3>
             <p>
               Event dates and article publication dates are different. Day-only
               records do not imply midnight. “Earliest documented here” does not
@@ -628,7 +612,6 @@ export default function TrackerApp() {
               Source history, direct submissions and moderator access are
               preserved. Non-New York coverage is unchanged.
             </p>
-            <h3>Direct forms, nonpublic review.</h3>
             <p>
               Forms stay folded until you choose one. No GitHub sign-in is
               needed. Visitors answer only name, position, what happened, when

@@ -109,7 +109,8 @@ export function StateMap({ selected, counts, onSelect }: Props) {
         viewBox={`0 0 ${WIDTH} ${HEIGHT}`}
         className="state-map"
         role="group"
-        aria-labelledby="map-title map-description"
+        aria-labelledby="map-title"
+        aria-describedby="map-description"
         tabIndex={0}
         data-testid="state-map"
         data-zoom={transform.k.toFixed(3)}
@@ -143,9 +144,9 @@ export function StateMap({ selected, counts, onSelect }: Props) {
           }
         }}
       >
-        <title id="map-title">Explore politician records by U.S. state</title>
+        <title id="map-title">Check your politicians by U.S. state</title>
         <desc id="map-description">
-          Select a state or use the state selector below. Drag to pan, pinch or
+          Select a state or use the state selector above. Drag to pan, pinch or
           control-scroll to zoom. Keyboard: plus and minus zoom, arrow keys pan,
           Home resets. Alaska and Hawaii are insets.
         </desc>

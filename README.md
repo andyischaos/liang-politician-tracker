@@ -4,7 +4,7 @@ A community-built record of politicians' public responses to the death of Jacky 
 
 **Website:** https://andyischaos.github.io/liang-politician-tracker/
 
-The desktop overview puts Liang's portrait, the project's purpose, a zoomable US map and a populated politician list in the first viewport. On mobile the order is introduction, politician list, map, then contributions.
+The desktop overview puts Liang's portrait, the project's purpose, the **Check your politicians** map and at least two complete default politician cards in the first viewport at 1280x720 and larger reference sizes. Response status and action badges share one wrapping row. On mobile the order is introduction, politician list, map, then contributions, with normal page scrolling.
 
 The directory keeps search and two visible independent toggles: **Asian only** and **Responded only**. Relevant New York officeholders come first, then everyone else; each group is alphabetical by displayed name. Click anywhere on a card for the full sourced profile. The smaller background badge is subordinate to response status; unverified ancestry never defaults to non-Asian.
 

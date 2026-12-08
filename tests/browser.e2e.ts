@@ -1,4 +1,4 @@
-import { expect, test, devices } from "@playwright/test";
+import { expect, test, devices, type Page } from "@playwright/test";
 import AxeBuilder from "@axe-core/playwright";
 import { mkdir } from "node:fs/promises";
 import { readFileSync } from "node:fs";
@@ -24,16 +24,82 @@ const starterEvents = eventSchema.array().parse(
 const starterCount = starterPeople.filter((person) =>
   isInPublicDirectory(person, { events: starterEvents }),
 ).length;
+async function twoCardGeometry(page: Page) {
+  const measured = await page.locator(".politician-panel").evaluate((panel) => {
+    const box = (element: Element) => {
+      const rect = element.getBoundingClientRect();
+      return {
+        x: rect.x,
+        y: rect.y,
+        width: rect.width,
+        height: rect.height,
+        bottom: rect.bottom,
+      };
+    };
+    const list = panel.querySelector<HTMLElement>(".politician-list")!;
+    return {
+      panel: box(panel),
+      list: box(list),
+      scrollTop: list.scrollTop,
+      viewportHeight: innerHeight,
+      cards: [...list.querySelectorAll(".politician-row")]
+        .slice(0, 2)
+        .map((row) => {
+          const status = row.querySelector(".response-badge")!;
+          const action = row.querySelector(".card-action-summary > span");
+          const timing = row.querySelector(".card-response-timing")!;
+          const timingBox = box(timing);
+          const hit = document.elementFromPoint(
+            timingBox.x + timingBox.width / 2,
+            timingBox.y + timingBox.height / 2,
+          );
+          return {
+            name: row.querySelector("h3")!.textContent,
+            ...box(row),
+            timing: timingBox,
+            timingUnoccluded: hit?.closest(".politician-row") === row,
+            status: box(status),
+            firstAction: action ? box(action) : null,
+            nameFont: parseFloat(
+              getComputedStyle(row.querySelector("h3")!).fontSize,
+            ),
+            officeFont: parseFloat(
+              getComputedStyle(row.querySelector(".person-office")!).fontSize,
+            ),
+          };
+        }),
+    };
+  });
+  expect(measured.cards).toHaveLength(2);
+  expect(measured.scrollTop).toBe(0);
+  const bottom = Math.min(measured.list.bottom, measured.viewportHeight);
+  expect(measured.panel.bottom - measured.list.bottom).toBeLessThanOrEqual(2);
+  for (const card of measured.cards) {
+    expect(card.y, card.name ?? "card").toBeGreaterThanOrEqual(measured.list.y);
+    expect(card.bottom, card.name ?? "card").toBeLessThanOrEqual(bottom);
+    expect(card.timing.bottom, card.name ?? "card").toBeLessThanOrEqual(bottom);
+    expect(card.timingUnoccluded, card.name ?? "card").toBe(true);
+    expect(card.nameFont).toBeGreaterThanOrEqual(17);
+    expect(card.officeFont).toBeGreaterThanOrEqual(13);
+    if (card.firstAction)
+      expect(Math.abs(card.status.y - card.firstAction.y)).toBeLessThan(1);
+  }
+  return measured;
+}
 for (const viewport of [
   { width: 1280, height: 720 },
+  { width: 1366, height: 768 },
   { width: 1440, height: 900 },
 ]) {
-  test(`desktop first viewport contains purpose, portrait, map and populated list at ${viewport.width}x${viewport.height}`, async ({
+  test(`desktop first viewport contains purpose, portrait, map and two complete cards at ${viewport.width}x${viewport.height}`, async ({
     page,
   }) => {
     await page.setViewportSize(viewport);
     await page.goto("./");
     await expect(page.locator(".politician-row")).toHaveCount(starterCount);
+    await page.evaluate(async () => {
+      await document.fonts.ready;
+    });
     await expect(page).toHaveTitle("Liang's politician tracker");
     await expect(page.locator(".portrait figcaption")).toContainText(
       "In loving memory",
@@ -53,6 +119,15 @@ for (const viewport of [
           node.naturalWidth === 798,
       ),
     ).toBe(true);
+    await expect(
+      page.getByRole("region", { name: "Check your politicians", exact: true }),
+    ).toBeVisible();
+    await expect(
+      page.getByRole("group", {
+        name: "Check your politicians by U.S. state",
+        exact: true,
+      }),
+    ).toBeVisible();
     for (const selector of [
       '[data-testid="purpose"]',
       ".portrait",
@@ -76,8 +151,72 @@ for (const viewport of [
         ),
       });
     }
+    const initial = await twoCardGeometry(page);
+    console.log(
+      JSON.stringify({
+        viewport,
+        variant: "default",
+        panel: initial.panel,
+        list: initial.list,
+        cardBottoms: initial.cards.map((card) => card.bottom),
+        twoCompleteCards: true,
+      }),
+    );
+    for (const variant of ["asian", "responded", "both", "assembly"] as const) {
+      const clear = page.getByRole("button", {
+        name: "Clear filters",
+        exact: true,
+      });
+      if (await clear.count()) await clear.click();
+      if (variant === "asian" || variant === "both")
+        await page
+          .getByRole("button", { name: "Asian only", exact: true })
+          .click();
+      if (variant === "responded" || variant === "both")
+        await page
+          .getByRole("button", { name: "Responded only", exact: true })
+          .click();
+      if (variant === "assembly")
+        await page.getByLabel("Search politicians or offices").fill("Assembly");
+      const measured = await twoCardGeometry(page);
+      console.log(
+        JSON.stringify({
+          viewport,
+          variant,
+          panel: measured.panel,
+          list: measured.list,
+          cardBottoms: measured.cards.map((card) => card.bottom),
+          twoCompleteCards: true,
+        }),
+      );
+    }
   });
 }
+test("requested helper copy is removed without leaving empty panel tracks or About headings", async ({
+  page,
+}) => {
+  await page.goto("./");
+  await expect(page.locator(".panel-footnote, .map-footnote")).toHaveCount(0);
+  const map = await page.locator(".map-panel").boundingBox();
+  const drawing = await page.locator(".map-shell").boundingBox();
+  expect(
+    map!.y + map!.height - drawing!.y - drawing!.height,
+  ).toBeLessThanOrEqual(2);
+  await page.getByRole("button", { name: "About", exact: true }).click();
+  const dialog = page.getByRole("dialog");
+  for (const name of [
+    "Sources, dates and identities.",
+    "Direct forms, nonpublic review.",
+  ]) {
+    await expect(
+      dialog.getByRole("heading", { name, exact: true }),
+    ).toHaveCount(0);
+  }
+  await expect(dialog).toContainText(
+    "Event dates and article publication dates are different",
+  );
+  await expect(dialog).toContainText("Only approved datapoints become public");
+});
 test("map zoom, keyboard state alternative, reset, filters and deep-linked source profiles work", async ({
   page,
 }) => {
@@ -133,6 +272,33 @@ for (const width of [360, 390]) {
     });
     const page = await context.newPage();
     await page.goto("http://127.0.0.1:4173/liang-politician-tracker/");
+    await expect(page.locator(".politician-row")).toHaveCount(4);
+    await page.evaluate(async () => {
+      await document.fonts.ready;
+    });
+    for (const card of (await page.locator(".politician-row").all()).slice(
+      0,
+      2,
+    )) {
+      const group = card.locator(".person-tags.card-action-summary");
+      const status = await group.locator(".response-badge").boundingBox();
+      const firstAction = await group
+        .locator(":scope > span")
+        .first()
+        .boundingBox();
+      expect(status).not.toBeNull();
+      expect(firstAction).not.toBeNull();
+      expect(Math.abs(status!.y - firstAction!.y)).toBeLessThan(1);
+      expect(
+        await group.evaluate((node) => getComputedStyle(node).flexWrap),
+      ).toBe("wrap");
+    }
+    await expect(
+      page.getByRole("heading", {
+        name: "Check your politicians",
+        exact: true,
+      }),
+    ).toBeVisible();
     const boxes = await Promise.all(
       [
         '[data-testid="purpose"]',
