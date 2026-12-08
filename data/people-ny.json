@@ -2,7 +2,10 @@
   {
     "id": "stephen-t-chan",
     "name": "Steve Chan",
-    "aliases": ["Stephen T. Chan", "Stephen Chan"],
+    "aliases": [
+      "Stephen T. Chan",
+      "Stephen Chan"
+    ],
     "identity": {
       "category": "unverified",
       "heritage": "Not yet verified by this project",
@@ -16,7 +19,9 @@
         "level": "state",
         "status": "current",
         "asOf": "2026-12-07",
-        "sourceIds": ["ny-chan-bio-2026"],
+        "sourceIds": [
+          "ny-chan-bio-2026"
+        ],
         "note": "The current official Senate biography identifies District 17. A senator-elect for the term beginning January 2027 does not replace the incumbent early."
       }
     ],
@@ -26,22 +31,29 @@
   {
     "id": "john-liu",
     "name": "John C. Liu",
-    "aliases": ["John Liu"],
+    "aliases": [
+      "John Liu"
+    ],
     "identity": {
       "category": "asian",
       "heritage": "Asian American; specific ancestry not newly verified in this checkpoint",
-      "sourceIds": ["ny-senate-aapi-election-2026"],
+      "sourceIds": [
+        "ny-senate-aapi-election-2026"
+      ],
       "note": "The official Senate release explicitly identifies Asian-American senators, rather than merely listing caucus members. No NH/PI identity is inferred."
     },
     "offices": [
       {
-        "title": "New York State Senator",
+        "title": "New York State Senator · District 16",
         "region": "NY",
         "level": "state",
         "status": "current",
         "asOf": "2026-12-07",
-        "sourceIds": ["ny-liu-office-2026"],
-        "note": "Current Senate office is confirmed. District numbering is omitted because the cited election release describes the term beginning January 1, 2027, not necessarily the current district."
+        "sourceIds": [
+          "ny-liu-office-2026",
+          "ny-senate-district16-current"
+        ],
+        "note": "The current official District 16 page independently names Senator John C. Liu. This resolves the earlier checkpoint's district uncertainty without using a future-term release as current incumbency proof."
       }
     ],
     "inclusion": "New York state legislator and documented participant at the memorial rally; attendance alone is not treated as a speech.",
@@ -63,7 +75,9 @@
         "level": "local",
         "status": "current",
         "asOf": "2026-12-07",
-        "sourceIds": ["nyc-comptroller-office-2026"],
+        "sourceIds": [
+          "nyc-comptroller-office-2026"
+        ],
         "note": "The official homepage and its December 7, 2026 release identify Comptroller Mark Levine. This is not his former Manhattan borough-president role."
       }
     ],
@@ -86,7 +100,10 @@
         "level": "state",
         "status": "current",
         "asOf": "2026-12-07",
-        "sourceIds": ["ny-assembly-directory-2026", "ny-colton-bio-2026"],
+        "sourceIds": [
+          "ny-assembly-directory-2026",
+          "ny-colton-bio-2026"
+        ],
         "note": "The current official member directory confirms District 47. Historical committee assignments on the biography are not adopted as current roles."
       }
     ],
@@ -109,11 +126,562 @@
         "level": "federal",
         "status": "current",
         "asOf": "2026-12-07",
-        "sourceIds": ["ny-malliotakis-letter-dec7"],
+        "sourceIds": [
+          "ny-malliotakis-letter-dec7",
+          "house-2026"
+        ],
         "note": "The December 7 official release identifies Congresswoman Nicole Malliotakis (NY-11). No incoming congressional term is treated as already begun."
       }
     ],
     "inclusion": "Representative for Staten Island and parts of southern Brooklyn whose office reported sending a case-specific federal-investigation request.",
     "website": "https://malliotakis.house.gov/"
+  },
+  {
+    "id": "letitia-james",
+    "name": "Letitia James",
+    "aliases": [
+      "Tish James"
+    ],
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not classified",
+      "sourceIds": [],
+      "note": "Role-based inclusion. No ancestry inference from a name, photograph, birthplace or another racial identity."
+    },
+    "offices": [
+      {
+        "title": "Attorney General of New York",
+        "region": "NY",
+        "level": "state",
+        "status": "current",
+        "asOf": "2026-12-07",
+        "sourceIds": [
+          "ny-james-bio-2026"
+        ],
+        "note": "The current official biography identifies the 67th Attorney General and service since 2019."
+      }
+    ],
+    "inclusion": "Statewide elected legal officer with documented case-specific public statements.",
+    "website": "https://ag.ny.gov/"
+  },
+  {
+    "id": "thomas-dinapoli",
+    "name": "Thomas P. DiNapoli",
+    "aliases": [
+      "Tom DiNapoli"
+    ],
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not verified",
+      "sourceIds": [],
+      "note": "Included for statewide public office and oversight responsibilities, not an ancestry-based expectation."
+    },
+    "offices": [
+      {
+        "title": "New York State Comptroller",
+        "region": "NY",
+        "level": "state",
+        "status": "current",
+        "asOf": "2026-12-07",
+        "sourceIds": [
+          "ny-dinapoli-bio-2026"
+        ],
+        "note": "Official biography identifies the 54th state comptroller and explicitly includes reelection in 2026."
+      }
+    ],
+    "inclusion": "Statewide elected official whose office oversees public resources, including MTA finances; limited review, not a claim of silence.",
+    "website": "https://www.osc.ny.gov/"
+  },
+  {
+    "id": "carl-heastie",
+    "name": "Carl E. Heastie",
+    "aliases": [
+      "Carl Heastie"
+    ],
+    "identity": {
+      "category": "unverified",
+      "heritage": "Asian/NHPI classification not verified",
+      "sourceIds": [],
+      "note": "Do not infer the absence of Asian ancestry from the biography's description of another racial identity."
+    },
+    "offices": [
+      {
+        "title": "Speaker, New York State Assembly; Assembly Member · District 83",
+        "region": "NY",
+        "level": "state",
+        "status": "current",
+        "asOf": "2026-12-07",
+        "sourceIds": [
+          "ny-heastie-bio-2026"
+        ],
+        "note": "Official Assembly biography and December 2026 public account identify the incumbent Speaker. A nomination for the 2027 session is not a new term already begun."
+      }
+    ],
+    "inclusion": "State legislative leader with authority over legislation; included transparently for leadership relevance.",
+    "website": "https://nyassembly.gov/mem/Carl-E-Heastie/"
+  },
+  {
+    "id": "shelley-mayer",
+    "name": "Shelley B. Mayer",
+    "aliases": [
+      "Shelley Mayer"
+    ],
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not verified",
+      "sourceIds": [],
+      "note": "No ancestry category inferred."
+    },
+    "offices": [
+      {
+        "title": "New York State Senator · District 37",
+        "region": "NY",
+        "level": "state",
+        "status": "current",
+        "asOf": "2026-12-07",
+        "sourceIds": [
+          "ny-mayer-bio-2026"
+        ],
+        "note": "Current Senate office verified. Her December 4 primary post announces selection by the Senate majority; the formal chamber vote and effective date of a separate leadership office were not established here, so no additional incumbency is asserted."
+      }
+    ],
+    "inclusion": "State senator selected by Senate Democrats for leadership following Andrea Stewart-Cousins's death; statewide legislative relevance.",
+    "website": "https://www.nysenate.gov/senators/shelley-b-mayer"
+  },
+  {
+    "id": "andrew-gounardes",
+    "name": "Andrew Gounardes",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not classified",
+      "sourceIds": [],
+      "note": "Language, organizational memberships and cultural advocacy are not used to infer ancestry."
+    },
+    "offices": [
+      {
+        "title": "New York State Senator · District 26",
+        "region": "NY",
+        "level": "state",
+        "status": "current",
+        "asOf": "2026-12-07",
+        "sourceIds": [
+          "ny-gounardes-bio-2026"
+        ],
+        "note": "Official biography names District 26 and Brooklyn neighborhoods including Sunset Park, Bay Ridge and Dyker Heights."
+      }
+    ],
+    "inclusion": "Brooklyn state legislator representing relevant surrounding communities; documented case-specific statement.",
+    "website": "https://www.nysenate.gov/senators/andrew-gounardes"
+  },
+  {
+    "id": "jessica-scarcella-spanton",
+    "name": "Jessica Scarcella-Spanton",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not verified",
+      "sourceIds": [],
+      "note": "No ancestry inference from name or photograph."
+    },
+    "offices": [
+      {
+        "title": "New York State Senator · District 23",
+        "region": "NY",
+        "level": "state",
+        "status": "current",
+        "asOf": "2026-12-07",
+        "sourceIds": [
+          "ny-scarcella-office-2026",
+          "ny-scarcella-statement-dec7"
+        ],
+        "note": "Official Senate homepage and the retrieved statement header identify the senator and District 23. The official account describes Staten Island and southern Brooklyn."
+      }
+    ],
+    "inclusion": "State legislator for Staten Island and southern Brooklyn with a documented case-specific statement.",
+    "website": "https://www.nysenate.gov/senators/jessica-scarcella-spanton"
+  },
+  {
+    "id": "ron-kim",
+    "name": "Ron Kim",
+    "aliases": [
+      "Ron T. Kim"
+    ],
+    "identity": {
+      "category": "asian",
+      "heritage": "Korean American",
+      "sourceIds": [
+        "ny-ron-kim-bio-2026"
+      ],
+      "note": "Explicit Korean-American identification in his official biography. Its old 'first and only' wording and historical committee assignments are not adopted."
+    },
+    "offices": [
+      {
+        "title": "New York State Assembly Member · District 40",
+        "region": "NY",
+        "level": "state",
+        "status": "current",
+        "asOf": "2026-12-07",
+        "sourceIds": [
+          "ny-assembly-directory-2026",
+          "ny-ron-kim-bio-2026"
+        ],
+        "note": "Current Assembly directory and office homepage confirm District 40; do not date the current term from the old biography's 2016 reelection paragraph."
+      }
+    ],
+    "inclusion": "Queens state legislator with an explicit public call for justice in Liang's case.",
+    "website": "https://nyassembly.gov/mem/Ron-Kim/"
+  },
+  {
+    "id": "grace-lee",
+    "name": "Grace Lee",
+    "identity": {
+      "category": "asian",
+      "heritage": "Korean American",
+      "sourceIds": [
+        "ny-grace-lee-bio-2026"
+      ],
+      "note": "Official biography explicitly identifies her as Korean American; no inference from task-force membership."
+    },
+    "offices": [
+      {
+        "title": "New York State Assembly Member · District 65",
+        "region": "NY",
+        "level": "state",
+        "status": "current",
+        "asOf": "2026-12-07",
+        "sourceIds": [
+          "ny-grace-lee-bio-2026",
+          "ny-assembly-directory-2026"
+        ],
+        "note": "Incumbent Assembly role in Lower Manhattan, including Chinatown, remains distinct from her next elected office."
+      },
+      {
+        "title": "New York State Senator-elect · District 27",
+        "region": "NY",
+        "level": "state",
+        "status": "elected",
+        "asOf": "2026-12-07",
+        "sourceIds": [
+          "ny-senate-aapi-election-2026"
+        ],
+        "start": "2027-01-01",
+        "note": "Official November 23 Senate release explicitly says senator-elect and that the new Senate term begins January 1, 2027. Not an incumbent senator on the research date."
+      }
+    ],
+    "inclusion": "Lower Manhattan/Chinatown state representative and documented participant in the Brooklyn memorial march.",
+    "website": "https://nyassembly.gov/mem/Grace-Lee/"
+  },
+  {
+    "id": "lester-chang",
+    "name": "Lester Chang",
+    "identity": {
+      "category": "asian",
+      "heritage": "Chinese descent",
+      "sourceIds": [
+        "ny-lester-chang-bio-2026"
+      ],
+      "note": "Official biography explicitly states that his parents were Chinese immigrants; American birth is not used as ancestry evidence."
+    },
+    "offices": [
+      {
+        "title": "New York State Assembly Member · District 49",
+        "region": "NY",
+        "level": "state",
+        "status": "current",
+        "asOf": "2026-12-07",
+        "sourceIds": [
+          "ny-assembly-directory-2026",
+          "ny-lester-chang-bio-2026"
+        ],
+        "note": "Incumbency is current as of December 7. A reported successor's election does not transfer the seat before the new term."
+      }
+    ],
+    "inclusion": "Southern Brooklyn state legislator who published the family's statement and his own case-specific response.",
+    "website": "https://nyassembly.gov/mem/Lester-Chang/"
+  },
+  {
+    "id": "alec-brook-krasny",
+    "name": "Alec Brook-Krasny",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not classified",
+      "sourceIds": [],
+      "note": "Moscow birth and community memberships are not treated as an ancestry classification."
+    },
+    "offices": [
+      {
+        "title": "New York State Assembly Member · District 46",
+        "region": "NY",
+        "level": "state",
+        "status": "current",
+        "asOf": "2026-12-07",
+        "sourceIds": [
+          "ny-assembly-directory-2026",
+          "ny-brook-krasny-bio-2026"
+        ],
+        "note": "The current office is separate from the reported member-elect for the next term. His earlier Assembly service ended in 2015 and resumed after the 2022 election."
+      }
+    ],
+    "inclusion": "Southern Brooklyn Assembly representative; included for jurisdictional relevance, not a conclusion that he has or has not responded.",
+    "website": "https://nyassembly.gov/mem/Alec-Brook-Krasny/"
+  },
+  {
+    "id": "simcha-eichenstein",
+    "name": "Simcha Eichenstein",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not classified",
+      "sourceIds": [],
+      "note": "Religion is not used as a proxy for ancestry or for a non-Asian label."
+    },
+    "offices": [
+      {
+        "title": "New York State Assembly Member · District 48",
+        "region": "NY",
+        "level": "state",
+        "status": "current",
+        "asOf": "2026-12-07",
+        "sourceIds": [
+          "ny-eichenstein-bio-2026"
+        ],
+        "note": "Official biography identifies District 48 and Borough Park, Kensington and Midwood."
+      }
+    ],
+    "inclusion": "Local Assembly representative for Borough Park and adjoining Brooklyn communities.",
+    "website": "https://nyassembly.gov/mem/Simcha-Eichenstein/"
+  },
+  {
+    "id": "marcela-mitaynes",
+    "name": "Marcela Mitaynes",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not classified",
+      "sourceIds": [],
+      "note": "Migration from Peru does not by itself establish an Asian or non-Asian ancestry category."
+    },
+    "offices": [
+      {
+        "title": "New York State Assembly Member · District 51",
+        "region": "NY",
+        "level": "state",
+        "status": "current",
+        "asOf": "2026-12-07",
+        "sourceIds": [
+          "ny-mitaynes-bio-2026"
+        ],
+        "note": "Official Assembly biography and office identify District 51, Red Hook, Sunset Park and northern Bay Ridge."
+      }
+    ],
+    "inclusion": "Local Sunset Park/Red Hook state representative with documented condolences and a call for accountability.",
+    "website": "https://nyassembly.gov/mem/Marcela-Mitaynes/"
+  },
+  {
+    "id": "sandra-ung",
+    "name": "Sandra Ung",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not verified to the requested ancestry standard",
+      "sourceIds": [],
+      "note": "The official biography describes escape from Cambodia and immigration; those facts and caucus/signatory membership are not treated as ancestry proof."
+    },
+    "offices": [
+      {
+        "title": "New York City Council Member · District 20",
+        "region": "NY",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-07",
+        "sourceIds": [
+          "nyc-council-directory-2026",
+          "nyc-sandra-ung-bio-2026"
+        ],
+        "note": "Official biography confirms election in November 2025 to a third four-year Council term."
+      }
+    ],
+    "inclusion": "Flushing-area Council representative and named signer of the original case-specific joint statement.",
+    "website": "https://council.nyc.gov/sandra-ung/"
+  },
+  {
+    "id": "shahana-hanif",
+    "name": "Shahana Hanif",
+    "identity": {
+      "category": "asian",
+      "heritage": "Bangladeshi descent",
+      "sourceIds": [
+        "nyc-hanif-bio-2026"
+      ],
+      "note": "Official biography explicitly identifies Bangladeshi immigrant parents; no religion-based inference."
+    },
+    "offices": [
+      {
+        "title": "New York City Council Member · District 39",
+        "region": "NY",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-07",
+        "sourceIds": [
+          "nyc-council-directory-2026",
+          "nyc-hanif-bio-2026"
+        ],
+        "note": "Current official directory and biography identify District 39, including Kensington and parts of Borough Park."
+      }
+    ],
+    "inclusion": "Brooklyn Council representative for nearby communities and named signer of the case-specific joint statement.",
+    "website": "https://council.nyc.gov/shahana-hanif/"
+  },
+  {
+    "id": "phil-wong",
+    "name": "Phil Wong",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not verified",
+      "sourceIds": [],
+      "note": "Name, campaign associations and the AAPI statement heading are not treated as standalone ancestry verification."
+    },
+    "offices": [
+      {
+        "title": "New York City Council Member · District 30",
+        "region": "NY",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-07",
+        "sourceIds": [
+          "nyc-council-directory-2026",
+          "nyc-phil-wong-office-2026"
+        ],
+        "note": "The current official Council directory, not old Robert Holden pages or voter-guide employment fields, establishes the incumbent."
+      }
+    ],
+    "inclusion": "Queens Council representative who signed the joint statement and documented marching for Liang.",
+    "website": "https://council.nyc.gov/phil-wong/"
+  },
+  {
+    "id": "simcha-felder",
+    "name": "Simcha Felder",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not classified",
+      "sourceIds": [],
+      "note": "No ancestry inference from name or religion."
+    },
+    "offices": [
+      {
+        "title": "New York City Council Member · District 44",
+        "region": "NY",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-07",
+        "sourceIds": [
+          "nyc-council-directory-2026",
+          "nyc-felder-office-2026"
+        ],
+        "note": "Current official Council directory identifies District 44. Do not retain his historical state-senator role as a current office."
+      }
+    ],
+    "inclusion": "Borough Park, Flatbush, Gravesend, Mapleton and Midwood Council representative; direct local-jurisdiction relevance.",
+    "website": "https://council.nyc.gov/simcha-felder/"
+  },
+  {
+    "id": "chi-osse",
+    "name": "Chi Ossé",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not verified in this pass",
+      "sourceIds": [],
+      "note": "Neither the collective statement's AAPI heading nor another racial identity is used to infer or exclude Asian ancestry."
+    },
+    "offices": [
+      {
+        "title": "New York City Council Member · District 36",
+        "region": "NY",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-07",
+        "sourceIds": [
+          "nyc-council-directory-2026",
+          "nyc-osse-bio-2026"
+        ],
+        "note": "Official biography identifies Bedford-Stuyvesant and North Crown Heights and the incumbent Council office."
+      }
+    ],
+    "inclusion": "Brooklyn elected official whose printed name and signature appear on the original joint statement.",
+    "website": "https://council.nyc.gov/chi-osse/"
+  },
+  {
+    "id": "antonio-reynoso",
+    "name": "Antonio Reynoso",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Asian/NHPI classification not verified",
+      "sourceIds": [],
+      "note": "The biography's Dominican family-origin description is not used to infer the absence of Asian ancestry."
+    },
+    "offices": [
+      {
+        "title": "Brooklyn Borough President",
+        "region": "NY",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-07",
+        "sourceIds": [
+          "nyc-reynoso-bio-2026"
+        ],
+        "note": "Current official biography identifies Brooklyn's 20th borough president; no unverified future congressional status is added."
+      }
+    ],
+    "inclusion": "Borough-wide elected official for the location of the attack; a case-specific statement is reported, with exact date unresolved.",
+    "website": "https://www.brooklynbp.nyc.gov/"
+  },
+  {
+    "id": "larry-he",
+    "name": "Larry He",
+    "identity": {
+      "category": "asian",
+      "heritage": "Asian American; specific ancestry not newly verified",
+      "sourceIds": [
+        "ny-senate-aapi-election-2026"
+      ],
+      "note": "Official Senate release quotes his self-identification as a first-generation Asian American immigrant. No NHPI or more-specific ancestry inference."
+    },
+    "offices": [
+      {
+        "title": "New York State Senator-elect · District 17",
+        "region": "NY",
+        "level": "state",
+        "status": "elected",
+        "asOf": "2026-12-07",
+        "sourceIds": [
+          "ny-senate-aapi-election-2026"
+        ],
+        "start": "2027-01-01",
+        "note": "Official release identifies him as senator-elect and explicitly says the new term begins January 1, 2027. Steve Chan remains the incumbent in this packet."
+      }
+    ],
+    "inclusion": "Elected successor for southwest Brooklyn with documented hospital/family contact, reported visa work and memorial-march organizing."
+  },
+  {
+    "id": "vickie-paladino",
+    "name": "Vickie Paladino",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not verified",
+      "sourceIds": [],
+      "note": "No ancestry inference from a name, photograph or caucus."
+    },
+    "offices": [
+      {
+        "title": "New York City Council Member · District 19",
+        "region": "NY",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-07",
+        "sourceIds": [
+          "nyc-council-directory-2026",
+          "nyc-paladino-office-2026"
+        ],
+        "note": "Official District 19 page identifies the current Northeast Queens representative."
+      }
+    ],
+    "inclusion": "Queens Council representative with a documented case-specific public-safety response; included for the actual response, not an ethnicity-based expectation.",
+    "website": "https://council.nyc.gov/vickie-paladino/"
   }
 ]

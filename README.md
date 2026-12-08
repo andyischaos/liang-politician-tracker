@@ -6,11 +6,15 @@ A community-built record of politicians' public responses to the death of Jacky 
 
 The desktop overview puts Liang's portrait, the project's purpose, a zoomable US map and a populated politician list in the first viewport. On mobile the order is introduction, politician list, map, then contributions.
 
+The directory keeps search and two visible independent toggles: **Asian only** and **Responded only**. Relevant New York officeholders come first, then everyone else; each group is alphabetical by displayed name. Click anywhere on a card for the full sourced profile. The smaller background badge is subordinate to response status; unverified ancestry never defaults to non-Asian.
+
 ## Contribute without coding
 
-Use the site's **Submit a data point** or **Report a specific error** form. No GitHub account or email address is needed. A datapoint can add a missing politician, supply a new response, or propose a correction.
+Choose **Submit a data point** or **Report a specific error** to unfold its form; both start closed and can be closed again. No GitHub account or email address is needed. A datapoint can add a missing politician, supply a new response, or propose a correction.
 
 The datapoint form has **five questions**: politician name, position, what they did (multi-select), when, and one evidence link. Reports have four and do not ask for a reaction date. Moderators verify and fill profile metadata separately; visitors are not asked to supply ancestry, state, office level or verification records.
+
+“What” distinguishes personal/substantive and general/formulaic social posts, re-shares/quote-posts, rallies, administrative action, accountability requests, family assistance/visits, policy action and other documented work. These are reviewable format proposals, not judgments of sincerity. Older neutral statement categories remain valid and are not retroactively recategorized.
 
 Submissions and evidence links stay in a **nonpublic** database until moderator approval. Reports are never published as datapoints and do not automatically remove information. No uploads, public pending pool, public submission issues or browser-only storage are used.
 
@@ -18,15 +22,17 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md) for the short maintainer review process 
 
 ## What the starting data means
 
-The source-backed roster contains 46 politicians associated with eleven states plus national roles, 28 sourced entries for 18 politicians, and 28 politicians whose responses are not yet researched. It is not an exhaustive roster, a ranking or a list of people proved silent.
+The source-backed roster contains 66 politicians associated with eleven states plus national roles, 53 sourced entries for 35 politicians, six incomplete response searches, and 25 politicians whose responses are not yet researched. It is not an exhaustive roster, a ranking or a list of people proved silent.
 
-The first partial New York checkpoint adds five profiles, twelve statement/action entries and original-source upgrades for two existing entries. It remains ongoing assisted research—not a final cutoff or community-approved dataset. Stable identifiers and checkpoint provenance are kept in the source data. Menin's December 4 statement predates her rally attendance; Chan's inspected December 3 edited text is not backdated to the page's initial November 26 publication.
+The completed bounded New York batch was researched through **December 7, 2026, 10:16:47 PM New York time**. Relative to the earlier checkpoint, it adds 20 profiles, 23 dated entries, two documented statements with unknown dates, and 35 actual source-review logs. The earlier five profiles/twelve entries are not imported twice. Two reported incoming officeholders remain held pending independent election-status verification. Stable identifiers, source-packet hashes and holds are retained; human review is still pending.
+
+Eight Council signers are attributed to one shared recovery statement, not eight separate publications. Its original December 3 display and later December 4 reporting conflict remain explicit. James's precise Bluesky timestamps use New York dates; article publication dates never fill an unknown response date. Menin's December 4 statement predates her rally attendance; Chan's inspected December 3 edited text is not backdated to November 26. John Liu's current District 16 is now independently sourced.
 
 The state map goes from gray to yellow according to the number of **distinct politicians with a sourced public statement** in the current search/filter view. Each person counts once per represented jurisdiction, not once per post. An entry about an action or commitment counts only when the cited evidence explicitly includes public remarks; attendance alone does not count. Zero is not evidence of silence.
 
-Cards show **Responded** or the qualified **No response recorded**, fixed response categories, and the earliest response documented by this project. Timing is measured in New York calendar days from **December 4, 2026**, with earlier responses labeled days before. Dates on/before Dec 4 are blue, Dec 5–6 yellow, Dec 7 onward red, and missing response records black. Exact times are shown only when supported; day-only source displays keep their uncertainty label.
+Cards show **Responded** or the qualified **No response recorded**, fixed response categories, and one short timing line such as “3 days after Liang’s death.” Documented undated statements still show **Responded / Date unknown**, with no invented delay. Timing is measured in New York calendar days from **December 4, 2026**, with earlier responses labeled days before. Dates on/before Dec 4 are blue, Dec 5–6 yellow, Dec 7 onward red, and missing response records black. Exact dates/times, precision and the “earliest documented, not definitive first response” caveat stay in the accessible profile and date tooltip.
 
-The initial source reading was assisted by Copilot on **December 7, 2026**; human review of those starter records is pending. Each profile links office, ancestry and response evidence separately. Community submissions are distinguished by a maintainer's GitHub review and timestamp.
+The source reading was assisted by Copilot on **December 7, 2026**; human review of those starter records is pending. Each profile links office, ancestry and response evidence separately. Community submissions are distinguished by a server-authenticated manual review and timestamp.
 
 We respect non-politician civilians, even celebrities, and their freedom to remain silent for whatever reason. This project asks politicians for accountability as a civic expectation of public service, not a fabricated universal legal duty. No personal contact details, harassment, ethnic blame or moral leaderboards belong here.
 

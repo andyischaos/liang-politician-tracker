@@ -20,12 +20,17 @@ The card's days-before/after reference is **December 4, 2026**, the day Liang di
 
 Where only a source calendar day is established and the display timezone is unverified, the card explicitly says “Source date · time / timezone unverified.” The date-only comparison uses that reported day provisionally; it does not invent a New York timestamp. Missing dates in private submissions are left unresolved until moderator verification, never filled with the submission or build date.
 
-Cards use a shared multi-select taxonomy: public statement/condolences, investigation/accountability request, family assistance, meeting/visit, vigil/rally, and policy/official action. Only source-supported assignments are seeded. Categories are deduplicated per politician, and commitment-only categories are marked “announced” rather than completed. Detailed narratives, action/statement distinctions and evidence remain in the full profile.
+A documented statement with an unresolved event date remains a response: **Responded / Date unknown**, with no elapsed-day calculation or color-window assignment. Dated timeline entries are chronological; undated entries follow separately. Article publication/update times do not substitute for the politician's statement time.
+
+Cards and intake/moderation use a shared multi-select taxonomy: neutral public statement/condolences; personal/substantive or general/formulaic social-media format; re-share/quote-post; accountability request; family assistance; family visit; rally/protest participation; administrative/official action; policy/legislative action; and other documented action. The existing six IDs remain valid, including neutral statements without a supported subtype. None of the starter evidence is retrospectively labeled sincere, insincere, personal or formulaic from its length or tone. Contributor format choices require moderator verification and are not findings about motive.
+
+A re-share needs evidence of the politician's own public re-share/quote action. The quoted author's text is not automatically original speech by the politician. A pure re-share remains a documented action but does not automatically count as that politician's public remarks on the map; original accompanying words require explicit evidence. Categories are deduplicated per politician, and commitment-only categories are marked “announced” rather than completed. Full narratives and evidence remain in the profile.
 
 ## Research states
 
 - **Documented response:** at least one source-linked statement, action or commitment is in the record. This does not rate its adequacy or speed.
 - **Not yet researched:** this project has no completed response-search review for the politician. An office/biography check is not a response search.
+- **Research incomplete:** actual bounded searches or source visits were attempted, but access or coverage gaps prevent a negative-response conclusion. Queries, per-URL access outcomes and limitations remain available in the profile.
 - **No public response found as of a date:** requires an actual reviewed search with its window, queries, checked URLs, scope, outcome and reviewer. It is not proof no response exists.
 
 The starter makes **no negative-response search claims**. A missing record or an uncovered state is a coverage gap, not evidence of silence.
@@ -38,9 +43,11 @@ Ancestry needs explicit reliable biographical evidence or self-identification. I
 
 ## Starting dataset
 
-The source-reading roster now contains 46 profiles, 28 entries for 18 politicians, eleven represented states plus national roles, and 28 politicians not yet researched for responses. Source reading and extraction were assisted by Copilot on **December 7, 2026** and await human review. The expansion checks current House/Senate XML, explicit heritage fields and selected official biographies; it is not an exhaustive census or a completed response search for every added profile.
+The source-reading roster now contains 66 profiles, 53 entries for 35 politicians, eleven represented states plus national roles, six incomplete response searches, and 25 politicians not yet researched for responses. Source reading and extraction were assisted by Copilot on **December 7, 2026** and await human review. The expansion checks current House/Senate XML, explicit heritage fields and selected official biographies; it is not an exhaustive census or a completed response search for every added profile.
 
-The first New York evidence integration is explicitly a **partial checkpoint**: five profiles, twelve additional entries and two primary-source upgrades without duplicate December 4 Gonzalez events. `data/meta.json` records its stable profile/event/source identifiers and source-packet SHA-256. Its original evidence was re-read before integration; its existence alone is not approval. Later research may add or refine records under the same identifiers.
+The first New York integration remains recorded as a **partial checkpoint**. The completed bounded packet supersedes it at **December 7, 2026, 22:16:47 America/New_York** (`2026-12-08T03:16:47Z`). Integration against the live checkpoint adds twenty profiles, twenty-three dated entries and two undated reported statements—not the packet's older baseline totals a second time. `data/meta.json` records stable identifiers, SHA-256 hashes, verified corrections, the shared-document group and two election-status holds. `data/reviews-ny.json` preserves 35 actual active-person searches/source discoveries with access gaps; all six limited no-result attempts are explicitly incomplete, not negative-response findings. The two held candidates' public research provenance is retained separately in `data/research-ny-holds.json`, outside the active roster/events. This source research is not private visitor data, human approval or a community-admitted record.
+
+The eight printed signers of one Council statement each receive one attributed participation record using a shared document ID. The original Instagram displays December 3 and hopes for recovery, while later reporting attributes December 4 distribution; the conflict, unknown display timezone and pre-death context are explicit. Reposts are not counted as additional publications. Exact James Bluesky `createdAt` values are preserved and converted to New York, so the UTC December 5 condolence remains December 4 locally. Reynoso's quoted statement and Wong's separate enforcement statement have unknown event dates; neither borrows its article's publication date.
 
 Menin's official December 4 statement is separate from December 5 rally attendance. Chan's inspected statement is explicitly the version edited December 3; its present text is not assigned to the page's initial November 26 date. Malliotakis's release reports a sent letter requesting federal examination, not an opened investigation or brought charge. Rally attendance or organizing alone does not count as a public statement. Office records preserve incumbent versus senator-elect chronology, and unverified ancestry remains unverified.
 
@@ -54,9 +61,11 @@ The gray-to-yellow gradient shows the count of distinct politicians with at leas
 
 The maximum is recalculated from the current state counts; legend endpoints and accessible state labels give actual values. Zero means no public statement documented in this filtered dataset—not proof of silence.
 
+The directory exposes only search, **Asian only** and **Responded only**, alongside map-based state navigation. Both toggles combine independently. Relevant New York office associations sort first, then other jurisdictions; each group sorts by displayed name with a stable ID tie-break. Multiple offices do not duplicate a person. Small ancestry badges are secondary to response status, and unknown ancestry stays explicit. Card timing is a single death-baseline line; full date/time, uncertainty and provenance remain in the keyboard-accessible detail view.
+
 ## Nonpublic proposals and moderation
 
-Visitors submit direct forms without a GitHub account or contact details. Proposals, reports and evidence links stay in a nonpublic D1 database. No pending queue is exported into public source, GitHub Issues, static JSON, frontend bundles or workflow artifacts.
+Visitors explicitly unfold one of two direct forms, without a GitHub account or contact details. Both start closed; visiting the page does not focus a form. Proposals, reports and evidence links stay in a nonpublic D1 database. No pending queue is exported into public source, GitHub Issues, static JSON, frontend bundles or workflow artifacts.
 
 The visitor datapoint form has at most five questions (name, position, what, when, evidence), with structured multi-select actions. Error reports have four questions and no reaction datetime requirement. Missing profile metadata is deliberately deferred to the authenticated moderator, not guessed to satisfy a publication schema.
 

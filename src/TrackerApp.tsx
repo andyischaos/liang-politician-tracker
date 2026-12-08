@@ -1,14 +1,12 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import {
   ArrowDown,
-  ArrowRight,
   ArrowUpRight,
   ChevronLeft,
   ChevronRight,
   Info,
   Plus,
   Search,
-  SlidersHorizontal,
   X,
 } from "lucide-react";
 import { dataset as starterData } from "./lib/dataset";
@@ -29,7 +27,6 @@ import {
   responseActionSummary,
   responseCardStatus,
   responseTiming,
-  timingBandLabels,
 } from "./lib/response-summary";
 import { StateMap } from "./components/StateMap";
 import { ProfileDialog } from "./components/ProfileDialog";
@@ -102,9 +99,11 @@ export default function TrackerApp() {
   const totals = summarize(data);
   const [filters, setFilters] = useState<Filters>(emptyFilters);
   const [selectedId, setSelectedId] = useState(personHash);
-  const [modal, setModal] = useState<"about" | "filters" | null>(null);
+  const profileTrigger = useRef<HTMLAnchorElement>(null);
+  const [modal, setModal] = useState<"about" | null>(null);
   const [contributionName, setContributionName] = useState("");
   const [reportId, setReportId] = useState("");
+  const [contributionRequest, setContributionRequest] = useState(0);
   const [page, setPage] = useState(1);
   const [mobile, setMobile] = useState(
     () => window.matchMedia("(max-width: 760px)").matches,
@@ -136,10 +135,7 @@ export default function TrackerApp() {
     setPage(1);
   }
   const results = useMemo(
-    () =>
-      filterPeople(data.people, filters, data).sort((a, b) =>
-        a.name.localeCompare(b.name),
-      ),
+    () => filterPeople(data.people, filters, data),
     [filters, data],
   );
   const counts = useMemo(() => statementCounts(data, filters), [filters, data]);
@@ -150,12 +146,10 @@ export default function TrackerApp() {
     ? results.slice((currentPage - 1) * pageSize, currentPage * pageSize)
     : results;
   const selectedPerson = data.people.find((person) => person.id === selectedId);
-  const activeFilters = Object.entries(filters).filter(
-    ([key, value]) => key !== "query" && value,
-  ).length;
   function contribute(name = "", id = "") {
     setContributionName(name);
     setReportId(id);
+    setContributionRequest((current) => current + 1);
     setSelectedId("");
     window.location.hash = "contribute";
   }
@@ -199,7 +193,11 @@ export default function TrackerApp() {
             >
               Moderate
             </a>
-            <a className="button yellow header-submit" href="#contribute">
+            <a
+              className="button yellow header-submit"
+              href="#contribute"
+              onClick={() => contribute()}
+            >
               <Plus size={16} />
               <span>Submit a data point</span>
             </a>
@@ -272,16 +270,7 @@ export default function TrackerApp() {
               <h2 id="list-title">
                 Politicians <span>{results.length}</span>
               </h2>
-              <button
-                className="icon-button"
-                aria-label={`Open filters${activeFilters ? `, ${activeFilters} active` : ""}`}
-                onClick={() => setModal("filters")}
-              >
-                <SlidersHorizontal size={17} />
-                {activeFilters > 0 && (
-                  <span className="filter-count">{activeFilters}</span>
-                )}
-              </button>
+              <span className="directory-order">New York first · A–Z</span>
             </div>
             <div className="search-bar">
               <Search size={16} />
@@ -295,6 +284,26 @@ export default function TrackerApp() {
                 onChange={(event) => updateFilter("query", event.target.value)}
                 placeholder="Search a name or office…"
               />
+            </div>
+            <div className="directory-toggles" aria-label="Politician filters">
+              <button
+                type="button"
+                aria-pressed={filters.identity === "asian"}
+                onClick={() =>
+                  updateFilter("identity", filters.identity ? "" : "asian")
+                }
+              >
+                Asian only
+              </button>
+              <button
+                type="button"
+                aria-pressed={filters.response === "documented"}
+                onClick={() =>
+                  updateFilter("response", filters.response ? "" : "documented")
+                }
+              >
+                Responded only
+              </button>
             </div>
             <div className="list-context">
               <span role="status">
@@ -326,75 +335,91 @@ export default function TrackerApp() {
                 const office =
                   person.offices.find(
                     (office) =>
-                      (!filters.region || office.region === filters.region) &&
-                      (!filters.level || office.level === filters.level) &&
-                      (!filters.officeStatus ||
-                        office.status === filters.officeStatus ||
-                        (filters.officeStatus === "candidate" &&
-                          office.status === "past-candidate")),
+                      !filters.region || office.region === filters.region,
                   ) ?? person.offices[0];
+                const asian =
+                  person.identity.category === "asian" ||
+                  person.identity.category === "asian-nhpi";
                 return (
                   <article className="politician-row" key={person.id}>
-                    <a className="person-link" href={`#person=${person.id}`}>
-                      <h3>{person.name}</h3>
-                      <span>
-                        {office.region === "US" ? "US" : office.region}{" "}
-                        <ArrowUpRight size={13} />
-                      </span>
-                    </a>
-                    <p className="person-office">{office.title}</p>
-                    <div className="person-tags">
-                      <span className="descent-tag">
+                    <a
+                      className="politician-card"
+                      href={`#person=${person.id}`}
+                      onClick={(event) => {
+                        profileTrigger.current = event.currentTarget;
+                      }}
+                      aria-labelledby={`card-name-${person.id}`}
+                      aria-describedby={`card-status-${person.id} card-timing-${person.id}`}
+                    >
+                      <div className="person-link">
+                        <h3 id={`card-name-${person.id}`}>{person.name}</h3>
+                        <span aria-hidden="true">
+                          {office.region === "US" ? "US" : office.region}{" "}
+                          <ArrowUpRight size={13} />
+                        </span>
+                      </div>
+                      <span
+                        className={`descent-tag ${asian ? "asian" : "neutral"}`}
+                      >
                         {compactIdentityLabel(person)}
                       </span>
-                      <strong
-                        className={`response-badge ${status.responded ? "responded" : "unrecorded"}`}
-                      >
-                        {status.label}
-                      </strong>
-                    </div>
-                    {status.responded ? (
-                      <>
-                        <div
-                          className="card-action-summary"
-                          aria-label="Recorded response categories"
+                      <p className="person-office">{office.title}</p>
+                      <div className="person-tags">
+                        <strong
+                          id={`card-status-${person.id}`}
+                          className={`response-badge ${status.responded ? "responded" : "unrecorded"}`}
                         >
-                          {actions.map((action) => (
-                            <span key={action.id}>
-                              {action.label}
-                              {action.commitmentOnly ? " (announced)" : ""}
-                            </span>
-                          ))}
-                        </div>
-                        {timing && (
-                          <div
-                            className={`card-response-timing timing-${timing.band}`}
-                          >
-                            <span className="timing-caption">
-                              Earliest documented here:
-                            </span>
-                            <time
-                              dateTime={
-                                status.earliest.occurredAt ?? timing.date
-                              }
-                            >
-                              {timing.dateText}
-                              {timing.timeText ? ` · ${timing.timeText}` : ""}
-                            </time>
-                            <span className="timing-delay">
-                              {timing.elapsedLabel}{" "}
-                              <span>· {timingBandLabels[timing.band]}</span>
-                            </span>
-                            <small>{timing.precision}</small>
-                          </div>
-                        )}
-                      </>
-                    ) : (
-                      <div className="card-response-timing timing-none">
-                        <span>{status.note}</span>
-                        <small>No response date recorded</small>
+                          {status.label}
+                        </strong>
                       </div>
-                    )}
+                      {status.responded ? (
+                        <>
+                          <div
+                            className="card-action-summary"
+                            aria-label="Recorded response categories"
+                          >
+                            {actions.map((action) => (
+                              <span key={action.id}>
+                                {action.label}
+                                {action.commitmentOnly ? " (announced)" : ""}
+                              </span>
+                            ))}
+                          </div>
+                          {timing ? (
+                            <div
+                              id={`card-timing-${person.id}`}
+                              className={`card-response-timing timing-${timing.band}`}
+                            >
+                              <time
+                                dateTime={
+                                  status.earliest?.occurredAt ??
+                                  timing.date ??
+                                  undefined
+                                }
+                                title={`${timing.dateText}${timing.timeText ? ` · ${timing.timeText}` : ""} · ${timing.precision}. Earliest dated evidence documented here, not a definitive first response.`}
+                              >
+                                {timing.compactLabel}
+                              </time>
+                            </div>
+                          ) : (
+                            <div
+                              id={`card-timing-${person.id}`}
+                              className="card-response-timing timing-unknown"
+                            >
+                              Date unknown
+                            </div>
+                          )}
+                        </>
+                      ) : (
+                        <div
+                          id={`card-timing-${person.id}`}
+                          className="card-response-timing timing-none"
+                          title={status.note}
+                        >
+                          <span>{status.shortNote}</span>
+                        </div>
+                      )}
+                    </a>
                   </article>
                 );
               })}
@@ -434,8 +459,8 @@ export default function TrackerApp() {
               </nav>
             )}
             <div className="panel-footnote">
-              Delays use Dec 4. Earliest documented ≠ first response. Open a
-              name for evidence.
+              Days from Dec 4. Earliest documented ≠ first response. Open any
+              card for dates & evidence.
             </div>
           </section>
 
@@ -494,6 +519,7 @@ export default function TrackerApp() {
       <Contributions
         defaultName={contributionName}
         reportId={reportId}
+        requestId={contributionRequest}
         data={data}
       />
       <footer className="site-footer">
@@ -511,6 +537,7 @@ export default function TrackerApp() {
           person={selectedPerson}
           data={data}
           onClose={closeProfile}
+          returnFocus={profileTrigger.current}
           onContribute={(name) => contribute(name)}
           onReport={(id) => contribute(selectedPerson.name, id)}
         />
@@ -520,80 +547,6 @@ export default function TrackerApp() {
           That profile is not in this published dataset.{" "}
           <button onClick={closeProfile}>Close</button>
         </div>
-      )}
-      {modal === "filters" && (
-        <Modal title="Filter the record" onClose={() => setModal(null)}>
-          <div className="filter-grid">
-            <label>
-              Office level
-              <select
-                value={filters.level}
-                onChange={(event) => updateFilter("level", event.target.value)}
-              >
-                <option value="">All levels</option>
-                <option value="federal">Federal / national</option>
-                <option value="state">State</option>
-                <option value="local">Local</option>
-              </select>
-            </label>
-            <label>
-              Office status
-              <select
-                value={filters.officeStatus}
-                onChange={(event) =>
-                  updateFilter("officeStatus", event.target.value)
-                }
-              >
-                <option value="">All statuses</option>
-                <option value="current">In office (dated)</option>
-                <option value="former">Former office</option>
-                <option value="candidate">Active or past campaigns</option>
-                <option value="elected">Elected, not seated</option>
-                <option value="unverified">Office needs update</option>
-              </select>
-            </label>
-            <label>
-              Documented descent
-              <select
-                value={filters.identity}
-                onChange={(event) =>
-                  updateFilter("identity", event.target.value)
-                }
-              >
-                <option value="">All backgrounds</option>
-                <option value="asian">Asian descent, including mixed</option>
-                <option value="nhpi">Native Hawaiian / Pacific Islander</option>
-                <option value="non-asian">Non-Asian, documented</option>
-                <option value="unverified">Not yet verified</option>
-              </select>
-            </label>
-            <label>
-              Response research
-              <select
-                value={filters.response}
-                onChange={(event) =>
-                  updateFilter("response", event.target.value)
-                }
-              >
-                <option value="">All research states</option>
-                <option value="documented">Documented response</option>
-                <option value="not-researched">Not yet researched</option>
-                <option value="no-response-found">
-                  No response found after review
-                </option>
-              </select>
-            </label>
-          </div>
-          <p className="small-note">
-            Ancestry never changes an official's responsibility. Missing
-            ancestry is not classified as non-Asian.
-          </p>
-          <button className="button yellow full" onClick={() => setModal(null)}>
-            Show {results.length}{" "}
-            {results.length === 1 ? "politician" : "politicians"}{" "}
-            <ArrowRight size={15} />
-          </button>
-        </Modal>
       )}
       {modal === "about" && (
         <Modal title="What this record is for" onClose={() => setModal(null)}>
@@ -629,7 +582,9 @@ export default function TrackerApp() {
               search is documented here.{" "}
               <strong>No public response found</strong> requires a dated search
               scope, queries, checked sources and review window—and is not proof
-              no response exists.
+              no response exists. <strong>Research incomplete</strong> means
+              bounded checks were attempted but access or coverage gaps remain;
+              it is not a negative finding.
             </p>
             <h3>Sources, dates and identities.</h3>
             <p>
@@ -650,15 +605,23 @@ export default function TrackerApp() {
             </p>
             <h3>Direct forms, nonpublic review.</h3>
             <p>
-              No GitHub sign-in is needed. Visitors answer only name, position,
-              what happened, when and one evidence link. Reports need no
-              reaction date. Moderators verify and fill missing metadata before
-              publication. Proposals and evidence links enter a nonpublic
-              moderation queue. A shared code is checked on the server and gives
-              moderators a short-lived session. Only approved datapoints become
-              public. Reports do not automatically remove information.
-              Corrections never overwrite an admitted record before approval. No
-              IP votes or file uploads.
+              Forms stay folded until you choose one. No GitHub sign-in is
+              needed. Visitors answer only name, position, what happened, when
+              and one evidence link. Reports need no reaction date. Moderators
+              verify and fill missing metadata before publication. Proposals and
+              evidence links enter a nonpublic moderation queue. A shared code
+              is checked on the server and gives moderators a short-lived
+              session. Only approved datapoints become public. Reports do not
+              automatically remove information. Corrections never overwrite an
+              admitted record before approval. No IP votes or file uploads.
+            </p>
+            <p>
+              Response formats distinguish social-media statements, re-shares,
+              rallies, administrative work, family assistance and policy action.
+              Format is not a judgment of sincerity. Existing statements stay
+              unclassified unless supported evidence establishes a subtype;
+              re-shared words are not automatically the politician's own
+              remarks.
             </p>
             <p>
               Card timing uses December 4, 2026 (Liang's death) as the

@@ -7,11 +7,16 @@
     "dateNote": "Date printed on the official New York City Council statement. No exact publication or speaking time is supplied. This predates the separately documented December 5 rally attendance.",
     "kind": "statement",
     "publicStatement": true,
-    "actions": ["statement", "accountability"],
+    "actions": [
+      "statement",
+      "accountability"
+    ],
     "title": "Issued condolences and called for justice and safer travel",
     "summary": "Menin mourned Liang, recognized fear in immigrant and Asian communities, expressed solidarity, and called for justice and improved public safety. Her reference to the next day's rally is not by itself proof of attendance.",
     "evidence": "primary",
-    "sourceIds": ["nyc-menin-statement-dec4"],
+    "sourceIds": [
+      "nyc-menin-statement-dec4"
+    ],
     "originalUrl": "https://council.nyc.gov/press/2026/12/04/3409/",
     "review": {
       "checkedOn": "2026-12-07",
@@ -27,11 +32,17 @@
     "dateNote": "Yahoo explicitly identifies the X post as December 5. Original X text was read, but its extraction did not expose a timestamp or display timezone. No exact time or independently observed New York posting date is claimed.",
     "kind": "statement",
     "publicStatement": true,
-    "actions": ["statement", "accountability"],
+    "actions": [
+      "statement",
+      "accountability"
+    ],
     "title": "Mourned Liang and called for justice",
     "summary": "Hochul expressed sympathy for Liang's family and the marchers, recognized Asian-American grief and anger, and said Liang and his family deserved justice.",
     "evidence": "primary",
-    "sourceIds": ["ny-hochul-x-dec5", "yahoo-liang-remembrance-dec7"],
+    "sourceIds": [
+      "ny-hochul-x-dec5",
+      "yahoo-liang-remembrance-dec7"
+    ],
     "originalUrl": "https://x.com/GovKathyHochul/status/2129340948458926555",
     "review": {
       "checkedOn": "2026-12-07",
@@ -47,11 +58,16 @@
     "dateNote": "This records the inspected version explicitly marked Edited December 03, 2026. The page labels its initial publication November 26 but the present wording includes later developments. Do not backdate that edited content to November 26 or treat December 3 as a proven first-speaking date. Exact edit time and timezone are not supplied.",
     "kind": "statement",
     "publicStatement": true,
-    "actions": ["statement", "accountability"],
+    "actions": [
+      "statement",
+      "accountability"
+    ],
     "title": "Edited statement version called for accountability and an investigation",
     "summary": "In the inspected December 3 version, Chan's office called for accountability, requested investigation of possible anti-Asian targeting, advocated transit patrols and offered family support. These are demands and an offer, not completed services or an established motive. The offered support is not categorized as delivered family assistance.",
     "evidence": "primary",
-    "sourceIds": ["ny-chan-statement-version-dec3"],
+    "sourceIds": [
+      "ny-chan-statement-version-dec3"
+    ],
     "originalUrl": "https://www.nysenate.gov/newsroom/press-releases/2026/stephen-t-chan/statement-office-state-senator-stephen-t-chan-fort",
     "review": {
       "checkedOn": "2026-12-07",
@@ -67,11 +83,17 @@
     "dateNote": "The official release dated December 7 reports that a letter was sent. No exact sending time is supplied. The linked letter attachment and independent delivery confirmation were not inspected.",
     "kind": "action",
     "publicStatement": true,
-    "actions": ["accountability", "official-action"],
+    "actions": [
+      "accountability",
+      "official-action"
+    ],
     "title": "Office reported sending a letter requesting federal examination of the case",
     "summary": "Malliotakis's office reported sending the U.S. Attorney a letter requesting an independent federal investigation and consideration of possible charges, including possible hate-crime and transit-related charges. The documented action is the office's reported letter and request, not an opened investigation, brought charge, finding about motive or verdict.",
     "evidence": "primary",
-    "sourceIds": ["ny-malliotakis-letter-dec7", "gothamist-charges-dec7"],
+    "sourceIds": [
+      "ny-malliotakis-letter-dec7",
+      "gothamist-charges-dec7"
+    ],
     "originalUrl": "https://malliotakis.house.gov/media/press-releases/malliotakis-calls-federal-charges-against-jie-cai-liangs-attackers-his-murder",
     "review": {
       "checkedOn": "2026-12-07",
@@ -87,11 +109,15 @@
     "dateNote": "Gothamist's same-day report attributes the announcement to a Monday news conference in New York. Its article publication and modification times are not adopted as the conference time.",
     "kind": "action",
     "publicStatement": true,
-    "actions": ["official-action"],
+    "actions": [
+      "official-action"
+    ],
     "title": "Announced a grand-jury murder indictment",
     "summary": "Gothamist reported that Gonzalez announced a grand-jury indictment of the oldest juvenile defendant on second-degree murder, manslaughter and assault charges. This is a new procedural development beyond the December 4 commitment to seek upgraded charges, not a finding of guilt. The separate Family Court prosecution is not attributed to the district attorney.",
     "evidence": "reported",
-    "sourceIds": ["gothamist-charges-dec7"],
+    "sourceIds": [
+      "gothamist-charges-dec7"
+    ],
     "review": {
       "checkedOn": "2026-12-07",
       "reviewer": "Copilot-assisted NY research checkpoint and full report re-reading",
@@ -106,11 +132,15 @@
     "dateNote": "Gothamist attributes this separate policy request to its Monday news-conference coverage. No exact speaking time is supplied.",
     "kind": "statement",
     "publicStatement": true,
-    "actions": ["statement"],
+    "actions": [
+      "statement"
+    ],
     "title": "Requested changes to prosecution laws for serious juvenile violence",
     "summary": "Gothamist reported that Gonzalez called on state lawmakers to change laws governing prosecution of children accused of serious violent crimes. This records a policy request alongside the charging announcement, not enacted legislation or a completed reform.",
     "evidence": "reported",
-    "sourceIds": ["gothamist-charges-dec7"],
+    "sourceIds": [
+      "gothamist-charges-dec7"
+    ],
     "review": {
       "checkedOn": "2026-12-07",
       "reviewer": "Copilot-assisted NY research checkpoint and full report re-reading",
@@ -125,11 +155,15 @@
     "dateNote": "World Journal, published December 6, explicitly identifies the New York rally as December 5. No individual arrival or speaking time is supplied.",
     "kind": "action",
     "publicStatement": false,
-    "actions": ["rally"],
+    "actions": [
+      "rally"
+    ],
     "title": "Attended the memorial rally",
     "summary": "World Journal named State Senator John Liu among the elected officials attending the December 5 memorial rally. The cited passage does not establish a speech or its content, so this attendance alone does not count on the spoken-up map.",
     "evidence": "reported",
-    "sourceIds": ["worldjournal-rally-dec6"],
+    "sourceIds": [
+      "worldjournal-rally-dec6"
+    ],
     "review": {
       "checkedOn": "2026-12-07",
       "reviewer": "Copilot-assisted NY research checkpoint; Chinese-language report re-read",
@@ -144,11 +178,15 @@
     "dateNote": "World Journal explicitly dates the New York rally December 5; the article was published the following morning. No individual arrival or speaking time is established.",
     "kind": "action",
     "publicStatement": false,
-    "actions": ["rally"],
+    "actions": [
+      "rally"
+    ],
     "title": "Attended the memorial rally",
     "summary": "World Journal named City Comptroller Mark Levine among the elected officials attending the memorial rally. The passage supplies no speech; attendance alone does not count as a public statement.",
     "evidence": "reported",
-    "sourceIds": ["worldjournal-rally-dec6"],
+    "sourceIds": [
+      "worldjournal-rally-dec6"
+    ],
     "review": {
       "checkedOn": "2026-12-07",
       "reviewer": "Copilot-assisted NY research checkpoint; report and current official office page re-read",
@@ -163,11 +201,15 @@
     "dateNote": "World Journal explicitly identifies the New York rally as December 5. The article does not establish an individual speaking time.",
     "kind": "action",
     "publicStatement": false,
-    "actions": ["rally"],
+    "actions": [
+      "rally"
+    ],
     "title": "Attended the memorial rally",
     "summary": "World Journal named Public Advocate Jumaane Williams among the elected officials attending the memorial rally. This is distinct from his December 4 official statement; no additional speech is inferred from attendance.",
     "evidence": "reported",
-    "sourceIds": ["worldjournal-rally-dec6"],
+    "sourceIds": [
+      "worldjournal-rally-dec6"
+    ],
     "review": {
       "checkedOn": "2026-12-07",
       "reviewer": "Copilot-assisted NY research checkpoint; Chinese-language report re-read",
@@ -182,11 +224,15 @@
     "dateNote": "World Journal identifies the December 5 rally and its organizers. This is the event date, not a known start date for organizing work or an exact speaking time.",
     "kind": "action",
     "publicStatement": false,
-    "actions": ["rally"],
+    "actions": [
+      "rally"
+    ],
     "title": "Reported as a co-organizer of the memorial march",
     "summary": "World Journal identified Assemblymember William Colton as a co-organizer of the December 5 memorial rally and march alongside Susan Zhuang and other local figures. No particular speech is attributed here, and generic attendance is not added as a duplicate event.",
     "evidence": "reported",
-    "sourceIds": ["worldjournal-rally-dec6"],
+    "sourceIds": [
+      "worldjournal-rally-dec6"
+    ],
     "review": {
       "checkedOn": "2026-12-07",
       "reviewer": "Copilot-assisted NY research checkpoint; report and official member directory re-read",
@@ -201,7 +247,10 @@
     "dateNote": "World Journal and Sing Tao explicitly date the New York rally December 5. Original X text says Today, but its extraction did not expose a timestamp. No rally start time is assigned to Meng's individual remarks.",
     "kind": "statement",
     "publicStatement": true,
-    "actions": ["statement", "rally"],
+    "actions": [
+      "statement",
+      "rally"
+    ],
     "title": "Spoke at the memorial rally and advocated safety resources",
     "summary": "Meng spoke at the memorial rally and advocated resources for public safety, language services and violence prevention. Her original X recap mourned Liang, recognized immigrants' fears on the subway, and explicitly said the attack's hate-crime status was not yet known. One combined entry records the rally remarks and recap rather than counting them as duplicate reactions.",
     "evidence": "primary",
@@ -225,15 +274,659 @@
     "dateNote": "Date printed on the official House release issued in Washington, D.C. No exact release or speaking time is supplied.",
     "kind": "statement",
     "publicStatement": true,
-    "actions": ["statement", "accountability"],
+    "actions": [
+      "statement",
+      "accountability"
+    ],
     "title": "Condemned the killing and called for a thorough investigation",
     "summary": "Chu mourned Liang, expressed solidarity with the family and marchers, and called for a thorough investigation, accountability and opposition to anti-Asian hate. Solidarity with the New York march is not treated as attendance.",
     "evidence": "primary",
-    "sourceIds": ["chu-house-statement-dec7"],
+    "sourceIds": [
+      "chu-house-statement-dec7"
+    ],
     "originalUrl": "https://chu.house.gov/media-center/press-releases/rep-chus-statement-death-jie-cai-jacky-liang",
     "review": {
       "checkedOn": "2026-12-07",
       "reviewer": "Copilot-assisted NY research checkpoint; incidental official House statement re-read",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "linda-lee-dec3-joint-statement",
+    "personId": "linda-lee",
+    "date": "2026-12-03",
+    "dateNote": "Original Instagram displays December 3 and the text hopes for recovery. A later newspaper assigns December 4; preserve the primary-source discrepancy. Exact time/display timezone unknown.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "accountability"
+    ],
+    "title": "Signed the joint Council statement while Liang was hospitalized",
+    "summary": "Lee signed the joint statement condemning the assault, asking the district attorney to secure justice, hoping for Liang's recovery, and advocating culturally competent, language-accessible support. This entry attributes participation in one shared signed document; it is not a separate solo publication. Its recovery language concerns the assault while Liang was hospitalized.",
+    "evidence": "primary",
+    "sourceIds": [
+      "nyc-council-joint-instagram-dec3",
+      "nypost-council-response-dec5"
+    ],
+    "review": {
+      "checkedOn": "2026-12-07",
+      "reviewer": "Copilot-assisted completed bounded New York source review; maintainer human review pending",
+      "humanReviewed": false
+    },
+    "dateBasis": "source-date",
+    "originalUrl": "https://www.instagram.com/cmshekar25/p/DggmhvJO5jC/",
+    "sharedStatementId": "nyc-council-joint-dec3"
+  },
+  {
+    "id": "krishnan-dec3-joint-statement",
+    "personId": "shekar-krishnan",
+    "date": "2026-12-03",
+    "dateNote": "Original Instagram displays December 3; the statement hopes for recovery. Later reporting's December 4 attribution conflicts. No exact time/display timezone.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "accountability"
+    ],
+    "title": "Published and signed the joint Council statement",
+    "summary": "Krishnan published and signed the joint statement condemning the attack, urging the district attorney to secure justice, expressing hopes for recovery, and advocating language-accessible community support. This entry attributes participation in one shared signed document; it is not a separate solo publication. Its recovery language concerns the assault while Liang was hospitalized.",
+    "evidence": "primary",
+    "sourceIds": [
+      "nyc-council-joint-instagram-dec3",
+      "nypost-council-response-dec5"
+    ],
+    "review": {
+      "checkedOn": "2026-12-07",
+      "reviewer": "Copilot-assisted completed bounded New York source review; maintainer human review pending",
+      "humanReviewed": false
+    },
+    "dateBasis": "source-date",
+    "originalUrl": "https://www.instagram.com/cmshekar25/p/DggmhvJO5jC/",
+    "sharedStatementId": "nyc-council-joint-dec3"
+  },
+  {
+    "id": "zhuang-dec3-joint-statement",
+    "personId": "susan-zhuang",
+    "date": "2026-12-03",
+    "dateNote": "Original Instagram displays December 3; a December 5 newspaper instead attributes the statement to December 4. No exact time/display timezone verified.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "accountability"
+    ],
+    "title": "Signed the pre-death joint Council statement",
+    "summary": "Zhuang signed the joint statement condemning the assault, urging justice through the district attorney, wishing Liang recovery, and advocating language-accessible support. This is separate from her already-recorded December 5 rally. This entry attributes participation in one shared signed document; it is not a separate solo publication. Its recovery language concerns the assault while Liang was hospitalized.",
+    "evidence": "primary",
+    "sourceIds": [
+      "nyc-council-joint-instagram-dec3",
+      "nypost-council-response-dec5"
+    ],
+    "review": {
+      "checkedOn": "2026-12-07",
+      "reviewer": "Copilot-assisted completed bounded New York source review; maintainer human review pending",
+      "humanReviewed": false
+    },
+    "dateBasis": "source-date",
+    "originalUrl": "https://www.instagram.com/cmshekar25/p/DggmhvJO5jC/",
+    "sharedStatementId": "nyc-council-joint-dec3"
+  },
+  {
+    "id": "ung-dec3-joint-statement",
+    "personId": "sandra-ung",
+    "date": "2026-12-03",
+    "dateNote": "Primary Instagram publication displays December 3, not the December 4 assigned by later reporting. Exact time/display timezone unknown.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "accountability"
+    ],
+    "title": "Signed the joint Council statement",
+    "summary": "Ung signed the statement condemning the attack, requesting justice for Liang and his family, hoping for his recovery, and advocating culturally competent language support. This entry attributes participation in one shared signed document; it is not a separate solo publication. Its recovery language concerns the assault while Liang was hospitalized.",
+    "evidence": "primary",
+    "sourceIds": [
+      "nyc-council-joint-instagram-dec3",
+      "nypost-council-response-dec5"
+    ],
+    "review": {
+      "checkedOn": "2026-12-07",
+      "reviewer": "Copilot-assisted completed bounded New York source review; maintainer human review pending",
+      "humanReviewed": false
+    },
+    "dateBasis": "source-date",
+    "originalUrl": "https://www.instagram.com/cmshekar25/p/DggmhvJO5jC/",
+    "sharedStatementId": "nyc-council-joint-dec3"
+  },
+  {
+    "id": "won-dec3-joint-statement",
+    "personId": "julie-won",
+    "date": "2026-12-03",
+    "dateNote": "Original Instagram displays December 3; later reporting's December 4 description conflicts. No exact time/display timezone verified.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "accountability"
+    ],
+    "title": "Signed the joint Council statement",
+    "summary": "Won signed the statement condemning the attack, calling for justice through the district attorney, expressing hopes for recovery, and seeking language-accessible services. This entry attributes participation in one shared signed document; it is not a separate solo publication. Its recovery language concerns the assault while Liang was hospitalized.",
+    "evidence": "primary",
+    "sourceIds": [
+      "nyc-council-joint-instagram-dec3",
+      "nypost-council-response-dec5"
+    ],
+    "review": {
+      "checkedOn": "2026-12-07",
+      "reviewer": "Copilot-assisted completed bounded New York source review; maintainer human review pending",
+      "humanReviewed": false
+    },
+    "dateBasis": "source-date",
+    "originalUrl": "https://www.instagram.com/cmshekar25/p/DggmhvJO5jC/",
+    "sharedStatementId": "nyc-council-joint-dec3"
+  },
+  {
+    "id": "wong-dec3-joint-statement",
+    "personId": "phil-wong",
+    "date": "2026-12-03",
+    "dateNote": "Primary Instagram displays December 3 and wishes Liang recovery; later reporting assigns December 4. Exact time/display timezone unknown.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "accountability"
+    ],
+    "title": "Signed the joint Council statement",
+    "summary": "Wong signed the statement condemning the assault, requesting justice, hoping for recovery, and advocating language-accessible community services. This entry attributes participation in one shared signed document; it is not a separate solo publication. Its recovery language concerns the assault while Liang was hospitalized.",
+    "evidence": "primary",
+    "sourceIds": [
+      "nyc-council-joint-instagram-dec3",
+      "nypost-council-response-dec5"
+    ],
+    "review": {
+      "checkedOn": "2026-12-07",
+      "reviewer": "Copilot-assisted completed bounded New York source review; maintainer human review pending",
+      "humanReviewed": false
+    },
+    "dateBasis": "source-date",
+    "originalUrl": "https://www.instagram.com/cmshekar25/p/DggmhvJO5jC/",
+    "sharedStatementId": "nyc-council-joint-dec3"
+  },
+  {
+    "id": "osse-dec3-joint-statement",
+    "personId": "chi-osse",
+    "date": "2026-12-03",
+    "dateNote": "Original Instagram displays December 3; the later December 4 attribution conflicts. Exact time/display timezone unknown.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "accountability"
+    ],
+    "title": "Signed the joint Council statement",
+    "summary": "Ossé signed the statement condemning the assault, urging the district attorney to secure justice, wishing Liang recovery, and advocating language-accessible support. This entry attributes participation in one shared signed document; it is not a separate solo publication. Its recovery language concerns the assault while Liang was hospitalized.",
+    "evidence": "primary",
+    "sourceIds": [
+      "nyc-council-joint-instagram-dec3",
+      "nypost-council-response-dec5"
+    ],
+    "review": {
+      "checkedOn": "2026-12-07",
+      "reviewer": "Copilot-assisted completed bounded New York source review; maintainer human review pending",
+      "humanReviewed": false
+    },
+    "dateBasis": "source-date",
+    "originalUrl": "https://www.instagram.com/cmshekar25/p/DggmhvJO5jC/",
+    "sharedStatementId": "nyc-council-joint-dec3"
+  },
+  {
+    "id": "hanif-dec3-joint-statement",
+    "personId": "shahana-hanif",
+    "date": "2026-12-03",
+    "dateNote": "Primary Instagram displays December 3 and hopes for recovery; later reporting instead says December 4. Exact time/display timezone unknown.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "accountability"
+    ],
+    "title": "Signed the joint Council statement",
+    "summary": "Hanif signed the statement condemning the assault, requesting justice through the district attorney, hoping for Liang's recovery, and advocating culturally competent, language-accessible services. This entry attributes participation in one shared signed document; it is not a separate solo publication. Its recovery language concerns the assault while Liang was hospitalized.",
+    "evidence": "primary",
+    "sourceIds": [
+      "nyc-council-joint-instagram-dec3",
+      "nypost-council-response-dec5"
+    ],
+    "review": {
+      "checkedOn": "2026-12-07",
+      "reviewer": "Copilot-assisted completed bounded New York source review; maintainer human review pending",
+      "humanReviewed": false
+    },
+    "dateBasis": "source-date",
+    "originalUrl": "https://www.instagram.com/cmshekar25/p/DggmhvJO5jC/",
+    "sharedStatementId": "nyc-council-joint-dec3"
+  },
+  {
+    "id": "linda-lee-dec5-safety-statement",
+    "personId": "linda-lee",
+    "date": "2026-12-05",
+    "dateNote": "Instagram's original image description displays December 5. Exact post time/display timezone not exposed.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "accountability"
+    ],
+    "title": "Called for justice, stronger subway protections and prevention",
+    "summary": "Lee described community grief and anger after Liang's death and said elected officials had a responsibility to improve subway safety, crisis response and prevention. She called for justice and more action. The caption is not used as proof that she personally attended the march.",
+    "evidence": "primary",
+    "sourceIds": [
+      "nyc-linda-lee-instagram-dec5"
+    ],
+    "review": {
+      "checkedOn": "2026-12-07",
+      "reviewer": "Copilot-assisted completed bounded New York source review; maintainer human review pending",
+      "humanReviewed": false
+    },
+    "dateBasis": "source-date",
+    "originalUrl": "https://www.instagram.com/cmlindalee/p/DglVUhzn2a-/"
+  },
+  {
+    "id": "ron-kim-dec5-justice-post",
+    "personId": "ron-kim",
+    "date": "2026-12-05",
+    "dateNote": "Original Instagram image description displays December 5; no exact post time/display timezone verified.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "accountability"
+    ],
+    "title": "Posted a call for justice",
+    "summary": "Kim's original Instagram caption reads 'Justice for Jacky Liang.' No additional policy position, attendance or assistance is inferred from that short caption or from commenters.",
+    "evidence": "primary",
+    "sourceIds": [
+      "ny-ron-kim-instagram-dec5"
+    ],
+    "review": {
+      "checkedOn": "2026-12-07",
+      "reviewer": "Copilot-assisted completed bounded New York source review; maintainer human review pending",
+      "humanReviewed": false
+    },
+    "dateBasis": "source-date",
+    "originalUrl": "https://www.instagram.com/rk4ny/p/DgkiHeUxivH/"
+  },
+  {
+    "id": "grace-lee-dec5-march",
+    "personId": "grace-lee",
+    "date": "2026-12-05",
+    "dateNote": "Instagram displays December 5 and the original caption says she joined that day's Brooklyn Bridge march. The New York memorial march is independently dated December 5.",
+    "kind": "action",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "accountability",
+      "rally"
+    ],
+    "title": "Documented joining the march for Liang",
+    "summary": "Lee said she joined thousands marching across the Brooklyn Bridge, offered condolences, recognized the effect on Asian New Yorkers, and called for accountability and safety. She was the incumbent Assemblymember and a senator-elect, not yet an incumbent senator.",
+    "evidence": "primary",
+    "sourceIds": [
+      "ny-grace-lee-instagram-march-dec5",
+      "worldjournal-rally-dec6"
+    ],
+    "review": {
+      "checkedOn": "2026-12-07",
+      "reviewer": "Copilot-assisted completed bounded New York source review; maintainer human review pending",
+      "humanReviewed": false
+    },
+    "dateBasis": "new-york",
+    "originalUrl": "https://www.instagram.com/amgracelee/p/DgmAc4tCFfT/"
+  },
+  {
+    "id": "scarcella-spanton-dec7-statement",
+    "personId": "jessica-scarcella-spanton",
+    "date": "2026-12-07",
+    "dateNote": "Original Instagram publication displays December 7. The statement image itself is undated; exact release time/display timezone unknown.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement"
+    ],
+    "title": "Issued a statement on the fatal attack",
+    "summary": "Scarcella-Spanton mourned Liang, condemned hate crimes and violence generally, called for stronger public safety, and expressed support for his loved ones and the Asian American community. This is not recorded as an official finding that the attack was a hate crime.",
+    "evidence": "primary",
+    "sourceIds": [
+      "ny-scarcella-statement-dec7"
+    ],
+    "review": {
+      "checkedOn": "2026-12-07",
+      "reviewer": "Copilot-assisted completed bounded New York source review; maintainer human review pending",
+      "humanReviewed": false
+    },
+    "dateBasis": "source-date",
+    "originalUrl": "https://www.instagram.com/nysenator_jss/p/DgqJHm4PvNH/"
+  },
+  {
+    "id": "james-dec2-bluesky-statement",
+    "personId": "letitia-james",
+    "date": "2026-12-02",
+    "dateNote": "Original Bluesky record.createdAt is December 3 00:28:37.903 UTC, which is December 2 19:28:37.903 in New York. It is not December 3 locally.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement"
+    ],
+    "title": "Condemned the assault while Liang was hospitalized",
+    "summary": "James condemned the attack as inhumane, said nobody should fear returning home from work, and expressed concern for Liang and his family.",
+    "evidence": "primary",
+    "sourceIds": [
+      "ny-james-bluesky-dec2"
+    ],
+    "review": {
+      "checkedOn": "2026-12-07",
+      "reviewer": "Copilot-assisted completed bounded New York source review; maintainer human review pending",
+      "humanReviewed": false
+    },
+    "dateBasis": "new-york",
+    "originalUrl": "https://bsky.app/profile/newyorkstateag.bsky.social/post/3n3pzfnaros2m",
+    "occurredAt": "2026-12-03T00:28:37.903Z",
+    "timeZone": "America/New_York"
+  },
+  {
+    "id": "james-dec4-bluesky-condolences",
+    "personId": "letitia-james",
+    "date": "2026-12-04",
+    "dateNote": "Original Bluesky createdAt December 5 01:29:29.585 UTC converts to December 4 20:29:29.585 in America/New_York.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement"
+    ],
+    "title": "Mourned Liang and called for solidarity",
+    "summary": "James recognized the family's loss after Liang's death and urged people to come together to protect one another.",
+    "evidence": "primary",
+    "sourceIds": [
+      "ny-james-bluesky-dec4"
+    ],
+    "review": {
+      "checkedOn": "2026-12-07",
+      "reviewer": "Copilot-assisted completed bounded New York source review; maintainer human review pending",
+      "humanReviewed": false
+    },
+    "dateBasis": "new-york",
+    "originalUrl": "https://bsky.app/profile/newyorkstateag.bsky.social/post/3n3v5qcoqg22m",
+    "occurredAt": "2026-12-05T01:29:29.585Z",
+    "timeZone": "America/New_York"
+  },
+  {
+    "id": "james-dec7-bluesky-accountability",
+    "personId": "letitia-james",
+    "date": "2026-12-07",
+    "dateNote": "Original Bluesky createdAt December 8 02:29:09.788 UTC converts to December 7 21:29:09.788 in New York, before this review began.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement"
+    ],
+    "title": "Expressed support for the family and acknowledged prosecutors",
+    "summary": "James expressed sympathy for Liang's loved ones and gratitude to the Brooklyn district attorney and city for pursuing justice. This is not a claim that her office brought the charges.",
+    "evidence": "primary",
+    "sourceIds": [
+      "ny-james-bluesky-dec7"
+    ],
+    "review": {
+      "checkedOn": "2026-12-07",
+      "reviewer": "Copilot-assisted completed bounded New York source review; maintainer human review pending",
+      "humanReviewed": false
+    },
+    "dateBasis": "new-york",
+    "originalUrl": "https://bsky.app/profile/newyorkstateag.bsky.social/post/3n44shrg5f22p",
+    "occurredAt": "2026-12-08T02:29:09.788Z",
+    "timeZone": "America/New_York"
+  },
+  {
+    "id": "lester-chang-dec4-statements",
+    "personId": "lester-chang",
+    "date": "2026-12-04",
+    "dateNote": "Original Instagram image description displays December 4. The family message says Liang died 'today'; exact upload time/display timezone unknown.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement"
+    ],
+    "title": "Published the family's message and urged legislative and enforcement action",
+    "summary": "Chang published the family's announcement alongside his own statement mourning Liang, urging city and state lawmakers to strengthen laws and enforcement, and pledging continued support for the family. The organ-donation decision belongs to the family, not to Chang.",
+    "evidence": "primary",
+    "sourceIds": [
+      "ny-chang-instagram-dec4",
+      "hk01-chang-family-dec5"
+    ],
+    "review": {
+      "checkedOn": "2026-12-07",
+      "reviewer": "Copilot-assisted completed bounded New York source review; maintainer human review pending",
+      "humanReviewed": false
+    },
+    "dateBasis": "source-date",
+    "originalUrl": "https://www.instagram.com/lester4ny/p/Dgi24wSAC0z/"
+  },
+  {
+    "id": "gounardes-dec5-condolences",
+    "personId": "andrew-gounardes",
+    "date": "2026-12-05",
+    "dateNote": "Original Instagram displays December 5. Exact upload time/display timezone not verified.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "accountability"
+    ],
+    "title": "Mourned Liang and called for accountability",
+    "summary": "Gounardes expressed grief and anger after Liang's death, mourned with his family, and called for those responsible for the assault to be held accountable.",
+    "evidence": "primary",
+    "sourceIds": [
+      "ny-gounardes-instagram-dec5"
+    ],
+    "review": {
+      "checkedOn": "2026-12-07",
+      "reviewer": "Copilot-assisted completed bounded New York source review; maintainer human review pending",
+      "humanReviewed": false
+    },
+    "dateBasis": "source-date",
+    "originalUrl": "https://www.instagram.com/sen_gounardes/p/Dgkf6nljfK1/"
+  },
+  {
+    "id": "mitaynes-dec5-condolences",
+    "personId": "marcela-mitaynes",
+    "date": "2026-12-05",
+    "dateNote": "Original Instagram displays December 5. Exact time/display timezone not exposed.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "accountability"
+    ],
+    "title": "Offered condolences and called for justice and community support",
+    "summary": "Mitaynes mourned Liang, expressed solidarity with Chinese American and broader Asian American communities, called for justice and accountability, and advocated resources and services while rejecting division and hatred.",
+    "evidence": "primary",
+    "sourceIds": [
+      "ny-mitaynes-instagram-dec5"
+    ],
+    "review": {
+      "checkedOn": "2026-12-07",
+      "reviewer": "Copilot-assisted completed bounded New York source review; maintainer human review pending",
+      "humanReviewed": false
+    },
+    "dateBasis": "source-date",
+    "originalUrl": "https://www.instagram.com/mmitaynes/p/DglgO-EFDNy/"
+  },
+  {
+    "id": "larry-he-dec1-hospital-visit",
+    "personId": "larry-he",
+    "date": "2026-12-01",
+    "dateNote": "Both Chinese-language reports explicitly place the hospital visit on the morning of December 1, not their December 2 publication date. Sing Tao says approximately 11 a.m.; no exact minute is adopted. The approximate reported hour is retained only as a precision note, not converted into an exact timestamp.",
+    "kind": "action",
+    "publicStatement": true,
+    "actions": [
+      "meeting",
+      "accountability"
+    ],
+    "title": "Visited Liang in hospital and met with relatives",
+    "summary": "Senator-elect He visited Maimonides Medical Center, met relatives and detectives, expressed concern, and called for lawful accountability and community safety. He was not yet the incumbent state senator.",
+    "evidence": "reported",
+    "sourceIds": [
+      "singtao-he-hospital-dec2",
+      "qiaobao-he-hospital-dec2"
+    ],
+    "review": {
+      "checkedOn": "2026-12-07",
+      "reviewer": "Copilot-assisted completed bounded New York source review; maintainer human review pending",
+      "humanReviewed": false
+    },
+    "dateBasis": "new-york"
+  },
+  {
+    "id": "larry-he-dec1-reported-visa-help",
+    "personId": "larry-he",
+    "date": "2026-12-01",
+    "dateNote": "Sing Tao's account of the December 1 visit reports his statement about ongoing visa assistance. The date the assistance began is not established.",
+    "kind": "action",
+    "publicStatement": true,
+    "actions": [
+      "family-assistance"
+    ],
+    "title": "Reported working to help Liang's son obtain a visa",
+    "summary": "Sing Tao reported He's statement that he was working to help Liang's son apply for a U.S. visa and coordinating support with associations. This is reported ongoing assistance, not proof of issuance, travel, money delivered or responsibility for the later visa authorization.",
+    "evidence": "reported",
+    "sourceIds": [
+      "singtao-he-hospital-dec2"
+    ],
+    "review": {
+      "checkedOn": "2026-12-07",
+      "reviewer": "Copilot-assisted completed bounded New York source review; maintainer human review pending",
+      "humanReviewed": false
+    },
+    "dateBasis": "new-york"
+  },
+  {
+    "id": "larry-he-dec5-rally-organizing",
+    "personId": "larry-he",
+    "date": "2026-12-05",
+    "dateNote": "World Journal names He as a co-organizer of the December 5 march. When organizing work began is unknown.",
+    "kind": "action",
+    "publicStatement": false,
+    "actions": [
+      "rally"
+    ],
+    "title": "Reported as a co-organizer of the memorial march",
+    "summary": "World Journal identified Senator-elect Larry He as one of the co-organizers of the memorial rally and march, alongside Zhuang, Colton, Joyce Xie and local community figures.",
+    "evidence": "reported",
+    "sourceIds": [
+      "worldjournal-rally-dec6"
+    ],
+    "review": {
+      "checkedOn": "2026-12-07",
+      "reviewer": "Copilot-assisted completed bounded New York source review; maintainer human review pending",
+      "humanReviewed": false
+    },
+    "dateBasis": "new-york"
+  },
+  {
+    "id": "paladino-dec5-public-safety-post",
+    "personId": "vickie-paladino",
+    "date": "2026-12-05",
+    "dateNote": "X's official public oEmbed endpoint displays December 5, corroborating the same-day news report. Exact posting time/display timezone not supplied.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "accountability"
+    ],
+    "title": "Called for more policing and tougher consequences",
+    "summary": "Paladino criticized colleagues' joint response and argued for a greater subway police presence and stronger consequences for violent offenses. This records her public policy position without endorsing her legal assertions, insults or conclusions about the defendants.",
+    "evidence": "primary",
+    "sourceIds": [
+      "paladino-x-dec5",
+      "paladino-x-oembed-dec5",
+      "nypost-council-response-dec5"
+    ],
+    "review": {
+      "checkedOn": "2026-12-07",
+      "reviewer": "Copilot-assisted completed bounded New York source review; maintainer human review pending",
+      "humanReviewed": false
+    },
+    "dateBasis": "source-date",
+    "originalUrl": "https://x.com/VickieforNYC/status/2129065937961709777"
+  },
+  {
+    "id": "wong-dec5-march",
+    "personId": "phil-wong",
+    "date": "2026-12-05",
+    "dateNote": "Original Instagram displays December 5 and says he marched for Jacky 'today'; independent coverage dates the New York march December 5.",
+    "kind": "action",
+    "publicStatement": true,
+    "actions": [
+      "rally",
+      "statement"
+    ],
+    "title": "Documented marching for Liang",
+    "summary": "Wong's original caption stated that he marched for Jacky and that New Yorkers deserved to feel safe. No specific speech or additional completed action is inferred.",
+    "evidence": "primary",
+    "sourceIds": [
+      "nyc-wong-instagram-march-dec5",
+      "worldjournal-rally-dec6"
+    ],
+    "review": {
+      "checkedOn": "2026-12-07",
+      "reviewer": "Copilot-assisted completed bounded New York source review; maintainer human review pending",
+      "humanReviewed": false
+    },
+    "dateBasis": "new-york",
+    "originalUrl": "https://www.instagram.com/philwongnyc/p/DglXmCSGIbn/"
+  },
+  {
+    "id": "reynoso-reported-condolences-date-unresolved",
+    "personId": "antonio-reynoso",
+    "date": null,
+    "dateNote": "The actual article was read, but its link does not identify this original post. X profile metadata and selected Instagram posts were reviewed without locating it. The article was published December 5 and updated December 6; neither publication nor update time is assigned as the statement time.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "accountability"
+    ],
+    "title": "Mourned Liang and urged urgent pursuit of justice",
+    "summary": "Nexstar/PIX11 quoted Reynoso mourning Liang, expressing sympathy for the family and saying the city must urgently pursue justice.",
+    "evidence": "reported",
+    "sourceIds": [
+      "nexstar-accountability-dec5"
+    ],
+    "review": {
+      "checkedOn": "2026-12-07",
+      "reviewer": "Copilot-assisted completed bounded New York source review; maintainer human review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "wong-reported-enforcement-statement-date-unresolved",
+    "personId": "phil-wong",
+    "date": null,
+    "dateNote": "Actual article read. It distinguishes this from the joint statement but does not link the original separate statement or specify its own date. The December 5 article publication time is not a statement timestamp.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement"
+    ],
+    "title": "Called for more officers, stronger laws and consequences for violence",
+    "summary": "The New York Post quoted a separate Wong statement calling for more police, stronger laws and serious consequences for violent offenses regardless of offenders' ages.",
+    "evidence": "reported",
+    "sourceIds": [
+      "nypost-council-response-dec5"
+    ],
+    "review": {
+      "checkedOn": "2026-12-07",
+      "reviewer": "Copilot-assisted completed bounded New York source review; maintainer human review pending",
       "humanReviewed": false
     }
   }

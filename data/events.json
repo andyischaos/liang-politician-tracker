@@ -206,20 +206,24 @@
   },
   {
     "id": "zhuang-dec5-rally",
-    "actions": ["rally", "statement"],
+    "actions": ["rally", "statement", "accountability"],
     "dateBasis": "new-york",
     "publicStatement": true,
     "personId": "susan-zhuang",
     "date": "2026-12-05",
     "dateNote": "Gothamist's same-day report identifies the Saturday, December 5 rally.",
     "kind": "action",
-    "title": "Attended and addressed the memorial rally",
-    "summary": "Gothamist reported Zhuang's participation at Cadman Plaza and her remarks about Liang as a constituent and the experiences of immigrant workers and families.",
+    "title": "Organized and addressed the memorial rally and march",
+    "summary": "AP identified Zhuang as the rally and march organizer and reported her calls for investigation, accountability, more patrols and language-accessible services. Gothamist and World Journal separately documented her participation and remarks about Liang as a constituent and the experiences of immigrant workers and families. These advocacy requests do not establish an investigation result or completed policy change.",
     "evidence": "reported",
-    "sourceIds": ["gothamist-rally"],
+    "sourceIds": [
+      "gothamist-rally",
+      "ap-march-dec5",
+      "worldjournal-rally-dec6"
+    ],
     "review": {
       "checkedOn": "2026-12-07",
-      "reviewer": "Copilot-assisted initial source reading",
+      "reviewer": "Copilot-assisted completed bounded New York source review; maintainer human review pending",
       "humanReviewed": false
     }
   },

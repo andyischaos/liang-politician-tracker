@@ -1,7 +1,7 @@
 import type { Dataset, Person, ResponseEvent, SearchReview } from "./schema";
 
 export type ResponseStatus =
-  "documented" | "no-response-found" | "not-researched";
+  "documented" | "no-response-found" | "not-researched" | "research-incomplete";
 export type Filters = {
   query: string;
   region: string;
@@ -37,11 +37,16 @@ export const statusLabels: Record<ResponseStatus, string> = {
   documented: "Documented response",
   "no-response-found": "No public response found",
   "not-researched": "Not yet researched",
+  "research-incomplete": "Research incomplete",
 };
 export function eventsFor(personId: string, events: ResponseEvent[]) {
   return events
     .filter((event) => event.personId === personId)
-    .sort((a, b) => a.date.localeCompare(b.date) || a.id.localeCompare(b.id));
+    .sort(
+      (a, b) =>
+        (a.date ?? "9999").localeCompare(b.date ?? "9999") ||
+        a.id.localeCompare(b.id),
+    );
 }
 export function latestSearch(personId: string, reviews: SearchReview[]) {
   return reviews
@@ -56,6 +61,8 @@ export function responseStatus(
     return "documented";
   if (latestSearch(personId, data.reviews)?.outcome === "no-response-found")
     return "no-response-found";
+  if (latestSearch(personId, data.reviews)?.outcome === "research-incomplete")
+    return "research-incomplete";
   return "not-researched";
 }
 const normalize = (value: string) =>
@@ -69,39 +76,49 @@ export function filterPeople(
   data: Pick<Dataset, "events" | "reviews">,
 ) {
   const query = normalize(filters.query.trim());
-  return people.filter((person) => {
-    const text = normalize(
-      [
-        person.name,
-        ...(person.aliases ?? []),
-        person.identity.heritage,
-        ...person.offices.map((office) => office.title),
-      ].join(" "),
-    );
-    const officeMatch = person.offices.some(
-      (office) =>
-        (!filters.region || office.region === filters.region) &&
-        (!filters.level || office.level === filters.level) &&
-        (!filters.officeStatus ||
-          office.status === filters.officeStatus ||
-          (filters.officeStatus === "candidate" &&
-            office.status === "past-candidate")),
-    );
-    const identityMatch =
-      !filters.identity ||
-      person.identity.category === filters.identity ||
-      (filters.identity === "asian" &&
-        person.identity.category === "asian-nhpi") ||
-      (filters.identity === "nhpi" &&
-        person.identity.category === "asian-nhpi");
-    return (
-      (!query || text.includes(query)) &&
-      officeMatch &&
-      identityMatch &&
-      (!filters.response ||
-        responseStatus(person.id, data) === filters.response)
-    );
-  });
+  return people
+    .filter((person) => {
+      const text = normalize(
+        [
+          person.name,
+          ...(person.aliases ?? []),
+          person.identity.heritage,
+          ...person.offices.map((office) => office.title),
+        ].join(" "),
+      );
+      const officeMatch = person.offices.some(
+        (office) =>
+          (!filters.region || office.region === filters.region) &&
+          (!filters.level || office.level === filters.level) &&
+          (!filters.officeStatus ||
+            office.status === filters.officeStatus ||
+            (filters.officeStatus === "candidate" &&
+              office.status === "past-candidate")),
+      );
+      const identityMatch =
+        !filters.identity ||
+        person.identity.category === filters.identity ||
+        (filters.identity === "asian" &&
+          person.identity.category === "asian-nhpi") ||
+        (filters.identity === "nhpi" &&
+          person.identity.category === "asian-nhpi");
+      return (
+        (!query || text.includes(query)) &&
+        officeMatch &&
+        identityMatch &&
+        (!filters.response ||
+          responseStatus(person.id, data) === filters.response)
+      );
+    })
+    .sort((a, b) => {
+      const newYork = (person: Person) =>
+        person.offices.some((office) => office.region === "NY");
+      return (
+        Number(newYork(b)) - Number(newYork(a)) ||
+        a.name.localeCompare(b.name, "en", { sensitivity: "base" }) ||
+        a.id.localeCompare(b.id, "en")
+      );
+    });
 }
 export function summarize(data: Dataset) {
   return {
@@ -111,6 +128,9 @@ export function summarize(data: Dataset) {
     ).length,
     unresearched: data.people.filter(
       (person) => responseStatus(person.id, data) === "not-researched",
+    ).length,
+    researchIncomplete: data.people.filter(
+      (person) => responseStatus(person.id, data) === "research-incomplete",
     ).length,
     regions: new Set(
       data.people
@@ -129,11 +149,7 @@ export function statementCounts(
 ): Record<string, number> {
   const speakers = new Set(
     data.events
-      .filter(
-        (event) =>
-          (event.kind === "statement" || event.publicStatement === true) &&
-          event.sourceIds.length > 0,
-      )
+      .filter((event) => hasPublicRemarks(event) && event.sourceIds.length > 0)
       .map((event) => event.personId),
   );
   const counts: Record<string, number> = {};
@@ -159,6 +175,11 @@ export function statementCounts(
       counts[region] = (counts[region] ?? 0) + 1;
   }
   return counts;
+}
+export function hasPublicRemarks(
+  event: Pick<ResponseEvent, "kind" | "publicStatement">,
+) {
+  return event.publicStatement ?? event.kind === "statement";
 }
 export function statementColor(count: number, maximum: number): string {
   const ratio = maximum > 0 ? Math.min(1, Math.max(0, count / maximum)) : 0;

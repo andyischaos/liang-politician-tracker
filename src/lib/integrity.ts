@@ -31,9 +31,50 @@ export function integrityErrors(data: Dataset): string[] {
     for (const id of batch.profileIds)
       if (!people.has(id))
         errors.push(`${batch.id}: unknown integrated profile ${id}`);
+    for (const id of batch.updatedProfileIds ?? [])
+      if (!people.has(id))
+        errors.push(`${batch.id}: unknown updated profile ${id}`);
+    for (const id of batch.reviewIds ?? [])
+      if (!data.reviews.some((review) => review.id === id))
+        errors.push(`${batch.id}: unknown review ${id}`);
     for (const id of [...batch.eventIds, ...batch.upgradedEventIds])
       if (!events.has(id))
         errors.push(`${batch.id}: unknown integrated event ${id}`);
+  }
+  const sharedStatements = new Map(
+    (data.meta.sharedStatements ?? []).map((statement) => [
+      statement.id,
+      statement,
+    ]),
+  );
+  unique("shared statement", data.meta.sharedStatements ?? []);
+  for (const statement of sharedStatements.values()) {
+    refs(statement.id, [statement.sourceId]);
+    if (
+      new Set(statement.signerPersonIds).size !==
+      statement.signerPersonIds.length
+    )
+      errors.push(`${statement.id}: duplicate signer`);
+    for (const id of statement.signerPersonIds) {
+      if (!people.has(id)) errors.push(`${statement.id}: unknown signer ${id}`);
+      if (
+        data.events.filter(
+          (event) =>
+            event.personId === id && event.sharedStatementId === statement.id,
+        ).length !== 1
+      )
+        errors.push(
+          `${statement.id}: expected one participation entry for ${id}`,
+        );
+    }
+  }
+  for (const hold of data.meta.researchHolds ?? []) {
+    refs(hold.id, hold.sourceIds);
+    if (people.has(hold.id))
+      errors.push(`${hold.id}: held candidate must not be an active profile`);
+    for (const eventId of hold.eventIds)
+      if (events.has(eventId))
+        errors.push(`${hold.id}: held candidate has an active response entry`);
   }
   for (const source of data.sources) {
     notFuture(source.id, source.accessedOn);
@@ -76,11 +117,11 @@ export function integrityErrors(data: Dataset): string[] {
     if (!people.has(event.personId))
       errors.push(`${event.id}: unknown politician ${event.personId}`);
     refs(event.id, event.sourceIds);
-    notFuture(event.id, event.date);
+    if (event.date) notFuture(event.id, event.date);
     notFuture(event.id, event.review.checkedOn);
-    if (event.date < data.meta.incidentDate)
+    if (event.date && event.date < data.meta.incidentDate)
       errors.push(`${event.id}: response predates the incident`);
-    if (event.review.checkedOn < event.date)
+    if (event.date && event.review.checkedOn < event.date)
       errors.push(`${event.id}: checked before the event`);
     if (
       event.evidence === "primary" &&
@@ -91,8 +132,18 @@ export function integrityErrors(data: Dataset): string[] {
     ) {
       errors.push(`${event.id}: primary evidence needs an official source`);
     }
+    if (event.sharedStatementId) {
+      const statement = sharedStatements.get(event.sharedStatementId);
+      if (
+        !statement ||
+        !statement.signerPersonIds.includes(event.personId) ||
+        !event.sourceIds.includes(statement.sourceId)
+      )
+        errors.push(`${event.id}: invalid shared-statement attribution`);
+    }
   }
   for (const review of data.reviews) {
+    refs(review.id, review.sourceIds ?? []);
     if (!people.has(review.personId))
       errors.push(`${review.id}: unknown politician`);
     notFuture(review.id, review.checkedOn);

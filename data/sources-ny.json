@@ -163,5 +163,423 @@
     "type": "biography",
     "accessedOn": "2026-12-07",
     "note": "Official biography re-read; supports District 47 and southern Brooklyn association. The page includes 2013–14 committee information, which is excluded. Club memberships do not establish ancestry."
+  },
+  {
+    "id": "ny-senate-district16-current",
+    "title": "NY Senate District 16",
+    "publisher": "New York State Senate",
+    "url": "https://www.nysenate.gov/district/16",
+    "type": "official",
+    "accessedOn": "2026-12-07",
+    "note": "Actual current district page retrieved and explicitly names Senator John C. Liu. Resolves district uncertainty in the partial checkpoint."
+  },
+  {
+    "id": "ny-james-bio-2026",
+    "title": "Meet Letitia James",
+    "publisher": "New York Attorney General",
+    "url": "https://ag.ny.gov/about/meet-letitia-james",
+    "type": "biography",
+    "accessedOn": "2026-12-07",
+    "note": "Current official biography retrieved; confirms the 67th Attorney General and service since 2019. No unsupported ancestry label adopted."
+  },
+  {
+    "id": "ny-dinapoli-bio-2026",
+    "title": "Biography of the New York State Comptroller Thomas P. DiNapoli",
+    "publisher": "Office of the New York State Comptroller",
+    "url": "https://www.osc.ny.gov/about/comptroller-biography",
+    "type": "biography",
+    "accessedOn": "2026-12-07",
+    "note": "Official biography retrieved; explicitly includes reelection in 2026 and directly links X, Instagram, Facebook, Bluesky and YouTube accounts."
+  },
+  {
+    "id": "ny-heastie-bio-2026",
+    "title": "Carl E. Heastie - Biography",
+    "publisher": "New York State Assembly",
+    "url": "https://nyassembly.gov/mem/Carl-E-Heastie/bio/",
+    "type": "biography",
+    "accessedOn": "2026-12-07",
+    "note": "Actual official biography read. Confirms Assembly Speaker and District 83; source HTML directly links facebook.com/carl.heastie and instagram.com/cheastie."
+  },
+  {
+    "id": "ny-mayer-bio-2026",
+    "title": "About Shelley Mayer",
+    "publisher": "New York State Senate",
+    "url": "https://www.nysenate.gov/senators/shelley-b-mayer/about",
+    "type": "biography",
+    "accessedOn": "2026-12-07",
+    "note": "Actual official biography retrieved; identifies the current 37th District senator. Historical Assembly service is not treated as a current second office."
+  },
+  {
+    "id": "ny-mayer-selection-dec4",
+    "title": "Senate Majority Selects Senator Shelley Mayer",
+    "publisher": "Senator Shelley B. Mayer",
+    "url": "https://www.instagram.com/shelleybmayer/p/Dgi6qmKJ7iN/",
+    "type": "official",
+    "accessedOn": "2026-12-07",
+    "publishedOn": "2026-12-04",
+    "note": "Original caption read. This is a leadership-selection announcement, not a Liang response. It supports chronology only and is not included as a reaction. Precision: platform-displayed-date."
+  },
+  {
+    "id": "ny-senate-stewart-cousins-memorial",
+    "title": "In Memoriam: President Pro Tempore and Majority Leader Andrea Stewart-Cousins",
+    "publisher": "New York State Senate",
+    "url": "https://www.nysenate.gov/newsroom/press-releases/2026/memoriam-president-pro-tempore-and-majority-leader-new-york-state",
+    "type": "official",
+    "accessedOn": "2026-12-07",
+    "publishedOn": "2026-11-30",
+    "note": "Official memorial actually read; explicitly confirms death November 27, 2026. Do not assess her for a response after Liang's December 4 death."
+  },
+  {
+    "id": "ny-gounardes-bio-2026",
+    "title": "About Andrew Gounardes",
+    "publisher": "New York State Senate",
+    "url": "https://www.nysenate.gov/senators/andrew-gounardes/about",
+    "type": "biography",
+    "accessedOn": "2026-12-07",
+    "note": "Official biography retrieved; current District 26 and Brooklyn jurisdiction verified."
+  },
+  {
+    "id": "ny-scarcella-office-2026",
+    "title": "Senator Jessica Scarcella-Spanton",
+    "publisher": "New York State Senate",
+    "url": "https://www.nysenate.gov/senators/jessica-scarcella-spanton",
+    "type": "official",
+    "accessedOn": "2026-12-07",
+    "note": "Current official office homepage retrieved with December 2026 items. The /about page returned 403; District 23 also appears on the inspected original statement."
+  },
+  {
+    "id": "ny-ron-kim-bio-2026",
+    "title": "Ron Kim - Biography",
+    "publisher": "New York State Assembly",
+    "url": "https://nyassembly.gov/mem/Ron-Kim/bio/",
+    "type": "biography",
+    "accessedOn": "2026-12-07",
+    "note": "Official biography explicitly identifies Korean-American heritage and District 40. Its 2016 reelection and 'first and only' wording are stale; those exclusivity/committee claims are excluded."
+  },
+  {
+    "id": "ny-grace-lee-bio-2026",
+    "title": "Grace Lee - Biography",
+    "publisher": "New York State Assembly",
+    "url": "https://nyassembly.gov/mem/Grace-Lee/bio/",
+    "type": "biography",
+    "accessedOn": "2026-12-07",
+    "note": "Official biography confirms Assembly District 65 and explicitly identifies her as Korean American. Future Senate office is separately sourced and marked elected."
+  },
+  {
+    "id": "ny-lester-chang-bio-2026",
+    "title": "Lester Chang - Biography",
+    "publisher": "New York State Assembly",
+    "url": "https://nyassembly.gov/mem/Lester-Chang/bio/",
+    "type": "biography",
+    "accessedOn": "2026-12-07",
+    "note": "Official biography confirms District 49 and explicitly states Chinese immigrant parents."
+  },
+  {
+    "id": "ny-brook-krasny-bio-2026",
+    "title": "Alec Brook-Krasny - Biography",
+    "publisher": "New York State Assembly",
+    "url": "https://nyassembly.gov/mem/Alec-Brook-Krasny/bio/",
+    "type": "biography",
+    "accessedOn": "2026-12-07",
+    "note": "Official biography retrieved; establishes District 46, prior service and return after the 2022 election. Birthplace is not used as ancestry proof."
+  },
+  {
+    "id": "ny-eichenstein-bio-2026",
+    "title": "Simcha Eichenstein - Biography",
+    "publisher": "New York State Assembly",
+    "url": "https://nyassembly.gov/mem/Simcha-Eichenstein/bio/",
+    "type": "biography",
+    "accessedOn": "2026-12-07",
+    "note": "Official biography retrieved; establishes District 48 and Borough Park, Kensington and Midwood."
+  },
+  {
+    "id": "ny-mitaynes-bio-2026",
+    "title": "Marcela Mitaynes - Biography",
+    "publisher": "New York State Assembly",
+    "url": "https://nyassembly.gov/mem/Marcela-Mitaynes/bio/",
+    "type": "biography",
+    "accessedOn": "2026-12-07",
+    "note": "Official biography retrieved after correcting a case-sensitive path typo. Establishes current Assembly identity and Red Hook, Sunset Park and northern Bay Ridge representation."
+  },
+  {
+    "id": "nyc-council-directory-2026",
+    "title": "Council Members and Districts",
+    "publisher": "New York City Council",
+    "url": "https://council.nyc.gov/districts/",
+    "type": "registry",
+    "accessedOn": "2026-12-07",
+    "note": "Actual current official directory read in pages, including Districts 1-44. Distinguishes current members from predecessors; the separate GitHub district JSON was found stale and excluded."
+  },
+  {
+    "id": "nyc-sandra-ung-bio-2026",
+    "title": "Sandra Ung - District 20 Biography",
+    "publisher": "New York City Council",
+    "url": "https://council.nyc.gov/sandra-ung/",
+    "type": "biography",
+    "accessedOn": "2026-12-07",
+    "note": "Current official biography explicitly confirms November 2025 reelection to a third four-year term. Cambodian migration history alone is not used to assign ancestry."
+  },
+  {
+    "id": "nyc-hanif-bio-2026",
+    "title": "Shahana Hanif - District 39 Biography",
+    "publisher": "New York City Council",
+    "url": "https://council.nyc.gov/shahana-hanif/",
+    "type": "biography",
+    "accessedOn": "2026-12-07",
+    "note": "Official biography confirms District 39 and explicitly identifies Bangladeshi immigrant parents. It directly links cmshahanahanif on X, Bluesky, Facebook and Instagram."
+  },
+  {
+    "id": "nyc-phil-wong-office-2026",
+    "title": "Phil Wong - District 30",
+    "publisher": "New York City Council",
+    "url": "https://council.nyc.gov/district-30/",
+    "type": "official",
+    "accessedOn": "2026-12-07",
+    "note": "Actual current district page retrieved; establishes Wong, not Robert Holden, as Council Member for District 30."
+  },
+  {
+    "id": "nyc-felder-office-2026",
+    "title": "Simcha Felder - District 44",
+    "publisher": "New York City Council",
+    "url": "https://council.nyc.gov/district-44/",
+    "type": "official",
+    "accessedOn": "2026-12-07",
+    "note": "Actual current district page read; establishes current Council office and listed Brooklyn neighborhoods, not a current Senate seat."
+  },
+  {
+    "id": "nyc-osse-bio-2026",
+    "title": "Chi Osse - District 36 Biography",
+    "publisher": "New York City Council",
+    "url": "https://council.nyc.gov/chi-osse/",
+    "type": "biography",
+    "accessedOn": "2026-12-07",
+    "note": "Current official biography retrieved; District 36, Bedford-Stuyvesant and North Crown Heights verified. No ancestry inferred from civic affiliations."
+  },
+  {
+    "id": "nyc-reynoso-bio-2026",
+    "title": "Meet Brooklyn Borough President Antonio Reynoso",
+    "publisher": "Office of the Brooklyn Borough President",
+    "url": "https://www.brooklynbp.nyc.gov/about-bkbpreynoso/",
+    "type": "biography",
+    "accessedOn": "2026-12-07",
+    "note": "Actual current official biography read. Confirms Brooklyn's 20th borough president; no future office inferred."
+  },
+  {
+    "id": "nyc-paladino-office-2026",
+    "title": "Vickie Paladino - District 19",
+    "publisher": "New York City Council",
+    "url": "https://council.nyc.gov/district-19/",
+    "type": "official",
+    "accessedOn": "2026-12-07",
+    "note": "Current official district page retrieved; District 19 and Northeast Queens representation verified."
+  },
+  {
+    "id": "nyc-council-joint-instagram-dec3",
+    "title": "AAPI City Council Members' Statement on Jacky Jie Cai Liang",
+    "publisher": "Council Member Shekar Krishnan and Council co-signers",
+    "url": "https://www.instagram.com/cmshekar25/p/DggmhvJO5jC/",
+    "type": "official",
+    "accessedOn": "2026-12-07",
+    "publishedOn": "2026-12-03",
+    "note": "Original caption and full non-graphic signed image read. All eight printed names/signatures checked. Discovery came through Linda Lee's Council-linked official Instagram account. The text hopes for recovery, contrary to later reporting's post-death date attribution. Precision: platform-displayed-date."
+  },
+  {
+    "id": "nypost-council-response-dec5",
+    "title": "NYC Council's Asian pols response to Chinese immigrant's beating death",
+    "publisher": "New York Post",
+    "url": "https://nypost.com/2026/12/05/us-news/nyc-councils-asian-pols-disgraceful-response-chinese-immigrants-beating-death-improve-translation-services/",
+    "type": "reporting",
+    "accessedOn": "2026-12-07",
+    "publishedOn": "2026-12-05",
+    "note": "Actual article read. Independently names all eight signers, links Paladino's X post and quotes a separate Wong statement. Its claim of a December 4 joint statement conflicts with the original December 3 Instagram post; its editorial characterizations and criticisms are not adopted. Source publication metadata: 2026-12-05T15:15:00-05:00; America/New_York. This is source-publication metadata, not an invented politician response time. Precision: minute."
+  },
+  {
+    "id": "nyc-linda-lee-instagram-dec5",
+    "title": "Linda Lee on Liang, justice and subway safety",
+    "publisher": "Council Member Linda Lee",
+    "url": "https://www.instagram.com/cmlindalee/p/DglVUhzn2a-/",
+    "type": "official",
+    "accessedOn": "2026-12-07",
+    "publishedOn": "2026-12-05",
+    "note": "Original caption read. Official Council account link verified at https://council.nyc.gov/linda-lee/follow-council-member-lee-on-social-media/ . Does not explicitly establish her attendance. Precision: platform-displayed-date."
+  },
+  {
+    "id": "ny-ron-kim-instagram-dec5",
+    "title": "Ron Kim: Justice for Jacky Liang",
+    "publisher": "Assemblymember Ron Kim",
+    "url": "https://www.instagram.com/rk4ny/p/DgkiHeUxivH/",
+    "type": "official",
+    "accessedOn": "2026-12-07",
+    "publishedOn": "2026-12-05",
+    "note": "Original caption actually read; its full relevant text is Justice for Jacky Liang. Account linked at https://www.ballotready.org/people/ron-kim . No policies or activities inferred from the image or commenters. Precision: platform-displayed-date."
+  },
+  {
+    "id": "ny-grace-lee-instagram-march-dec5",
+    "title": "Grace Lee documents joining the Brooklyn Bridge march",
+    "publisher": "Assemblymember Grace Lee",
+    "url": "https://www.instagram.com/amgracelee/p/DgmAc4tCFfT/",
+    "type": "official",
+    "accessedOn": "2026-12-07",
+    "publishedOn": "2026-12-05",
+    "note": "Original official-account caption read; co-published with her personal account. https://linktr.ee/amgracelee explicitly distinguishes official and personal X/Instagram accounts and links the official Assembly office. Date of the march independently anchored by local reporting. Precision: platform-displayed-date."
+  },
+  {
+    "id": "ny-scarcella-statement-dec7",
+    "title": "Senator Scarcella-Spanton's Statement on the Fatal Attack of Liang Jie Cai",
+    "publisher": "Senator Jessica Scarcella-Spanton",
+    "url": "https://www.instagram.com/nysenator_jss/p/DgqJHm4PvNH/",
+    "type": "official",
+    "accessedOn": "2026-12-07",
+    "publishedOn": "2026-12-07",
+    "note": "Original image downloaded and visually read, not guessed from the title-only caption. Header confirms senator and District 23. Official account linked in BallotReady; profile links the official Senate office. Precision: platform-displayed-date."
+  },
+  {
+    "id": "ny-james-bluesky-dec2",
+    "title": "Attorney General James condemns the attack while Liang is hospitalized",
+    "publisher": "New York Attorney General Letitia James",
+    "url": "https://bsky.app/profile/newyorkstateag.bsky.social/post/3n3pzfnaros2m",
+    "type": "official",
+    "accessedOn": "2026-12-07",
+    "publishedOn": "2026-12-02",
+    "note": "Actual public API author/record/text read. publishedOn is the converted America/New_York date, not the UTC date. Short excerpt: No one should fear going home. Source publication metadata: 2026-12-03T00:28:37.903Z; UTC. This is source-publication metadata, not an invented politician response time. Precision: millisecond-platform-createdAt."
+  },
+  {
+    "id": "ny-james-bluesky-dec4",
+    "title": "Attorney General James mourns Liang and urges solidarity",
+    "publisher": "New York Attorney General Letitia James",
+    "url": "https://bsky.app/profile/newyorkstateag.bsky.social/post/3n3v5qcoqg22m",
+    "type": "official",
+    "accessedOn": "2026-12-07",
+    "publishedOn": "2026-12-04",
+    "note": "Original public API record read. publishedOn is the New York date. Short excerpt: My heart is heavy tonight. Source publication metadata: 2026-12-05T01:29:29.585Z; UTC. This is source-publication metadata, not an invented politician response time. Precision: millisecond-platform-createdAt."
+  },
+  {
+    "id": "ny-james-bluesky-dec7",
+    "title": "Attorney General James acknowledges pursuit of justice and supports the family",
+    "publisher": "New York Attorney General Letitia James",
+    "url": "https://bsky.app/profile/newyorkstateag.bsky.social/post/3n44shrg5f22p",
+    "type": "official",
+    "accessedOn": "2026-12-07",
+    "publishedOn": "2026-12-07",
+    "note": "Original public API record read. publishedOn is December 7 in New York, not December 8. This is gratitude for other agencies' prosecution, not an AG prosecution announcement. Source publication metadata: 2026-12-08T02:29:09.788Z; UTC. This is source-publication metadata, not an invented politician response time. Precision: millisecond-platform-createdAt."
+  },
+  {
+    "id": "ny-chang-instagram-dec4",
+    "title": "Liang family statement and Assemblyman Lester Chang's statement",
+    "publisher": "Assemblyman Lester Chang",
+    "url": "https://www.instagram.com/lester4ny/p/Dgi24wSAC0z/",
+    "type": "official",
+    "accessedOn": "2026-12-07",
+    "publishedOn": "2026-12-04",
+    "note": "Original non-graphic image visually read. Distinct family and Assemblyman headings prevent misattributing the family's words or organ-donation decision. Account independently linked by public voter-guide HTML. Precision: platform-displayed-date."
+  },
+  {
+    "id": "hk01-chang-family-dec5",
+    "title": "HK01 report on Liang's family message and Chang's publication",
+    "publisher": "HK01",
+    "url": "https://www.hk01.com/即時國際/60418578/紐約華人廚師遭毆打亡-華裔社群今遊行-家屬發聲-捐出器官助人",
+    "type": "reporting",
+    "accessedOn": "2026-12-07",
+    "note": "Actual Chinese-language article read; explicitly says Assemblymember Lester Chang published the family message on social media. The extraction did not expose a publication header, so its reference-list date is not promoted to a verified timestamp. Precision: not-exposed-in-extraction."
+  },
+  {
+    "id": "ny-gounardes-instagram-dec5",
+    "title": "Andrew Gounardes mourns Liang and demands accountability",
+    "publisher": "Senator Andrew Gounardes",
+    "url": "https://www.instagram.com/sen_gounardes/p/Dgkf6nljfK1/",
+    "type": "official",
+    "accessedOn": "2026-12-07",
+    "publishedOn": "2026-12-05",
+    "note": "Original caption read. Official-account links extracted from the senator's community portal https://www.senatorgounardes.nyc/ and matched to the Senate office. No specific legislative change is promised in this caption. Precision: platform-displayed-date."
+  },
+  {
+    "id": "ny-mitaynes-instagram-dec5",
+    "title": "Marcela Mitaynes mourns Liang and calls for justice",
+    "publisher": "Assemblymember Marcela Mitaynes",
+    "url": "https://www.instagram.com/mmitaynes/p/DglgO-EFDNy/",
+    "type": "official",
+    "accessedOn": "2026-12-07",
+    "publishedOn": "2026-12-05",
+    "note": "Original government-account caption read; co-published personal/campaign account counted once. Public voter-guide HTML links both accounts and the Assembly office. Precision: platform-displayed-date."
+  },
+  {
+    "id": "singtao-he-hospital-dec2",
+    "title": "Larry He visits critically injured Liang in Brooklyn",
+    "publisher": "Sing Tao USA",
+    "url": "https://www.singtaousa.com/2026/12/02/news/usa/he-lin-visit-brooklyn-injured-man/",
+    "type": "reporting",
+    "accessedOn": "2026-12-07",
+    "publishedOn": "2026-12-02",
+    "note": "Actual original Chinese-language report by Zhang Zhiming read. Explicit December 1 hospital visit at about 11 a.m. and He's report of ongoing visa assistance. Its inconsistent November 24 assault date is excluded; no medical images retained. Precision: date."
+  },
+  {
+    "id": "qiaobao-he-hospital-dec2",
+    "title": "Subway attack leaves Liang critically injured; family raises funds",
+    "publisher": "Qiaobao / The China Press",
+    "url": "https://www.qiaobaous.com/article/219516.html",
+    "type": "reporting",
+    "accessedOn": "2026-12-07",
+    "publishedOn": "2026-12-02",
+    "note": "Actual Chinese-language report by Cui Guoqi, datelined December 1 New York, read. Corroborates December 1 visit and family/detective contact. Displayed publication 2026-12-02 00:35 has no timezone and is not an event time. Source publication metadata: 2026-12-02T00:35:00; timezone not established. This is source-publication metadata, not an invented politician response time. Precision: minute-timezone-unknown."
+  },
+  {
+    "id": "mccreight-x-march-dec5",
+    "title": "Chris McCreight on marching for Jacky Jie Cai Liang",
+    "publisher": "Chris McCreight",
+    "url": "https://x.com/chrismccreight/status/2129325713299841211",
+    "type": "official",
+    "accessedOn": "2026-12-07",
+    "publishedOn": "2026-12-05",
+    "note": "Actual original X text retrieved. Local Nexstar article explicitly links it and identifies the author as Assembly member-elect for District 46. Exact X timestamp not exposed. Precision: event-linked-date."
+  },
+  {
+    "id": "nexstar-accountability-dec5",
+    "title": "New Yorkers demand accountability for death of chef Jacky Jie Cai Liang",
+    "publisher": "Nexstar / PIX11, syndicated by WETM MyTwinTiers",
+    "url": "https://www.mytwintiers.com/news-cat/state-news/new-yorkers-demand-accountability-for-death-of-chef-jacky-jie-cai-liang/",
+    "type": "reporting",
+    "accessedOn": "2026-12-07",
+    "publishedOn": "2026-12-05",
+    "note": "Actual article read. Quotes Reynoso's condolences without a unique original-post link; directly links McCreight's march post and identifies member-elect/District 46. Current article content cannot all be assumed present at initial publication rather than the update. Source publication metadata: 2026-12-05T22:47:00-05:00; America/New_York. This is source-publication metadata, not an invented politician response time. Precision: minute. Source updated 2026-12-06T09:57:00-05:00; this is not adopted as the response time."
+  },
+  {
+    "id": "paladino-x-dec5",
+    "title": "Vickie Paladino on the Council response and subway public safety",
+    "publisher": "Council Member Vickie Paladino",
+    "url": "https://x.com/VickieforNYC/status/2129065937961709777",
+    "type": "official",
+    "accessedOn": "2026-12-07",
+    "publishedOn": "2026-12-05",
+    "note": "Original X text actually retrieved; author/post also directly linked by the newspaper report. Only a neutral factual paraphrase of her position is retained. Precision: oembed-displayed-date."
+  },
+  {
+    "id": "paladino-x-oembed-dec5",
+    "title": "Official X oEmbed for Paladino's post",
+    "publisher": "X public publishing service",
+    "url": "https://publish.x.com/oembed?url=https%3A%2F%2Fx.com%2FVickieforNYC%2Fstatus%2F2129065937961709777&omit_script=true",
+    "type": "official",
+    "accessedOn": "2026-12-07",
+    "publishedOn": "2026-12-05",
+    "note": "Documented public oEmbed endpoint retrieved without login; original publish.twitter.com request redirected here. Returned author_name/author_url and December 5, 2026. No exact time supplied. Precision: oembed-displayed-date."
+  },
+  {
+    "id": "nyc-wong-instagram-march-dec5",
+    "title": "Phil Wong: We marched for Jacky today",
+    "publisher": "Council Member Phil Wong",
+    "url": "https://www.instagram.com/philwongnyc/p/DglXmCSGIbn/",
+    "type": "official",
+    "accessedOn": "2026-12-07",
+    "publishedOn": "2026-12-05",
+    "note": "Original caption and account identity read. The account was tagged by the original joint statement whose signer name and current official Council identity were independently checked. Precision: platform-displayed-date."
+  },
+  {
+    "id": "ap-march-dec5",
+    "title": "New Yorkers march across Brooklyn Bridge to honor Chinese chef",
+    "publisher": "Associated Press via ABC News",
+    "url": "https://abcnews.com/US/wireStory/new-yorkers-march-brooklyn-bridge-honor-chinese-chef-138695286",
+    "type": "reporting",
+    "accessedOn": "2026-12-07",
+    "publishedOn": "2026-12-05",
+    "note": "Actual AP report retrieved via ABC. Explicitly identifies Susan Zhuang as organizer and reports her requests for investigation, accountability, patrols and language services. Search metadata showed a conflicting hour; the retrieved page's display is preserved without inventing timezone. Precision: minute-timezone-not-explicit."
   }
 ]

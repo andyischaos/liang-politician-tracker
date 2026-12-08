@@ -9,14 +9,14 @@ const dateInNewYork = new Intl.DateTimeFormat("en-CA", {
   month: "2-digit",
   day: "2-digit",
 });
-export function responseCalendarDate(event: ResponseEvent): string {
+export function responseCalendarDate(event: ResponseEvent): string | null {
   if (!event.occurredAt) return event.date;
   const parts = dateInNewYork.formatToParts(new Date(event.occurredAt));
   const part = (type: Intl.DateTimeFormatPartTypes) =>
     parts.find((value) => value.type === type)!.value;
   return `${part("year")}-${part("month")}-${part("day")}`;
 }
-export type TimingBand = "early" | "middle" | "late" | "none";
+export type TimingBand = "early" | "middle" | "late" | "none" | "unknown";
 export function responseTimingBand(date: string | null): TimingBand {
   if (!date) return "none";
   if (date <= "2026-12-04") return "early";
@@ -27,6 +27,7 @@ export const timingBandLabels: Record<TimingBand, string> = {
   middle: "Dec 5–6",
   late: "Dec 7 or later",
   none: "No response recorded",
+  unknown: "Date unknown",
 };
 export function earliestDocumentedResponse(
   personId: string,
@@ -34,11 +35,16 @@ export function earliestDocumentedResponse(
 ) {
   return events
     .filter(
-      (event) => event.personId === personId && event.sourceIds.length > 0,
+      (event) =>
+        event.personId === personId &&
+        event.sourceIds.length > 0 &&
+        responseCalendarDate(event) !== null,
     )
     .sort(
       (a, b) =>
-        responseCalendarDate(a).localeCompare(responseCalendarDate(b)) ||
+        (responseCalendarDate(a) ?? "").localeCompare(
+          responseCalendarDate(b) ?? "",
+        ) ||
         (a.occurredAt && b.occurredAt
           ? Date.parse(a.occurredAt) - Date.parse(b.occurredAt)
           : 0) ||
@@ -72,7 +78,7 @@ export function compactIdentityLabel(person: Person): string {
     person.identity.category === "asian-nhpi"
   )
     return "Asian";
-  if (person.identity.category === "non-asian") return "not-Asian";
+  if (person.identity.category === "non-asian") return "non-Asian";
   return person.identity.category === "nhpi"
     ? "NH/PI · Asian status unverified"
     : "Identity unverified";
@@ -82,6 +88,17 @@ export function responseTiming(
   referenceDate: string | null,
 ) {
   const date = responseCalendarDate(event);
+  if (!date)
+    return {
+      date: null,
+      dateText: "Date unknown",
+      timeText: null,
+      calendarDays: null,
+      band: "unknown" as const,
+      precision: "Event date not established",
+      elapsedLabel: "No response delay calculated",
+      compactLabel: "Date unknown",
+    };
   const dateText = new Intl.DateTimeFormat("en-US", {
     month: "short",
     day: "numeric",
@@ -114,6 +131,12 @@ export function responseTiming(
       : event.dateBasis === "new-york"
         ? "Date only · time not recorded"
         : "Source date · time / timezone unverified",
+    compactLabel:
+      calendarDays === null
+        ? "Reference date unknown"
+        : calendarDays === 0
+          ? "Same day"
+          : `${Math.abs(calendarDays)} ${Math.abs(calendarDays) === 1 ? "day" : "days"} ${calendarDays < 0 ? "before" : "after"} Liang’s death`,
     elapsedLabel:
       calendarDays === null
         ? "Reference date not set"
@@ -128,13 +151,19 @@ export function responseCardStatus(
   personId: string,
   data: Pick<Dataset, "events" | "reviews">,
 ) {
-  const earliest = earliestDocumentedResponse(personId, data.events);
-  if (earliest)
+  const documented = data.events.filter(
+    (event) => event.personId === personId && event.sourceIds.length > 0,
+  );
+  const earliest = earliestDocumentedResponse(personId, documented);
+  if (documented.length)
     return {
       responded: true as const,
       label: "Responded",
-      note: "Earliest documented here",
+      note: earliest
+        ? "Earliest dated evidence here"
+        : "Statement documented · date unknown",
       earliest,
+      dateUnknown: !earliest,
     };
   const latest = data.reviews
     .filter((review) => review.personId === personId)
@@ -145,7 +174,15 @@ export function responseCardStatus(
     label: "No response recorded",
     note: searched
       ? `No public response found as of ${searched.checkedOn} in the reviewed scope`
-      : "Not yet researched · not proof of silence",
+      : latest?.outcome === "research-incomplete"
+        ? "Limited search · research incomplete; not proof of silence"
+        : "Not yet researched · not proof of silence",
+    shortNote: searched
+      ? `Reviewed through ${searched.checkedOn}`
+      : latest?.outcome === "research-incomplete"
+        ? "Research incomplete"
+        : "Not yet researched",
     earliest: undefined,
+    dateUnknown: false,
   };
 }

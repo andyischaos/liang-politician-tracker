@@ -2,9 +2,16 @@ import { describe, expect, it } from "vitest";
 import { dataset } from "../src/lib/dataset";
 import {
   earliestDocumentedResponse,
+  responseCardStatus,
   responseTiming,
 } from "../src/lib/response-summary";
-import { statementCounts, summarize, emptyFilters } from "../src/lib/tracker";
+import {
+  statementCounts,
+  summarize,
+  emptyFilters,
+  eventsFor,
+  responseStatus,
+} from "../src/lib/tracker";
 
 describe("partial New York evidence checkpoint", () => {
   it("integrates stable identifiers without duplicating profiles, sources or the upgraded December 4 entries", () => {
@@ -64,7 +71,11 @@ describe("partial New York evidence checkpoint", () => {
     expect(
       dataset.people.find((person) => person.id === "john-liu")!.offices[0]
         .title,
-    ).toBe("New York State Senator");
+    ).toBe("New York State Senator · District 16");
+    expect(
+      dataset.people.find((person) => person.id === "john-liu")!.offices[0]
+        .sourceIds,
+    ).toContain("ny-senate-district16-current");
   });
   it("keeps a sent request and policy request separate from opened investigations, enacted policy or guilt", () => {
     const letter = dataset.events.find(
@@ -103,16 +114,172 @@ describe("partial New York evidence checkpoint", () => {
       ).toBe(0);
     }
     const counts = statementCounts(dataset, emptyFilters);
-    expect(counts.NY).toBe(12);
+    expect(counts.NY).toBe(29);
     expect(counts.CA).toBe(1);
     expect(Object.values(counts).reduce((sum, count) => sum + count, 0)).toBe(
-      15,
+      32,
     );
     const totals = summarize(dataset);
-    expect(totals.people).toBe(46);
-    expect(totals.documented).toBe(18);
-    expect(totals.unresearched).toBe(28);
-    expect(totals.events).toBe(28);
-    expect(dataset.reviews).toEqual([]);
+    expect(totals.people).toBe(66);
+    expect(totals.documented).toBe(35);
+    expect(totals.unresearched).toBe(25);
+    expect(totals.researchIncomplete).toBe(6);
+    expect(totals.events).toBe(53);
+  });
+});
+
+describe("completed bounded New York evidence batch", () => {
+  it("reconciles the older packet baseline idempotently and keeps unsupported election-status cases out", () => {
+    const checkpoint = dataset.meta.researchBatches!.find(
+      (batch) => batch.stage === "partial-checkpoint",
+    )!;
+    const final = dataset.meta.researchBatches!.find(
+      (batch) => batch.id === "ny-final-2026-12-07",
+    )!;
+    expect(final.stage).toBe("completed-bounded-review");
+    expect(final.cutoff).toBe("2026-12-08T03:16:47Z");
+    expect(
+      final.profileIds.filter((id) => !checkpoint.profileIds.includes(id)),
+    ).toHaveLength(20);
+    expect(
+      final.eventIds.filter((id) => !checkpoint.eventIds.includes(id)),
+    ).toHaveLength(25);
+    for (const id of final.profileIds)
+      expect(dataset.people.filter((person) => person.id === id)).toHaveLength(
+        1,
+      );
+    for (const id of final.eventIds)
+      expect(dataset.events.filter((event) => event.id === id)).toHaveLength(1);
+    expect(final.heldProfileIds).toHaveLength(2);
+    expect(final.heldEventIds).toHaveLength(2);
+    for (const id of final.heldProfileIds!)
+      expect(dataset.people.some((person) => person.id === id)).toBe(false);
+    for (const id of final.heldEventIds!)
+      expect(dataset.events.some((event) => event.id === id)).toBe(false);
+    expect(
+      final.eventIds.every(
+        (id) =>
+          !dataset.events.find((event) => event.id === id)!.review
+            .humanReviewed,
+      ),
+    ).toBe(true);
+  });
+  it("attributes eight signers to one shared pre-death document without creating eight separate publications", () => {
+    const shared = dataset.meta.sharedStatements![0];
+    const participants = dataset.events.filter(
+      (event) => event.sharedStatementId === shared.id,
+    );
+    expect(participants).toHaveLength(8);
+    expect(new Set(participants.map((event) => event.personId))).toEqual(
+      new Set(shared.signerPersonIds),
+    );
+    for (const event of participants) {
+      expect(event.date).toBe("2026-12-03");
+      expect(event.dateBasis).toBe("source-date");
+      expect(event.occurredAt).toBeUndefined();
+      expect(event.sourceIds).toContain(shared.sourceId);
+      expect(event.summary).toContain("one shared signed document");
+      expect(event.actions).toEqual(["statement", "accountability"]);
+    }
+    expect(shared.note).toContain("December 4 distribution");
+    expect(shared.note).toContain("recovery");
+  });
+  it("uses the actual James platform timestamp and New York date instead of the next UTC day", () => {
+    const condolence = dataset.events.find(
+      (event) => event.id === "james-dec4-bluesky-condolences",
+    )!;
+    expect(condolence.occurredAt).toBe("2026-12-05T01:29:29.585Z");
+    const timing = responseTiming(condolence, dataset.meta.deathDate);
+    expect(timing.date).toBe("2026-12-04");
+    expect(timing.timeText).toBe("8:29 PM EST");
+    expect(timing.band).toBe("early");
+    expect(timing.calendarDays).toBe(0);
+    expect(
+      earliestDocumentedResponse("letitia-james", dataset.events)!.date,
+    ).toBe("2026-12-02");
+    expect(
+      dataset.events.find(
+        (event) => event.id === "james-dec7-bluesky-accountability",
+      )!.actions,
+    ).not.toContain("official-action");
+  });
+  it("preserves documented undated speech, and orders unknown dates after known dates without calculating a delay", () => {
+    const status = responseCardStatus("antonio-reynoso", dataset);
+    expect(status.responded).toBe(true);
+    expect(status.dateUnknown).toBe(true);
+    expect(status.earliest).toBeUndefined();
+    expect(responseStatus("antonio-reynoso", dataset)).toBe("documented");
+    const unknown = eventsFor("antonio-reynoso", dataset.events)[0];
+    expect(unknown.date).toBeNull();
+    expect(unknown.occurredAt).toBeUndefined();
+    expect(responseTiming(unknown, dataset.meta.deathDate)).toMatchObject({
+      date: null,
+      dateText: "Date unknown",
+      calendarDays: null,
+      timeText: null,
+      band: "unknown",
+    });
+    const wong = eventsFor("phil-wong", dataset.events);
+    expect(wong.at(-1)!.date).toBeNull();
+    expect(responseCardStatus("phil-wong", dataset).earliest!.id).toBe(
+      "wong-dec3-joint-statement",
+    );
+    expect(
+      statementCounts(dataset, { ...emptyFilters, query: "Antonio Reynoso" })
+        .NY,
+    ).toBe(1);
+  });
+  it("records actual limited search attempts without turning them into negative-response findings", () => {
+    expect(dataset.reviews).toHaveLength(35);
+    const incomplete = dataset.reviews.filter(
+      (review) => review.outcome === "research-incomplete",
+    );
+    expect(incomplete).toHaveLength(6);
+    expect(
+      dataset.reviews.some((review) => review.outcome === "no-response-found"),
+    ).toBe(false);
+    for (const review of incomplete) {
+      expect(review.visits!.length).toBeGreaterThan(0);
+      expect(review.accessGaps!.length).toBeGreaterThan(0);
+      expect(review.queries.length).toBeGreaterThan(0);
+      expect(review.checkedAt).toBe("2026-12-08T03:16:47Z");
+      expect(review.humanReviewed).toBe(false);
+      expect(responseStatus(review.personId, dataset)).toBe(
+        "research-incomplete",
+      );
+      expect(responseCardStatus(review.personId, dataset).note).toContain(
+        "research incomplete",
+      );
+    }
+  });
+  it("does not promote incoming officeholders or ongoing visa help to completed incumbency or outcomes", () => {
+    const incoming = dataset.people.find((person) => person.id === "larry-he")!;
+    expect(incoming.offices[0]).toMatchObject({
+      status: "elected",
+      start: "2027-01-01",
+    });
+    expect(incoming.offices.some((office) => office.status === "current")).toBe(
+      false,
+    );
+    const grace = dataset.people.find((person) => person.id === "grace-lee")!;
+    expect(
+      grace.offices.some(
+        (office) =>
+          office.status === "current" && office.title.includes("Assembly"),
+      ),
+    ).toBe(true);
+    expect(
+      grace.offices.some(
+        (office) =>
+          office.status === "elected" && office.start === "2027-01-01",
+      ),
+    ).toBe(true);
+    const help = dataset.events.find(
+      (event) => event.id === "larry-he-dec1-reported-visa-help",
+    )!;
+    expect(help.summary).toMatch(/ongoing/i);
+    expect(help.date).toBe("2026-12-01");
+    expect(help.occurredAt).toBeUndefined();
+    expect(help.actions).toEqual(["family-assistance"]);
   });
 });

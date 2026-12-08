@@ -5,6 +5,7 @@ import {
 } from "../../shared/private-review";
 import {
   responseActions,
+  isStatementAction,
   type ResponseAction,
 } from "../../shared/response-actions";
 import type { Dataset } from "./schema";
@@ -87,8 +88,11 @@ export function initialApprovalDraft(
     actions: [...actions],
     kind:
       reaction?.kind ??
-      (actions.length === 1 && actions[0] === "statement" ? "statement" : ""),
-    publicStatement: reaction?.publicStatement ?? actions.includes("statement"),
+      (actions.length === 1 && isStatementAction(actions[0])
+        ? "statement"
+        : ""),
+    publicStatement:
+      reaction?.publicStatement ?? actions.some(isStatementAction),
     title: reaction?.title ?? selected.join(" · "),
     content:
       reaction?.content ??

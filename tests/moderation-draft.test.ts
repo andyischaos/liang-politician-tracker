@@ -8,6 +8,7 @@ import {
   moderationItemSchema,
   visitorSubmissionSchema,
 } from "../shared/private-review";
+import { responseActionListSchema } from "../shared/response-actions";
 
 function item(politicianId?: string) {
   return moderationItemSchema.parse({
@@ -71,5 +72,53 @@ describe("five-question visitor intake and moderator-only enrichment", () => {
     const draft = initialApprovalDraft(request, dataset);
     expect(draft.date).toBe("");
     expect(() => draftToApproval(draft)).toThrow();
+  });
+  it("accepts new observable formats without losing older neutral categories or treating re-shares as original speech", () => {
+    expect(
+      responseActionListSchema.parse([
+        "statement",
+        "meeting",
+        "official-action",
+      ]),
+    ).toEqual(["statement", "meeting", "official-action"]);
+    expect(
+      responseActionListSchema.parse([
+        "social-personal",
+        "social-general",
+        "reshare",
+        "policy",
+        "other",
+      ]),
+    ).toHaveLength(5);
+    for (const action of [
+      "social-personal",
+      "social-general",
+      "reshare",
+    ] as const) {
+      const request = item("andy-kim");
+      if (
+        "version" in request.submission &&
+        request.submission.kind === "datapoint"
+      )
+        request.submission.data.actions = [action];
+      expect(
+        visitorSubmissionSchema.safeParse(request.submission).success,
+      ).toBe(true);
+      const draft = initialApprovalDraft(request, dataset);
+      expect(draft.publicStatement).toBe(action !== "reshare");
+      if (action === "reshare") {
+        expect(draft.kind).toBe("");
+        draft.kind = "action";
+      } else expect(draft.kind).toBe("statement");
+      expect(draftToApproval(draft).reaction!.actions).toEqual([action]);
+    }
+    expect(
+      dataset.events.some((event) =>
+        event.actions?.some(
+          (action) =>
+            action === "social-personal" || action === "social-general",
+        ),
+      ),
+    ).toBe(false);
   });
 });

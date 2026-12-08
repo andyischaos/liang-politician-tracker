@@ -1,0 +1,148 @@
+{
+  "status": "held-not-active-profiles-or-response-entries",
+  "cutoff": "2026-12-08T03:16:47Z",
+  "packetSha256": "a54bff594b99683ec30e5d22df7995bc094d7a87b7ca69861b61357e22381915",
+  "note": "Public research provenance only, not visitor or moderation data. These two reported successors and associated evidence/search logs are held until official election status is independently verified. They are not active profiles, map records, current-office claims or negative-response findings.",
+  "profiles": [
+    {
+      "id": "joyce-xiaoqiong-xie",
+      "name": "Joyce Xiaoqiong Xie",
+      "aliases": [
+        "Joyce Xie"
+      ],
+      "reportedOffice": "New York State Assembly member-elect",
+      "suggestedStatus": "elected",
+      "districtLead": "49",
+      "sourceIds": [
+        "worldjournal-rally-dec6"
+      ],
+      "holdReason": "World Journal names her as a member-elect and march co-organizer. The official NYC election-results page exposed empty contest tables, so an official result and district were not independently read. Do not publish as an incumbent or treat the district lead as verified from that article.",
+      "identity": {
+        "category": "unverified",
+        "note": "No ancestry classification from a name, photograph, birthplace or joint appearance."
+      }
+    },
+    {
+      "id": "chris-mccreight",
+      "name": "Chris McCreight",
+      "reportedOffice": "New York State Assembly member-elect - District 46",
+      "suggestedStatus": "elected",
+      "sourceIds": [
+        "nexstar-accountability-dec5",
+        "mccreight-x-march-dec5"
+      ],
+      "holdReason": "Nexstar/PIX11 explicitly identifies member-elect for District 46 and links his original post. A current official election certification was not independently read. Keep separate from incumbent Alec Brook-Krasny until the new term.",
+      "identity": {
+        "category": "unverified",
+        "note": "No ancestry classification verified."
+      }
+    }
+  ],
+  "reactions": [
+    {
+      "id": "joyce-xie-dec5-rally-organizing",
+      "personId": "joyce-xiaoqiong-xie",
+      "date": "2026-12-05",
+      "dateNote": "World Journal explicitly identifies the December 5 march; the start of organizing work is unknown.",
+      "kind": "action",
+      "publicStatement": false,
+      "actionCategories": [
+        "rally-organizing"
+      ],
+      "title": "Reported as a co-organizer of the memorial march",
+      "summary": "World Journal identified Joyce Xie, described as an Assembly member-elect, as a co-organizer of the December 5 memorial march. No speech or completed elected term is inferred.",
+      "evidence": "reported",
+      "sourceIds": [
+        "worldjournal-rally-dec6"
+      ],
+      "eventDateTime": null,
+      "eventTimePrecision": "event-date-not-start-of-work",
+      "eventTimeZone": "America/New_York",
+      "verificationNotes": "The action is reported in a retrieved article. Profile integration is held pending the official election-status/district check described in profileAdditionCandidates."
+    },
+    {
+      "id": "mccreight-dec5-march",
+      "personId": "chris-mccreight",
+      "date": "2026-12-05",
+      "dateNote": "His original X post says 'Today I marched'; Nexstar's December 5 march report links that post. Exact X timestamp/display timezone not exposed.",
+      "kind": "action",
+      "publicStatement": true,
+      "actionCategories": [
+        "march-participation",
+        "accountability-request",
+        "solidarity"
+      ],
+      "title": "Documented marching across the Brooklyn Bridge",
+      "summary": "McCreight said he marched with thousands calling for justice for Liang and affirmed Asian Americans' right to feel safe in New York City. Nexstar identifies him as a member-elect, not the incumbent Assemblymember.",
+      "evidence": "primary",
+      "sourceIds": [
+        "mccreight-x-march-dec5",
+        "nexstar-accountability-dec5"
+      ],
+      "originalUrl": "https://x.com/chrismccreight/status/2129325713299841211",
+      "eventDateTime": null,
+      "eventTimePrecision": "date",
+      "eventTimeZone": "America/New_York",
+      "verificationNotes": "Original X text actually retrieved; author identity linked by the local news article. Profile is held for an official election-status check, not promoted to current office."
+    }
+  ],
+  "searchReviews": [
+    {
+      "personId": "joyce-xiaoqiong-xie",
+      "outcome": "response-found-profile-held",
+      "existingProfile": false,
+      "queries": [
+        "\"Joyce Xie\" \"Liang\"",
+        "site:x.com \"Joyce Xie\" \"Liang\"",
+        "\"梁傑財\" \"謝曉瓊\"",
+        "\"Joyce Xie\" \"2026\" elected Assembly 49"
+      ],
+      "visits": [
+        {
+          "url": "https://www.worldjournal.com/wj/story/121172/9923124",
+          "access": "actual article identifies member-elect and march co-organizer"
+        },
+        {
+          "url": "https://vote.nyc/page/election-results-summary",
+          "access": "official page retrieved, but general-election contest table empty in extraction"
+        }
+      ],
+      "sourceIds": [
+        "worldjournal-rally-dec6"
+      ],
+      "accessGaps": [
+        "No authenticated original individual X account/post retrieved.",
+        "Official result/district not independently read; profile remains a candidate for maintainer verification rather than a verified incumbent addition."
+      ]
+    },
+    {
+      "personId": "chris-mccreight",
+      "outcome": "response-found-profile-held",
+      "existingProfile": false,
+      "queries": [
+        "\"Chris McCreight\" \"2026\" \"elected\" Assembly"
+      ],
+      "visits": [
+        {
+          "url": "https://www.mytwintiers.com/news-cat/state-news/new-yorkers-demand-accountability-for-death-of-chef-jacky-jie-cai-liang/",
+          "access": "actual article identifies member-elect/District 46 and directly links his post"
+        },
+        {
+          "url": "https://x.com/chrismccreight/status/2129325713299841211",
+          "access": "actual original march statement read"
+        },
+        {
+          "url": "https://vote.nyc/page/election-results-summary",
+          "access": "official result table not exposed in extraction"
+        }
+      ],
+      "sourceIds": [
+        "mccreight-x-march-dec5",
+        "nexstar-accountability-dec5"
+      ],
+      "accessGaps": [
+        "Direct post found through reporting; no exhaustive account timeline. Current official election certification not independently read, so profile is held and not labeled incumbent."
+      ]
+    }
+  ]
+}

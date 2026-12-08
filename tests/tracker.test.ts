@@ -21,7 +21,9 @@ describe("sourced starter data", () => {
     expect(
       dataset.people.some((person) => /daniel dae kim/i.test(person.name)),
     ).toBe(false);
-    expect(dataset.reviews).toEqual([]);
+    expect(
+      dataset.reviews.every((review) => review.outcome !== "no-response-found"),
+    ).toBe(true);
   });
   it("keeps dates honest and validates actual calendar dates", () => {
     expect(isoDate.safeParse("2026-02-31").success).toBe(false);
@@ -30,11 +32,17 @@ describe("sourced starter data", () => {
     expect(mayor.find((event) => event.id === "mamdani-dec4-visit")?.date).toBe(
       "2026-12-04",
     );
-    expect(dataset.events.every((event) => !event.occurredAt)).toBe(true);
+    expect(
+      dataset.events
+        .filter((event) => event.occurredAt)
+        .map((event) => event.personId),
+    ).toEqual(["letitia-james", "letitia-james", "letitia-james"]);
   });
   it("derives totals from data rather than treating missing records as silence", () => {
     const totals = summarize(dataset);
-    expect(totals.documented + totals.unresearched).toBe(dataset.people.length);
+    expect(
+      totals.documented + totals.unresearched + totals.researchIncomplete,
+    ).toBe(dataset.people.length);
     expect(responseStatus("tammy-duckworth", dataset)).toBe("not-researched");
     expect(responseStatus("andy-kim", dataset)).toBe("documented");
   });
@@ -69,6 +77,34 @@ describe("sourced starter data", () => {
   });
 });
 describe("directory filtering", () => {
+  it("keeps New York officeholders first, sorts names with a deterministic ID tie-break and never duplicates multi-office profiles", () => {
+    const original = dataset.people[0];
+    const person = (id: string, name: string, regions: string[]) => ({
+      ...original,
+      id,
+      name,
+      offices: regions.map((region) => ({ ...original.offices[0], region })),
+    });
+    const people = [
+      person("other-a", "Aaron", ["US"]),
+      person("ny-z", "Zoe", ["NY"]),
+      person("ny-b", "Casey", ["NJ", "NY"]),
+      person("other-z", "Zoe", ["CA"]),
+      person("ny-a", "Casey", ["NY"]),
+    ];
+    expect(
+      filterPeople(people, emptyFilters, { events: [], reviews: [] }).map(
+        (person) => person.id,
+      ),
+    ).toEqual(["ny-a", "ny-b", "ny-z", "other-a", "other-z"]);
+    expect(
+      filterPeople(
+        people,
+        { ...emptyFilters, query: "Casey" },
+        { events: [], reviews: [] },
+      ).map((person) => person.id),
+    ).toEqual(["ny-a", "ny-b"]);
+  });
   it("combines response, state, descent and office filters", () => {
     const matches = filterPeople(
       dataset.people,
@@ -83,6 +119,10 @@ describe("directory filtering", () => {
       dataset,
     );
     expect(matches.map((person) => person.id).sort()).toEqual([
+      "julie-won",
+      "linda-lee",
+      "shahana-hanif",
+      "shekar-krishnan",
       "susan-zhuang",
       "zohran-kwame-mamdani",
     ]);
@@ -139,7 +179,7 @@ describe("directory filtering", () => {
 describe("map and GitHub fallback", () => {
   it("counts distinct politicians with sourced statements, not posts, actions or all profiles", () => {
     const counts = statementCounts(dataset, emptyFilters);
-    expect(counts.NY).toBe(12);
+    expect(counts.NY).toBe(29);
     expect(counts.NJ).toBe(1);
     expect(counts.US).toBe(1);
     expect(counts.CA).toBe(1);
@@ -153,6 +193,27 @@ describe("map and GitHub fallback", () => {
     expect(statementColor(0, 5)).toBe("rgb(210, 210, 210)");
     expect(statementColor(5, 5)).toBe("rgb(255, 219, 58)");
     expect(statementColor(1, 5)).not.toBe(statementColor(5, 5));
+  });
+  it("does not turn a pure re-share into the politician's own public remarks", () => {
+    const event = eventSchema.parse({
+      ...dataset.events[0],
+      personId: "andy-kim",
+      actions: ["reshare"],
+      kind: "action",
+      publicStatement: false,
+    });
+    expect(
+      statementCounts({ ...dataset, events: [event] }, emptyFilters).NJ ?? 0,
+    ).toBe(0);
+    expect(
+      statementCounts(
+        { ...dataset, events: [{ ...event, publicStatement: true }] },
+        emptyFilters,
+      ).NJ,
+    ).toBe(1);
+    expect(responseStatus("andy-kim", { events: [event], reviews: [] })).toBe(
+      "documented",
+    );
   });
   it("vendors a real geometry and ID for every state, Alaska, Hawaii and DC", () => {
     expect(new Set(states.map((state) => fipsToRegion[state.fips])).size).toBe(

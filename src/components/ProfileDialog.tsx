@@ -13,6 +13,7 @@ import type { Dataset, Person } from "../lib/schema";
 import {
   eventsFor,
   formatDate,
+  hasPublicRemarks,
   identityLabels,
   latestSearch,
   officeLabels,
@@ -29,6 +30,7 @@ type Props = {
   onClose: () => void;
   onContribute: (name: string) => void;
   onReport?: (id: string) => void;
+  returnFocus?: HTMLElement | null;
 };
 
 export function ProfileDialog({
@@ -37,6 +39,7 @@ export function ProfileDialog({
   onClose,
   onContribute,
   onReport,
+  returnFocus,
 }: Props) {
   const dialog = useRef<HTMLDialogElement>(null);
   const events = eventsFor(person.id, data.events);
@@ -47,6 +50,13 @@ export function ProfileDialog({
     ...person.offices.flatMap((office) => office.sourceIds),
     ...events.flatMap((event) => event.sourceIds),
   ]);
+  function close() {
+    dialog.current?.close();
+    onClose();
+    (returnFocus ?? document.getElementById("politician-search"))?.focus({
+      preventScroll: true,
+    });
+  }
   useEffect(() => {
     const element = dialog.current;
     const previous = document.body.style.overflow;
@@ -65,7 +75,7 @@ export function ProfileDialog({
       aria-labelledby="profile-name"
       onCancel={(event) => {
         event.preventDefault();
-        onClose();
+        close();
       }}
     >
       <div className="dialog-heading">
@@ -74,7 +84,7 @@ export function ProfileDialog({
           className="icon-button"
           autoFocus
           aria-label="Close politician profile"
-          onClick={onClose}
+          onClick={close}
         >
           <X size={21} />
         </button>
@@ -164,7 +174,7 @@ export function ProfileDialog({
       </div>
       {events.length > 0 && (
         <p className="small-note">
-          Chronological, by the date supported by each source. “Earliest
+          Dated entries are chronological; undated entries follow. “Earliest
           documented” is not a claim about a person's first response. A
           commitment is not a completed action.
         </p>
@@ -179,13 +189,19 @@ export function ProfileDialog({
                 aria-hidden="true"
               />
               <div className="event-meta">
-                <time
-                  className={`event-date timing-${timing.band}`}
-                  dateTime={event.occurredAt ?? timing.date}
-                >
-                  {timing.dateText}
-                  {timing.timeText ? ` · ${timing.timeText}` : ""}
-                </time>
+                {timing.date ? (
+                  <time
+                    className={`event-date timing-${timing.band}`}
+                    dateTime={event.occurredAt ?? timing.date}
+                  >
+                    {timing.dateText}
+                    {timing.timeText ? ` · ${timing.timeText}` : ""}
+                  </time>
+                ) : (
+                  <strong className="event-date timing-unknown">
+                    Date unknown
+                  </strong>
+                )}
                 <span>
                   {event.kind === "commitment"
                     ? "Announced commitment"
@@ -202,7 +218,16 @@ export function ProfileDialog({
                 ))}
               </div>
               <p>{event.summary}</p>
-              {(event.kind === "statement" || event.publicStatement) && (
+              {event.sharedStatementId && (
+                <p className="small-note">
+                  {
+                    data.meta.sharedStatements?.find(
+                      (statement) => statement.id === event.sharedStatementId,
+                    )?.note
+                  }
+                </p>
+              )}
+              {hasPublicRemarks(event) && (
                 <small className="statement-note">
                   Includes a sourced public statement; this politician counts
                   once on the map.
@@ -322,6 +347,70 @@ export function ProfileDialog({
               : "Human review pending"}
           </small>
         </div>
+      )}
+      {status === "research-incomplete" && (
+        <div className="empty-research">
+          <CircleHelp size={26} />
+          <h4>Response research is incomplete</h4>
+          <p>
+            Some sources were checked, but access or coverage gaps remain. This
+            is not a finding of silence. The actual search scope and limitations
+            are recorded below.
+          </p>
+        </div>
+      )}
+      {search && (
+        <details className="profile-research">
+          <summary>
+            <FileText size={15} />
+            Research scope & access limits
+          </summary>
+          <p className="small-note">
+            {search.outcome === "research-incomplete"
+              ? "This search is explicitly incomplete. No negative response finding or claim of silence is made."
+              : "These are bounded source checks, not proof of the earliest response anywhere."}
+          </p>
+          <p>{search.scope}</p>
+          <p className="small-note">
+            Checked {formatDate(search.checkedOn)} for{" "}
+            {formatDate(search.searchedFrom)}–
+            {formatDate(search.searchedThrough)}. {search.reviewer} ·{" "}
+            {search.humanReviewed
+              ? "Human review recorded"
+              : "Human review pending"}
+            .
+          </p>
+          {search.queries.length > 0 && (
+            <ul>
+              {search.queries.map((query) => (
+                <li key={query}>{query}</li>
+              ))}
+            </ul>
+          )}
+          {search.discovery && <p className="small-note">{search.discovery}</p>}
+          {search.notes && <p className="small-note">{search.notes}</p>}
+          <ul>
+            {(
+              search.visits ??
+              search.checkedUrls.map((url) => ({
+                url,
+                access: "Source URL recorded in this review",
+              }))
+            ).map((visit) => (
+              <li key={visit.url}>
+                <a href={visit.url} target="_blank" rel="noopener noreferrer">
+                  {new URL(visit.url).hostname}
+                </a>{" "}
+                — {visit.access}
+              </li>
+            ))}
+          </ul>
+          {search.accessGaps?.map((gap) => (
+            <p className="small-note" key={gap}>
+              {gap}
+            </p>
+          ))}
+        </details>
       )}
       <details className="profile-sources">
         <summary>

@@ -30,6 +30,11 @@ describe("response timing from the December 4 New York calendar-day reference", 
       const timing = responseTiming(event, "2026-12-04");
       expect(timing.band).toBe(band);
       expect(timing.elapsedLabel).toBe(elapsed);
+      expect(timing.compactLabel).toBe(
+        date === "2026-12-04"
+          ? "Same day"
+          : elapsed.replace("Dec 4", "Liang’s death"),
+      );
       expect(timing.timeText).toBeNull();
       expect(timing.precision).toContain("time not recorded");
     },
@@ -72,6 +77,15 @@ describe("response timing from the December 4 New York calendar-day reference", 
       earliestDocumentedResponse(original.personId, [later, early])?.id,
     ).toBe("early-instant");
   });
+  it("rejects an exact timestamp attached to an unknown calendar date", () => {
+    expect(
+      eventSchema.safeParse({
+        ...original,
+        date: null,
+        occurredAt: "2026-12-05T01:29:29Z",
+      }).success,
+    ).toBe(false);
+  });
 });
 describe("per-politician card summaries", () => {
   it("takes one earliest documented response and deduplicates action categories across multiple posts", () => {
@@ -107,7 +121,7 @@ describe("per-politician card summaries", () => {
     const person = (id: string) =>
       dataset.people.find((person) => person.id === id) as Person;
     expect(compactIdentityLabel(person("andy-kim"))).toBe("Asian");
-    expect(compactIdentityLabel(person("donald-trump"))).toBe("not-Asian");
+    expect(compactIdentityLabel(person("donald-trump"))).toBe("non-Asian");
     expect(compactIdentityLabel(person("hakeem-jeffries"))).toBe(
       "Identity unverified",
     );

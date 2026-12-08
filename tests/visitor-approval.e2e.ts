@@ -6,6 +6,9 @@ test("a missing-politician form can be enriched in moderation and becomes a stru
   const name = `Zz Local-only Review ${Date.now()}`;
   await page.goto("./#contribute");
   await page
+    .getByRole("button", { name: "Submit a data point", exact: true })
+    .click();
+  await page
     .getByRole("combobox", { name: "Politician’s name", exact: true })
     .fill(name);
   await page
@@ -13,7 +16,7 @@ test("a missing-politician form can be enriched in moderation and becomes a stru
     .fill("Test-only California representative");
   await page
     .getByRole("checkbox", {
-      name: "Public statement / condolences",
+      name: "Personal / substantive social-media statement",
       exact: true,
     })
     .check();
@@ -49,6 +52,12 @@ test("a missing-politician form can be enriched in moderation and becomes a stru
   await expect(
     entry.getByLabel("Office information accurate as of", { exact: true }),
   ).toHaveValue("");
+  await expect(
+    entry.getByRole("checkbox", {
+      name: "Personal / substantive social-media statement",
+      exact: true,
+    }),
+  ).toBeChecked();
   await entry
     .getByRole("combobox", {
       name: "Represented state or jurisdiction",
@@ -88,11 +97,19 @@ test("a missing-politician form can be enriched in moderation and becomes a stru
   await expect(card.locator(".response-badge")).toHaveText("Responded");
   await expect(card.locator(".descent-tag")).toHaveText("Identity unverified");
   await expect(card.locator(".card-action-summary")).toContainText(
-    "Public statement",
+    "Personal / substantive post",
   );
   await expect(card.locator(".card-response-timing")).toHaveClass(
     /timing-late/,
   );
-  await expect(card).toContainText("3 days after Dec 4");
-  await expect(card).toContainText("Source date");
+  await expect(card).toContainText("3 days after Liang’s death");
+  await expect(card.locator("time")).toHaveAttribute("title", /Source date/);
+  const admitted = await (
+    await fetch("http://127.0.0.1:8787/v1/public")
+  ).json();
+  expect(
+    admitted.records.find(
+      (record: { profile: { name: string } }) => record.profile.name === name,
+    ).reaction.actions,
+  ).toEqual(["social-personal"]);
 });

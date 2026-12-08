@@ -1,0 +1,1605 @@
+[
+  {
+    "id": "ny-review-kathy-hochul-2026-12-07",
+    "personId": "kathy-hochul",
+    "checkedOn": "2026-12-07",
+    "checkedAt": "2026-12-08T03:16:47Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-07",
+    "reviewer": "Copilot-assisted independent public-source research; maintainer review pending",
+    "humanReviewed": false,
+    "scope": "Bounded incident-to-cutoff source review for this politician. Actual queries and per-URL access outcomes are recorded below; no complete social timeline or definitive first-response review is claimed.",
+    "queries": [
+      "\"Liang\" \"Hochul\" \"2026\" \"December\"",
+      "\"Jacky Liang\" \"Hochul\""
+    ],
+    "checkedUrls": [
+      "https://www.governor.ny.gov/",
+      "https://x.com/GovKathyHochul/status/2129340948458926555",
+      "https://www.yahoo.com/news/us/article/jacky-liang-jie-cai-was-an-immigrant-father-and-chef-remembered-as-cheerful-and-outgoing-after-his-death-following-a-nyc-subway-attack-000826197.html"
+    ],
+    "visits": [
+      {
+        "url": "https://www.governor.ny.gov/",
+        "access": "current official office read"
+      },
+      {
+        "url": "https://x.com/GovKathyHochul/status/2129340948458926555",
+        "access": "original post text read; timestamp not exposed"
+      },
+      {
+        "url": "https://www.yahoo.com/news/us/article/jacky-liang-jie-cai-was-an-immigrant-father-and-chef-remembered-as-cheerful-and-outgoing-after-his-death-following-a-nyc-subway-attack-000826197.html",
+        "access": "actual article read; links original post and dates it December 5"
+      }
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "No exhaustive X timeline review or exact X timestamp; earlier pre-death wording is reported by Nexstar but not assigned a new unverified event time."
+    ],
+    "sourceIds": [
+      "hochul-office",
+      "ny-hochul-x-dec5",
+      "yahoo-liang-remembrance-dec7"
+    ]
+  },
+  {
+    "id": "ny-review-letitia-james-2026-12-07",
+    "personId": "letitia-james",
+    "checkedOn": "2026-12-07",
+    "checkedAt": "2026-12-08T03:16:47Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-07",
+    "reviewer": "Copilot-assisted independent public-source research; maintainer review pending",
+    "humanReviewed": false,
+    "scope": "Bounded incident-to-cutoff source review for this politician. Actual queries and per-URL access outcomes are recorded below; no complete social timeline or definitive first-response review is claimed. Feed text matched case-insensitive Liang/Jacky/Jackie and both Chinese spellings. Returned author DID/handle and valid verification match the linked official account. Exact createdAt values, not linked-article dates, establish New York calendar dates.",
+    "queries": [
+      "\"Liang\" \"Letitia James\"",
+      "\"Jacky Liang\" \"Letitia James\"",
+      "\"No one should fear going home after working to provide for their family\"",
+      "site:x.com/NewYorkStateAG \"Liang\""
+    ],
+    "checkedUrls": [
+      "https://ag.ny.gov/about/meet-letitia-james",
+      "https://x.com/NewYorkStateAG",
+      "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=newyorkstateag.bsky.social&limit=100",
+      "https://www.instagram.com/newyorkstateag/"
+    ],
+    "visits": [
+      {
+        "url": "https://ag.ny.gov/about/meet-letitia-james",
+        "access": "official biography read"
+      },
+      {
+        "url": "https://x.com/NewYorkStateAG",
+        "access": "official profile metadata read; links Bluesky; no timeline posts exposed"
+      },
+      {
+        "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=newyorkstateag.bsky.social&limit=100",
+        "access": "100 original public feed entries retrieved; three matching original authored posts read"
+      },
+      {
+        "url": "https://www.instagram.com/newyorkstateag/",
+        "access": "public profile/grid read, not a complete caption archive"
+      }
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "X native timeline not exposed; indexed X query was empty despite three original Bluesky statements."
+    ],
+    "sourceIds": [
+      "ny-james-bluesky-dec2",
+      "ny-james-bluesky-dec4",
+      "ny-james-bluesky-dec7"
+    ],
+    "notes": "Feed text matched case-insensitive Liang/Jacky/Jackie and both Chinese spellings. Returned author DID/handle and valid verification match the linked official account. Exact createdAt values, not linked-article dates, establish New York calendar dates."
+  },
+  {
+    "id": "ny-review-thomas-dinapoli-2026-12-07",
+    "personId": "thomas-dinapoli",
+    "checkedOn": "2026-12-07",
+    "checkedAt": "2026-12-08T03:16:47Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-07",
+    "reviewer": "Copilot-assisted independent public-source research; maintainer review pending",
+    "humanReviewed": false,
+    "scope": "Official biography and linked X/Bluesky/Instagram; indexed case search plus limited direct public feed/profile/post reading. No assertion that he never responded.",
+    "queries": [
+      "\"Liang\" \"DiNapoli\"",
+      "site:x.com/nyscomptroller (\"Liang\" OR \"Jacky\") after:2026-11-24"
+    ],
+    "checkedUrls": [
+      "https://www.osc.ny.gov/about/comptroller-biography",
+      "https://x.com/nyscomptroller",
+      "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=nyscomptroller.bsky.social&limit=100",
+      "https://www.instagram.com/nys.comptroller/",
+      "https://www.instagram.com/nys.comptroller/p/DglNBJ7jHLg/"
+    ],
+    "visits": [
+      {
+        "url": "https://www.osc.ny.gov/about/comptroller-biography",
+        "access": "official role and direct social links read"
+      },
+      {
+        "url": "https://x.com/nyscomptroller",
+        "access": "profile metadata/login links only; timeline not reviewed"
+      },
+      {
+        "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=nyscomptroller.bsky.social&limit=100",
+        "access": "100 public feed entries retrieved; no matching case text"
+      },
+      {
+        "url": "https://www.instagram.com/nys.comptroller/",
+        "access": "public profile/grid read; limited visible posts only"
+      },
+      {
+        "url": "https://www.instagram.com/nys.comptroller/p/DglNBJ7jHLg/",
+        "access": "December 5 caption read; university inauguration, unrelated"
+      }
+    ],
+    "outcome": "research-incomplete",
+    "accessGaps": [
+      "X timeline inaccessible in the public extraction; an empty index result is not a timeline check.",
+      "Only the returned Bluesky feed and selected Instagram material were checked; stories, image-only content elsewhere, deletions and unindexed posts remain gaps. Feed range alone does not prove complete coverage."
+    ],
+    "sourceIds": [],
+    "notes": "Only 100 returned feed entries were examined; the feed hasMore=true. A returned creation-date range is not proof of exhaustive coverage."
+  },
+  {
+    "id": "ny-review-carl-heastie-2026-12-07",
+    "personId": "carl-heastie",
+    "checkedOn": "2026-12-07",
+    "checkedAt": "2026-12-08T03:16:47Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-07",
+    "reviewer": "Copilot-assisted independent public-source research; maintainer review pending",
+    "humanReviewed": false,
+    "scope": "Leadership-based review across actual official biography, directly linked Instagram, and indexed X/Facebook/news searches. Neither query failure nor unrelated recent posts establishes silence.",
+    "queries": [
+      "\"Liang\" \"Heastie\"",
+      "\"Carl Heastie\" \"Jacky Liang\"",
+      "site:x.com (\"CarlHeastie\" OR \"CarlEHeastie\") (\"Liang\" OR \"Jacky\") after:2026-11-24",
+      "site:facebook.com \"Carl Heastie\" \"Liang\""
+    ],
+    "checkedUrls": [
+      "https://nyassembly.gov/mem/Carl-E-Heastie/bio/",
+      "https://www.instagram.com/cheastie/",
+      "https://www.instagram.com/cheastie/p/DgdzGpEpw7X/",
+      "https://www.instagram.com/cheastie/p/DgiJ9nHiSCD/"
+    ],
+    "visits": [
+      {
+        "url": "https://nyassembly.gov/mem/Carl-E-Heastie/bio/",
+        "access": "official biography read; Facebook and Instagram links extracted"
+      },
+      {
+        "url": "https://www.instagram.com/cheastie/",
+        "access": "officially linked public profile/grid read"
+      },
+      {
+        "url": "https://www.instagram.com/cheastie/p/DgdzGpEpw7X/",
+        "access": "December 2 caption read; 2027 speaker nomination, not Liang"
+      },
+      {
+        "url": "https://www.instagram.com/cheastie/p/DgiJ9nHiSCD/",
+        "access": "December 4 caption read; blood drive, not Liang"
+      }
+    ],
+    "outcome": "research-incomplete",
+    "accessGaps": [
+      "Candidate X handle spellings in the search query were not authenticated as current official accounts; no X timeline completion is claimed.",
+      "Facebook indexed search produced no relevant retrieved statement; the Facebook timeline was not read.",
+      "Instagram review was limited to the visible grid and two plausible text posts, not all posts/stories."
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "ny-review-shelley-mayer-2026-12-07",
+    "personId": "shelley-mayer",
+    "checkedOn": "2026-12-07",
+    "checkedAt": "2026-12-08T03:16:47Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-07",
+    "reviewer": "Copilot-assisted independent public-source research; maintainer review pending",
+    "humanReviewed": false,
+    "scope": "Current Senate role and leadership transition checked separately; indexed case/X searches plus limited direct official-account Instagram reading. A leadership announcement is not counted as a Liang response.",
+    "queries": [
+      "\"Liang\" \"Shelley Mayer\"",
+      "site:x.com \"Liang\" \"Mayer\" \"Jacky\"",
+      "site:x.com/ShelleyBMayer (\"Liang\" OR \"Jacky\") after:2026-11-24"
+    ],
+    "checkedUrls": [
+      "https://www.nysenate.gov/senators/shelley-b-mayer/about",
+      "https://www.ballotready.org/people/shelley-b-mayer",
+      "https://x.com/ShelleyBMayer",
+      "https://www.instagram.com/shelleybmayer/",
+      "https://www.instagram.com/shelleybmayer/p/Dgi6qmKJ7iN/"
+    ],
+    "visits": [
+      {
+        "url": "https://www.nysenate.gov/senators/shelley-b-mayer/about",
+        "access": "official biography/current district read"
+      },
+      {
+        "url": "https://www.ballotready.org/people/shelley-b-mayer",
+        "access": "verified office and campaign social links read"
+      },
+      {
+        "url": "https://x.com/ShelleyBMayer",
+        "access": "actual profile metadata/login links only; no timeline posts exposed"
+      },
+      {
+        "url": "https://www.instagram.com/shelleybmayer/",
+        "access": "public profile/grid read"
+      },
+      {
+        "url": "https://www.instagram.com/shelleybmayer/p/Dgi6qmKJ7iN/",
+        "access": "December 4 original caption read; leadership selection, unrelated to Liang"
+      }
+    ],
+    "outcome": "research-incomplete",
+    "accessGaps": [
+      "Indexed X searches did not retrieve a case post, and the directly fetched X profile exposed metadata only, not a reviewable timeline.",
+      "Selected Instagram material does not cover every caption, image, story or deleted item."
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "ny-review-john-liu-2026-12-07",
+    "personId": "john-liu",
+    "checkedOn": "2026-12-07",
+    "checkedAt": "2026-12-08T03:16:47Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-07",
+    "reviewer": "Copilot-assisted independent public-source research; maintainer review pending",
+    "humanReviewed": false,
+    "scope": "Bounded incident-to-cutoff source review for this politician. Actual queries and per-URL access outcomes are recorded below; no complete social timeline or definitive first-response review is claimed.",
+    "queries": [
+      "\"Liang\" \"John Liu\" December 2026",
+      "site:x.com \"Liang\" \"JohnLiu\"",
+      "\"John Liu\" official Twitter account"
+    ],
+    "checkedUrls": [
+      "https://www.nysenate.gov/senators/john-c-liu",
+      "https://www.nysenate.gov/district/16",
+      "https://www.worldjournal.com/wj/story/121172/9923124",
+      "https://www.nysenate.gov/senators/john-c-liu/about",
+      "https://www.ballotready.org/people/john-c-liu"
+    ],
+    "visits": [
+      {
+        "url": "https://www.nysenate.gov/senators/john-c-liu",
+        "access": "current official office/newsroom read"
+      },
+      {
+        "url": "https://www.nysenate.gov/district/16",
+        "access": "current district explicitly names Liu"
+      },
+      {
+        "url": "https://www.worldjournal.com/wj/story/121172/9923124",
+        "access": "actual report names his attendance"
+      },
+      {
+        "url": "https://www.nysenate.gov/senators/john-c-liu/about",
+        "access": "403, not read"
+      },
+      {
+        "url": "https://www.ballotready.org/people/john-c-liu",
+        "access": "404, not read"
+      }
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "No authenticated current X timeline was retrieved. A handle candidate from a search result was not promoted to a verified account.",
+      "Evidence is reported attendance, not a verified speech or solo statement."
+    ],
+    "sourceIds": [
+      "ny-liu-office-2026",
+      "ny-senate-district16-current",
+      "worldjournal-rally-dec6"
+    ]
+  },
+  {
+    "id": "ny-review-stephen-t-chan-2026-12-07",
+    "personId": "stephen-t-chan",
+    "checkedOn": "2026-12-07",
+    "checkedAt": "2026-12-08T03:16:47Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-07",
+    "reviewer": "Copilot-assisted independent public-source research; maintainer review pending",
+    "humanReviewed": false,
+    "scope": "Bounded incident-to-cutoff source review for this politician. Actual queries and per-URL access outcomes are recorded below; no complete social timeline or definitive first-response review is claimed.",
+    "queries": [
+      "\"Liang\" \"Steve Chan\" December 2026",
+      "site:x.com \"Liang\" \"SteveChan\"",
+      "site:x.com/stevechanforny (\"Liang\" OR \"Jacky\" OR \"梁傑財\") after:2026-11-24"
+    ],
+    "checkedUrls": [
+      "https://www.nysenate.gov/senators/stephen-t-chan/about",
+      "https://www.nysenate.gov/newsroom/press-releases/2026/stephen-t-chan/statement-office-state-senator-stephen-t-chan-fort",
+      "https://www.ballotready.org/people/stephen-t-chan",
+      "https://x.com/stevechanforny"
+    ],
+    "visits": [
+      {
+        "url": "https://www.nysenate.gov/senators/stephen-t-chan/about",
+        "access": "official biography read"
+      },
+      {
+        "url": "https://www.nysenate.gov/newsroom/press-releases/2026/stephen-t-chan/statement-office-state-senator-stephen-t-chan-fort",
+        "access": "actual primary statement read, including December 3 edit"
+      },
+      {
+        "url": "https://www.ballotready.org/people/stephen-t-chan",
+        "access": "verified campaign social links read"
+      },
+      {
+        "url": "https://x.com/stevechanforny",
+        "access": "metadata only; stale senator-elect bio, not used to establish current office"
+      }
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "No full X timeline; campaign bio is stale and does not override the current Senate office.",
+      "Current HTML and older PDF excerpt differ; no first-publication time for every current sentence is inferred."
+    ],
+    "sourceIds": [
+      "ny-chan-statement-version-dec3"
+    ]
+  },
+  {
+    "id": "ny-review-andrew-gounardes-2026-12-07",
+    "personId": "andrew-gounardes",
+    "checkedOn": "2026-12-07",
+    "checkedAt": "2026-12-08T03:16:47Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-07",
+    "reviewer": "Copilot-assisted independent public-source research; maintainer review pending",
+    "humanReviewed": false,
+    "scope": "Bounded incident-to-cutoff source review for this politician. Actual queries and per-URL access outcomes are recorded below; no complete social timeline or definitive first-response review is claimed.",
+    "queries": [
+      "\"Liang\" \"Andrew Gounardes\"",
+      "site:twitter.com \"Liang\" \"Gounardes\"",
+      "site:x.com/Sen_Gounardes (\"Liang\" OR \"Jacky\") after:2026-11-24"
+    ],
+    "checkedUrls": [
+      "https://www.nysenate.gov/senators/andrew-gounardes/about",
+      "https://www.senatorgounardes.nyc/",
+      "https://www.instagram.com/sen_gounardes/",
+      "https://www.instagram.com/sen_gounardes/p/Dgkf6nljfK1/"
+    ],
+    "visits": [
+      {
+        "url": "https://www.nysenate.gov/senators/andrew-gounardes/about",
+        "access": "official biography read"
+      },
+      {
+        "url": "https://www.senatorgounardes.nyc/",
+        "access": "community portal read and linked official X/Instagram/Facebook URLs extracted"
+      },
+      {
+        "url": "https://www.instagram.com/sen_gounardes/",
+        "access": "public grid read"
+      },
+      {
+        "url": "https://www.instagram.com/sen_gounardes/p/Dgkf6nljfK1/",
+        "access": "original Liang statement caption read"
+      }
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "Indexed X search was empty; no full native timeline. Several adjacent tax/Medicaid/traffic-safety posts were directly read and excluded."
+    ],
+    "sourceIds": [
+      "ny-gounardes-instagram-dec5"
+    ]
+  },
+  {
+    "id": "ny-review-jessica-scarcella-spanton-2026-12-07",
+    "personId": "jessica-scarcella-spanton",
+    "checkedOn": "2026-12-07",
+    "checkedAt": "2026-12-08T03:16:47Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-07",
+    "reviewer": "Copilot-assisted independent public-source research; maintainer review pending",
+    "humanReviewed": false,
+    "scope": "Bounded incident-to-cutoff source review for this politician. Actual queries and per-URL access outcomes are recorded below; no complete social timeline or definitive first-response review is claimed.",
+    "queries": [
+      "\"Liang\" \"Jessica Scarcella-Spanton\"",
+      "site:x.com \"Liang\" \"Scarcella\"",
+      "site:x.com/NYSenator_JSS (\"Liang\" OR \"Jacky\" OR \"Jackie\") after:2026-11-24"
+    ],
+    "checkedUrls": [
+      "https://www.nysenate.gov/senators/jessica-scarcella-spanton",
+      "https://www.ballotready.org/people/jessica-scarcella-spanton",
+      "https://x.com/NYSenator_JSS",
+      "https://www.instagram.com/nysenator_jss/p/DgqJHm4PvNH/"
+    ],
+    "visits": [
+      {
+        "url": "https://www.nysenate.gov/senators/jessica-scarcella-spanton",
+        "access": "current official office read"
+      },
+      {
+        "url": "https://www.ballotready.org/people/jessica-scarcella-spanton",
+        "access": "verified official/campaign account links read"
+      },
+      {
+        "url": "https://x.com/NYSenator_JSS",
+        "access": "metadata/login links only; timeline not reviewed"
+      },
+      {
+        "url": "https://www.instagram.com/nysenator_jss/p/DgqJHm4PvNH/",
+        "access": "original post and full statement image read"
+      }
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "X index was empty despite a direct Instagram statement. Image needed visual inspection; caption alone was not sufficient."
+    ],
+    "sourceIds": [
+      "ny-scarcella-statement-dec7"
+    ]
+  },
+  {
+    "id": "ny-review-ron-kim-2026-12-07",
+    "personId": "ron-kim",
+    "checkedOn": "2026-12-07",
+    "checkedAt": "2026-12-08T03:16:47Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-07",
+    "reviewer": "Copilot-assisted independent public-source research; maintainer review pending",
+    "humanReviewed": false,
+    "scope": "Bounded incident-to-cutoff source review for this politician. Actual queries and per-URL access outcomes are recorded below; no complete social timeline or definitive first-response review is claimed.",
+    "queries": [
+      "\"Liang\" \"Ron Kim\" December 2026",
+      "\"Jie Cai Liang\" \"Ron Kim\"",
+      "\"Jackie Liang\" \"Ron Kim\"",
+      "site:x.com/rontkim (\"Liang\" OR \"梁杰财\" OR \"梁傑財\") after:2026-11-24",
+      "\"梁傑財\" \"金兌錫\""
+    ],
+    "checkedUrls": [
+      "https://nyassembly.gov/mem/Ron-Kim/bio/",
+      "https://nyassembly.gov/mem/Ron-Kim/press/",
+      "https://www.ballotready.org/people/ron-kim",
+      "https://x.com/rontkim",
+      "https://www.facebook.com/RK4NY",
+      "https://www.instagram.com/rk4ny/p/DgkiHeUxivH/"
+    ],
+    "visits": [
+      {
+        "url": "https://nyassembly.gov/mem/Ron-Kim/bio/",
+        "access": "official biography read"
+      },
+      {
+        "url": "https://nyassembly.gov/mem/Ron-Kim/press/",
+        "access": "retrieved page contains 2017 material; not current-window coverage"
+      },
+      {
+        "url": "https://www.ballotready.org/people/ron-kim",
+        "access": "verified social links read"
+      },
+      {
+        "url": "https://x.com/rontkim",
+        "access": "metadata only; no timeline"
+      },
+      {
+        "url": "https://www.facebook.com/RK4NY",
+        "access": "metadata/raw shell only; not a timeline review"
+      },
+      {
+        "url": "https://www.instagram.com/rk4ny/p/DgkiHeUxivH/",
+        "access": "actual Justice for Jacky Liang caption read"
+      }
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "X/Facebook timelines not exposed. The old press page is explicitly not treated as a checked 2026 archive."
+    ],
+    "sourceIds": [
+      "ny-ron-kim-instagram-dec5"
+    ]
+  },
+  {
+    "id": "ny-review-grace-lee-2026-12-07",
+    "personId": "grace-lee",
+    "checkedOn": "2026-12-07",
+    "checkedAt": "2026-12-08T03:16:47Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-07",
+    "reviewer": "Copilot-assisted independent public-source research; maintainer review pending",
+    "humanReviewed": false,
+    "scope": "Bounded incident-to-cutoff source review for this politician. Actual queries and per-URL access outcomes are recorded below; no complete social timeline or definitive first-response review is claimed.",
+    "queries": [
+      "\"Liang\" \"Grace Lee\" 2026",
+      "site:x.com \"Liang\" \"GraceLee\"",
+      "site:x.com/AMGraceLee (\"Liang\" OR \"梁杰财\" OR \"梁傑財\") after:2026-11-24",
+      "\"梁傑財\" \"李榮恩\""
+    ],
+    "checkedUrls": [
+      "https://nyassembly.gov/mem/Grace-Lee/bio/",
+      "https://nyassembly.gov/mem/Grace-Lee/press/",
+      "https://linktr.ee/amgracelee",
+      "https://x.com/AMGraceLee",
+      "https://www.instagram.com/amgracelee/p/DgmAc4tCFfT/"
+    ],
+    "visits": [
+      {
+        "url": "https://nyassembly.gov/mem/Grace-Lee/bio/",
+        "access": "official biography read"
+      },
+      {
+        "url": "https://nyassembly.gov/mem/Grace-Lee/press/",
+        "access": "current listed releases read; no listed Liang item"
+      },
+      {
+        "url": "https://linktr.ee/amgracelee",
+        "access": "official/personal X and Instagram links distinguished"
+      },
+      {
+        "url": "https://x.com/AMGraceLee",
+        "access": "metadata only; no timeline"
+      },
+      {
+        "url": "https://www.instagram.com/amgracelee/p/DgmAc4tCFfT/",
+        "access": "actual march/condolences caption read"
+      }
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "X indexing did not reveal the response; Instagram supplied the primary item. Adjacent Hanukkah and unrelated legislation captions were read and excluded."
+    ],
+    "sourceIds": [
+      "ny-grace-lee-instagram-march-dec5",
+      "ny-senate-aapi-election-2026"
+    ]
+  },
+  {
+    "id": "ny-review-lester-chang-2026-12-07",
+    "personId": "lester-chang",
+    "checkedOn": "2026-12-07",
+    "checkedAt": "2026-12-08T03:16:47Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-07",
+    "reviewer": "Copilot-assisted independent public-source research; maintainer review pending",
+    "humanReviewed": false,
+    "scope": "Bounded incident-to-cutoff source review for this politician. Actual queries and per-URL access outcomes are recorded below; no complete social timeline or definitive first-response review is claimed.",
+    "queries": [
+      "\"Liang\" \"Lester Chang\" 2026",
+      "\"Jacky Liang\" \"Lester Chang\"",
+      "\"梁傑財\" \"鄭永佳\"",
+      "\"Lester Chang\" \"Liang\" \"Facebook\"",
+      "\"Lester Chang\" \"Liang\" site:x.com",
+      "site:x.com/AMLesterChangNY \"Liang\""
+    ],
+    "checkedUrls": [
+      "https://nyassembly.gov/mem/Lester-Chang/bio/",
+      "https://www.ballotready.org/people/lester-chang",
+      "https://x.com/AMLesterChangNY",
+      "https://www.instagram.com/lester4ny/p/Dgi24wSAC0z/"
+    ],
+    "visits": [
+      {
+        "url": "https://nyassembly.gov/mem/Lester-Chang/bio/",
+        "access": "official biography read"
+      },
+      {
+        "url": "https://www.ballotready.org/people/lester-chang",
+        "access": "actual HTML social links extracted"
+      },
+      {
+        "url": "https://x.com/AMLesterChangNY",
+        "access": "metadata only; no timeline"
+      },
+      {
+        "url": "https://www.instagram.com/lester4ny/p/Dgi24wSAC0z/",
+        "access": "image-only family and Assemblyman statements visually read"
+      }
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "No full X timeline. A search result about another Mr Liang at a September event was unrelated and excluded."
+    ],
+    "sourceIds": [
+      "ny-chang-instagram-dec4",
+      "hk01-chang-family-dec5"
+    ]
+  },
+  {
+    "id": "ny-review-william-colton-2026-12-07",
+    "personId": "william-colton",
+    "checkedOn": "2026-12-07",
+    "checkedAt": "2026-12-08T03:16:47Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-07",
+    "reviewer": "Copilot-assisted independent public-source research; maintainer review pending",
+    "humanReviewed": false,
+    "scope": "Bounded incident-to-cutoff source review for this politician. Actual queries and per-URL access outcomes are recorded below; no complete social timeline or definitive first-response review is claimed.",
+    "queries": [
+      "\"Liang\" \"William Colton\" 2026",
+      "\"Liang\" \"William Colton\" site:x.com",
+      "William Colton official Twitter Facebook account"
+    ],
+    "checkedUrls": [
+      "https://nyassembly.gov/mem/William-Colton/bio/",
+      "https://nyassembly.gov/mem/William-Colton/",
+      "https://www.worldjournal.com/wj/story/121172/9923124"
+    ],
+    "visits": [
+      {
+        "url": "https://nyassembly.gov/mem/William-Colton/bio/",
+        "access": "official biography read"
+      },
+      {
+        "url": "https://nyassembly.gov/mem/William-Colton/",
+        "access": "official homepage read; no individual social link extracted"
+      },
+      {
+        "url": "https://www.worldjournal.com/wj/story/121172/9923124",
+        "access": "actual report names Colton as a co-organizer"
+      }
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "Current individual X account was not authenticated; no timeline completion or claim of no statement. Evidence is organizing, not an inferred speech."
+    ],
+    "sourceIds": [
+      "worldjournal-rally-dec6"
+    ]
+  },
+  {
+    "id": "ny-review-alec-brook-krasny-2026-12-07",
+    "personId": "alec-brook-krasny",
+    "checkedOn": "2026-12-07",
+    "checkedAt": "2026-12-08T03:16:47Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-07",
+    "reviewer": "Copilot-assisted independent public-source research; maintainer review pending",
+    "humanReviewed": false,
+    "scope": "Incumbent Assembly role verified independently of the reported successor. Actual official/campaign source discovery, targeted X query and direct Instagram reading, with unrelated image-only material inspected rather than assumed relevant.",
+    "queries": [
+      "\"Jacky Liang\" \"Alec Brook-Krasny\"",
+      "site:x.com/AlecBrookKrasny (\"Liang\" OR \"Jacky\") after:2026-11-24"
+    ],
+    "checkedUrls": [
+      "https://nyassembly.gov/mem/Alec-Brook-Krasny/bio/",
+      "https://www.ballotready.org/people/alec-brook-krasny",
+      "https://x.com/AlecBrookKrasny",
+      "https://www.instagram.com/brookkrasny46/",
+      "https://www.instagram.com/brookkrasny46/p/DgiFWggqRDV/",
+      "https://www.instagram.com/brookkrasny46/p/DgRPwwxt9vZ/"
+    ],
+    "visits": [
+      {
+        "url": "https://nyassembly.gov/mem/Alec-Brook-Krasny/bio/",
+        "access": "official biography read"
+      },
+      {
+        "url": "https://www.ballotready.org/people/alec-brook-krasny",
+        "access": "actual HTML identifies office and campaign social links"
+      },
+      {
+        "url": "https://x.com/AlecBrookKrasny",
+        "access": "actual profile metadata/login links only; no timeline posts exposed"
+      },
+      {
+        "url": "https://www.instagram.com/brookkrasny46/",
+        "access": "public profile/grid read"
+      },
+      {
+        "url": "https://www.instagram.com/brookkrasny46/p/DgiFWggqRDV/",
+        "access": "December 4 caption read; Hanukkah greeting, unrelated"
+      },
+      {
+        "url": "https://www.instagram.com/brookkrasny46/p/DgRPwwxt9vZ/",
+        "access": "November 27 image-only original visually read; memorial for Stewart-Cousins, not Liang"
+      }
+    ],
+    "outcome": "research-incomplete",
+    "accessGaps": [
+      "Indexed X search plus directly fetched profile metadata did not expose a reviewable native timeline.",
+      "Limited Instagram grid and selected caption/image reading; stories, deleted material and unreviewed posts remain gaps."
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "ny-review-simcha-eichenstein-2026-12-07",
+    "personId": "simcha-eichenstein",
+    "checkedOn": "2026-12-07",
+    "checkedAt": "2026-12-08T03:16:47Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-07",
+    "reviewer": "Copilot-assisted independent public-source research; maintainer review pending",
+    "humanReviewed": false,
+    "scope": "Local Borough Park Assembly representative reviewed through official biography, verified accounts, targeted X/general queries and direct Instagram material. No assertion of never responding.",
+    "queries": [
+      "\"Jacky Liang\" \"Simcha\"",
+      "\"Jie Cai Liang\" \"Simcha Eichenstein\"",
+      "site:x.com/SEichenstein (\"Liang\" OR \"梁杰财\" OR \"Jacky\") after:2026-11-24"
+    ],
+    "checkedUrls": [
+      "https://nyassembly.gov/mem/Simcha-Eichenstein/bio/",
+      "https://www.ballotready.org/people/simcha-eichenstein",
+      "https://x.com/SEichenstein",
+      "https://www.instagram.com/seichenstein/",
+      "https://www.instagram.com/seichenstein/p/DggwMtWjWYb/"
+    ],
+    "visits": [
+      {
+        "url": "https://nyassembly.gov/mem/Simcha-Eichenstein/bio/",
+        "access": "official biography read"
+      },
+      {
+        "url": "https://www.ballotready.org/people/simcha-eichenstein",
+        "access": "verified social links read"
+      },
+      {
+        "url": "https://x.com/SEichenstein",
+        "access": "metadata/login links only; timeline not reviewed"
+      },
+      {
+        "url": "https://www.instagram.com/seichenstein/",
+        "access": "public profile/grid read"
+      },
+      {
+        "url": "https://www.instagram.com/seichenstein/p/DggwMtWjWYb/",
+        "access": "December 3 original caption read; Holocaust-survivor event, unrelated"
+      }
+    ],
+    "outcome": "research-incomplete",
+    "accessGaps": [
+      "X native timeline unavailable in extraction; empty indexed results are not an account check.",
+      "Only visible Instagram material and the one in-window text candidate were read; no complete stories/deleted-post review."
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "ny-review-marcela-mitaynes-2026-12-07",
+    "personId": "marcela-mitaynes",
+    "checkedOn": "2026-12-07",
+    "checkedAt": "2026-12-08T03:16:47Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-07",
+    "reviewer": "Copilot-assisted independent public-source research; maintainer review pending",
+    "humanReviewed": false,
+    "scope": "Bounded incident-to-cutoff source review for this politician. Actual queries and per-URL access outcomes are recorded below; no complete social timeline or definitive first-response review is claimed.",
+    "queries": [
+      "\"Liang\" \"Marcela Mitaynes\"",
+      "site:x.com/MMitaynes (\"Liang\" OR \"Jacky\") after:2026-11-24"
+    ],
+    "checkedUrls": [
+      "https://nyassembly.gov/mem/Marcela-Mitaynes/bio/",
+      "https://www.ballotready.org/people/marcela-mitaynes",
+      "https://www.instagram.com/mmitaynes/p/DglgO-EFDNy/",
+      "https://www.instagram.com/mmitaynes/p/DgllpwuFNGt/"
+    ],
+    "visits": [
+      {
+        "url": "https://nyassembly.gov/mem/Marcela-Mitaynes/bio/",
+        "access": "official biography read"
+      },
+      {
+        "url": "https://www.ballotready.org/people/marcela-mitaynes",
+        "access": "actual HTML office/campaign account links extracted"
+      },
+      {
+        "url": "https://www.instagram.com/mmitaynes/p/DglgO-EFDNy/",
+        "access": "original Liang caption read"
+      },
+      {
+        "url": "https://www.instagram.com/mmitaynes/p/DgllpwuFNGt/",
+        "access": "adjacent Palantir caption read and excluded"
+      }
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "No full native X timeline; index was empty despite a primary Instagram statement."
+    ],
+    "sourceIds": [
+      "ny-mitaynes-instagram-dec5"
+    ]
+  },
+  {
+    "id": "ny-review-julie-menin-2026-12-07",
+    "personId": "julie-menin",
+    "checkedOn": "2026-12-07",
+    "checkedAt": "2026-12-08T03:16:47Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-07",
+    "reviewer": "Copilot-assisted independent public-source research; maintainer review pending",
+    "humanReviewed": false,
+    "scope": "Bounded incident-to-cutoff source review for this politician. Actual queries and per-URL access outcomes are recorded below; no complete social timeline or definitive first-response review is claimed.",
+    "queries": [
+      "\"Liang\" site:council.nyc.gov \"2026\"",
+      "\"Liang\" \"Julie Menin\" site:x.com"
+    ],
+    "checkedUrls": [
+      "https://council.nyc.gov/districts/",
+      "https://council.nyc.gov/press/2026/12/04/3409/",
+      "https://gothamist.com/news/thousands-rally-on-saturday-for-victim-of-brooklyn-subway-attack"
+    ],
+    "visits": [
+      {
+        "url": "https://council.nyc.gov/districts/",
+        "access": "current Speaker and District 5 verified"
+      },
+      {
+        "url": "https://council.nyc.gov/press/2026/12/04/3409/",
+        "access": "new primary December 4 statement read"
+      },
+      {
+        "url": "https://gothamist.com/news/thousands-rally-on-saturday-for-victim-of-brooklyn-subway-attack",
+        "access": "existing rally evidence re-read, not duplicated"
+      }
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "No full native X timeline. The existing rally is not counted again, and the new statement's rally preview is not itself attendance proof."
+    ],
+    "sourceIds": [
+      "nyc-menin-statement-dec4"
+    ]
+  },
+  {
+    "id": "ny-review-susan-zhuang-2026-12-07",
+    "personId": "susan-zhuang",
+    "checkedOn": "2026-12-07",
+    "checkedAt": "2026-12-08T03:16:47Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-07",
+    "reviewer": "Copilot-assisted independent public-source research; maintainer review pending",
+    "humanReviewed": false,
+    "scope": "Bounded incident-to-cutoff source review for this politician. Actual queries and per-URL access outcomes are recorded below; no complete social timeline or definitive first-response review is claimed.",
+    "queries": [
+      "site:x.com \"Susan Zhuang\" (\"Liang\" OR \"Jacky\")",
+      "\"梁傑財\" 議員 紐約",
+      "\"梁杰财\" 议员 纽约"
+    ],
+    "checkedUrls": [
+      "https://council.nyc.gov/susan-zhuang/",
+      "https://www.instagram.com/cmshekar25/p/DggmhvJO5jC/",
+      "https://abcnews.com/US/wireStory/new-yorkers-march-brooklyn-bridge-honor-chinese-chef-138695286"
+    ],
+    "visits": [
+      {
+        "url": "https://council.nyc.gov/susan-zhuang/",
+        "access": "current office and explicit Chinese-American biography read"
+      },
+      {
+        "url": "https://www.instagram.com/cmshekar25/p/DggmhvJO5jC/",
+        "access": "original joint caption/image and Zhuang's signature read"
+      },
+      {
+        "url": "https://abcnews.com/US/wireStory/new-yorkers-march-brooklyn-bridge-honor-chinese-chef-138695286",
+        "access": "AP organizing/remarks read; enrich existing rally rather than duplicate"
+      }
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "X index did not retrieve a post; native timeline not reviewed. Primary joint statement is pre-death."
+    ],
+    "sourceIds": [
+      "nyc-council-joint-instagram-dec3",
+      "ap-march-dec5"
+    ]
+  },
+  {
+    "id": "ny-review-linda-lee-2026-12-07",
+    "personId": "linda-lee",
+    "checkedOn": "2026-12-07",
+    "checkedAt": "2026-12-08T03:16:47Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-07",
+    "reviewer": "Copilot-assisted independent public-source research; maintainer review pending",
+    "humanReviewed": false,
+    "scope": "Bounded incident-to-cutoff source review for this politician. Actual queries and per-URL access outcomes are recorded below; no complete social timeline or definitive first-response review is claimed.",
+    "queries": [
+      "\"Liang\" \"Linda Lee\" \"statement\"",
+      "site:x.com/CMLindaLee (\"Liang\" OR \"Jacky\") after:2026-11-24"
+    ],
+    "checkedUrls": [
+      "https://council.nyc.gov/linda-lee/",
+      "https://council.nyc.gov/linda-lee/follow-council-member-lee-on-social-media/",
+      "https://www.instagram.com/cmlindalee/",
+      "https://www.instagram.com/cmlindalee/p/DglVUhzn2a-/"
+    ],
+    "visits": [
+      {
+        "url": "https://council.nyc.gov/linda-lee/",
+        "access": "official biography read"
+      },
+      {
+        "url": "https://council.nyc.gov/linda-lee/follow-council-member-lee-on-social-media/",
+        "access": "official X/Facebook/Instagram links read"
+      },
+      {
+        "url": "https://www.instagram.com/cmlindalee/",
+        "access": "public grid exposed the shared joint statement"
+      },
+      {
+        "url": "https://www.instagram.com/cmlindalee/p/DglVUhzn2a-/",
+        "access": "original December 5 statement caption read"
+      }
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "No full native X timeline; indexed search was empty. No attendance inferred from generic solidarity wording."
+    ],
+    "sourceIds": [
+      "nyc-council-joint-instagram-dec3",
+      "nyc-linda-lee-instagram-dec5"
+    ],
+    "notes": "The BallotReady /people/linda-lee page retrieved a Washington judge, not this Council Member, and was rejected."
+  },
+  {
+    "id": "ny-review-julie-won-2026-12-07",
+    "personId": "julie-won",
+    "checkedOn": "2026-12-07",
+    "checkedAt": "2026-12-08T03:16:47Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-07",
+    "reviewer": "Copilot-assisted independent public-source research; maintainer review pending",
+    "humanReviewed": false,
+    "scope": "Bounded incident-to-cutoff source review for this politician. Actual queries and per-URL access outcomes are recorded below; no complete social timeline or definitive first-response review is claimed.",
+    "queries": [
+      "\"Jacky Liang\" \"Won\"",
+      "site:x.com/juliej_won (\"Liang\" OR \"Jacky\") after:2026-11-24"
+    ],
+    "checkedUrls": [
+      "https://council.nyc.gov/julie-won/",
+      "https://www.ballotready.org/people/julie-won",
+      "https://www.instagram.com/cmshekar25/p/DggmhvJO5jC/"
+    ],
+    "visits": [
+      {
+        "url": "https://council.nyc.gov/julie-won/",
+        "access": "current official biography read"
+      },
+      {
+        "url": "https://www.ballotready.org/people/julie-won",
+        "access": "actual HTML social links extracted, not its campaign positions used as office proof"
+      },
+      {
+        "url": "https://www.instagram.com/cmshekar25/p/DggmhvJO5jC/",
+        "access": "original joint caption and printed Won signature read"
+      }
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "No native X timeline completion. This packet establishes a response to the assault while Liang was hospitalized, not a separately verified post-death solo statement."
+    ],
+    "sourceIds": [
+      "nyc-council-joint-instagram-dec3"
+    ]
+  },
+  {
+    "id": "ny-review-shekar-krishnan-2026-12-07",
+    "personId": "shekar-krishnan",
+    "checkedOn": "2026-12-07",
+    "checkedAt": "2026-12-08T03:16:47Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-07",
+    "reviewer": "Copilot-assisted independent public-source research; maintainer review pending",
+    "humanReviewed": false,
+    "scope": "Bounded incident-to-cutoff source review for this politician. Actual queries and per-URL access outcomes are recorded below; no complete social timeline or definitive first-response review is claimed.",
+    "queries": [
+      "\"Jie Cai Liang\" \"Krishnan\"",
+      "site:x.com/voteshekar (\"Liang\" OR \"Jacky\") after:2026-11-24"
+    ],
+    "checkedUrls": [
+      "https://council.nyc.gov/shekar-krishnan/",
+      "https://www.ballotready.org/people/shekar-krishnan",
+      "https://www.instagram.com/cmshekar25/",
+      "https://www.instagram.com/cmshekar25/p/DggmhvJO5jC/"
+    ],
+    "visits": [
+      {
+        "url": "https://council.nyc.gov/shekar-krishnan/",
+        "access": "current official biography read"
+      },
+      {
+        "url": "https://www.ballotready.org/people/shekar-krishnan",
+        "access": "verified established personal/campaign account links read"
+      },
+      {
+        "url": "https://www.instagram.com/cmshekar25/",
+        "access": "government-account profile read"
+      },
+      {
+        "url": "https://www.instagram.com/cmshekar25/p/DggmhvJO5jC/",
+        "access": "original joint statement caption and full signed image read"
+      }
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "No exhaustive X/native timeline. Pre-death statement, not assumed to be a post-death condolence."
+    ],
+    "sourceIds": [
+      "nyc-council-joint-instagram-dec3"
+    ]
+  },
+  {
+    "id": "ny-review-sandra-ung-2026-12-07",
+    "personId": "sandra-ung",
+    "checkedOn": "2026-12-07",
+    "checkedAt": "2026-12-08T03:16:47Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-07",
+    "reviewer": "Copilot-assisted independent public-source research; maintainer review pending",
+    "humanReviewed": false,
+    "scope": "Bounded incident-to-cutoff source review for this politician. Actual queries and per-URL access outcomes are recorded below; no complete social timeline or definitive first-response review is claimed.",
+    "queries": [
+      "\"梁傑財\" \"黃敏儀\"",
+      "site:x.com/CMSandraUng (\"Liang\" OR \"Jacky\") after:2026-11-24"
+    ],
+    "checkedUrls": [
+      "https://council.nyc.gov/sandra-ung/",
+      "https://www.ballotready.org/people/sandra-ung",
+      "https://www.instagram.com/cmshekar25/p/DggmhvJO5jC/"
+    ],
+    "visits": [
+      {
+        "url": "https://council.nyc.gov/sandra-ung/",
+        "access": "official current biography read"
+      },
+      {
+        "url": "https://www.ballotready.org/people/sandra-ung",
+        "access": "verified office/campaign social links read"
+      },
+      {
+        "url": "https://www.instagram.com/cmshekar25/p/DggmhvJO5jC/",
+        "access": "original joint statement and Ung's printed signature read"
+      }
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "No native X timeline. No separate post-death solo statement established in this pass; ancestry remains unverified."
+    ],
+    "sourceIds": [
+      "nyc-council-joint-instagram-dec3"
+    ]
+  },
+  {
+    "id": "ny-review-shahana-hanif-2026-12-07",
+    "personId": "shahana-hanif",
+    "checkedOn": "2026-12-07",
+    "checkedAt": "2026-12-08T03:16:47Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-07",
+    "reviewer": "Copilot-assisted independent public-source research; maintainer review pending",
+    "humanReviewed": false,
+    "scope": "Bounded incident-to-cutoff source review for this politician. Actual queries and per-URL access outcomes are recorded below; no complete social timeline or definitive first-response review is claimed.",
+    "queries": [
+      "\"Liang\" \"Shahana\"",
+      "site:x.com/cmshahanahanif (\"Liang\" OR \"Jacky\") after:2026-11-24"
+    ],
+    "checkedUrls": [
+      "https://council.nyc.gov/shahana-hanif/",
+      "https://www.instagram.com/cmshekar25/p/DggmhvJO5jC/"
+    ],
+    "visits": [
+      {
+        "url": "https://council.nyc.gov/shahana-hanif/",
+        "access": "official office, explicit ancestry and direct social links read"
+      },
+      {
+        "url": "https://www.instagram.com/cmshekar25/p/DggmhvJO5jC/",
+        "access": "original joint statement and Hanif's printed signature read"
+      }
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "No native X timeline or separate post-death solo statement established; the signed pre-death text is not silence."
+    ],
+    "sourceIds": [
+      "nyc-council-joint-instagram-dec3"
+    ]
+  },
+  {
+    "id": "ny-review-phil-wong-2026-12-07",
+    "personId": "phil-wong",
+    "checkedOn": "2026-12-07",
+    "checkedAt": "2026-12-08T03:16:47Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-07",
+    "reviewer": "Copilot-assisted independent public-source research; maintainer review pending",
+    "humanReviewed": false,
+    "scope": "Bounded incident-to-cutoff source review for this politician. Actual queries and per-URL access outcomes are recorded below; no complete social timeline or definitive first-response review is claimed.",
+    "queries": [
+      "\"Liang\" \"Phil Wong\" \"statement\"",
+      "\"Jacky Liang\" \"Phil Wong\"",
+      "site:x.com \"Phil Wong\" (\"Liang\" OR \"Jacky\")"
+    ],
+    "checkedUrls": [
+      "https://council.nyc.gov/district-30/",
+      "https://www.instagram.com/cmshekar25/p/DggmhvJO5jC/",
+      "https://www.instagram.com/philwongnyc/p/DglXmCSGIbn/",
+      "https://nypost.com/2026/12/05/us-news/nyc-councils-asian-pols-disgraceful-response-chinese-immigrants-beating-death-improve-translation-services/"
+    ],
+    "visits": [
+      {
+        "url": "https://council.nyc.gov/district-30/",
+        "access": "current office read"
+      },
+      {
+        "url": "https://www.instagram.com/cmshekar25/p/DggmhvJO5jC/",
+        "access": "original joint signature read"
+      },
+      {
+        "url": "https://www.instagram.com/philwongnyc/p/DglXmCSGIbn/",
+        "access": "original march caption read"
+      },
+      {
+        "url": "https://nypost.com/2026/12/05/us-news/nyc-councils-asian-pols-disgraceful-response-chinese-immigrants-beating-death-improve-translation-services/",
+        "access": "actual reported separate statement read"
+      }
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "No native X timeline. The separate enforcement statement lacks a verified event date and is held as undated rather than guessed. A Primetimer candidate returned 405 and was not used as evidence."
+    ],
+    "sourceIds": [
+      "nyc-council-joint-instagram-dec3",
+      "nyc-wong-instagram-march-dec5",
+      "nypost-council-response-dec5"
+    ]
+  },
+  {
+    "id": "ny-review-simcha-felder-2026-12-07",
+    "personId": "simcha-felder",
+    "checkedOn": "2026-12-07",
+    "checkedAt": "2026-12-08T03:16:47Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-07",
+    "reviewer": "Copilot-assisted independent public-source research; maintainer review pending",
+    "humanReviewed": false,
+    "scope": "Current District 44 office and official news page plus distinct English/X/Facebook/account-discovery attempts. Research stopped with explicit account-access/identification gaps.",
+    "queries": [
+      "\"Jacky Liang\" \"Simcha\"",
+      "\"Simcha Felder\" \"Liang\" \"Jacky\"",
+      "site:x.com (\"Simcha Felder\" OR \"SimchaFelder\") (\"Liang\" OR \"Jacky\") after:2026-11-24",
+      "site:facebook.com \"Simcha Felder\" \"Liang\"",
+      "Simcha Felder official Twitter Facebook City Council"
+    ],
+    "checkedUrls": [
+      "https://council.nyc.gov/district-44/",
+      "https://council.nyc.gov/simcha-felder/news/",
+      "https://www.ballotready.org/people/simcha-felder",
+      "https://ballotpedia.org/Simcha_Felder"
+    ],
+    "visits": [
+      {
+        "url": "https://council.nyc.gov/district-44/",
+        "access": "current official Council office read"
+      },
+      {
+        "url": "https://council.nyc.gov/simcha-felder/news/",
+        "access": "official page says no posts matched; not proof of no response elsewhere"
+      },
+      {
+        "url": "https://www.ballotready.org/people/simcha-felder",
+        "access": "404; no account verification"
+      },
+      {
+        "url": "https://ballotpedia.org/Simcha_Felder",
+        "access": "no extractable content; ordinary HTTP returned 202 with no social links"
+      }
+    ],
+    "outcome": "research-incomplete",
+    "accessGaps": [
+      "A current individual public X/Instagram account was not authenticated from the retrieved sources; no timeline was checked.",
+      "Indexed X/Facebook/news queries returned no usable response. Failures are retained as gaps, not converted into silence or a completed review."
+    ],
+    "sourceIds": []
+  },
+  {
+    "id": "ny-review-chi-osse-2026-12-07",
+    "personId": "chi-osse",
+    "checkedOn": "2026-12-07",
+    "checkedAt": "2026-12-08T03:16:47Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-07",
+    "reviewer": "Copilot-assisted independent public-source research; maintainer review pending",
+    "humanReviewed": false,
+    "scope": "Bounded incident-to-cutoff source review for this politician. Actual queries and per-URL access outcomes are recorded below; no complete social timeline or definitive first-response review is claimed.",
+    "queries": [
+      "site:x.com/OsseChi (\"Liang\" OR \"Jacky\") after:2026-11-24"
+    ],
+    "checkedUrls": [
+      "https://council.nyc.gov/chi-osse/",
+      "https://www.ballotready.org/people/chi-osse",
+      "https://www.instagram.com/cmshekar25/p/DggmhvJO5jC/"
+    ],
+    "visits": [
+      {
+        "url": "https://council.nyc.gov/chi-osse/",
+        "access": "current official biography read"
+      },
+      {
+        "url": "https://www.ballotready.org/people/chi-osse",
+        "access": "verified office social links read"
+      },
+      {
+        "url": "https://www.instagram.com/cmshekar25/p/DggmhvJO5jC/",
+        "access": "original printed name/signature read"
+      }
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "No native X timeline or separate post-death solo statement verified. Participation in an AAPI-headed statement is not used as ancestry proof."
+    ],
+    "sourceIds": [
+      "nyc-council-joint-instagram-dec3"
+    ]
+  },
+  {
+    "id": "ny-review-mark-levine-2026-12-07",
+    "personId": "mark-levine",
+    "checkedOn": "2026-12-07",
+    "checkedAt": "2026-12-08T03:16:47Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-07",
+    "reviewer": "Copilot-assisted independent public-source research; maintainer review pending",
+    "humanReviewed": false,
+    "scope": "Bounded incident-to-cutoff source review for this politician. Actual queries and per-URL access outcomes are recorded below; no complete social timeline or definitive first-response review is claimed.",
+    "queries": [
+      "\"Liang\" \"Mark Levine\"",
+      "site:x.com/NYCComptroller (\"Liang\" OR \"Jacky\") after:2026-11-24"
+    ],
+    "checkedUrls": [
+      "https://comptroller.nyc.gov/",
+      "https://www.worldjournal.com/wj/story/121172/9923124"
+    ],
+    "visits": [
+      {
+        "url": "https://comptroller.nyc.gov/",
+        "access": "current office and official X/Bluesky/Facebook/Instagram links read"
+      },
+      {
+        "url": "https://www.worldjournal.com/wj/story/121172/9923124",
+        "access": "actual report names Comptroller Levine at the rally"
+      }
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "X indexed search only; no native timeline review. Evidence is attendance, not a speech. An initial biography URL redirected to an unrelated June release; the current homepage supplies office proof instead."
+    ],
+    "sourceIds": [
+      "worldjournal-rally-dec6"
+    ]
+  },
+  {
+    "id": "ny-review-antonio-reynoso-2026-12-07",
+    "personId": "antonio-reynoso",
+    "checkedOn": "2026-12-07",
+    "checkedAt": "2026-12-08T03:16:47Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-07",
+    "reviewer": "Copilot-assisted independent public-source research; maintainer review pending",
+    "humanReviewed": false,
+    "scope": "Bounded incident-to-cutoff source review for this politician. Actual queries and per-URL access outcomes are recorded below; no complete social timeline or definitive first-response review is claimed.",
+    "queries": [
+      "\"Liang\" \"Antonio Reynoso\"",
+      "\"Jacky Liang\" \"Antonio Reynoso\"",
+      "\"Antonio Reynoso\" \"Brooklyn mourns Jacky\"",
+      "site:x.com/bkbpreynoso (\"Liang\" OR \"Jacky\") after:2026-11-24"
+    ],
+    "checkedUrls": [
+      "https://www.brooklynbp.nyc.gov/about-bkbpreynoso/",
+      "https://www.ballotready.org/people/antonio-reynoso",
+      "https://x.com/bkbpreynoso",
+      "https://www.instagram.com/bkbpreynoso/",
+      "https://www.mytwintiers.com/news-cat/state-news/new-yorkers-demand-accountability-for-death-of-chef-jacky-jie-cai-liang/"
+    ],
+    "visits": [
+      {
+        "url": "https://www.brooklynbp.nyc.gov/about-bkbpreynoso/",
+        "access": "official current biography read"
+      },
+      {
+        "url": "https://www.ballotready.org/people/antonio-reynoso",
+        "access": "actual HTML office/campaign social links extracted"
+      },
+      {
+        "url": "https://x.com/bkbpreynoso",
+        "access": "metadata/login links only; no timeline"
+      },
+      {
+        "url": "https://www.instagram.com/bkbpreynoso/",
+        "access": "public grid and selected December 3/4/7 captions read; unrelated"
+      },
+      {
+        "url": "https://www.mytwintiers.com/news-cat/state-news/new-yorkers-demand-accountability-for-death-of-chef-jacky-jie-cai-liang/",
+        "access": "actual article quotes his specific Liang statement"
+      }
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "Original individual post and event date not located. Article publication/update dates are not substituted for statement time. Do not mark as no response."
+    ],
+    "sourceIds": [
+      "nexstar-accountability-dec5"
+    ]
+  },
+  {
+    "id": "ny-review-jumaane-williams-2026-12-07",
+    "personId": "jumaane-williams",
+    "checkedOn": "2026-12-07",
+    "checkedAt": "2026-12-08T03:16:47Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-07",
+    "reviewer": "Copilot-assisted independent public-source research; maintainer review pending",
+    "humanReviewed": false,
+    "scope": "Bounded incident-to-cutoff source review for this politician. Actual queries and per-URL access outcomes are recorded below; no complete social timeline or definitive first-response review is claimed.",
+    "queries": [
+      "site:x.com/nycpa (\"Liang\" OR \"Jacky\") after:2026-11-24",
+      "site:advocate.nyc.gov \"Liang\""
+    ],
+    "checkedUrls": [
+      "https://advocate.nyc.gov/about/the-public-advocate",
+      "https://www.worldjournal.com/wj/story/121172/9923124"
+    ],
+    "visits": [
+      {
+        "url": "https://advocate.nyc.gov/about/the-public-advocate",
+        "access": "current official biography read"
+      },
+      {
+        "url": "https://www.worldjournal.com/wj/story/121172/9923124",
+        "access": "actual report names his rally attendance"
+      }
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "No full X timeline. Existing December 4 statement is not duplicated; this pass adds separately documented December 5 attendance only."
+    ],
+    "sourceIds": [
+      "worldjournal-rally-dec6"
+    ]
+  },
+  {
+    "id": "ny-review-eric-gonzalez-2026-12-07",
+    "personId": "eric-gonzalez",
+    "checkedOn": "2026-12-07",
+    "checkedAt": "2026-12-08T03:16:47Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-07",
+    "reviewer": "Copilot-assisted independent public-source research; maintainer review pending",
+    "humanReviewed": false,
+    "scope": "Bounded incident-to-cutoff source review for this politician. Actual queries and per-URL access outcomes are recorded below; no complete social timeline or definitive first-response review is claimed.",
+    "queries": [
+      "site:brooklynda.org \"2026/12/07\" \"Liang\"",
+      "site:x.com \"Eric Gonzalez\" \"Liang\""
+    ],
+    "checkedUrls": [
+      "https://www.brooklynda.org/eric-gonzalez/",
+      "https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/",
+      "https://gothamist.com/news/prosecutors-plan-murder-charges-against-2-boys-fatal-brooklyn-subway-beating"
+    ],
+    "visits": [
+      {
+        "url": "https://www.brooklynda.org/eric-gonzalez/",
+        "access": "current official biography read; 2025 reelection confirmed"
+      },
+      {
+        "url": "https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/",
+        "access": "newly retrieved primary support for two existing records"
+      },
+      {
+        "url": "https://gothamist.com/news/prosecutors-plan-murder-charges-against-2-boys-fatal-brooklyn-subway-beating",
+        "access": "actual December 7 indictment and legislative-request report read"
+      }
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "No primary video/transcript of December 7 conference retrieved; those two new records remain reported. The city Law Department's separate Family Court actions are not attributed to the DA."
+    ],
+    "sourceIds": [
+      "brooklyn-da-statement-dec4-primary",
+      "gothamist-charges-dec7"
+    ]
+  },
+  {
+    "id": "ny-review-nicole-malliotakis-2026-12-07",
+    "personId": "nicole-malliotakis",
+    "checkedOn": "2026-12-07",
+    "checkedAt": "2026-12-08T03:16:47Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-07",
+    "reviewer": "Copilot-assisted independent public-source research; maintainer review pending",
+    "humanReviewed": false,
+    "scope": "Bounded incident-to-cutoff source review for this politician. Actual queries and per-URL access outcomes are recorded below; no complete social timeline or definitive first-response review is claimed.",
+    "queries": [
+      "\"Liang\" \"Nicole Malliotakis\" December 2026",
+      "site:x.com \"Nicole Malliotakis\" \"Liang\""
+    ],
+    "checkedUrls": [
+      "https://malliotakis.house.gov/media/press-releases/malliotakis-calls-federal-charges-against-jie-cai-liangs-attackers-his-murder",
+      "https://gothamist.com/news/prosecutors-plan-murder-charges-against-2-boys-fatal-brooklyn-subway-beating",
+      "https://malliotakis.house.gov/about"
+    ],
+    "visits": [
+      {
+        "url": "https://malliotakis.house.gov/media/press-releases/malliotakis-calls-federal-charges-against-jie-cai-liangs-attackers-his-murder",
+        "access": "actual dated official release read; NY-11 verified"
+      },
+      {
+        "url": "https://gothamist.com/news/prosecutors-plan-murder-charges-against-2-boys-fatal-brooklyn-subway-beating",
+        "access": "actual independent report also describes her request"
+      },
+      {
+        "url": "https://malliotakis.house.gov/about",
+        "access": "403, not read"
+      }
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "No native X timeline; linked Google Drive letter not independently read. Office release documents reported sending, not independent delivery or a resulting federal investigation."
+    ],
+    "sourceIds": [
+      "ny-malliotakis-letter-dec7",
+      "gothamist-charges-dec7"
+    ]
+  },
+  {
+    "id": "ny-review-larry-he-2026-12-07",
+    "personId": "larry-he",
+    "checkedOn": "2026-12-07",
+    "checkedAt": "2026-12-08T03:16:47Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-07",
+    "reviewer": "Copilot-assisted independent public-source research; maintainer review pending",
+    "humanReviewed": false,
+    "scope": "Bounded incident-to-cutoff source review for this politician. Actual queries and per-URL access outcomes are recorded below; no complete social timeline or definitive first-response review is claimed.",
+    "queries": [
+      "\"Larry He\" \"Liang\"",
+      "site:x.com \"Larry He\" \"Liang\"",
+      "\"梁傑財\" \"賀立寧\""
+    ],
+    "checkedUrls": [
+      "https://www.nysenate.gov/newsroom/press-releases/2026/john-c-liu/largest-number-asian-americans-ever-set-take-office-new",
+      "https://www.worldjournal.com/wj/story/121172/9923124",
+      "https://www.singtaousa.com/2026/12/02/news/usa/he-lin-visit-brooklyn-injured-man/",
+      "https://www.qiaobaous.com/article/219516.html"
+    ],
+    "visits": [
+      {
+        "url": "https://www.nysenate.gov/newsroom/press-releases/2026/john-c-liu/largest-number-asian-americans-ever-set-take-office-new",
+        "access": "official senator-elect/term start and explicit Asian American self-identification read"
+      },
+      {
+        "url": "https://www.worldjournal.com/wj/story/121172/9923124",
+        "access": "co-organizer report read"
+      },
+      {
+        "url": "https://www.singtaousa.com/2026/12/02/news/usa/he-lin-visit-brooklyn-injured-man/",
+        "access": "actual visit and reported visa-work article read"
+      },
+      {
+        "url": "https://www.qiaobaous.com/article/219516.html",
+        "access": "second actual visit report read"
+      }
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "No authenticated original individual social-post URL retrieved. Hospital visit is independently reported; visa help is an attributed ongoing claim in Sing Tao, not a completed result."
+    ],
+    "sourceIds": [
+      "ny-senate-aapi-election-2026",
+      "singtao-he-hospital-dec2",
+      "qiaobao-he-hospital-dec2",
+      "worldjournal-rally-dec6"
+    ]
+  },
+  {
+    "id": "ny-review-vickie-paladino-2026-12-07",
+    "personId": "vickie-paladino",
+    "checkedOn": "2026-12-07",
+    "checkedAt": "2026-12-08T03:16:47Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-07",
+    "reviewer": "Copilot-assisted independent public-source research; maintainer review pending",
+    "humanReviewed": false,
+    "scope": "Bounded incident-to-cutoff source review for this politician. Actual queries and per-URL access outcomes are recorded below; no complete social timeline or definitive first-response review is claimed.",
+    "queries": [],
+    "checkedUrls": [
+      "https://council.nyc.gov/district-19/",
+      "https://x.com/VickieforNYC/status/2129065937961709777",
+      "https://publish.x.com/oembed?url=https%3A%2F%2Fx.com%2FVickieforNYC%2Fstatus%2F2129065937961709777&omit_script=true"
+    ],
+    "visits": [
+      {
+        "url": "https://council.nyc.gov/district-19/",
+        "access": "current official office read"
+      },
+      {
+        "url": "https://x.com/VickieforNYC/status/2129065937961709777",
+        "access": "actual original post text read"
+      },
+      {
+        "url": "https://publish.x.com/oembed?url=https%3A%2F%2Fx.com%2FVickieforNYC%2Fstatus%2F2129065937961709777&omit_script=true",
+        "access": "actual public oEmbed author/date data read"
+      }
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "No exact post time/display timezone or full timeline. Repeated later criticism is not automatically counted as another reaction."
+    ],
+    "sourceIds": [
+      "paladino-x-dec5",
+      "paladino-x-oembed-dec5",
+      "nypost-council-response-dec5"
+    ],
+    "discovery": "Named and directly linked by the retrieved Council-response article; the original X post and official public oEmbed were then read."
+  },
+  {
+    "id": "ny-review-grace-meng-2026-12-07",
+    "personId": "grace-meng",
+    "checkedOn": "2026-12-07",
+    "checkedAt": "2026-12-08T03:16:47Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-07",
+    "reviewer": "Copilot-assisted independent public-source research; maintainer review pending",
+    "humanReviewed": false,
+    "scope": "Bounded incident-to-cutoff source review for this politician. Actual queries and per-URL access outcomes are recorded below; no complete social timeline or definitive first-response review is claimed.",
+    "queries": [],
+    "checkedUrls": [
+      "https://www.singtaousa.com/2026/12/06/news/usa/chef-leung-dies-ny-protests/",
+      "https://www.worldjournal.com/wj/story/121172/9923124",
+      "https://x.com/RepGraceMeng/status/2129326704438980941"
+    ],
+    "visits": [
+      {
+        "url": "https://www.singtaousa.com/2026/12/06/news/usa/chef-leung-dies-ny-protests/",
+        "access": "actual rally/speech report read"
+      },
+      {
+        "url": "https://www.worldjournal.com/wj/story/121172/9923124",
+        "access": "second actual rally/speech report read"
+      },
+      {
+        "url": "https://x.com/RepGraceMeng/status/2129326704438980941",
+        "access": "actual original post text read"
+      }
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "X exact timestamp not exposed; event date separately anchored to the New York march. The post explicitly leaves hate-crime status undetermined."
+    ],
+    "sourceIds": [
+      "ny-meng-x-dec5",
+      "worldjournal-rally-dec6",
+      "singtao-rally-dec6"
+    ],
+    "discovery": "Direct rally reporting and a referenced original X URL; original public post then retrieved, not snippets used as proof."
+  },
+  {
+    "id": "ny-review-judy-chu-2026-12-07",
+    "personId": "judy-chu",
+    "checkedOn": "2026-12-07",
+    "checkedAt": "2026-12-08T03:16:47Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-07",
+    "reviewer": "Copilot-assisted independent public-source research; maintainer review pending",
+    "humanReviewed": false,
+    "scope": "Incidental existing California profile, not a prioritized New York account sweep or nationwide expansion.",
+    "queries": [
+      "\"Liang\" \"December\" \"2026\" \"Liu\" \"Chu\" \"Kagan\" New York chef"
+    ],
+    "checkedUrls": [
+      "https://chu.house.gov/media-center/press-releases/rep-chus-statement-death-jie-cai-jacky-liang"
+    ],
+    "visits": [
+      {
+        "url": "https://chu.house.gov/media-center/press-releases/rep-chus-statement-death-jie-cai-jacky-liang",
+        "access": "actual dated primary House statement read in full"
+      }
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "No claim of a full social-platform review for this incidental profile; no attendance inferred from solidarity with marchers."
+    ],
+    "sourceIds": [
+      "chu-house-statement-dec7"
+    ]
+  }
+]

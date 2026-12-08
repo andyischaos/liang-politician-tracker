@@ -7,6 +7,7 @@ import newYorkSources from "../../data/sources-ny.json";
 import rawEvents from "../../data/events.json";
 import newYorkEvents from "../../data/events-ny.json";
 import rawReviews from "../../data/reviews.json";
+import newYorkReviews from "../../data/reviews-ny.json";
 import rawMeta from "../../data/meta.json";
 import {
   eventSchema,
@@ -25,6 +26,6 @@ export const dataset: Dataset = {
     .array()
     .parse([...rawSources, ...moreSources, ...newYorkSources]),
   events: eventSchema.array().parse([...rawEvents, ...newYorkEvents]),
-  reviews: searchReviewSchema.array().parse(rawReviews),
+  reviews: searchReviewSchema.array().parse([...rawReviews, ...newYorkReviews]),
   meta: metaSchema.parse(rawMeta),
 };

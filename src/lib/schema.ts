@@ -81,12 +81,13 @@ export const eventSchema = z
   .object({
     id,
     personId: id,
-    date: isoDate,
+    date: isoDate.nullable(),
     dateNote: z.string().min(1),
     kind: z.enum(["statement", "action", "commitment"]),
     publicStatement: z.boolean().optional(),
     actions: responseActionListSchema.optional(),
     dateBasis: z.enum(["new-york", "source-date"]).optional(),
+    sharedStatementId: id.optional(),
     title: z.string().min(1),
     summary: z.string().min(1),
     evidence: z.enum(["primary", "reported", "community"]),
@@ -104,7 +105,16 @@ export const eventSchema = z
       })
       .strict(),
   })
-  .strict();
+  .strict()
+  .superRefine((event, context) => {
+    if (event.date === null && event.occurredAt) {
+      context.addIssue({
+        code: "custom",
+        path: ["occurredAt"],
+        message: "An undated response cannot have an invented exact timestamp.",
+      });
+    }
+  });
 export const searchReviewSchema = z
   .object({
     id,
@@ -113,13 +123,47 @@ export const searchReviewSchema = z
     searchedFrom: isoDate,
     searchedThrough: isoDate,
     scope: z.string().min(20),
-    queries: z.array(z.string().min(3)).min(1),
+    queries: z.array(z.string().min(3)),
     checkedUrls: z.array(z.url().startsWith("https://")).min(1),
-    outcome: z.enum(["no-response-found", "response-found"]),
+    outcome: z.enum([
+      "no-response-found",
+      "response-found",
+      "research-incomplete",
+    ]),
+    sourceIds: z.array(id).optional(),
+    checkedAt: z.iso.datetime({ offset: true }).optional(),
+    discovery: z.string().optional(),
+    visits: z
+      .array(
+        z
+          .object({
+            url: z.url().startsWith("https://"),
+            access: z.string().min(1),
+          })
+          .strict(),
+      )
+      .optional(),
+    accessGaps: z.array(z.string()).optional(),
+    notes: z.string().optional(),
     reviewer: z.string().min(1),
     humanReviewed: z.boolean(),
   })
-  .strict();
+  .strict()
+  .superRefine((review, context) => {
+    if (!review.queries.length && !review.discovery)
+      context.addIssue({
+        code: "custom",
+        path: ["discovery"],
+        message:
+          "A review needs actual queries or documented direct-source discovery.",
+      });
+    if (review.outcome === "research-incomplete" && !review.accessGaps?.length)
+      context.addIssue({
+        code: "custom",
+        path: ["accessGaps"],
+        message: "A limited review must disclose its access or coverage gaps.",
+      });
+  });
 export const metaSchema = z
   .object({
     schemaVersion: z.literal(1),
@@ -133,14 +177,46 @@ export const metaSchema = z
         z
           .object({
             id,
-            stage: z.literal("partial-checkpoint"),
+            stage: z.enum(["partial-checkpoint", "completed-bounded-review"]),
             researchedOn: isoDate,
+            cutoff: z.iso.datetime({ offset: true }).optional(),
             packetSha256: z.string().regex(/^[a-f0-9]{64}$/),
             profileIds: z.array(id),
             eventIds: z.array(id),
             upgradedEventIds: z.array(id),
             sourceIds: z.array(id),
+            reviewIds: z.array(id).optional(),
+            updatedProfileIds: z.array(id).optional(),
+            heldProfileIds: z.array(id).optional(),
+            heldEventIds: z.array(id).optional(),
             note: z.string().min(1),
+          })
+          .strict(),
+      )
+      .optional(),
+    sharedStatements: z
+      .array(
+        z
+          .object({
+            id,
+            sourceId: id,
+            date: isoDate,
+            signerPersonIds: z.array(id).min(1),
+            note: z.string().min(1),
+          })
+          .strict(),
+      )
+      .optional(),
+    researchHolds: z
+      .array(
+        z
+          .object({
+            id,
+            name: z.string().min(1),
+            reportedOffice: z.string().min(1),
+            reason: z.string().min(1),
+            sourceIds: z.array(id),
+            eventIds: z.array(id),
           })
           .strict(),
       )

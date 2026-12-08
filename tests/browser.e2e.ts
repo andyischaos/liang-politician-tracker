@@ -15,14 +15,6 @@ const starterCount = [
     ).length,
   0,
 );
-const documentedCount = new Set(
-  ["events.json", "events-ny.json"].flatMap((file) =>
-    JSON.parse(
-      readFileSync(new URL(`../data/${file}`, import.meta.url), "utf8"),
-    ).map((event: { personId: string }) => event.personId),
-  ),
-).size;
-
 for (const viewport of [
   { width: 1280, height: 720 },
   { width: 1440, height: 900 },
@@ -158,14 +150,12 @@ for (const width of [360, 390]) {
     await page
       .getByLabel("Choose a state or jurisdiction", { exact: true })
       .selectOption("CA");
-    await page.getByRole("button", { name: /Open filters/ }).click();
+    await page.getByRole("button", { name: "Asian only", exact: true }).click();
     await page
-      .getByRole("dialog")
-      .getByRole("combobox", { name: "Office level", exact: true })
-      .selectOption("state");
-    await page.getByRole("button", { name: "Show 1 politician" }).click();
+      .getByRole("button", { name: "Responded only", exact: true })
+      .click();
     await expect(page.locator(".politician-row")).toHaveCount(1);
-    await expect(page.locator(".politician-row")).toContainText("Aisha Wahab");
+    await expect(page.locator(".politician-row")).toContainText("Judy Chu");
     if (process.env.ARTIFACT_DIR && width === 390) {
       await page.goto("http://127.0.0.1:4173/liang-politician-tracker/");
       await page.screenshot({
@@ -181,6 +171,11 @@ test("direct forms need no GitHub account and moderation does not show a public 
 }) => {
   await page.goto("./#contribute");
   await expect(page.locator("#contribute")).toContainText("No account needed");
+  await expect(page.locator(".quick-form")).toBeHidden();
+  await expect(
+    page.getByRole("button", { name: "Submit a data point", exact: true }),
+  ).toHaveAttribute("aria-expanded", "false");
+  await expect(page.locator("#visitor-name")).not.toBeFocused();
   await expect(
     page.getByRole("button", { name: /Submit a data point/ }),
   ).toBeVisible();
@@ -230,6 +225,10 @@ test("a visitor can save a direct form while its content stays out of the public
   page,
 }) => {
   await page.goto("./#contribute");
+  await page
+    .getByRole("button", { name: "Submit a data point", exact: true })
+    .click();
+  await expect(page.locator(".quick-form")).toBeVisible();
   await expect(page.locator(".visitor-question")).toHaveCount(5);
   await page
     .getByRole("combobox", { name: "Politician’s name", exact: true })
@@ -279,16 +278,16 @@ test("politician cards show supported short identities, structured actions and f
   await expect(card.locator(".card-action-summary")).toContainText(
     "Public statement",
   );
-  await expect(card.locator("time")).toHaveText("Dec 4, 2026");
-  await expect(card).toContainText("Same day as Dec 4");
+  await expect(card.locator("time")).toHaveText("Same day");
+  await expect(card.locator("time")).toHaveAttribute("title", /Dec 4, 2026/);
   expect(
     await card.locator("time").evaluate((time) => getComputedStyle(time).color),
   ).toBe("rgb(23, 71, 162)");
   await search.fill("Donald Trump");
   card = page.locator(".politician-row");
-  await expect(card.locator(".descent-tag")).toHaveText("not-Asian");
+  await expect(card.locator(".descent-tag")).toHaveText("non-Asian");
   await expect(card).toContainText("Official action (announced)");
-  await expect(card).toContainText("2 days after Dec 4");
+  await expect(card).toContainText("2 days after Liang’s death");
   expect(
     await card.locator("time").evaluate((time) => getComputedStyle(time).color),
   ).toBe("rgb(119, 83, 0)");
@@ -306,21 +305,130 @@ test("politician cards show supported short identities, structured actions and f
   if (process.env.ARTIFACT_DIR) {
     await page.setViewportSize({ width: 1440, height: 900 });
     await search.fill("");
-    await page.getByRole("button", { name: /Open filters/ }).click();
     await page
-      .getByRole("dialog")
-      .getByRole("combobox", { name: "Response research", exact: true })
-      .selectOption("documented");
-    await page
-      .getByRole("button", {
-        name: `Show ${documentedCount} politicians`,
-        exact: true,
-      })
+      .getByRole("button", { name: "Responded only", exact: true })
       .click();
     await page.locator(".politician-panel").screenshot({
       path: path.join(process.env.ARTIFACT_DIR, "tracker-response-cards.png"),
     });
   }
+});
+
+test("final New York evidence keeps unknown dates, precise local times and incomplete research honest", async ({
+  page,
+}) => {
+  await page.setViewportSize({ width: 1440, height: 900 });
+  await page.goto("./");
+  const search = page.getByLabel("Search politicians or offices");
+  await search.fill("Antonio Reynoso");
+  const card = page.locator(".politician-row");
+  await expect(card.locator(".response-badge")).toHaveText("Responded");
+  await expect(card.locator(".timing-unknown")).toContainText("Date unknown");
+  await expect(card.locator("time")).toHaveCount(0);
+  await page
+    .getByRole("link", { name: "Antonio Reynoso", exact: true })
+    .click();
+  await expect(
+    page.getByRole("dialog").locator(".timeline-entry .timing-unknown"),
+  ).toHaveText("Date unknown");
+  await expect(page.getByRole("dialog")).toContainText(
+    "No response delay calculated",
+  );
+  await expect(
+    page.getByRole("dialog").locator(".timeline-entry time"),
+  ).toHaveCount(0);
+  await page.keyboard.press("Escape");
+
+  await search.fill("Letitia James");
+  await expect(card.locator("time")).toHaveText("2 days before Liang’s death");
+  await expect(card.locator("time")).toHaveAttribute(
+    "title",
+    /Dec 2, 2026 · 7:28 PM EST/,
+  );
+  await page.getByRole("link", { name: "Letitia James", exact: true }).click();
+  await expect(
+    page
+      .getByRole("dialog")
+      .locator('time[datetime="2026-12-05T01:29:29.585Z"]'),
+  ).toHaveText("Dec 4, 2026 · 8:29 PM EST");
+  await page.keyboard.press("Escape");
+
+  await search.fill("DiNapoli");
+  await expect(card).toContainText("Research incomplete");
+  await page.getByRole("link", { name: /DiNapoli/ }).click();
+  await expect(page.getByRole("dialog")).toContainText(
+    "This is not a finding of silence",
+  );
+  await page.getByRole("dialog").locator(".profile-research summary").click();
+  await expect(page.getByRole("dialog")).toContainText(
+    "No negative response finding or claim of silence is made",
+  );
+  await page.keyboard.press("Escape");
+
+  await search.fill("");
+  await page
+    .getByLabel("Choose a state or jurisdiction", { exact: true })
+    .selectOption("NY");
+  await expect(
+    page
+      .getByTestId("state-map")
+      .locator('path[aria-label^="Select New York"]'),
+  ).toHaveAttribute("aria-label", /29/);
+  expect(await page.locator(".politician-row h3").allTextContents()).toEqual(
+    expect.arrayContaining([
+      "Alec Brook-Krasny",
+      "Andrew Gounardes",
+      "Antonio Reynoso",
+    ]),
+  );
+  if (process.env.ARTIFACT_DIR)
+    await page.screenshot({
+      path: path.join(process.env.ARTIFACT_DIR, "ny-final-new-york-list.png"),
+    });
+});
+
+test("the two visible toggles combine independently, and whole cards open profiles with keyboard focus restored", async ({
+  page,
+}) => {
+  await page.goto("./");
+  await expect(page.locator(".directory-toggles button")).toHaveCount(2);
+  expect(
+    (await page.locator(".politician-row h3").allTextContents()).slice(0, 3),
+  ).toEqual([
+    "Alec Brook-Krasny",
+    "Alexandria Ocasio-Cortez",
+    "Andrew Gounardes",
+  ]);
+  const search = page.getByLabel("Search politicians or offices");
+  const asian = page.getByRole("button", { name: "Asian only", exact: true });
+  const responded = page.getByRole("button", {
+    name: "Responded only",
+    exact: true,
+  });
+  await search.fill("Tammy Duckworth");
+  await asian.click();
+  await expect(page.locator(".politician-row")).toHaveCount(1);
+  await responded.click();
+  await expect(page.locator(".politician-row")).toHaveCount(0);
+  await search.fill("Andy Kim");
+  await expect(page.locator(".politician-row")).toHaveCount(1);
+  const link = page.getByRole("link", { name: "Andy Kim", exact: true });
+  await link.focus();
+  await page.keyboard.press("Enter");
+  await expect(page.getByRole("dialog")).toBeVisible();
+  await expect(page.getByRole("dialog")).toContainText("Dec 4, 2026");
+  await page.keyboard.press("Escape");
+  await expect(link).toBeFocused();
+  await page.locator(".politician-card .person-office").click();
+  await expect(page.getByRole("dialog")).toBeVisible();
+  await page.keyboard.press("Escape");
+  await asian.click();
+  await search.fill("Donald Trump");
+  await expect(page.locator(".politician-row")).toHaveCount(1);
+  await asian.click();
+  await expect(page.locator(".politician-row")).toHaveCount(0);
+  await expect(responded).toHaveAttribute("aria-pressed", "true");
+  await expect(page.locator(".filter-grid")).toHaveCount(0);
 });
 
 for (const width of [390, 1280]) {
@@ -336,6 +444,13 @@ for (const width of [390, 1280]) {
       await page.goto(
         "http://127.0.0.1:4173/liang-politician-tracker/#contribute",
       );
+      await expect(page.locator(".quick-form")).toBeHidden();
+      const dataPoint = page.getByRole("button", {
+        name: "Submit a data point",
+        exact: true,
+      });
+      await dataPoint.click();
+      await expect(dataPoint).toHaveAttribute("aria-expanded", "true");
       await expect(page.locator(".visitor-question")).toHaveCount(5);
       expect(
         await page
@@ -375,6 +490,16 @@ for (const width of [390, 1280]) {
       await expect(
         page.getByRole("textbox", { name: "When?", exact: true }),
       ).toHaveCount(0);
+      await page
+        .getByRole("button", { name: "Close form", exact: true })
+        .click();
+      await expect(page.locator(".quick-form")).toBeHidden();
+      await expect(
+        page.getByRole("button", {
+          name: "Report a specific error",
+          exact: true,
+        }),
+      ).toBeFocused();
       await context.close();
     });
   }

@@ -169,6 +169,12 @@ export function ModeratorFields({
         <>
           <fieldset className="moderator-action-fields">
             <legend>Source-supported response categories</legend>
+            <p className="small-note">
+              Describe observable format, not sincerity or motive. Keep “Public
+              statement / condolences” when the subtype is unclassified. A
+              re-share needs evidence of this politician's own re-share; quoted
+              text is not automatically their original statement.
+            </p>
             <div className="action-choice-grid">
               {responseActions.map((action) => (
                 <label key={action.id}>
