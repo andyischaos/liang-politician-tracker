@@ -1,0 +1,116 @@
+import type { Dataset, Person, Source } from "./schema";
+import type { PublishedData } from "../../shared/private-review";
+
+export function withPublishedData(
+  base: Dataset,
+  published: PublishedData,
+): Dataset {
+  const people = new Map<string, Person>(
+    base.people.map((person) => [person.id, person]),
+  );
+  const sources: Source[] = [...base.sources];
+  const events = base.events.filter(
+    (event) => !published.suppressedStarterIds.includes(event.id),
+  );
+  for (const record of [...published.records].sort((a, b) =>
+    a.reviewedAt.localeCompare(b.reviewedAt),
+  )) {
+    const officeSource = `office-${record.id}`,
+      identitySource = `identity-${record.id}`,
+      responseSource = `response-${record.id}`;
+    const sourceBase = {
+      type: "submission" as const,
+      accessedOn: record.reviewedAt.slice(0, 10),
+      publisher: "Moderator-admitted public evidence",
+      note: `A moderator admitted this submitted evidence. ${record.reviewNote} Admission is not independent fact-checking.`,
+    };
+    sources.push({
+      ...sourceBase,
+      id: officeSource,
+      title: `Office evidence for ${record.profile.name}`,
+      url: record.profile.sourceUrl,
+    });
+    if (record.profile.identitySourceUrl)
+      sources.push({
+        ...sourceBase,
+        id: identitySource,
+        title: `Ancestry evidence for ${record.profile.name}`,
+        url: record.profile.identitySourceUrl,
+      });
+    const original = people.get(record.politicianId);
+    const office = {
+      title: record.profile.office,
+      region: record.profile.region,
+      level: record.profile.level,
+      status: record.profile.officeStatus,
+      asOf: record.profile.asOf,
+      campaignYear: record.profile.campaignYear,
+      sourceIds: [officeSource],
+      note: `Submitted office information admitted by a moderator on ${record.reviewedAt.slice(0, 10)}. The as-of date is separate from the review date.`,
+    };
+    people.set(record.politicianId, {
+      id: record.politicianId,
+      name: record.profile.name,
+      identity:
+        record.profile.identityCategory === "unverified" &&
+        original?.identity.category !== "unverified" &&
+        original
+          ? original.identity
+          : {
+              category: record.profile.identityCategory,
+              heritage:
+                record.profile.heritage || "Not yet verified by this project",
+              sourceIds: record.profile.identitySourceUrl
+                ? [identitySource]
+                : [],
+              note: "Submitted biographical evidence admitted by a moderator; identity is never inferred from appearance or name.",
+            },
+      offices: [
+        office,
+        ...(original?.offices ?? []).filter(
+          (item) =>
+            item.title !== office.title || item.region !== office.region,
+        ),
+      ],
+      inclusion: record.inclusion,
+      communityRecord: true,
+    });
+    if (record.reaction) {
+      const reaction = record.reaction;
+      sources.push({
+        ...sourceBase,
+        id: responseSource,
+        title: reaction.title,
+        url: reaction.sourceUrl,
+      });
+      events.push({
+        id: `community-${record.id}`,
+        communityId: record.id,
+        personId: record.politicianId,
+        date: reaction.date,
+        title: reaction.title,
+        summary: reaction.content,
+        kind: reaction.kind,
+        publicStatement: reaction.publicStatement,
+        evidence: "community",
+        dateNote: reaction.dateNote,
+        occurredAt: record.occurredAt ?? undefined,
+        timeZone: reaction.timeZone,
+        sourceIds: [responseSource],
+        additionalEvidenceUrls: reaction.evidenceUrls,
+        review: {
+          checkedOn: record.reviewedAt.slice(0, 10),
+          reviewer: "Moderator admission",
+          humanReviewed: true,
+        },
+      });
+    }
+  }
+  return {
+    people: [...people.values()],
+    sources,
+    events,
+    reviews: base.reviews,
+    meta: base.meta,
+  };
+}

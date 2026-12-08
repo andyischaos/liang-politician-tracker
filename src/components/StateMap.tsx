@@ -9,6 +9,7 @@ import {
 import { Minus, Plus, RotateCcw, MoveUpRight } from "lucide-react";
 import states from "../assets/us-states.json";
 import { fipsToRegion, regions } from "../lib/regions";
+import { statementColor } from "../lib/tracker";
 
 type Props = {
   selected: string;
@@ -87,12 +88,17 @@ export function StateMap({ selected, counts, onSelect }: Props) {
       select(svgRef.current).call(behavior.current.transform, zoomIdentity);
   }
   const active = hovered || selected;
+  const maximum = Math.max(
+    0,
+    ...states.map((state) => counts[fipsToRegion[state.fips]] ?? 0),
+  );
 
   return (
     <div className="map-shell">
       <div className="map-caption">
         <span className="eyebrow">
-          <span className="tiny-dot" /> United States · State view
+          <span className="tiny-dot" /> Politicians with a sourced public
+          statement
         </span>
         <a href="#state-selector" className="subtle-link">
           Use state selector <MoveUpRight size={13} />
@@ -154,9 +160,11 @@ export function StateMap({ selected, counts, onSelect }: Props) {
                   d={state.path ?? ""}
                   role="button"
                   tabIndex={0}
-                  aria-label={`Select ${regions[region]}, ${count} ${count === 1 ? "record" : "records"}`}
+                  aria-label={`Select ${regions[region]}, ${count} ${count === 1 ? "politician" : "politicians"} with a sourced public statement`}
                   aria-pressed={selected === region}
-                  className={`map-state ${count ? "has-records" : ""} ${selected === region ? "is-selected" : ""}`}
+                  className={`map-state ${selected === region ? "is-selected" : ""}`}
+                  style={{ fill: statementColor(count, maximum) }}
+                  data-statement-count={count}
                   onMouseEnter={() => setHovered(region)}
                   onMouseLeave={() => setHovered("")}
                   onFocus={() => setHovered(region)}
@@ -173,7 +181,9 @@ export function StateMap({ selected, counts, onSelect }: Props) {
                   }}
                 >
                   <title>
-                    {regions[region]} · {count} records in this project
+                    {regions[region]} · {count} distinct{" "}
+                    {count === 1 ? "politician" : "politicians"} with a sourced
+                    public statement
                   </title>
                 </path>
                 {state.area > 2500 && (
@@ -183,7 +193,7 @@ export function StateMap({ selected, counts, onSelect }: Props) {
                     className="state-label"
                     fontSize={13 / Math.max(1, transform.k * 0.65)}
                     aria-hidden="true"
-                    fill={selected === region ? "#fff" : "#3d3826"}
+                    fill="#28251f"
                   >
                     {region}
                   </text>
@@ -197,12 +207,12 @@ export function StateMap({ selected, counts, onSelect }: Props) {
         {active ? (
           <>
             <strong>{regions[active]}</strong>
-            <span>{counts[active] ?? 0} records in this view</span>
+            <span>{counts[active] ?? 0} with a sourced public statement</span>
           </>
         ) : (
           <>
-            <strong>A growing public record</strong>
-            <span>Select any state to explore</span>
+            <strong>People, not number of posts</strong>
+            <span>Counts follow the current search and filters</span>
           </>
         )}
       </div>
@@ -234,11 +244,20 @@ export function StateMap({ selected, counts, onSelect }: Props) {
         </button>
       </div>
       <div className="map-bottom">
-        <span>
-          <i className="legend-swatch filled" /> Has records{" "}
-          <i className="legend-swatch" /> Not yet covered
-        </span>
-        <span>Drag to pan · Ctrl / ⌘ + scroll to zoom</span>
+        <div
+          className="gradient-legend"
+          aria-label={`State gradient: zero to ${maximum} distinct politicians with a sourced public statement`}
+        >
+          <span>0</span>
+          <i
+            style={{
+              background: `linear-gradient(to right, ${statementColor(0, maximum)}, ${statementColor(maximum, maximum)})`,
+            }}
+          />
+          <span>{maximum}</span>
+          <strong>politicians who spoke up</strong>
+        </div>
+        <span>Zero means none documented here—not proof of silence.</span>
       </div>
     </div>
   );

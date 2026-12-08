@@ -1,375 +1,682 @@
-import { useEffect, useState } from "react";
 import {
-  ArrowRight,
-  ArrowUpRight,
+  useEffect,
+  useRef,
+  useState,
+  type ChangeEvent,
+  type FormEvent,
+} from "react";
+import {
+  AlertCircle,
   Check,
-  Clock3,
-  FilePlus2,
   Flag,
-  GitPullRequest,
-  Link2,
+  LoaderCircle,
+  LockKeyhole,
   Send,
 } from "lucide-react";
-import { communityData } from "../lib/community-data";
-import { contributionUrl, formatDate, identityLabels } from "../lib/tracker";
-import type { Person } from "../lib/schema";
-import type { PublicRecord } from "../../shared/submissions";
-import { dataset as starterData } from "../lib/dataset";
+import { visitorSubmissionSchema } from "../../shared/private-review";
+import { identityLabels, officeLabels } from "../lib/tracker";
 import { regions } from "../lib/regions";
+import type { Dataset } from "../lib/schema";
+import { reviewConnected, submitPrivately } from "../lib/review-api";
 
-const REPO = "https://github.com/andyischaos/liang-politician-tracker";
-const issueQueue = `${REPO}/issues?q=is%3Aissue+label%3Apending-review`;
+const emptyForm = {
+  politicianId: "",
+  name: "",
+  office: "",
+  region: "NY",
+  level: "local",
+  officeStatus: "unverified",
+  asOf: "",
+  profileSource: "",
+  identityCategory: "unverified",
+  heritage: "",
+  identitySource: "",
+  campaignYear: "",
+  title: "",
+  content: "",
+  reactionKind: "statement",
+  date: "",
+  time: "",
+  timeZone: "America/New_York",
+  sourceUrl: "",
+  dateNote: "",
+  evidenceUrls: "",
+  replacesId: "",
+  inclusion: "",
+  website: "",
+};
+const timezones = [
+  "America/New_York",
+  "America/Chicago",
+  "America/Denver",
+  "America/Los_Angeles",
+  "America/Anchorage",
+  "Pacific/Honolulu",
+  "UTC",
+];
+const urls = (text: string) =>
+  text
+    .split(/\r?\n/)
+    .map((value) => value.trim())
+    .filter(Boolean);
 
 export function Contributions({
   defaultName,
   reportId,
-  people,
-  records,
+  data,
 }: {
   defaultName: string;
   reportId: string;
-  people: Person[];
-  records: PublicRecord[];
+  data: Dataset;
 }) {
-  const [personId, setPersonId] = useState("");
-  useEffect(() => {
-    setPersonId(people.find((person) => person.name === defaultName)?.id ?? "");
-  }, [defaultName, people]);
-  const person = people.find((item) => item.id === personId);
-  function link(kind: "response" | "politician" | "correction") {
-    const url = new URL(contributionUrl(kind, person));
-    if (person && kind !== "correction") {
-      const office = person.offices[0];
-      url.searchParams.set("office", office.title);
-      url.searchParams.set("region", office.region);
-      url.searchParams.set("profile_date", office.asOf);
-      const source = starterData.sources.find(
-        (item) => item.id === office.sourceIds[0],
-      );
-      if (source) url.searchParams.set("profile_source", source.url);
-      const levels = {
-        local: "Local",
-        state: "State",
-        federal: "Federal / national",
-      };
-      const statuses = {
-        current: "In office",
-        former: "Former office",
-        candidate: "Campaigning",
-        "past-candidate": "Past campaign",
-        elected: "Elected, not yet seated",
-        unverified: "Not yet verified",
-      };
-      url.searchParams.set("level", levels[office.level]);
-      url.searchParams.set("office_status", statuses[office.status]);
-      if (office.campaignYear)
-        url.searchParams.set("campaign_year", String(office.campaignYear));
+  const [kind, setKind] = useState<"datapoint" | "report">("datapoint");
+  const [form, setForm] = useState(emptyForm);
+  const [profileOnly, setProfileOnly] = useState(false);
+  const [includesStatement, setIncludesStatement] = useState(false);
+  const [target, setTarget] = useState("");
+  const [reason, setReason] = useState("");
+  const [reportEvidence, setReportEvidence] = useState("");
+  const [consent, setConsent] = useState(false);
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState("");
+  const [receipt, setReceipt] = useState("");
+  const submissionId = useRef(crypto.randomUUID());
+  function choosePolitician(id: string) {
+    const person = data.people.find((person) => person.id === id);
+    submissionId.current = crypto.randomUUID();
+    if (!person) {
+      setForm(emptyForm);
+      return;
     }
-    if (reportId)
-      url.searchParams.set(
-        kind === "response" ? "replaces" : "datapoint",
-        reportId,
-      );
-    return url.href;
+    const office = person.offices[0];
+    setForm((current) => ({
+      ...current,
+      politicianId: id,
+      name: person.name,
+      office: office.title,
+      region: office.region,
+      level: office.level,
+      officeStatus: office.status,
+      asOf: office.asOf,
+      profileSource:
+        data.sources.find((source) => source.id === office.sourceIds[0])?.url ??
+        "",
+      identityCategory: person.identity.category,
+      heritage: person.identity.heritage,
+      identitySource:
+        data.sources.find(
+          (source) => source.id === person.identity.sourceIds[0],
+        )?.url ?? "",
+      inclusion: person.inclusion,
+      campaignYear: office.campaignYear ? String(office.campaignYear) : "",
+    }));
   }
-  const [queueKind, setQueueKind] = useState("all");
-  const pending = communityData.pending.filter(
-    (item) => queueKind === "all" || item.kind === queueKind,
-  );
+  useEffect(() => {
+    const person = data.people.find((person) => person.name === defaultName);
+    if (person) choosePolitician(person.id);
+  }, [defaultName]);
+  useEffect(() => {
+    if (reportId) {
+      setTarget(reportId);
+      setKind("report");
+      setReceipt("");
+    }
+  }, [reportId]);
+  function update(key: keyof typeof emptyForm, value: string) {
+    setForm((current) => ({ ...current, [key]: value }));
+    submissionId.current = crypto.randomUUID();
+    setReceipt("");
+  }
+  const field = (key: keyof typeof emptyForm) => ({
+    value: form[key],
+    onChange: (
+      event: ChangeEvent<
+        HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement
+      >,
+    ) => update(key, event.target.value),
+  });
+  async function submit(event: FormEvent) {
+    event.preventDefault();
+    setError("");
+    setReceipt("");
+    if (!consent) {
+      setError(
+        "Confirm that your submission contains public-source evidence and no personal contact details.",
+      );
+      return;
+    }
+    const raw =
+      kind === "datapoint"
+        ? {
+            id: submissionId.current,
+            kind,
+            website: form.website,
+            data: {
+              politicianId: form.politicianId || undefined,
+              replacesId: form.replacesId || undefined,
+              profile: {
+                name: form.name,
+                office: form.office,
+                region: form.region,
+                level: form.level,
+                officeStatus: form.officeStatus,
+                asOf: form.asOf,
+                sourceUrl: form.profileSource,
+                identityCategory: form.identityCategory,
+                heritage: form.heritage,
+                identitySourceUrl: form.identitySource || undefined,
+                campaignYear: form.campaignYear
+                  ? Number(form.campaignYear)
+                  : undefined,
+              },
+              reaction: profileOnly
+                ? null
+                : {
+                    title: form.title,
+                    content: form.content,
+                    kind: form.reactionKind,
+                    publicStatement:
+                      form.reactionKind === "statement" || includesStatement,
+                    date: form.date,
+                    time: form.time || undefined,
+                    timeZone: form.timeZone,
+                    sourceUrl: form.sourceUrl,
+                    evidenceUrls: urls(form.evidenceUrls),
+                    dateNote: form.dateNote,
+                  },
+              inclusion: form.inclusion,
+            },
+          }
+        : {
+            id: submissionId.current,
+            kind,
+            website: form.website,
+            data: {
+              targetId: target,
+              politicianName:
+                data.people.find(
+                  (person) =>
+                    `profile-${person.id}` === target ||
+                    data.events.some(
+                      (event) =>
+                        event.personId === person.id &&
+                        (event.communityId ?? event.id) === target,
+                    ),
+                )?.name ?? defaultName,
+              reason,
+              evidenceUrls: urls(reportEvidence),
+            },
+          };
+    const parsed = visitorSubmissionSchema.safeParse(raw);
+    if (!parsed.success) {
+      setError(
+        parsed.error.issues
+          .map((issue) => `${issue.path.join(".")}: ${issue.message}`)
+          .join(" "),
+      );
+      return;
+    }
+    setBusy(true);
+    try {
+      const saved = await submitPrivately(parsed.data);
+      setReceipt(`${saved.message} Reference ${saved.id.slice(0, 8)}.`);
+      setForm(emptyForm);
+      setReason("");
+      setReportEvidence("");
+      setTarget("");
+      setConsent(false);
+      setProfileOnly(false);
+      setIncludesStatement(false);
+      submissionId.current = crypto.randomUUID();
+    } catch (error) {
+      setError(
+        error instanceof Error
+          ? error.message
+          : "The form could not be saved. No success was confirmed.",
+      );
+    } finally {
+      setBusy(false);
+    }
+  }
   return (
     <section
-      className="contributions-section"
       id="contribute"
+      className="contributions-section"
       aria-labelledby="contribute-title"
     >
       <div className="section-title">
         <span className="eyebrow">Help build the record</span>
-        <h2 id="contribute-title">Have a datapoint? Start here.</h2>
+        <h2 id="contribute-title">Have a data point?</h2>
         <p>
-          <strong>
-            A free GitHub sign-in is required. No coding is needed.
-          </strong>{" "}
-          These guided forms open on GitHub; review and submit there to save
-          your proposal.
+          No GitHub account needed. Submit a form here; only a moderator can see
+          it before approval. Evidence links only—no image uploads or contact
+          details.
         </p>
       </div>
-      <div className="contribution-context">
-        <label htmlFor="contribution-person">
-          About a specific politician? <span>(optional)</span>
-        </label>
-        <select
-          id="contribution-person"
-          value={personId}
-          onChange={(event) => setPersonId(event.target.value)}
+      {!reviewConnected && (
+        <p className="service-warning" role="status">
+          <AlertCircle size={20} />
+          Private forms are being connected. Nothing is saved or sent to public
+          GitHub Issues while this service is unavailable.
+        </p>
+      )}
+      <div className="contribution-options" aria-label="Submission type">
+        <button
+          className={kind === "datapoint" ? "active" : ""}
+          aria-pressed={kind === "datapoint"}
+          onClick={() => {
+            setKind("datapoint");
+            setError("");
+          }}
         >
-          <option value="">Add someone new / choose later</option>
-          {people.map((person) => (
-            <option value={person.id} key={person.id}>
-              {person.name}
-            </option>
-          ))}
-        </select>
-        {reportId && (
-          <span className="context-tag">Datapoint selected: {reportId}</span>
-        )}
-      </div>
-      <div className="contribution-cards">
-        <article>
-          <Send size={23} />
-          <h3>Submit a public response</h3>
-          <p>
-            Politician profile, what they said or did, the date and timezone,
-            and public evidence links. Correct an existing datapoint in the same
-            form.
-          </p>
-          <a
-            className="button yellow"
-            href={link("response")}
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Open the guided form <ArrowUpRight size={15} />
-          </a>
-        </article>
-        <article>
-          <FilePlus2 size={23} />
-          <h3>Add a missing politician</h3>
-          <p>
-            Share a sourced office and jurisdiction. If response research is
-            missing, we label it “Not yet researched”—not silence.
-          </p>
-          <a
-            className="button outline"
-            href={link("politician")}
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Propose a profile <ArrowUpRight size={15} />
-          </a>
-        </article>
-        <article>
-          <Flag size={23} />
-          <h3>Report a specific error</h3>
-          <p>
-            Point to one incorrect claim and explain the evidence. A report asks
-            for review; it does not automatically remove accepted information.
-          </p>
-          <a
-            className="button outline"
-            href={link("correction")}
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Request a correction <ArrowUpRight size={15} />
-          </a>
-        </article>
-      </div>
-      <div className="public-notice">
-        <Link2 size={18} />
-        <p>
-          <strong>Submissions and evidence are public.</strong> Use source
-          links, not image uploads. Do not include private contact details,
-          minors' identities or graphic content. Nothing is admitted
-          automatically, and opening a form does not submit it.
-        </p>
-      </div>
-
-      <div
-        className="pending-section"
-        id="pending"
-        aria-labelledby="pending-title"
-      >
-        <div className="queue-heading">
-          <div>
-            <span className="eyebrow">Public proposals, human review</span>
-            <h2 id="pending-title">
-              Pending pool <span>{communityData.pending.length}</span>
-            </h2>
-          </div>
-          <a
-            className="button outline"
-            href={issueQueue}
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            View live GitHub queue <ArrowUpRight size={14} />
-          </a>
-        </div>
-        <div className="queue-status">
-          <span>Unverified proposals—not established facts.</span>
+          <Send size={20} />
           <span>
-            {communityData.syncedAt
-              ? `Snapshot refreshed ${new Date(communityData.syncedAt).toLocaleString()}`
-              : "No issue snapshot has been generated yet."}{" "}
-            <a href={issueQueue} target="_blank" rel="noopener noreferrer">
-              GitHub is the live source.
-            </a>
+            Submit a data point
+            <small>For a missing or existing politician</small>
           </span>
-        </div>
-        <label className="queue-filter">
-          Show
-          <select
-            value={queueKind}
-            onChange={(event) => setQueueKind(event.target.value)}
-          >
-            <option value="all">All proposals</option>
-            <option value="response">Responses</option>
-            <option value="profile">New profiles</option>
-            <option value="correction">Error reports</option>
-          </select>
-        </label>
-        {pending.length ? (
-          <div className="pending-grid">
-            {pending.map((item) => (
-              <article className="pending-card" key={item.issueNumber}>
-                <div className="pending-meta">
-                  <span>
-                    <Clock3 size={13} /> Pending · unverified
-                  </span>
-                  <a
-                    href={item.issueUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    #{item.issueNumber} <ArrowUpRight size={12} />
-                  </a>
-                </div>
-                <h3>
-                  {item.proposal?.profile.name ??
-                    item.report?.politician ??
-                    item.title}
-                </h3>
-                {item.editedAfterReview && (
-                  <p className="review-warning">
-                    Edited after review. The previous admitted snapshot is
-                    unchanged; this content needs a fresh decision.
-                  </p>
-                )}
-                {item.proposal && (
-                  <>
-                    <p className="pending-office">
-                      {item.proposal.profile.office} ·{" "}
-                      {regions[item.proposal.profile.region]}
-                    </p>
-                    <small>
-                      {identityLabels[item.proposal.profile.identityCategory]} ·
-                      profile as of {formatDate(item.proposal.profile.asOf)}
-                    </small>
-                    {item.proposal.reaction ? (
-                      <>
-                        <h4>{item.proposal.reaction.title}</h4>
-                        <p>{item.proposal.reaction.content}</p>
-                        <small>
-                          {formatDate(item.proposal.reaction.date)}
-                          {item.proposal.reaction.time
-                            ? ` · ${item.proposal.reaction.time} ${item.proposal.reaction.timeZone}`
-                            : " · exact time not established"}
-                        </small>
-                        <p className="small-note">
-                          {item.proposal.reaction.dateNote}
-                        </p>
-                        <a
-                          className="text-link"
-                          href={item.proposal.reaction.sourceUrl}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                        >
-                          Reaction evidence <ArrowUpRight size={12} />
-                        </a>
-                      </>
-                    ) : (
-                      <p>No response claim is made by this profile proposal.</p>
-                    )}
-                    <a
-                      className="text-link"
-                      href={item.proposal.profile.sourceUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
-                      Profile source <ArrowUpRight size={12} />
-                    </a>
-                  </>
-                )}
-                {item.report && (
-                  <>
-                    <p>{item.report.details}</p>
-                    <small>Review target: {item.report.datapoint}</small>
-                    <div className="source-chips">
-                      {item.report.sourceUrls.map((url, index) => (
-                        <a
-                          href={url}
-                          key={url}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                        >
-                          Evidence {index + 1} <ArrowUpRight size={11} />
-                        </a>
-                      ))}
-                    </div>
-                  </>
-                )}
-                {item.errors.length > 0 && (
-                  <div className="review-warning">
-                    <strong>Needs clarification before admission.</strong>
-                    {item.errors.map((error) => (
-                      <p key={error}>{error}</p>
-                    ))}
-                  </div>
-                )}
-                <a
-                  className="pending-link"
-                  href={item.issueUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  Read the submission & discussion <ArrowRight size={14} />
-                </a>
-              </article>
-            ))}
-          </div>
-        ) : (
-          <div className="queue-empty">
-            <Check size={24} />
-            <h3>No pending proposals in this snapshot.</h3>
-            <p>
-              New issues appear after GitHub Actions refreshes the site, usually
-              within a few minutes. The live GitHub queue is authoritative while
-              a refresh is running.
-            </p>
-          </div>
-        )}
-        <details className="review-guide">
-          <summary>
-            <GitPullRequest size={16} /> How maintainer approval works
-          </summary>
-          <p>
-            On a submission issue, a trusted repository maintainer comments{" "}
-            <code>/approve</code> after checking the profile, sources and date
-            precision. The workflow verifies their repository permission and
-            saves an immutable snapshot of the exact reviewed body. Later edits
-            go back to pending without silently changing that snapshot.
-          </p>
-          <p>
-            Use <code>/reject reason</code> for an unsupported proposal,{" "}
-            <code>/resolve reason</code> for a completed error report, and{" "}
-            <code>/return-to-pending reason</code> for a disputed admitted
-            community datapoint. Other accepted information is preserved.{" "}
-            <a
-              href={`${REPO}/blob/main/CONTRIBUTING.md`}
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Full review guide <ArrowUpRight size={12} />
-            </a>
-          </p>
-          <p className="small-note">
-            {records.filter((record) => record.state === "admitted").length}{" "}
-            community datapoints are admitted. The sourced starting records are
-            separately identified as initial assisted research, not
-            crowd-verified data.
-          </p>
-        </details>
+        </button>
+        <button
+          className={kind === "report" ? "active" : ""}
+          aria-pressed={kind === "report"}
+          onClick={() => {
+            setKind("report");
+            setError("");
+          }}
+        >
+          <Flag size={20} />
+          <span>
+            Report a specific error
+            <small>Ask a moderator to review one claim</small>
+          </span>
+        </button>
       </div>
+      <form className="direct-form" onSubmit={submit}>
+        <div className="honeypot" aria-hidden="true">
+          <label>
+            Website
+            <input tabIndex={-1} autoComplete="off" {...field("website")} />
+          </label>
+        </div>
+        {kind === "datapoint" ? (
+          <>
+            <label>
+              Politician
+              <select
+                value={form.politicianId}
+                onChange={(event) => choosePolitician(event.target.value)}
+              >
+                <option value="">Add a missing politician</option>
+                {data.people.map((person) => (
+                  <option value={person.id} key={person.id}>
+                    {person.name}
+                  </option>
+                ))}
+              </select>
+            </label>
+            <fieldset>
+              <legend>Profile</legend>
+              <div className="form-grid">
+                <label>
+                  Public name
+                  <input
+                    required
+                    minLength={2}
+                    maxLength={100}
+                    {...field("name")}
+                  />
+                </label>
+                <label>
+                  State or jurisdiction
+                  <select {...field("region")}>
+                    <option value="US">National office</option>
+                    {Object.entries(regions)
+                      .filter(([id]) => id !== "US")
+                      .sort((a, b) => a[1].localeCompare(b[1]))
+                      .map(([id, name]) => (
+                        <option key={id} value={id}>
+                          {name}
+                        </option>
+                      ))}
+                  </select>
+                </label>
+                <label className="span-two">
+                  Office or campaign title
+                  <input
+                    required
+                    minLength={2}
+                    maxLength={250}
+                    {...field("office")}
+                  />
+                </label>
+                <label>
+                  Office level
+                  <select {...field("level")}>
+                    <option value="local">Local</option>
+                    <option value="state">State</option>
+                    <option value="federal">Federal / national</option>
+                  </select>
+                </label>
+                <label>
+                  Office status
+                  <select {...field("officeStatus")}>
+                    {Object.entries(officeLabels).map(([id, label]) => (
+                      <option key={id} value={id}>
+                        {label}
+                      </option>
+                    ))}
+                  </select>
+                </label>
+                {["candidate", "past-candidate"].includes(
+                  form.officeStatus,
+                ) && (
+                  <label>
+                    Campaign election year
+                    <input
+                      required
+                      type="number"
+                      min={1900}
+                      max={2100}
+                      {...field("campaignYear")}
+                    />
+                  </label>
+                )}
+                <label>
+                  Profile information accurate as of
+                  <input required type="date" {...field("asOf")} />
+                </label>
+                <label>
+                  Office / profile source URL
+                  <input
+                    required
+                    type="url"
+                    pattern="https://.*"
+                    maxLength={1000}
+                    {...field("profileSource")}
+                  />
+                </label>
+                <label>
+                  Documented descent
+                  <select {...field("identityCategory")}>
+                    {Object.entries(identityLabels).map(([id, name]) => (
+                      <option key={id} value={id}>
+                        {name}
+                      </option>
+                    ))}
+                  </select>
+                  <small>Unknown stays unknown, not non-Asian.</small>
+                </label>
+                <label>
+                  Heritage description
+                  <input maxLength={500} {...field("heritage")} />
+                </label>
+                <label className="span-two">
+                  Ancestry source URL{" "}
+                  {form.identityCategory === "unverified"
+                    ? "(optional)"
+                    : "(required)"}
+                  <input
+                    type="url"
+                    required={form.identityCategory !== "unverified"}
+                    pattern="https://.*"
+                    maxLength={1000}
+                    {...field("identitySource")}
+                  />
+                </label>
+                <label className="span-two">
+                  Why include this public official?
+                  <textarea
+                    required
+                    minLength={10}
+                    maxLength={1000}
+                    rows={2}
+                    {...field("inclusion")}
+                  />
+                </label>
+              </div>
+            </fieldset>
+            <label className="checkbox-field">
+              <input
+                type="checkbox"
+                checked={profileOnly}
+                onChange={(event) => {
+                  setProfileOnly(event.target.checked);
+                  if (event.target.checked)
+                    setForm((current) => ({ ...current, replacesId: "" }));
+                  submissionId.current = crypto.randomUUID();
+                }}
+              />
+              I am adding profile information only; I am not claiming a response
+              exists.
+            </label>
+            {!profileOnly && (
+              <fieldset>
+                <legend>Reaction and evidence</legend>
+                <div className="form-grid">
+                  <label className="span-two">
+                    Short factual title
+                    <input
+                      required
+                      minLength={5}
+                      maxLength={180}
+                      {...field("title")}
+                    />
+                  </label>
+                  <label className="span-two">
+                    What did they say or do?
+                    <textarea
+                      required
+                      minLength={20}
+                      maxLength={5000}
+                      rows={4}
+                      {...field("content")}
+                    />
+                  </label>
+                  <label>
+                    Reaction type
+                    <select {...field("reactionKind")}>
+                      <option value="statement">Public statement</option>
+                      <option value="action">Documented action</option>
+                      <option value="commitment">
+                        Announced commitment, not completed
+                      </option>
+                    </select>
+                  </label>
+                  {form.reactionKind !== "statement" && (
+                    <label className="checkbox-field span-two">
+                      <input
+                        type="checkbox"
+                        checked={includesStatement}
+                        onChange={(event) => {
+                          setIncludesStatement(event.target.checked);
+                          submissionId.current = crypto.randomUUID();
+                        }}
+                      />
+                      The cited evidence also documents an explicit public
+                      statement, not just attendance or an action.
+                    </label>
+                  )}
+                  <label>
+                    Reaction date
+                    <input
+                      required
+                      type="date"
+                      min="2026-11-25"
+                      {...field("date")}
+                    />
+                  </label>
+                  <label>
+                    Exact time, if known
+                    <input type="time" {...field("time")} />
+                    <small>
+                      Leave blank if the source only establishes a day.
+                    </small>
+                  </label>
+                  <label>
+                    Source timezone
+                    <select {...field("timeZone")}>
+                      {timezones.map((zone) => (
+                        <option key={zone} value={zone}>
+                          {zone.replaceAll("_", " ")}
+                        </option>
+                      ))}
+                    </select>
+                  </label>
+                  <label className="span-two">
+                    How are the date and time supported?
+                    <textarea
+                      required
+                      minLength={5}
+                      maxLength={1500}
+                      rows={2}
+                      {...field("dateNote")}
+                    />
+                  </label>
+                  <label className="span-two">
+                    Main public evidence URL
+                    <input
+                      required
+                      type="url"
+                      pattern="https://.*"
+                      maxLength={1000}
+                      {...field("sourceUrl")}
+                    />
+                  </label>
+                  <label className="span-two">
+                    Additional evidence URLs (optional; up to 5, one per line)
+                    <textarea
+                      maxLength={5000}
+                      rows={2}
+                      {...field("evidenceUrls")}
+                    />
+                  </label>
+                  {form.politicianId && (
+                    <label className="span-two">
+                      Does this correct an existing reaction?
+                      <select {...field("replacesId")}>
+                        <option value="">
+                          No—add a new datapoint and keep existing information
+                        </option>
+                        {data.events
+                          .filter(
+                            (event) => event.personId === form.politicianId,
+                          )
+                          .map((event) => (
+                            <option
+                              key={event.id}
+                              value={event.communityId ?? event.id}
+                            >
+                              {event.title}
+                            </option>
+                          ))}
+                      </select>
+                      <small>
+                        A correction replaces only that datapoint, and only
+                        after approval.
+                      </small>
+                    </label>
+                  )}
+                </div>
+              </fieldset>
+            )}
+          </>
+        ) : (
+          <>
+            <label>
+              Which published information is incorrect?
+              <select
+                required
+                value={target}
+                onChange={(event) => {
+                  setTarget(event.target.value);
+                  submissionId.current = crypto.randomUUID();
+                }}
+              >
+                <option value="">Choose one profile or reaction</option>
+                {data.people.map((person) => (
+                  <optgroup key={person.id} label={person.name}>
+                    <option value={`profile-${person.id}`}>
+                      {person.name} — profile
+                    </option>
+                    {data.events
+                      .filter((event) => event.personId === person.id)
+                      .map((event) => (
+                        <option
+                          key={event.id}
+                          value={event.communityId ?? event.id}
+                        >
+                          {person.name} — {event.title}
+                        </option>
+                      ))}
+                  </optgroup>
+                ))}
+              </select>
+            </label>
+            <label>
+              Explain the specific error
+              <textarea
+                required
+                minLength={20}
+                maxLength={2000}
+                rows={4}
+                value={reason}
+                onChange={(event) => {
+                  setReason(event.target.value);
+                  submissionId.current = crypto.randomUUID();
+                }}
+              />
+            </label>
+            <label>
+              Supporting evidence URLs (optional; up to 5)
+              <textarea
+                maxLength={5000}
+                rows={2}
+                value={reportEvidence}
+                onChange={(event) => {
+                  setReportEvidence(event.target.value);
+                  submissionId.current = crypto.randomUUID();
+                }}
+              />
+            </label>
+            <p className="small-note">
+              This report goes only to moderation. It does not automatically
+              remove information or publish an accusation.
+            </p>
+          </>
+        )}
+        <label className="checkbox-field">
+          <input
+            required
+            type="checkbox"
+            checked={consent}
+            onChange={(event) => setConsent(event.target.checked)}
+          />
+          <span>
+            I used public-source evidence and included no personal contact
+            details, minors' identities or graphic content. I understand the
+            proposal stays nonpublic until moderator approval.
+          </span>
+        </label>
+        {error && (
+          <p className="form-error" role="alert">
+            <AlertCircle size={18} />
+            {error}
+          </p>
+        )}
+        {receipt && (
+          <p className="form-success" role="status">
+            <Check size={18} />
+            {receipt}
+          </p>
+        )}
+        <button
+          className="button yellow"
+          type="submit"
+          disabled={!reviewConnected || busy}
+        >
+          {busy ? <LoaderCircle size={17} /> : <LockKeyhole size={17} />}Send
+          for private review
+        </button>
+      </form>
     </section>
   );
 }

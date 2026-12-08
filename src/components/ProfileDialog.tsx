@@ -188,6 +188,12 @@ export function ProfileDialog({
             </div>
             <h4>{event.title}</h4>
             <p>{event.summary}</p>
+            {(event.kind === "statement" || event.publicStatement) && (
+              <small className="statement-note">
+                Includes a sourced public statement; this politician counts once
+                on the map.
+              </small>
+            )}
             <div className="source-chips">
               {event.sourceIds.map((id) => {
                 const source = data.sources.find((item) => item.id === id);

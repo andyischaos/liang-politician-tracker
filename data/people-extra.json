@@ -1,0 +1,484 @@
+[
+  {
+    "id": "ami-bera",
+    "name": "Ami Bera",
+    "identity": {
+      "category": "asian",
+      "heritage": "Indian descent",
+      "sourceIds": ["bera-bio"],
+      "note": "Official biography explicitly describes Bera as the son of Indian immigrants."
+    },
+    "offices": [
+      {
+        "title": "U.S. Representative · CA-06",
+        "region": "CA",
+        "level": "federal",
+        "status": "current",
+        "asOf": "2026-12-07",
+        "sourceIds": ["house-2026", "bera-bio"],
+        "note": "District and current House membership checked against the official December 3, 2026 XML."
+      }
+    ],
+    "inclusion": "Asian-American federal representative; response research has not yet been completed.",
+    "website": "https://bera.house.gov/"
+  },
+  {
+    "id": "ro-khanna",
+    "name": "Ro Khanna",
+    "identity": {
+      "category": "asian",
+      "heritage": "Indian descent",
+      "sourceIds": ["khanna-bio"],
+      "note": "The official biography explicitly documents that both parents immigrated from India."
+    },
+    "offices": [
+      {
+        "title": "U.S. Representative · CA-17",
+        "region": "CA",
+        "level": "federal",
+        "status": "current",
+        "asOf": "2026-12-07",
+        "sourceIds": ["house-2026", "khanna-bio"],
+        "note": "The represented district is confirmed by the official current member XML and biography, not birthplace."
+      }
+    ],
+    "inclusion": "Asian-American federal representative; response research has not yet been completed.",
+    "website": "https://khanna.house.gov/"
+  },
+  {
+    "id": "derek-tran",
+    "name": "Derek Tran",
+    "identity": {
+      "category": "asian",
+      "heritage": "Vietnamese descent",
+      "sourceIds": ["tran-bio", "aauc-2025"],
+      "note": "The official biography documents parents who fled Vietnam; the registry explicitly records Vietnamese heritage."
+    },
+    "offices": [
+      {
+        "title": "U.S. Representative · CA-45",
+        "region": "CA",
+        "level": "federal",
+        "status": "current",
+        "asOf": "2026-12-07",
+        "sourceIds": ["house-2026", "tran-bio"],
+        "note": "Official current sources confirm CA-45, correcting the older registry's CA-48 entry."
+      }
+    ],
+    "inclusion": "Asian-American federal representative; no conclusion about an incident response is drawn from an office check.",
+    "website": "https://tran.house.gov/"
+  },
+  {
+    "id": "dave-min",
+    "name": "Dave Min",
+    "identity": {
+      "category": "asian",
+      "heritage": "Korean descent",
+      "sourceIds": ["aauc-2025"],
+      "note": "Explicit Korean heritage field in the attributed registry; not inferred from name or caucus."
+    },
+    "offices": [
+      {
+        "title": "U.S. Representative · CA-47",
+        "region": "CA",
+        "level": "federal",
+        "status": "current",
+        "asOf": "2026-12-07",
+        "sourceIds": ["house-2026"],
+        "note": "Current membership and represented district checked against the official House XML."
+      }
+    ],
+    "inclusion": "Asian-American federal representative; response research is not yet complete.",
+    "website": "https://min.house.gov/"
+  },
+  {
+    "id": "young-kim",
+    "name": "Young Kim",
+    "identity": {
+      "category": "asian",
+      "heritage": "Korean descent",
+      "sourceIds": ["aauc-2025"],
+      "note": "Explicit Korean heritage field in the attributed registry."
+    },
+    "offices": [
+      {
+        "title": "U.S. Representative · CA-40",
+        "region": "CA",
+        "level": "federal",
+        "status": "current",
+        "asOf": "2026-12-07",
+        "sourceIds": ["house-2026"],
+        "note": "Current membership and district checked against official House XML."
+      }
+    ],
+    "inclusion": "Asian-American federal representative included across party lines; not an assertion about a response.",
+    "website": "https://youngkim.house.gov/"
+  },
+  {
+    "id": "mark-takano",
+    "name": "Mark Takano",
+    "identity": {
+      "category": "asian",
+      "heritage": "Japanese descent",
+      "sourceIds": ["aauc-2025"],
+      "note": "Explicit Japanese heritage field in the attributed registry."
+    },
+    "offices": [
+      {
+        "title": "U.S. Representative · CA-39",
+        "region": "CA",
+        "level": "federal",
+        "status": "current",
+        "asOf": "2026-12-07",
+        "sourceIds": ["house-2026"],
+        "note": "Current represented district confirmed in official House XML."
+      }
+    ],
+    "inclusion": "Asian-American federal representative; a source-backed roster addition, not a response claim.",
+    "website": "https://takano.house.gov/"
+  },
+  {
+    "id": "ted-lieu",
+    "name": "Ted Lieu",
+    "identity": {
+      "category": "asian",
+      "heritage": "Taiwanese descent",
+      "sourceIds": ["aauc-2025"],
+      "note": "Explicit Taiwanese heritage field in the attributed registry."
+    },
+    "offices": [
+      {
+        "title": "U.S. Representative · CA-36",
+        "region": "CA",
+        "level": "federal",
+        "status": "current",
+        "asOf": "2026-12-07",
+        "sourceIds": ["house-2026"],
+        "note": "The present represented district is verified independently of any incoming leadership role."
+      }
+    ],
+    "inclusion": "Asian-American federal representative; response research has not yet been completed.",
+    "website": "https://lieu.house.gov/"
+  },
+  {
+    "id": "vince-fong",
+    "name": "Vince Fong",
+    "identity": {
+      "category": "asian",
+      "heritage": "Chinese descent",
+      "sourceIds": ["aauc-2025"],
+      "note": "Explicit Chinese heritage field in the attributed registry."
+    },
+    "offices": [
+      {
+        "title": "U.S. Representative · CA-20",
+        "region": "CA",
+        "level": "federal",
+        "status": "current",
+        "asOf": "2026-12-07",
+        "sourceIds": ["house-2026"],
+        "note": "Current district and membership checked against official House XML."
+      }
+    ],
+    "inclusion": "Asian-American federal representative included across party lines; response status remains unresearched.",
+    "website": "https://fong.house.gov/"
+  },
+  {
+    "id": "shri-thanedar",
+    "name": "Shri Thanedar",
+    "identity": {
+      "category": "asian",
+      "heritage": "Indian descent",
+      "sourceIds": ["aauc-2025"],
+      "note": "Explicit Indian heritage field in the attributed registry."
+    },
+    "offices": [
+      {
+        "title": "U.S. Representative · MI-13",
+        "region": "MI",
+        "level": "federal",
+        "status": "current",
+        "asOf": "2026-12-07",
+        "sourceIds": ["house-2026"],
+        "note": "Michigan association comes from the represented district, not birthplace."
+      }
+    ],
+    "inclusion": "Asian-American federal representative; response research remains incomplete.",
+    "website": "https://thanedar.house.gov/"
+  },
+  {
+    "id": "suhas-subramanyam",
+    "name": "Suhas Subramanyam",
+    "identity": {
+      "category": "asian",
+      "heritage": "Indian descent",
+      "sourceIds": ["aauc-2025"],
+      "note": "Explicit Indian heritage field in the attributed registry."
+    },
+    "offices": [
+      {
+        "title": "U.S. Representative · VA-10",
+        "region": "VA",
+        "level": "federal",
+        "status": "current",
+        "asOf": "2026-12-07",
+        "sourceIds": ["house-2026"],
+        "note": "Current Virginia district checked against the official House XML."
+      }
+    ],
+    "inclusion": "Asian-American federal representative; response research remains incomplete.",
+    "website": "https://subramanyam.house.gov/"
+  },
+  {
+    "id": "raja-krishnamoorthi",
+    "name": "Raja Krishnamoorthi",
+    "identity": {
+      "category": "asian",
+      "heritage": "Indian descent",
+      "sourceIds": ["aauc-2025"],
+      "note": "Explicit Indian heritage field in the attributed registry."
+    },
+    "offices": [
+      {
+        "title": "U.S. Representative · IL-08",
+        "region": "IL",
+        "level": "federal",
+        "status": "current",
+        "asOf": "2026-12-07",
+        "sourceIds": ["house-2026"],
+        "note": "This record verifies the current House office only; no unverified campaign role is added."
+      }
+    ],
+    "inclusion": "Asian-American federal representative; response research has not yet been completed.",
+    "website": "https://krishnamoorthi.house.gov/"
+  },
+  {
+    "id": "pramila-jayapal",
+    "name": "Pramila Jayapal",
+    "identity": {
+      "category": "asian",
+      "heritage": "Indian descent",
+      "sourceIds": ["aauc-2025"],
+      "note": "Explicit Indian heritage field in the attributed registry."
+    },
+    "offices": [
+      {
+        "title": "U.S. Representative · WA-07",
+        "region": "WA",
+        "level": "federal",
+        "status": "current",
+        "asOf": "2026-12-07",
+        "sourceIds": ["house-2026"],
+        "note": "Current district and membership checked against the official House XML."
+      }
+    ],
+    "inclusion": "Asian-American federal representative; no response search conclusion is claimed."
+  },
+  {
+    "id": "doris-matsui",
+    "name": "Doris Matsui",
+    "aliases": ["Doris O. Matsui"],
+    "identity": {
+      "category": "asian",
+      "heritage": "Japanese descent",
+      "sourceIds": ["aauc-2025"],
+      "note": "Explicit Japanese heritage field in the attributed registry."
+    },
+    "offices": [
+      {
+        "title": "U.S. Representative · CA-07",
+        "region": "CA",
+        "level": "federal",
+        "status": "current",
+        "asOf": "2026-12-07",
+        "sourceIds": ["house-2026"],
+        "note": "Official member name Doris O. Matsui and CA-07 checked against current House XML."
+      }
+    ],
+    "inclusion": "Asian-American federal representative; response research remains incomplete.",
+    "website": "https://matsui.house.gov/"
+  },
+  {
+    "id": "bobby-scott",
+    "name": "Bobby Scott",
+    "aliases": ["Robert C. Scott", "Robert C. Bobby Scott"],
+    "identity": {
+      "category": "asian",
+      "heritage": "Filipino and Black heritage",
+      "sourceIds": ["aauc-2025"],
+      "note": "Both Filipino and Black heritage are explicitly recorded in the source; identities are not mutually exclusive."
+    },
+    "offices": [
+      {
+        "title": "U.S. Representative · VA-03",
+        "region": "VA",
+        "level": "federal",
+        "status": "current",
+        "asOf": "2026-12-07",
+        "sourceIds": ["house-2026"],
+        "note": "Official name Robert C. \"Bobby\" Scott and VA-03 verified in current House XML."
+      }
+    ],
+    "inclusion": "Asian-American federal representative; response research remains incomplete.",
+    "website": "https://bobbyscott.house.gov/"
+  },
+  {
+    "id": "linda-lee",
+    "name": "Linda Lee",
+    "identity": {
+      "category": "asian",
+      "heritage": "Korean-American",
+      "sourceIds": ["linda-lee-bio"],
+      "note": "Explicit Korean-American identification in the official Council biography."
+    },
+    "offices": [
+      {
+        "title": "NYC Council Member · District 23",
+        "region": "NY",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-07",
+        "sourceIds": ["linda-lee-bio"],
+        "note": "Current Eastern Queens district and office confirmed on the official Council site."
+      }
+    ],
+    "inclusion": "Asian-American New York City elected official with relevant city jurisdiction; response research is not complete.",
+    "website": "https://council.nyc.gov/linda-lee/"
+  },
+  {
+    "id": "julie-won",
+    "name": "Julie Won",
+    "identity": {
+      "category": "asian",
+      "heritage": "Korean-American",
+      "sourceIds": ["julie-won-bio"],
+      "note": "Explicit Korean-American identification in the official Council biography."
+    },
+    "offices": [
+      {
+        "title": "NYC Council Member · District 26",
+        "region": "NY",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-07",
+        "sourceIds": ["julie-won-bio"],
+        "note": "Current district and office confirmed on the official Council site."
+      }
+    ],
+    "inclusion": "Asian-American New York City elected official with relevant city jurisdiction; no response conclusion is drawn.",
+    "website": "https://council.nyc.gov/julie-won/"
+  },
+  {
+    "id": "shekar-krishnan",
+    "name": "Shekar Krishnan",
+    "identity": {
+      "category": "asian",
+      "heritage": "Indian-American; South Indian parentage",
+      "sourceIds": ["shekar-krishnan-bio"],
+      "note": "Official biography explicitly identifies him as Indian-American and the son of immigrants from South India."
+    },
+    "offices": [
+      {
+        "title": "NYC Council Member · District 25",
+        "region": "NY",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-07",
+        "sourceIds": ["shekar-krishnan-bio"],
+        "note": "Current represented district confirmed on the official Council site."
+      }
+    ],
+    "inclusion": "Asian-American New York City elected official with relevant city jurisdiction; response research remains incomplete.",
+    "website": "https://council.nyc.gov/shekar-krishnan/"
+  },
+  {
+    "id": "mike-johnson",
+    "name": "Mike Johnson",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified by this project",
+      "sourceIds": [],
+      "note": "No ancestry classification is inferred from appearance, name or lack of Asian ancestry research."
+    },
+    "offices": [
+      {
+        "title": "U.S. Representative · LA-04",
+        "region": "LA",
+        "level": "federal",
+        "status": "current",
+        "asOf": "2026-12-07",
+        "sourceIds": ["house-2026"],
+        "note": "Current House office and district verified in official XML; this does not assert a documented incident response."
+      }
+    ],
+    "inclusion": "Prominent national elected official included on a transparent leadership basis; response research is not complete."
+  },
+  {
+    "id": "john-thune",
+    "name": "John Thune",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified by this project",
+      "sourceIds": [],
+      "note": "Ancestry has not been researched for this record; unknown is not labeled non-Asian."
+    },
+    "offices": [
+      {
+        "title": "U.S. Senator · South Dakota; Senate Majority Leader",
+        "region": "SD",
+        "level": "federal",
+        "status": "current",
+        "asOf": "2026-12-07",
+        "sourceIds": ["senate-2026"],
+        "note": "South Dakota and the Majority Leader field confirmed in current Senate XML."
+      }
+    ],
+    "inclusion": "National legislative leadership; no assertion that a response has or has not been made.",
+    "website": "https://www.thune.senate.gov/"
+  },
+  {
+    "id": "kirsten-gillibrand",
+    "name": "Kirsten Gillibrand",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified by this project",
+      "sourceIds": [],
+      "note": "No ancestry inference from a name, appearance or other identity."
+    },
+    "offices": [
+      {
+        "title": "U.S. Senator · New York",
+        "region": "NY",
+        "level": "federal",
+        "status": "current",
+        "asOf": "2026-12-07",
+        "sourceIds": ["senate-2026"],
+        "note": "Current office and represented state confirmed in official Senate XML."
+      }
+    ],
+    "inclusion": "New York's other U.S. senator, included for jurisdiction; response research is not complete.",
+    "website": "https://www.gillibrand.senate.gov/"
+  },
+  {
+    "id": "alexandria-ocasio-cortez",
+    "name": "Alexandria Ocasio-Cortez",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified by this project",
+      "sourceIds": [],
+      "note": "Latino identity, name or appearance alone is not proof of an absence of Asian ancestry."
+    },
+    "offices": [
+      {
+        "title": "U.S. Representative · NY-14",
+        "region": "NY",
+        "level": "federal",
+        "status": "current",
+        "asOf": "2026-12-07",
+        "sourceIds": ["house-2026"],
+        "note": "Current New York City district checked against official House XML."
+      }
+    ],
+    "inclusion": "Prominent New York City federal elected official, included for jurisdiction and public leadership; response research is not complete."
+  }
+]

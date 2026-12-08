@@ -9,12 +9,14 @@
   },
   "scripts": {
     "dev": "vite --host 127.0.0.1",
-    "build": "tsx scripts/validate-data.ts && tsc -b && vite build && node scripts/copy-licenses.mjs",
+    "build": "tsx scripts/validate-data.ts && tsc -b && tsc -p worker/tsconfig.json && vite build && node scripts/copy-licenses.mjs",
     "preview": "vite preview --host 127.0.0.1",
     "validate": "tsx scripts/validate-data.ts",
     "test": "vitest run",
     "test:e2e": "playwright test",
-    "sync:submissions": "tsx scripts/sync-submissions.ts"
+    "api:dev": "wrangler dev --local --ip 127.0.0.1 --port 8787",
+    "api:migrate:local": "wrangler d1 migrations apply liang-private-review --local",
+    "api:deploy": "wrangler deploy"
   },
   "dependencies": {
     "d3-geo": "^3.1.1",
@@ -36,6 +38,7 @@
     "@types/d3-zoom": "^3.0.0",
     "@types/geojson": "^7946.0.16",
     "@types/node": "^22.19.0",
+    "@cloudflare/workers-types": "^5.20261207.1",
     "@js-temporal/polyfill": "^0.5.1",
     "@types/react": "^19.2.0",
     "@types/react-dom": "^19.2.0",
@@ -46,6 +49,7 @@
     "typescript": "~5.9.3",
     "vite": "^7.3.1",
     "vitest": "^4.0.8",
-    "prettier": "^3.6.2"
+    "prettier": "^3.6.2",
+    "wrangler": "^4.171.1"
   }
 }

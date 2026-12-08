@@ -12,8 +12,9 @@ import {
   X,
 } from "lucide-react";
 import { dataset as starterData } from "./lib/dataset";
-import { communityData } from "./lib/community-data";
-import { mergedDataset } from "./lib/community-dataset";
+import { withPublishedData } from "./lib/published-dataset";
+import { loadPublished, reviewConnected } from "./lib/review-api";
+import type { PublishedData } from "../shared/private-review";
 import { regions } from "./lib/regions";
 import {
   emptyFilters,
@@ -24,6 +25,7 @@ import {
   officeLabels,
   responseStatus,
   summarize,
+  statementCounts,
   type Filters,
 } from "./lib/tracker";
 import { StateMap } from "./components/StateMap";
@@ -31,10 +33,6 @@ import { ProfileDialog } from "./components/ProfileDialog";
 import { Contributions } from "./components/Contributions";
 
 const REPO = "https://github.com/andyischaos/liang-politician-tracker";
-const data = mergedDataset(starterData, communityData);
-const totals = summarize(data);
-const portraitSource =
-  "https://www.committee100.org/wp-content/uploads/2026/12/Screenshot-2026-12-05-at-4.19.38-PM-1.png";
 const regionOptions = Object.entries(regions)
   .filter(([id]) => id !== "US")
   .sort((a, b) => a[1].localeCompare(b[1]));
@@ -89,6 +87,16 @@ function Modal({
 }
 
 export default function TrackerApp() {
+  const [published, setPublished] = useState<PublishedData>({
+    records: [],
+    suppressedStarterIds: [],
+  });
+  const [loadError, setLoadError] = useState("");
+  const data = useMemo(
+    () => withPublishedData(starterData, published),
+    [published],
+  );
+  const totals = summarize(data);
   const [filters, setFilters] = useState<Filters>(emptyFilters);
   const [selectedId, setSelectedId] = useState(personHash);
   const [modal, setModal] = useState<"about" | "filters" | null>(null);
@@ -99,6 +107,17 @@ export default function TrackerApp() {
     () => window.matchMedia("(max-width: 760px)").matches,
   );
   useEffect(() => {
+    if (reviewConnected) {
+      loadPublished()
+        .then(setPublished)
+        .catch((error: unknown) =>
+          setLoadError(
+            error instanceof Error
+              ? error.message
+              : "The admitted community record could not be loaded.",
+          ),
+        );
+    }
     const update = () => setSelectedId(personHash());
     window.addEventListener("hashchange", update);
     const media = window.matchMedia("(max-width: 760px)");
@@ -118,28 +137,9 @@ export default function TrackerApp() {
       filterPeople(data.people, filters, data).sort((a, b) =>
         a.name.localeCompare(b.name),
       ),
-    [filters],
+    [filters, data],
   );
-  const counts = useMemo(() => {
-    const matches = filterPeople(data.people, { ...filters, region: "" }, data);
-    const value: Record<string, number> = {};
-    for (const person of matches)
-      for (const region of new Set(
-        person.offices
-          .filter(
-            (office) =>
-              (!filters.level || office.level === filters.level) &&
-              (!filters.officeStatus ||
-                office.status === filters.officeStatus ||
-                (filters.officeStatus === "candidate" &&
-                  office.status === "past-candidate")),
-          )
-          .map((office) => office.region),
-      )) {
-        value[region] = (value[region] ?? 0) + 1;
-      }
-    return value;
-  }, [filters]);
+  const counts = useMemo(() => statementCounts(data, filters), [filters, data]);
   const pageSize = 4;
   const pages = Math.max(1, Math.ceil(results.length / pageSize));
   const currentPage = Math.min(page, pages);
@@ -172,12 +172,16 @@ export default function TrackerApp() {
       </a>
       <div className="overview-screen">
         <header className="site-header">
-          <a className="brand" href="#top" aria-label="The Liang Record home">
+          <a
+            className="brand"
+            href="#top"
+            aria-label="Liang's politician tracker home"
+          >
             <span className="brand-symbol" aria-hidden="true">
-              L<span>R</span>
+              L<span>T</span>
             </span>
             <span>
-              THE LIANG <b>RECORD</b>
+              Liang's <b>politician tracker</b>
               <small>PUBLIC SERVICE. PUBLIC ACCOUNTABILITY.</small>
             </span>
           </a>
@@ -186,15 +190,15 @@ export default function TrackerApp() {
               <Info size={15} />
               <span>About</span>
             </button>
-            <a className="nav-link queue-link" href="#pending">
-              Pending{" "}
-              <span className="count-badge">
-                {communityData.pending.length}
-              </span>
+            <a
+              className="nav-link"
+              href={`${import.meta.env.BASE_URL}moderate/`}
+            >
+              Moderate
             </a>
             <a className="button yellow header-submit" href="#contribute">
               <Plus size={16} />
-              <span>Submit a datapoint</span>
+              <span>Submit a data point</span>
             </a>
           </nav>
         </header>
@@ -214,17 +218,15 @@ export default function TrackerApp() {
               fetchPriority="high"
             />
             <figcaption>
-              <a
-                href={portraitSource}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                Photo: Committee of 100
-              </a>
+              In loving memory
+              <br />
+              Jacky Jie Cai Liang
             </figcaption>
           </figure>
           <div className="purpose-copy">
-            <span className="eyebrow">In memory of Jacky Jie Cai Liang</span>
+            <span className="eyebrow">
+              Remembering Jacky. Recording the response.
+            </span>
             <h1>
               A public record of politicians’
               <br className="desktop-break" /> responses. Not assumptions.
@@ -234,7 +236,10 @@ export default function TrackerApp() {
               Jie Cai Liang’s death.
             </p>
             <p className="civic-stance">
-              <strong>Private people have the freedom to remain silent.</strong>{" "}
+              <strong>
+                Non-politician civilians, even celebrities, have the freedom to
+                remain silent.
+              </strong>{" "}
               We ask public officials for accountability because serving the
               public is their responsibility.
             </p>
@@ -428,14 +433,16 @@ export default function TrackerApp() {
             />
             <div className="map-footnote">
               Alaska & Hawaii are insets. DC, national and territorial roles are
-              in the selector. Color shows coverage, not a rating.
+              in the selector. Each politician with a sourced public statement
+              counts once. Attendance alone does not count.
             </div>
           </section>
         </main>
         <div className="overview-footer">
           <span>
-            Source starter checked {formatDate(starterData.meta.researchAsOf)} ·
-            Admission is not independent fact-checking.
+            {loadError
+              ? `Community updates unavailable: ${loadError} Showing the source starter.`
+              : `Source starter checked ${formatDate(starterData.meta.researchAsOf)} · Admission is not independent fact-checking.`}
           </span>
           <a href="#contribute">
             Help fill a gap <ArrowDown size={12} />
@@ -446,13 +453,12 @@ export default function TrackerApp() {
       <Contributions
         defaultName={contributionName}
         reportId={reportId}
-        people={data.people}
-        records={communityData.records}
+        data={data}
       />
       <footer className="site-footer">
         <span>
-          The Liang Record · Not affiliated with the family or any public
-          office.
+          Liang's politician tracker · Not affiliated with the family or any
+          public office.
         </span>
         <a href={REPO} target="_blank" rel="noopener noreferrer">
           Code, data & design on GitHub <ArrowUpRight size={13} />
@@ -568,10 +574,10 @@ export default function TrackerApp() {
             <h3>Public service, public accountability.</h3>
             <p>
               We respect non-politicians' freedom to remain silent, for whatever
-              reason. We do not track private people, celebrities or relatives.
-              We ask politicians for accountability because public service is
-              their responsibility: a civic expectation, not a claim of a
-              universal legal duty. No private contact details, harassment,
+              reason. We do not track non-politician civilians, even
+              celebrities. We ask politicians for accountability because public
+              service is their responsibility: a civic expectation, not a claim
+              of a universal legal duty. No private contact details, harassment,
               ethnic blame or moral leaderboards belong here.
             </p>
             <h3>Missing research is not evidence of silence.</h3>
@@ -601,14 +607,15 @@ export default function TrackerApp() {
               jurisdiction, leadership or a documented response. Inclusion is
               not evidence of wrongdoing or a different obligation.
             </p>
-            <h3>Simple, public human review.</h3>
+            <h3>Direct forms, nonpublic review.</h3>
             <p>
-              Contributors use guided GitHub Issue Forms. A free GitHub sign-in
-              is required, not coding. Proposals enter the public pending pool.
-              Only trusted maintainers can admit exact, reviewed content. Later
-              issue edits require fresh review and cannot silently rewrite
-              admitted records. Error reports do not automatically remove
-              information. No IP voting, image uploads or separate backend.
+              No GitHub sign-in is needed to submit a data point or report an
+              error. Proposals and evidence links enter a nonpublic moderation
+              queue. A shared code is checked on the server and gives moderators
+              a short-lived session. Only approved datapoints become public.
+              Reports do not automatically remove information. Corrections never
+              overwrite an admitted record before approval. No IP votes or file
+              uploads.
             </p>
             <p>
               <a

@@ -83,6 +83,7 @@ export const eventSchema = z
     date: isoDate,
     dateNote: z.string().min(1),
     kind: z.enum(["statement", "action", "commitment"]),
+    publicStatement: z.boolean().optional(),
     title: z.string().min(1),
     summary: z.string().min(1),
     evidence: z.enum(["primary", "reported", "community"]),

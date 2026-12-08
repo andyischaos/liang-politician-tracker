@@ -4,7 +4,7 @@
 
 This is a non-exhaustive record of politicians' public responses to the death of Jacky Jie Cai Liang. It is not a moral score, accusation, ethnicity-based obligation or official finding.
 
-Private people—including actors, relatives and other non-politicians—have the freedom to remain silent for whatever reason. They are not tracked here. The project asks politicians for accountability because serving the public is their responsibility, an editorial civic expectation rather than a universal legal claim.
+Non-politician civilians, even celebrities, have the freedom to remain silent for whatever reason. They are not tracked here. The project asks politicians for accountability because serving the public is their responsibility, an editorial civic expectation rather than a universal legal claim.
 
 Inclusion can reflect a public office, relevant jurisdiction, leadership or a documented response. It is not evidence of wrongdoing. No private contact information, harassment features, graphic material or minors' identities are included.
 
@@ -32,18 +32,24 @@ Ancestry needs explicit reliable biographical evidence or self-identification. I
 
 ## Starting dataset
 
-The deliberately small source-reading seed contains 20 profiles, 16 entries for 10 politicians, seven represented states plus national roles, and 10 politicians not yet researched for responses. The initial reading and extraction were assisted by Copilot on **December 7, 2026** and await human review. Coverage expansion belongs to contributors, not an automated mass collection claim.
+The source-reading roster now contains 41 profiles, 16 entries for 10 politicians, eleven represented states plus national roles, and 31 politicians not yet researched for responses. Source reading and extraction were assisted by Copilot on **December 7, 2026** and await human review. The expansion checks current House/Senate XML, explicit heritage fields and selected official biographies; it is not an exhaustive census or a completed response search for the added profiles.
 
 Selected heritage facts come from the explicit fields in AAUC's public 2025 elected-official registry, which AAUC attributes to APAICS. That registry's last edit date is not a new office check. Separate official House/Senate XML, state/local office pages and biographies support the seeded office/status and jurisdiction facts. Missing identity evidence stays unverified.
 
 Sources are attributed individually in `data/sources.json`. No copyright or license to the original registry compilation, news reporting or biographies is asserted. Only the small attributed factual seed and original summaries are used, not complete articles or an entire source database.
 
-## Public proposals and human review
+## Map encoding
 
-Visitors use GitHub's guided forms; a free GitHub sign-in is required. Proposals and evidence links are public. There is no separate backend, upload storage, IP voting or automatic takedown threshold.
+The gray-to-yellow gradient shows the count of distinct politicians with at least one sourced public statement in the current search/filter view, not the number of profiles or entries. Each politician counts once per represented jurisdiction. Explicit sourced public remarks within an action/commitment entry can count through the separate `publicStatement` field; attendance or an action alone cannot. Other response types remain visible in profiles. National roles do not color a birthplace state.
 
-GitHub Actions builds a public pending snapshot from real issues. Invalid forms show clarification errors and cannot be approved. Only an authenticated trusted repository maintainer can admit exact content through the documented review commands.
+The maximum is recalculated from the current state counts; legend endpoints and accessible state labels give actual values. Zero means no public statement documented in this filtered dataset—not proof of silence.
 
-An approval includes the reviewed body hash and GitHub comment timestamp. Later issue edits stay pending and cannot silently rewrite admitted records. Versioned revisions and review history preserve the audit trail. Admission is an editorial review decision, not a guarantee of independent fact-checking.
+## Nonpublic proposals and moderation
 
-Reports create review items. Reviewing one disputed datapoint does not remove a politician's other accepted information. Website snapshots can lag a newly opened issue while Actions rebuilds; the linked GitHub queue is the live source. Deployment timestamps are never substituted for research dates.
+Visitors submit direct forms without a GitHub account or contact details. Proposals, reports and evidence links stay in a nonpublic D1 database. No pending queue is exported into public source, GitHub Issues, static JSON, frontend bundles or workflow artifacts.
+
+Moderation requires a server-verified shared code and signed short-lived session; hiding an interface or checking a frontend constant is not authentication. Requests are origin checked, inputs are validated and modest hourly spam limits use keyed network tokens without storing raw IPs. There are no public IP votes, automatic thresholds or file uploads.
+
+Only a moderator can admit an immutable datapoint. Content-hash and transactional state checks bind approval to reviewed content and prevent competing corrections from overwriting newer decisions. The public API returns only admitted information and explicit starter-event withdrawals. Admission is an editorial decision, not independent fact-checking.
+
+Reports create nonpublic review items, not public accusations or automatic removals. Reviewing one disputed datapoint preserves a politician's other accepted information. Build timestamps are never substituted for source-research dates.

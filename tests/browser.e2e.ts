@@ -1,7 +1,16 @@
 import { expect, test, devices } from "@playwright/test";
 import AxeBuilder from "@axe-core/playwright";
 import { mkdir } from "node:fs/promises";
+import { readFileSync } from "node:fs";
 import path from "node:path";
+const starterCount = ["people.json", "people-extra.json"].reduce(
+  (total, file) =>
+    total +
+    JSON.parse(
+      readFileSync(new URL(`../data/${file}`, import.meta.url), "utf8"),
+    ).length,
+  0,
+);
 
 for (const viewport of [
   { width: 1280, height: 720 },
@@ -12,7 +21,16 @@ for (const viewport of [
   }) => {
     await page.setViewportSize(viewport);
     await page.goto("./");
-    await expect(page.locator(".politician-row")).toHaveCount(20);
+    await expect(page.locator(".politician-row")).toHaveCount(starterCount);
+    await expect(page).toHaveTitle("Liang's politician tracker");
+    await expect(page.locator(".portrait figcaption")).toContainText(
+      "In loving memory",
+    );
+    expect(
+      await page
+        .locator(".portrait img")
+        .evaluate((image) => image.getBoundingClientRect().width),
+    ).toBeGreaterThan(150);
     const portrait = page.getByAltText("Portrait of Jacky Jie Cai Liang");
     await expect(portrait).toBeVisible();
     expect(
@@ -147,30 +165,94 @@ for (const width of [360, 390]) {
     await context.close();
   });
 }
-test("guided contributions disclose GitHub sign-in and link to real forms; the queue never fakes saved state", async ({
+test("direct forms need no GitHub account and moderation does not show a public pending pool", async ({
   page,
 }) => {
   await page.goto("./#contribute");
   await expect(page.locator("#contribute")).toContainText(
-    "A free GitHub sign-in is required. No coding is needed.",
+    "No GitHub account needed",
   );
-  for (const [label, template] of [
-    ["Open the guided form", "response.yml"],
-    ["Propose a profile", "politician.yml"],
-    ["Request a correction", "correction.yml"],
-  ]) {
-    const href = await page
-      .getByRole("link", { name: label, exact: true })
-      .getAttribute("href");
-    const url = new URL(href!);
-    expect(url.origin).toBe("https://github.com");
-    expect(url.searchParams.get("template")).toBe(template);
-  }
-  await expect(page.locator("#pending")).toContainText(
-    "GitHub is the live source",
-  );
+  await expect(
+    page.getByRole("button", { name: /Submit a data point/ }),
+  ).toBeVisible();
+  await expect(
+    page.getByRole("button", { name: /Report a specific error/ }),
+  ).toBeVisible();
+  await expect(page.locator("#pending")).toHaveCount(0);
+  await expect(
+    page.getByRole("link", { name: "Moderate", exact: true }),
+  ).toHaveAttribute("href", "/liang-politician-tracker/moderate/");
   const scan = await new AxeBuilder({ page })
     .withTags(["wcag2a", "wcag2aa", "wcag21aa"])
     .analyze();
   expect(scan.violations).toEqual([]);
+});
+test("moderation shell requires the real server session before showing any queue", async ({
+  page,
+}) => {
+  await page.goto("./moderate/");
+  await expect(
+    page.getByRole("heading", { name: "Moderation", exact: true }),
+  ).toBeVisible();
+  await expect(page.locator(".moderation-item")).toHaveCount(0);
+  await page
+    .getByLabel("Moderation code", { exact: true })
+    .fill("not-the-moderator-code");
+  await page.getByRole("button", { name: "Sign in", exact: true }).click();
+  await expect(page.getByRole("alert")).toContainText("not correct");
+  await expect(page.locator(".moderation-item")).toHaveCount(0);
+  await page
+    .getByLabel("Moderation code", { exact: true })
+    .fill("LOCAL-TEST-ONLY-NOT-A-PRODUCTION-ACCESS-CODE");
+  await page.getByRole("button", { name: "Sign in", exact: true }).click();
+  await expect(
+    page.getByRole("button", { name: "Sign out", exact: true }),
+  ).toBeVisible();
+  expect(
+    await page.evaluate(() => localStorage.length + sessionStorage.length),
+  ).toBe(0);
+  await page.reload();
+  await expect(
+    page.getByRole("button", { name: "Sign in", exact: true }),
+  ).toBeVisible();
+  await expect(page.locator(".moderation-item")).toHaveCount(0);
+});
+test("a visitor can save a direct form while its content stays out of the public record", async ({
+  page,
+}) => {
+  await page.goto("./#contribute");
+  await page
+    .getByRole("combobox", { name: "Politician", exact: true })
+    .selectOption("andy-kim");
+  const marker = `NONPUBLIC-BROWSER-FIXTURE-${Date.now()}`;
+  await page.getByLabel("Short factual title", { exact: true }).fill(marker);
+  await page
+    .getByLabel("What did they say or do?", { exact: true })
+    .fill(
+      "This fictional local browser test must stay in the isolated private test queue.",
+    );
+  await page.getByLabel("Reaction date", { exact: true }).fill("2026-12-05");
+  await page
+    .getByLabel("How are the date and time supported?", { exact: true })
+    .fill(
+      "The isolated test fixture establishes only a date, not an exact time.",
+    );
+  await page
+    .getByLabel("Main public evidence URL", { exact: true })
+    .fill("https://example.org/browser-fixture");
+  await page
+    .getByRole("checkbox", { name: /I used public-source evidence/ })
+    .check();
+  await page
+    .getByRole("button", { name: "Send for private review", exact: true })
+    .click();
+  await expect(
+    page
+      .getByRole("status")
+      .filter({ hasText: "Saved for private moderator review" }),
+  ).toBeVisible();
+  const published = await (
+    await fetch("http://127.0.0.1:8787/v1/public")
+  ).text();
+  expect(published).not.toContain(marker);
 });

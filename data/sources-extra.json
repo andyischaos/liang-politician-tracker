@@ -1,0 +1,56 @@
+[
+  {
+    "id": "bera-bio",
+    "title": "About Representative Ami Bera",
+    "publisher": "Office of Representative Ami Bera",
+    "url": "https://bera.house.gov/about",
+    "type": "official",
+    "accessedOn": "2026-12-07",
+    "note": "Full official biography read. Confirms CA-06 and explicitly describes Bera as the son of Indian immigrants."
+  },
+  {
+    "id": "khanna-bio",
+    "title": "Official biography of Representative Ro Khanna",
+    "publisher": "Office of Representative Ro Khanna",
+    "url": "https://khanna.house.gov/about/about-rep-khanna",
+    "type": "official",
+    "accessedOn": "2026-12-07",
+    "note": "Full official biography read. Confirms CA-17 and explicitly describes both parents' immigration from India."
+  },
+  {
+    "id": "tran-bio",
+    "title": "About Representative Derek Tran",
+    "publisher": "Office of Representative Derek Tran",
+    "url": "https://tran.house.gov/about",
+    "type": "official",
+    "accessedOn": "2026-12-07",
+    "note": "Full official biography read. Confirms CA-45 and parents who fled Vietnam. Birthplace is not treated as sufficient ancestry evidence."
+  },
+  {
+    "id": "linda-lee-bio",
+    "title": "Linda Lee — District 23 biography",
+    "publisher": "New York City Council",
+    "url": "https://council.nyc.gov/linda-lee/",
+    "type": "official",
+    "accessedOn": "2026-12-07",
+    "note": "Official current biography read. Confirms District 23 representation and explicitly identifies Lee as Korean-American."
+  },
+  {
+    "id": "julie-won-bio",
+    "title": "Julie Won — District 26 biography",
+    "publisher": "New York City Council",
+    "url": "https://council.nyc.gov/julie-won/",
+    "type": "official",
+    "accessedOn": "2026-12-07",
+    "note": "Official current biography read. Confirms District 26 representation and explicitly identifies Won as Korean-American."
+  },
+  {
+    "id": "shekar-krishnan-bio",
+    "title": "Shekar Krishnan — District 25 biography",
+    "publisher": "New York City Council",
+    "url": "https://council.nyc.gov/shekar-krishnan/",
+    "type": "official",
+    "accessedOn": "2026-12-07",
+    "note": "Official current biography read. Confirms District 25 representation, Indian-American identity and parents who immigrated from South India."
+  }
+]

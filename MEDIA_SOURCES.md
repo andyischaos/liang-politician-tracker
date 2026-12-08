@@ -5,7 +5,7 @@
 - Local asset: `public/jacky-liang.png`
 - Source supplied by the site owner for publication in this project: https://www.committee100.org/wp-content/uploads/2026/12/Screenshot-2026-12-05-at-4.19.38-PM-1.png
 - Hosted source: Committee of 100.
-- The source is credited next to the portrait. The original image is preserved locally; CSS supplies a respectful display crop.
+- The source and provenance are preserved in this document and the About details. No supplied license or asset metadata requires a visible credit line. The visible caption is the owner's requested memorial. The original image is preserved locally; CSS supplies a respectful display crop.
 - Copyright remains with the respective rights holder. No Creative Commons, public-domain or other general redistribution license is claimed, and the project's MIT code license does not relicense this photograph.
 
 The separate Wikipedia image was not used.

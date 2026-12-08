@@ -17,3 +17,5 @@ for (const name of [
   );
 }
 await copyFile("src/assets/us-atlas-LICENSE", "dist/licenses/us-atlas.txt");
+await mkdir("dist/moderate", { recursive: true });
+await copyFile("dist/index.html", "dist/moderate/index.html");

@@ -9,6 +9,8 @@ import {
   filterPeople,
   responseStatus,
   summarize,
+  statementCounts,
+  statementColor,
 } from "../src/lib/tracker";
 import states from "../src/assets/us-states.json";
 import { fipsToRegion } from "../src/lib/regions";
@@ -135,6 +137,23 @@ describe("directory filtering", () => {
   });
 });
 describe("map and GitHub fallback", () => {
+  it("counts distinct politicians with sourced statements, not posts, actions or all profiles", () => {
+    const counts = statementCounts(dataset, emptyFilters);
+    expect(counts.NY).toBe(7);
+    expect(counts.NJ).toBe(1);
+    expect(counts.US).toBe(1);
+    expect(counts.CA ?? 0).toBe(0);
+    expect(
+      statementCounts(dataset, { ...emptyFilters, query: "Mamdani" }).NY,
+    ).toBe(1);
+    expect(
+      statementCounts(dataset, { ...emptyFilters, officeStatus: "former" })
+        .NY ?? 0,
+    ).toBe(0);
+    expect(statementColor(0, 5)).toBe("rgb(210, 210, 210)");
+    expect(statementColor(5, 5)).toBe("rgb(255, 219, 58)");
+    expect(statementColor(1, 5)).not.toBe(statementColor(5, 5));
+  });
   it("vendors a real geometry and ID for every state, Alaska, Hawaii and DC", () => {
     expect(new Set(states.map((state) => fipsToRegion[state.fips])).size).toBe(
       51,

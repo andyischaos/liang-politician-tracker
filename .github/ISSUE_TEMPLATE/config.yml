@@ -1,1 +1,5 @@
 blank_issues_enabled: true
+contact_links:
+  - name: Submit a data point or report a factual error
+    url: https://andyischaos.github.io/liang-politician-tracker/#contribute
+    about: Use the site's nonpublic moderation forms, not public GitHub Issues. GitHub Issues are for code and design only.

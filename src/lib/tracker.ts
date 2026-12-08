@@ -123,6 +123,49 @@ export function summarize(data: Dataset) {
     events: data.events.length,
   };
 }
+export function statementCounts(
+  data: Dataset,
+  filters: Filters,
+): Record<string, number> {
+  const speakers = new Set(
+    data.events
+      .filter(
+        (event) =>
+          (event.kind === "statement" || event.publicStatement === true) &&
+          event.sourceIds.length > 0,
+      )
+      .map((event) => event.personId),
+  );
+  const counts: Record<string, number> = {};
+  for (const person of filterPeople(
+    data.people,
+    { ...filters, region: "" },
+    data,
+  )) {
+    if (!speakers.has(person.id)) continue;
+    const represented = new Set(
+      person.offices
+        .filter(
+          (office) =>
+            (!filters.level || office.level === filters.level) &&
+            (!filters.officeStatus ||
+              office.status === filters.officeStatus ||
+              (filters.officeStatus === "candidate" &&
+                office.status === "past-candidate")),
+        )
+        .map((office) => office.region),
+    );
+    for (const region of represented)
+      counts[region] = (counts[region] ?? 0) + 1;
+  }
+  return counts;
+}
+export function statementColor(count: number, maximum: number): string {
+  const ratio = maximum > 0 ? Math.min(1, Math.max(0, count / maximum)) : 0;
+  const grey = [210, 210, 210];
+  const yellow = [255, 219, 58];
+  return `rgb(${grey.map((channel, index) => Math.round(channel + ratio * (yellow[index] - channel))).join(", ")})`;
+}
 export function contributionUrl(
   kind: "response" | "correction" | "politician",
   person?: Pick<Person, "id" | "name">,

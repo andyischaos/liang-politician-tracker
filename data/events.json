@@ -114,6 +114,7 @@
   },
   {
     "id": "gonzalez-dec4-commitment",
+    "publicStatement": true,
     "personId": "eric-gonzalez",
     "date": "2026-12-04",
     "dateNote": "AP attributes the announcement to Friday, December 4. Later charging developments require separate evidence.",
@@ -126,6 +127,7 @@
   },
   {
     "id": "schumer-dec4-casework",
+    "publicStatement": true,
     "personId": "chuck-schumer",
     "date": "2026-12-04",
     "dateNote": "AP reports that Schumer described his office's work earlier Friday, December 4; when the casework began is not established.",
@@ -138,6 +140,7 @@
   },
   {
     "id": "zhuang-dec5-rally",
+    "publicStatement": true,
     "personId": "susan-zhuang",
     "date": "2026-12-05",
     "dateNote": "Gothamist's same-day report identifies the Saturday, December 5 rally.",
@@ -187,6 +190,7 @@
   },
   {
     "id": "trump-dec6-offer",
+    "publicStatement": true,
     "personId": "donald-trump",
     "date": "2026-12-06",
     "dateNote": "The Independent and The Hill place the Truth Social post on Sunday night, December 6; no exact time is claimed.",

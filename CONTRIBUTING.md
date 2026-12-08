@@ -1,60 +1,65 @@
-# Contributing
+# Contributing and moderation
 
-## Submit a datapoint
+## Visitors: two direct forms
 
-Use the site's contribution section or the repository's guided Issue Forms. You need a free GitHub account, not coding knowledge.
+Use the website's **Submit a data point** or **Report a specific error** form. No account, email address or coding is required.
 
-Include the politician's public name, office, represented state or jurisdiction, current/former/campaign status and an as-of date. Link an official biography, roster or election source. National offices belong under **National office**, not a birthplace.
+A datapoint can add a missing politician, add a public reaction to an existing profile, propose a correction to one reaction, or submit sourced profile information without claiming a response exists.
 
-For a response, include a factual summary, whether it is a statement/action/commitment, the event date, the exact time and source timezone **only if known**, date-precision notes, and public evidence URLs. Use one HTTPS URL per line. Evidence-image links are permitted; image uploads are not.
+Give the public office, represented jurisdiction, dated office status and source. Ancestry needs explicit biographical evidence; missing evidence stays unknown. For reactions, distinguish statements, completed actions and commitments. Supply the actual event date and source timezone; leave exact time blank if unknown. Use HTTPS evidence links, not image uploads.
 
-For a profile with no documented response, do not invent one. It will remain **Not yet researched**.
+Submissions, reports and evidence stay nonpublic until moderator approval. The form confirms persistence only after the server saves it. A retry of the same immutable proposal is idempotent. Do not submit personal contact details, minors' names, graphic content or allegations based on missing records.
 
-An ancestry label needs explicit biographical evidence. Names, photographs, party, caucus membership, birthplace or a spouse's heritage do not prove ancestry. Native Hawaiian/Pacific Islander identity is distinct from Asian descent; missing evidence stays unknown, not non-Asian.
+Public GitHub Issues are for code and design—not confidential datapoints or reports.
 
-All submissions and GitHub account attribution are public. Do not include private information, minors' names, graphic content or allegations based on missing records. The project does not track non-politicians or invite harassment.
+## Moderators
 
-## Pending does not mean published
+Open [Moderation](https://andyischaos.github.io/liang-politician-tracker/moderate/) and enter the shared moderation code.
 
-The issue is the live proposal. GitHub Actions refreshes the website's public pending snapshot, normally within a few minutes. The website links to the live GitHub queue while a build is running. Invalid forms remain pending with clarification messages; they cannot be admitted.
+The generated deployment code is stored in **macOS Keychain** on the deployment computer under service **Liang's politician tracker moderation**, account **moderator**. Open Keychain Access, search that exact service, and authenticate locally to reveal it. The code is not in this repository, site bundle, chat, logs or a downloadable artifact. Share it only through a secure channel with people you trust to approve content.
 
-A correction to an existing response uses the response form's **Existing datapoint being corrected** field. Profile and report buttons prefill context where available. Opening or editing an issue does not change accepted data.
+The server checks the code and issues a signed one-hour session held only in page memory. Reloading or signing out discards it. Changing the server-side code invalidates existing sessions.
 
-## Maintainer review
+Review the evidence, public office, jurisdiction, explicit ancestry documentation, dates/timezone and wording. Then:
 
-Only a GitHub **User** with repository `write`, `maintain` or `admin` permission can issue a review command. Automated accounts and ordinary contributors cannot approve.
+- **Approve and publish:** publish the exact immutable datapoint and its public review reason.
+- **Reject:** keep an unsupported proposal out of the public record.
+- **Resolve report:** finish an error report without changing admitted information.
+- **Withdraw only the reported datapoint:** return that community datapoint to review or suppress exactly the reported starter reaction. It does not remove a politician's other accepted data.
+- In the admitted view, **Return only this datapoint to review** reverses its admission without affecting other entries.
 
-After reading the sources and checking jurisdiction, identity evidence, dates/timezones, precision and non-graphic wording, comment on the issue:
+Profile corrections are made by approving a newly sourced profile, not by using a report to delete every fact about a politician. Reports are never published as responses. A rejected or superseded original is not automatically restored when its replacement is disputed.
 
-| Command                     | Result                                                                                                                                                                                  |
-| --------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `/approve`                  | Admit the exact structured profile or response reviewed at that comment.                                                                                                                |
-| `/reject reason`            | Decline the pending proposal; an earlier admitted snapshot is not taken down.                                                                                                           |
-| `/resolve reason`           | Mark an error report reviewed, without changing admitted information.                                                                                                                   |
-| `/return-to-pending reason` | Return the issue's admitted community datapoint to review. On an error report, the target field must contain the exact community datapoint ID. Other accepted information is preserved. |
+Approval uses the stored content hash and atomic database updates. Competing corrections cannot both supersede an original. Pending corrections never overwrite admitted information. Review notes for admitted records are public; do not put confidential text in them.
 
-Reasons are public. A bare `/approve` records the default attestation that the maintainer checked the sources, profile and date precision.
+## Development
 
-Approval is bound to the issue body in the comment's GitHub event. The workflow compares its SHA-256 with the current issue body before admitting anything. If the body changed in between, it refuses the decision; read the current content and comment again.
+Use Node 24 and pnpm 9.15.0:
 
-Later edits create a new pending revision, not a silent update. The previous admitted snapshot stays displayed until another explicit approval. A reviewed correction replaces only its referenced datapoint. Competing or stale corrections cannot overwrite a newer accepted version.
+```sh
+pnpm install --frozen-lockfile
+pnpm test
+pnpm build
+pnpm exec playwright install chromium
+pnpm test:e2e
+```
 
-To correct an initial starter entry, use its datapoint ID from the source record in the response form, or send a small source-data pull request. Returning a community datapoint to pending does not automatically restore a starter entry that it previously corrected.
+End-to-end tests start a local Worker, D1 database and Vite site. The clearly named `LOCAL-TEST-ONLY-...` code is refused in production and is not the live moderation code.
 
-The **Sync public submissions and maintainer review** workflow checks permission, validates data, commits only `data/community.json`, and dispatches the Pages workflow. Confirm its run succeeded before saying a decision was published. A failed build never counts as admission on the deployed site; use the last published record and retry after fixing the reported error.
+For manual local development, create an ignored `.dev.vars` containing a local-only code, `ENVIRONMENT=development`, and an `ALLOWED_ORIGINS` list for the loopback frontend. Run `pnpm api:migrate:local`, `pnpm api:dev`, and `VITE_REVIEW_API_URL=http://127.0.0.1:8787 pnpm dev`. Never copy the production code into a repository file.
 
-## Repository setup and recovery
+## Deployment and free limits
 
-Create these labels once: `submission`, `profile`, `correction`, `pending-review`. The guided forms classify proposals using the first three labels; the workflow maintains `pending-review` for the public queue.
+GitHub Pages hosts the static frontend; a Worker and D1 provide persistence and moderation. No R2, uploads, public issue sync, separate user-account system or paid plan is used.
 
-Enable Issues, Actions and GitHub Pages with the **GitHub Actions** source. The submission workflow needs repository contents, issues and Actions write permission; the Pages deployment job uses Pages and OIDC permissions. No token belongs in the site, source data or issue body.
+The Worker config points to the specific D1 database and the allowed frontend origin. For a fork, create a free database with Wrangler, update its ID and origin, apply the migrations, deploy, and set `MODERATOR_PASSCODE` using `wrangler secret put` through secure local input. Generate a high-entropy code of at least 32 characters and save it securely. Never put it in `wrangler.toml`, git, a workflow variable or a public artifact.
 
-Run the submission workflow manually to reconcile the public queue after a failed or missed event. Review jobs are serialized. A non-fast-forward push or content conflict fails rather than overwriting other work.
+Set GitHub's non-secret repository variable `REVIEW_API_URL` to the canonical deployed Worker URL. The Pages workflow builds and deploys `main`; the build creates the `/moderate/` shell.
 
-Do not run the sync script against arbitrary repositories or use issue bodies as executable code. It reads the GitHub event file and treats form text and URLs only as validated data.
+The Workers Free and D1 free allowances have finite request/read/write/storage limits. The application uses modest per-network hourly limits with keyed hourly pseudonymous tokens; raw IP addresses are not stored. Tokens older than 24 hours are cleaned up. Limits produce explicit errors rather than a paid upgrade. There are no IP votes or automatic takedown thresholds.
 
-## Code and data changes
+Observability payload logging is disabled. The public endpoint serializes only admitted fields. Unauthorized moderation reads and actions fail server-side even if someone opens or edits the page code.
 
-Use focused pull requests. `data/people.json`, `events.json`, `reviews.json` and `sources.json` contain the starter; `community.json` is the reviewed submission ledger and pending snapshot. Do not hand-approve community records by changing a count or browser state.
+## Source data
 
-Run `pnpm test`, `pnpm build`, and, for UI changes, `pnpm test:e2e` after building. Keep source evidence and accurate as-of dates with any directly edited factual change. A new build date is not a new research date.
+`data/people*.json`, `sources*.json`, `events.json` and `reviews.json` are versioned source-reading data. The live private queue never goes into these files, GitHub Issues or workflow artifacts. Add accurate source/as-of dates and follow [METHODOLOGY.md](METHODOLOGY.md). A new build timestamp is not a new research date.

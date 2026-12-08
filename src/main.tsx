@@ -1,6 +1,7 @@
 import { Component, StrictMode, type ErrorInfo, type ReactNode } from "react";
 import { createRoot } from "react-dom/client";
 import TrackerApp from "./TrackerApp";
+import { ModerationPage } from "./components/ModerationPage";
 import "./theme.css";
 
 class AppBoundary extends Component<
@@ -36,7 +37,11 @@ if (!root) throw new Error("Missing application root");
 createRoot(root).render(
   <StrictMode>
     <AppBoundary>
-      <TrackerApp />
+      {window.location.pathname.replace(/\/$/, "").endsWith("/moderate") ? (
+        <ModerationPage />
+      ) : (
+        <TrackerApp />
+      )}
     </AppBoundary>
   </StrictMode>,
 );

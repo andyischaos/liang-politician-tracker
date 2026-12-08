@@ -1,0 +1,17 @@
+name = "liang-private-review"
+main = "worker/index.ts"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+[vars]
+ENVIRONMENT = "production"
+ALLOWED_ORIGINS = "https://andyischaos.github.io"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "liang-private-review"
+database_id = "f43d8f68-8c6c-4e78-97d1-2c143f4319ef"
+migrations_dir = "worker/migrations"
+
+[observability]
+enabled = false
