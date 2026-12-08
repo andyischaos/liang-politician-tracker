@@ -292,7 +292,9 @@ export function ProfileDialog({
                   {formatDate(event.review.checkedOn)} ·{" "}
                   {event.review.humanReviewed
                     ? "Human review recorded"
-                    : "Human review pending"}
+                    : event.evidence === "community"
+                      ? "Independent human review not recorded"
+                      : "Human review pending"}
                   .
                 </p>
               </details>

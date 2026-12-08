@@ -22,7 +22,7 @@ export function withPublishedData(
       type: "submission" as const,
       accessedOn: record.reviewedAt.slice(0, 10),
       publisher: "Moderator-admitted public evidence",
-      note: `A moderator admitted this submitted evidence. ${record.reviewNote} Admission is not independent fact-checking.`,
+      note: `A moderator admitted this submitted evidence at ${record.reviewedAt} (UTC). ${record.reviewNote} Authentication and admission do not establish independent human fact-checking.`,
     };
     sources.push({
       ...sourceBase,
@@ -49,6 +49,7 @@ export function withPublishedData(
       note: `Submitted office information admitted by a moderator on ${record.reviewedAt.slice(0, 10)}. The as-of date is separate from the review date.`,
     };
     people.set(record.politicianId, {
+      ...original,
       id: record.politicianId,
       name: record.profile.name,
       identity:
@@ -102,8 +103,8 @@ export function withPublishedData(
         additionalEvidenceUrls: reaction.evidenceUrls,
         review: {
           checkedOn: record.reviewedAt.slice(0, 10),
-          reviewer: "Moderator admission",
-          humanReviewed: true,
+          reviewer: "Authenticated moderator admission (UTC review date)",
+          humanReviewed: false,
         },
       });
     }

@@ -112,4 +112,8 @@ test("a missing-politician form can be enriched in moderation and becomes a stru
       (record: { profile: { name: string } }) => record.profile.name === name,
     ).reaction.actions,
   ).toEqual(["social-personal"]);
+  await page.getByRole("link", { name, exact: true }).click();
+  await expect(page.getByRole("dialog")).toContainText(
+    "Independent human review not recorded",
+  );
 });

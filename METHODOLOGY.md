@@ -73,4 +73,6 @@ Moderation requires a server-verified shared code and signed short-lived session
 
 Only a moderator can admit a datapoint. The original short submission is immutable; the moderator prepares a separate validated, sourced publication snapshot and can correct/enrich metadata and response details before approval. Content-hash and transactional state checks bind the decision to reviewed content and prevent competing corrections from overwriting newer decisions. The public API returns only admitted snapshots and explicit starter-event withdrawals. Admission is an editorial decision, not independent fact-checking.
 
+An authenticated admission alone does not establish that a human independently verified the sources. The public display therefore does not automatically assert human source review; assisted review notes and the actual server admission timestamp remain in the provenance. Adding a response preserves an existing politician's other profile information.
+
 Reports create nonpublic review items, not public accusations or automatic removals. Reviewing one disputed datapoint preserves a politician's other accepted information. Build timestamps are never substituted for source-research dates.
