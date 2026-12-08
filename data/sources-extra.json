@@ -499,5 +499,242 @@
     "accessedOn": "2026-12-08",
     "note": "The full participating-organization report explicitly dates the rally December 5, identifies Zhuang as organizer and names Menin, Meng, Williams, Liu and Larry He as attendees. It corroborates existing participation, not extra events, additional speeches or co-organizing by every attendee.",
     "publishedOn": "2026-12-07"
+  },
+  {
+    "id": "update-dec8-pix11-visa-work-dec1",
+    "title": "Effort to bring Brooklyn subway victim's family from China to NYC",
+    "publisher": "PIX11 / Nexstar / Hiral Patel, licensed AOL copy",
+    "url": "https://www.aol.com/articles/effort-bring-brooklyn-subway-victim-205224000.html",
+    "type": "reporting",
+    "accessedOn": "2026-12-08",
+    "publishedOn": "2026-12-01",
+    "note": "The full credited PIX11 report is dated Tuesday, December 1. It reports Zhuang visited Liang in hospital Monday, November 30, and attributes to her ongoing work with Jeffries and his office on family visas. It does not establish a casework start instant, visa issuance or travel."
+  },
+  {
+    "id": "update-dec8-zhuang-death-post",
+    "title": "Zhuang's separate native post on Liang's death",
+    "publisher": "Council Member Susan Zhuang",
+    "url": "https://x.com/CMSusanZhuang/status/2128961118282346500",
+    "type": "official",
+    "accessedOn": "2026-12-08",
+    "publishedOn": "2026-12-04",
+    "note": "The original short memorial caption was read; the complete attached statement image was not exposed. The provider corroborates the December 4 display date. Complete statement wording is supported by attributed CBS quotations, not a claimed image transcription."
+  },
+  {
+    "id": "update-dec8-zhuang-death-oembed",
+    "title": "Official X provider date/author for Zhuang's December4 death statement",
+    "publisher": "X public oEmbed provider",
+    "url": "https://publish.x.com/oembed?url=https%3A%2F%2Fx.com%2FCMSusanZhuang%2Fstatus%2F2128961118282346500&omit_script=true",
+    "type": "official",
+    "accessedOn": "2026-12-08",
+    "publishedOn": "2026-12-04",
+    "note": "The actual X provider response identifies Zhuang, the exact original post and December 4, 2026. It supplies neither an exact clock/display timezone nor the attachment's complete text."
+  },
+  {
+    "id": "update-dec8-cbs-zhuang-death-statement",
+    "title": "Brooklyn chef brutally beaten in subway assault dies - specifically quoted Zhuang statement",
+    "publisher": "CBS New York / Alice Gainer and Jesse Zanger",
+    "url": "https://www.cbsnews.com/newyork/news/liang-jie-cai-brooklyn-subway-beating-victim-dies/",
+    "type": "reporting",
+    "accessedOn": "2026-12-08",
+    "note": "The full report directly quotes Zhuang's grief, accountability, policing, subway-safety and language-access demands. Its December 5 update is not the statement date; the original caption and provider support December 4."
+  },
+  {
+    "id": "update-dec8-meng-repost-record",
+    "title": "Public native record establishing Meng's dated CAPAC re-share action",
+    "publisher": "Grace Meng's public Bluesky repository / AT Protocol",
+    "url": "https://bsky.social/xrpc/com.atproto.repo.getRecord?repo=did%3Aplc%3Ahonwu3zwt277hgg46s24amta&collection=app.bsky.feed.repost&rkey=3n3zl3v6t6d2n",
+    "type": "official",
+    "accessedOn": "2026-12-08",
+    "publishedOn": "2026-12-06",
+    "note": "The actual public repost record establishes Meng's account DID, the CAPAC subject and creation at 2026-12-06T19:39:15.601Z. The matching official-linked author feed corroborates the actor. Original-post and feed-index times are different; no new Meng wording or reviewed video is established."
+  },
+  {
+    "id": "update-dec8-williams-bluesky-dec3",
+    "title": "Public Advocate Williams on the assault while Liang was hospitalized",
+    "publisher": "NYC Public Advocate Jumaane D. Williams",
+    "url": "https://bsky.app/profile/advocate.nyc.gov/post/3n3rs4og56m2x",
+    "type": "official",
+    "accessedOn": "2026-12-08",
+    "publishedOn": "2026-12-03",
+    "note": "The official homepage links this account. Its actual standalone native caption was read with creation time 2026-12-03T17:23:40.302965112Z. It condemns the assault before Liang's death, not a completed prevention program."
+  },
+  {
+    "id": "update-dec8-williams-bluesky-visa-quote",
+    "title": "Williams's own comments accompanying a quote of the mayor's visa announcement",
+    "publisher": "NYC Public Advocate Jumaane D. Williams",
+    "url": "https://bsky.app/profile/advocate.nyc.gov/post/3n43qejskrc2f",
+    "type": "official",
+    "accessedOn": "2026-12-08",
+    "publishedOn": "2026-12-07",
+    "note": "The actual authored quote-post and quoted mayoral announcement were read. Williams thanks the mayor for Liang-family advocacy; Williams's separately mentioned visa advocacy concerns building-collapse families. It does not establish his own Liang visa casework, issuance or family arrival."
+  },
+  {
+    "id": "update-dec8-williams-rally-recap",
+    "title": "Williams's own recap of mourning Liang at the march",
+    "publisher": "NYC Public Advocate Jumaane D. Williams",
+    "url": "https://bsky.app/profile/advocate.nyc.gov/post/3n43n4xoeli2x",
+    "type": "official",
+    "accessedOn": "2026-12-08",
+    "publishedOn": "2026-12-07",
+    "note": "The actual standalone caption published December 7 was read. It recaps the existing December 5 appearance and calls for community support and prevention; it is not another rally held December 7."
+  },
+  {
+    "id": "update-dec8-levine-rally-recap",
+    "title": "Comptroller Levine's original same-day Liang memorial recap",
+    "publisher": "Office of NYC Comptroller Mark Levine",
+    "url": "https://bsky.app/profile/nyccomptroller.bsky.social/post/3n3x5qfevs52r",
+    "type": "official",
+    "accessedOn": "2026-12-08",
+    "publishedOn": "2026-12-05",
+    "note": "The official Comptroller homepage links the account. The actual same-day original caption honors Liang and urges safety and respect. It supports Levine's own written public remarks, not a podium speech or another appearance; earlier reporting remains the attendance evidence."
+  },
+  {
+    "id": "update-dec8-mayor-assault-bluesky",
+    "title": "Mayor's original Bluesky assault statement",
+    "publisher": "Office of Mayor Zohran Mamdani",
+    "url": "https://bsky.app/profile/mayor.nyc.gov/post/3n3pqks7f522p",
+    "type": "official",
+    "accessedOn": "2026-12-08",
+    "publishedOn": "2026-12-02",
+    "note": "The government-domain handle resolves to the same verified mayoral account quoted by the official Public Advocate. The full original non-graphic English statement image was retrieved and visually read. This is another primary copy of the existing December 2 statement, not a new event."
+  },
+  {
+    "id": "update-dec8-mayor-condolences-bluesky",
+    "title": "Mayor's cross-published condolences and family-visit statement",
+    "publisher": "Office of Mayor Zohran Mamdani",
+    "url": "https://bsky.app/profile/mayor.nyc.gov/post/3n3vjlr6jis2p",
+    "type": "official",
+    "accessedOn": "2026-12-08",
+    "note": "The full original English statement image was visually read. This copy was published December 5 at 00:01 New York but repeats the already-recorded December 4 condolences and family visit. The later crosspost is not another visit or a replacement for the earlier occurrence date."
+  },
+  {
+    "id": "update-dec8-mayor-visas-bluesky",
+    "title": "Mayor's original Bluesky visa-request/approval announcement",
+    "publisher": "Office of Mayor Zohran Mamdani",
+    "url": "https://bsky.app/profile/mayor.nyc.gov/post/3n42eok65sc2r",
+    "type": "official",
+    "accessedOn": "2026-12-08",
+    "publishedOn": "2026-12-06",
+    "note": "The full original statement image was visually read. It reports the mayor's visa requests and the president's agreement, and says the families will reunite. The December 6 crosspost is not the phone-call instant, direct Trump confirmation, consular issuance or proof of arrival."
+  },
+  {
+    "id": "update-dec8-chu-bluesky-english",
+    "title": "Chu's native English crosspost of her already-recorded December7 statement",
+    "publisher": "Office of Representative Judy Chu",
+    "url": "https://bsky.app/profile/chu.house.gov/post/3n43swnwouk2e",
+    "type": "official",
+    "accessedOn": "2026-12-08",
+    "publishedOn": "2026-12-07",
+    "note": "The official House homepage links this account. The original caption and same-author release-link continuation were read. They match the already-recorded December 7 statement and are not another response."
+  },
+  {
+    "id": "update-dec8-chu-bluesky-traditional",
+    "title": "Chu's December8 traditional-Chinese version of the same statement",
+    "publisher": "Office of Representative Judy Chu",
+    "url": "https://bsky.app/profile/chu.house.gov/post/3n465lanw2c2x",
+    "type": "official",
+    "accessedOn": "2026-12-08",
+    "publishedOn": "2026-12-08",
+    "note": "The actual traditional-Chinese caption and its same-author thread relationship were read. Published December 8, it gives the same condolences, investigation, accountability and anti-hate message as December 7; it does not move the earlier response date."
+  },
+  {
+    "id": "update-dec8-chu-bluesky-simplified",
+    "title": "Chu's December8 simplified-Chinese version of the same statement",
+    "publisher": "Office of Representative Judy Chu",
+    "url": "https://bsky.app/profile/chu.house.gov/post/3n465lbkacc2x",
+    "type": "official",
+    "accessedOn": "2026-12-08",
+    "publishedOn": "2026-12-08",
+    "note": "The actual simplified-Chinese caption was read. It follows the traditional version by one millisecond in the same authored thread and preserves the same substance. This is a language-source update, not another political response."
+  },
+  {
+    "id": "update-dec8-andy-kim-bluesky-thread",
+    "title": "Senator Andy Kim's native original December4 case thread",
+    "publisher": "Office of Senator Andy Kim",
+    "url": "https://bsky.app/profile/kim.senate.gov/post/3n3uw7adywc24",
+    "type": "official",
+    "accessedOn": "2026-12-08",
+    "publishedOn": "2026-12-04",
+    "note": "The official Senate homepage links the account. The actual December 4 root and same-author continuation were read and match the existing X statement. Native-copy timing is not assigned to the X copy; the thread remains one response."
+  },
+  {
+    "id": "update-dec8-zhuang-menin-forum-post",
+    "title": "Zhuang and Menin jointly publicize a future public-safety town hall",
+    "publisher": "Council Member Susan Zhuang and Speaker Julie Menin",
+    "url": "https://www.instagram.com/cmsusanzhuang/p/DgqT7vdhNy6/",
+    "type": "official",
+    "accessedOn": "2026-12-08",
+    "publishedOn": "2026-12-07",
+    "note": "The actual collaborative caption links Liang through a case tag. The full 1320-by-1716 flyer was visually read and names Zhuang and Menin, FDNY/NYPD and a December 9, 7 PM public-safety town hall. It concerns broader neighborhood safety; scheduled participation and interpretation are promises, not delivered services."
+  },
+  {
+    "id": "update-dec8-zhuang-forum-reminder",
+    "title": "Zhuang's December8 reminder for tomorrow's public-safety forum",
+    "publisher": "Council Member Susan Zhuang",
+    "url": "https://www.instagram.com/cmsusanzhuang/reel/DgsTffnBPoN/",
+    "type": "official",
+    "accessedOn": "2026-12-08",
+    "publishedOn": "2026-12-08",
+    "note": "The original December 8 caption says the same safety forum is tomorrow. It is a distinct follow-up publication about the same planned forum, not a second forum or verified attendance. The full video and audio were not reviewed."
+  },
+  {
+    "id": "update-dec8-wong-newsnation-caption",
+    "title": "Phil Wong's original caption on discussing Liang on NewsNation",
+    "publisher": "Council Member Phil Wong",
+    "url": "https://www.instagram.com/philwongnyc/reel/Dgqwb9iMOBC/",
+    "type": "official",
+    "accessedOn": "2026-12-08",
+    "publishedOn": "2026-12-07",
+    "note": "The established government account's original December 7 caption names Liang and calls for policing, criminal consequences and accountability. Only the written caption was read; no complete NewsNation interview or transcript was reviewed. The earlier undated reported statement remains undated."
+  },
+  {
+    "id": "update-dec8-murphy-future-resolution-caption",
+    "title": "Murphy explicitly says she will bring the Liang resolution forward Wednesday",
+    "publisher": "Councilor Erin J. Murphy",
+    "url": "https://www.instagram.com/erinforboston/p/DgqoeFjoMi8/",
+    "type": "official",
+    "accessedOn": "2026-12-08",
+    "publishedOn": "2026-12-07",
+    "note": "The correct Boston councilor's actual December 7 caption says she will bring the Liang resolution forward Wednesday. It corroborates future/proposed status, not completed filing or adoption. The original shared draft's unresolved date remains unchanged."
+  },
+  {
+    "id": "update-dec8-boston-dec6-interviews",
+    "title": "Boston councilors and community discuss Liang in December6 interviews",
+    "publisher": "The Epoch Times / Jingye Liu, Boston local reporting",
+    "url": "https://www.epochtimes.com/gb/26/12/8/n14902971.htm",
+    "type": "reporting",
+    "accessedOn": "2026-12-08",
+    "publishedOn": "2026-12-08",
+    "note": "The full Chinese-language local report explicitly dates the Flynn and Murphy interviews December 6. Flynn's prosecution and possible federal civil-rights comments are attributed views, not findings of motive, a federal case or attendance at the separately advertised future community forum."
+  },
+  {
+    "id": "update-dec8-time-trump-comments",
+    "title": "Trump, China Call for Harsh Punishment for New York City Subway Killing of Jacky Liang",
+    "publisher": "TIME / Miranda Jeyaretnam",
+    "url": "https://time.com/article/2026/12/08/jacky-liang-subway-killing-calls-for-harsh-punishment-trump-china-minors-crime-asian-violence/",
+    "type": "reporting",
+    "accessedOn": "2026-12-08",
+    "publishedOn": "2026-12-08",
+    "note": "The full accessible report explicitly dates Trump's further punishment remarks Monday, December 7, and links a specifically quoting Fox reporting post. Its December 8 publication is not statement time. The remarks are attributed views, not guilt findings or implemented sentencing policy."
+  },
+  {
+    "id": "update-dec8-fox-trump-specific-quote",
+    "title": "Fox News specifically quotes Trump's further Liang-case punishment remarks",
+    "publisher": "Fox News",
+    "url": "https://x.com/FoxNews/status/2130107068203843800",
+    "type": "reporting",
+    "accessedOn": "2026-12-08",
+    "note": "The actual publisher-account caption specifically quotes Trump's further Liang-case punishment remarks. It is reporting, not Trump's own authored primary account. Full video was not reviewed; the Monday event date comes from TIME, not an exposed native posting clock."
+  },
+  {
+    "id": "update-dec8-meng-capac-repost",
+    "title": "Grace Meng's documented re-share of CAPAC's case post",
+    "publisher": "Congresswoman Grace Meng / original author CAPAC",
+    "url": "https://bsky.app/profile/capac.house.gov/post/3n3zito4qik2j",
+    "type": "official",
+    "accessedOn": "2026-12-08",
+    "publishedOn": "2026-12-06",
+    "note": "Meng's actual official-linked author feed and public repository record establish the pure CAPAC repost. The original CAPAC text concerns Liang and public-safety funding. No new authored Meng wording is visible; full video/audio remains unreviewed and the repost is not proof of an earlier rally speech."
   }
 ]

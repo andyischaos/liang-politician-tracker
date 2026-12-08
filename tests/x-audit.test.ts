@@ -199,7 +199,10 @@ describe("bounded finite-roster X audit", () => {
     );
   });
   it("selects the later compiled same-day audit without discarding earlier non-X evidence", () => {
-    const latest = latestSearch("letitia-james", dataset.reviews)!;
+    const latest = latestSearch(
+      "letitia-james",
+      dataset.reviews.filter((review) => review.checkedOn === "2026-12-07"),
+    )!;
     expect(latest.xAudit).toBeDefined();
     expect(latest.checkedAt).toBe("2026-12-08T04:53:42.983882Z");
     expect(responseStatus("letitia-james", dataset)).toBe("documented");

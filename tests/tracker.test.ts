@@ -46,7 +46,14 @@ describe("sourced starter data", () => {
           .filter((event) => event.occurredAt)
           .map((event) => event.personId),
       ),
-    ).toEqual(new Set(["letitia-james", "grace-meng", "nicole-malliotakis"]));
+    ).toEqual(
+      new Set([
+        "letitia-james",
+        "grace-meng",
+        "nicole-malliotakis",
+        "jumaane-williams",
+      ]),
+    );
   });
   it("derives totals from data rather than treating missing records as silence", () => {
     const totals = summarize(dataset);
@@ -306,7 +313,7 @@ describe("individual display flags and public membership", () => {
 describe("map and GitHub fallback", () => {
   it("counts distinct politicians with sourced statements, not posts, actions or all profiles", () => {
     const counts = statementCounts(dataset, emptyFilters);
-    expect(counts.NY).toBe(33);
+    expect(counts.NY).toBe(34);
     expect(counts.NJ).toBe(1);
     expect(counts.US).toBe(1);
     expect(counts.CA).toBe(3);

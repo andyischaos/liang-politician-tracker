@@ -118,10 +118,10 @@ describe("completed additional response-search batch", () => {
     expect(shared.note).toContain("filing and adoption are unresolved");
     expect(
       eventsFor("erin-murphy", dataset.events).map((event) => event.date),
-    ).toEqual(["2026-12-06", null]);
+    ).toEqual(["2026-12-06", "2026-12-07", null]);
     expect(
       eventsFor("ed-flynn", dataset.events).map((event) => event.date),
-    ).toEqual(["2026-12-05", null]);
+    ).toEqual(["2026-12-05", "2026-12-06", null]);
     expect(eventsFor("michelle-wu", dataset.events)).toEqual([]);
   });
 
@@ -242,7 +242,7 @@ describe("completed additional response-search batch", () => {
     expect(
       dataset.reviews.some((review) => review.outcome === "no-response-found"),
     ).toBe(false);
-    expect(latestSearch("andy-kim", dataset.reviews)!.checkedOn).toBe(
+    expect(latestSearch("aisha-wahab", dataset.reviews)!.checkedOn).toBe(
       "2026-12-07",
     );
     expect(batch.heldProfileIds).toHaveLength(8);
@@ -298,11 +298,11 @@ describe("completed additional response-search batch", () => {
     expect(summarize(dataset)).toMatchObject({
       people: 57,
       documented: 47,
-      events: 74,
+      events: 90,
       researchIncomplete: 10,
     });
     expect(statementCounts(dataset, emptyFilters)).toEqual({
-      NY: 33,
+      NY: 34,
       NJ: 1,
       CA: 3,
       US: 1,

@@ -1904,5 +1904,2532 @@
     "notes": "The timestamp is this selected-source checkpoint's compilation cutoff, not an exact time for every source visit. Older newly located responses retain their actual dates and do not overwrite later responses. Earlier source reviews remain separately recorded. Assisted reading is not independent human approval.",
     "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
     "humanReviewed": false
+  },
+  {
+    "id": "public-update-final-alexandria-ocasio-cortez-2026-12-08",
+    "personId": "alexandria-ocasio-cortez",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T17:08:16.197094+00:00",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Fresh bounded public update review of the listed website sources, established public social accounts or account-discovery checks, finite native feeds and actual case-news queries. This completes the enumerated checks for this profile in the pinned 57-person review, not a full platform, story, media or cross-platform history. Earlier documented responses remain in the record.",
+    "queries": [
+      "\"Alexandria Ocasio-Cortez\" \"Jacky Liang\" \"December 8\""
+    ],
+    "checkedUrls": [
+      "https://ocasio-cortez.house.gov/",
+      "https://www.instagram.com/repaoc/"
+    ],
+    "visits": [
+      {
+        "url": "https://ocasio-cortez.house.gov/",
+        "access": "Fresh anonymous request at 2026-12-08T16:22:02.504913+00:00 returned HTTP 200. A successful source retrieval or text match alone is not a verified case response; qualifying evidence is separately attributed."
+      },
+      {
+        "url": "https://www.instagram.com/repaoc/",
+        "access": "Actual newly official-linked account/profile and multiple grid ranges read. Older pinned items and December 3/2/1 references exposed; no complete timeline or media read. Existing readable December 7 X statement is not erased by the incomplete Instagram grid."
+      }
+    ],
+    "outcome": "response-found",
+    "sourceIds": [],
+    "accessGaps": [
+      "Only the enumerated returned sources, selected originals and bounded feeds were reviewed. Private/protected content, inaccessible stories, unreviewed full media and complete platform histories are not covered. Bounded completion is not an exhaustive response audit."
+    ],
+    "notes": "The actual bounded review window was 2026-12-08T16:16:32.487Z through 2026-12-08T17:08:16.197094+00:00. The recorded check timestamp is packet closure, not every request time. No new qualifying response or source upgrade was verified in these enumerated checks; this is not a finding of silence and does not erase existing responses. Returned a new Hill report describing the same December 7 statement already recorded, not evidence of another statement. Article not yet fully read at this ledger checkpoint; snippet is only a duplicate lead. Assisted public-source review is not independent human approval and did not access the private submission inbox.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "public-update-final-andrew-gounardes-2026-12-08",
+    "personId": "andrew-gounardes",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T17:08:16.197094+00:00",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Fresh bounded public update review of the listed website sources, established public social accounts or account-discovery checks, finite native feeds and actual case-news queries. This completes the enumerated checks for this profile in the pinned 57-person review, not a full platform, story, media or cross-platform history. Earlier documented responses remain in the record.",
+    "queries": [
+      "\"Andrew Gounardes\" \"Liang\" \"2026\""
+    ],
+    "checkedUrls": [
+      "https://www.nysenate.gov/senators/andrew-gounardes",
+      "https://www.instagram.com/sen_gounardes/",
+      "https://www.instagram.com/sen_gounardes/p/Dgp0xyHoIfJ/",
+      "https://www.instagram.com/sen_gounardes/p/DgsSbI8oSff/"
+    ],
+    "visits": [
+      {
+        "url": "https://www.nysenate.gov/senators/andrew-gounardes",
+        "access": "Fresh anonymous request at 2026-12-08T16:22:02.514771+00:00 returned HTTP 403. Access limit: HTTP Error 403: Forbidden. Actual web_fetch fallback after raw403 exposed official newsroom headlines through November16; no current case item in that limited homepage excerpt."
+      },
+      {
+        "url": "https://www.instagram.com/sen_gounardes/",
+        "access": "Actual established account/grid ranges read; December8/7 items and existing December5 case post exposed."
+      },
+      {
+        "url": "https://www.instagram.com/sen_gounardes/p/Dgp0xyHoIfJ/",
+        "access": "Actual December7 caption concerns Medicaid/Green Card information event, not Liang or a family visa issuance."
+      },
+      {
+        "url": "https://www.instagram.com/sen_gounardes/p/DgsSbI8oSff/",
+        "access": "Actual December8 caption concerns a holiday lighting ceremony, not Liang."
+      }
+    ],
+    "outcome": "response-found",
+    "sourceIds": [],
+    "accessGaps": [
+      "Only the enumerated returned sources, selected originals and bounded feeds were reviewed. Private/protected content, inaccessible stories, unreviewed full media and complete platform histories are not covered. Bounded completion is not an exhaustive response audit."
+    ],
+    "notes": "The actual bounded review window was 2026-12-08T16:16:32.487Z through 2026-12-08T17:08:16.197094+00:00. The recorded check timestamp is packet closure, not every request time. No new qualifying response or source upgrade was verified in these enumerated checks; this is not a finding of silence and does not erase existing responses. Returned unrelated election pages, not a case-specific update. Assisted public-source review is not independent human approval and did not access the private submission inbox.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "public-update-final-antonio-reynoso-2026-12-08",
+    "personId": "antonio-reynoso",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T17:08:16.197094+00:00",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Fresh bounded public update review of the listed website sources, established public social accounts or account-discovery checks, finite native feeds and actual case-news queries. This completes the enumerated checks for this profile in the pinned 57-person review, not a full platform, story, media or cross-platform history. Earlier documented responses remain in the record.",
+    "queries": [
+      "\"Antonio Reynoso\" \"Jacky Liang\""
+    ],
+    "checkedUrls": [
+      "https://www.brooklynbp.nyc.gov/",
+      "https://www.instagram.com/bkbpreynoso/"
+    ],
+    "visits": [
+      {
+        "url": "https://www.brooklynbp.nyc.gov/",
+        "access": "Fresh anonymous request at 2026-12-08T16:22:02.517392+00:00 returned HTTP 403. Access limit: HTTP Error 403: Forbidden. Raw403; actual web_fetch fallback exposed a long event-calendar/table rather than a readable case/news index. This is a material scope limitation, not no-response evidence."
+      },
+      {
+        "url": "https://www.instagram.com/bkbpreynoso/",
+        "access": "Actual established profile/grid ranges read; December7/6/4/3 item references. A range past available content returned no more content. Captions/images not all reviewed; undated known statement stays undated."
+      }
+    ],
+    "outcome": "response-found",
+    "sourceIds": [],
+    "accessGaps": [
+      "Only the enumerated returned sources, selected originals and bounded feeds were reviewed. Private/protected content, inaccessible stories, unreviewed full media and complete platform histories are not covered. Bounded completion is not an exhaustive response audit."
+    ],
+    "notes": "The actual bounded review window was 2026-12-08T16:16:32.487Z through 2026-12-08T17:08:16.197094+00:00. The recorded check timestamp is packet closure, not every request time. No new qualifying response or source upgrade was verified in these enumerated checks; this is not a finding of silence and does not erase existing responses. Returned the already-known Nexstar quoted undated condolences plus a PIX11 general borough-president video. No new native date established. Assisted public-source review is not independent human approval and did not access the private submission inbox.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "public-update-final-chi-osse-2026-12-08",
+    "personId": "chi-osse",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T17:08:16.197094+00:00",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Fresh bounded public update review of the listed website sources, established public social accounts or account-discovery checks, finite native feeds and actual case-news queries. This completes the enumerated checks for this profile in the pinned 57-person review, not a full platform, story, media or cross-platform history. Earlier documented responses remain in the record.",
+    "queries": [
+      "\"Chi Ossé\" \"Liang\""
+    ],
+    "checkedUrls": [
+      "https://council.nyc.gov/chi-osse/",
+      "https://x.com/CMChiOsse"
+    ],
+    "visits": [
+      {
+        "url": "https://council.nyc.gov/chi-osse/",
+        "access": "Fresh anonymous request at 2026-12-08T16:22:02.517171+00:00 returned HTTP 403. Access limit: HTTP Error 403: Forbidden. Actual public biography/committees page read through web_fetch after ordinary raw403; no pressroom/current post contents exposed. Biography is not a fresh case-response search by itself."
+      },
+      {
+        "url": "https://x.com/CMChiOsse",
+        "access": "Actual authenticated government account profile/name/district visible, no timeline post text. No false full timeline or silence claim."
+      }
+    ],
+    "outcome": "response-found",
+    "sourceIds": [],
+    "accessGaps": [
+      "Only the enumerated returned sources, selected originals and bounded feeds were reviewed. Private/protected content, inaccessible stories, unreviewed full media and complete platform histories are not covered. Bounded completion is not an exhaustive response audit."
+    ],
+    "notes": "The actual bounded review window was 2026-12-08T16:16:32.487Z through 2026-12-08T17:08:16.197094+00:00. The recorded check timestamp is packet closure, not every request time. No new qualifying response or source upgrade was verified in these enumerated checks; this is not a finding of silence and does not erase existing responses. Returned unrelated official press archive and general case reporting. No new attributable case response. Assisted public-source review is not independent human approval and did not access the private submission inbox.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "public-update-final-chuck-schumer-2026-12-08",
+    "personId": "chuck-schumer",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T17:08:16.197094+00:00",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Fresh bounded public update review of the listed website sources, established public social accounts or account-discovery checks, finite native feeds and actual case-news queries. This completes the enumerated checks for this profile in the pinned 57-person review, not a full platform, story, media or cross-platform history. Earlier documented responses remain in the record.",
+    "queries": [
+      "\"Chuck Schumer\" \"Jacky Liang\" \"visa\""
+    ],
+    "checkedUrls": [
+      "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=schumer.senate.gov&limit=100",
+      "https://public.api.bsky.app/xrpc/app.bsky.feed.getPostThread?uri=at%3A%2F%2Fdid%3Aplc%3Azlgotdjaxzuhw4nefvkxxvxa%2Fapp.bsky.feed.post%2F3n3ucst36zc2v&depth=1&parentHeight=0",
+      "https://www.schumer.senate.gov/",
+      "https://bsky.app/profile/schumer.senate.gov/post/3n3ucst36zc2v"
+    ],
+    "visits": [
+      {
+        "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=schumer.senate.gov&limit=100",
+        "access": "Fresh anonymous request at 2026-12-08T16:24:36.180311+00:00 returned HTTP 200. Only the 100 returned feed items and textual/embed material were checked; media and full history were not reviewed. Returned native-record dates span 2026-10-30T16:08:23.213Z to 2026-12-08T02:41:54.825Z, not a complete action/timeline interval."
+      },
+      {
+        "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.getPostThread?uri=at%3A%2F%2Fdid%3Aplc%3Azlgotdjaxzuhw4nefvkxxvxa%2Fapp.bsky.feed.post%2F3n3ucst36zc2v&depth=1&parentHeight=0",
+        "access": "Fresh anonymous request at 2026-12-08T16:26:10.926824+00:00 returned HTTP 200. A successful source retrieval or text match alone is not a verified case response; qualifying evidence is separately attributed."
+      },
+      {
+        "url": "https://www.schumer.senate.gov/",
+        "access": "Fresh anonymous request at 2026-12-08T16:22:02.499733+00:00 returned HTTP 200. A successful source retrieval or text match alone is not a verified case response; qualifying evidence is separately attributed."
+      },
+      {
+        "url": "https://bsky.app/profile/schumer.senate.gov/post/3n3ucst36zc2v",
+        "access": "The official Senate homepage links this account. The actual root and same-author reply were read at native times 2026-12-04T17:27:42.849Z and one millisecond later. While Liang remained hospitalized, Schumer described ongoing visa work and requested accountability. Publication time is not the casework start, visa issuance or travel."
+      }
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "update-dec8-schumer-bluesky-thread"
+    ],
+    "accessGaps": [
+      "Only the enumerated returned sources, selected originals and bounded feeds were reviewed. Private/protected content, inaccessible stories, unreviewed full media and complete platform histories are not covered. Bounded completion is not an exhaustive response audit.",
+      "Actual fresh official homepage,100-item public feed and root/self-reply thread read. Original statement time is now verified; beginning of casework, issuance and travel still unverified."
+    ],
+    "notes": "The actual bounded review window was 2026-12-08T16:16:32.487Z through 2026-12-08T17:08:16.197094+00:00. The recorded check timestamp is packet closure, not every request time. Source-backed additions or corroborations from these checks are linked separately; older and later distinct responses remain in the timeline. Returned reporting of the same ongoing Schumer/Jeffries casework and later presidential authorization; not proof of actual visa issuance/arrival. Assisted public-source review is not independent human approval and did not access the private submission inbox.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "public-update-final-eric-gonzalez-2026-12-08",
+    "personId": "eric-gonzalez",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T17:08:16.197094+00:00",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Fresh bounded public update review of the listed website sources, established public social accounts or account-discovery checks, finite native feeds and actual case-news queries. This completes the enumerated checks for this profile in the pinned 57-person review, not a full platform, story, media or cross-platform history. Earlier documented responses remain in the record.",
+    "queries": [
+      "\"Eric Gonzalez\" \"Liang\" \"December 8\""
+    ],
+    "checkedUrls": [
+      "https://www.brooklynda.org/",
+      "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=brooklynda.org&limit=100",
+      "https://bsky.app/profile/brooklynda.org/post/3n446snlics2v"
+    ],
+    "visits": [
+      {
+        "url": "https://www.brooklynda.org/",
+        "access": "Fresh anonymous request at 2026-12-08T16:22:02.516674+00:00 returned HTTP 200. A successful source retrieval or text match alone is not a verified case response; qualifying evidence is separately attributed."
+      },
+      {
+        "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=brooklynda.org&limit=100",
+        "access": "Fresh anonymous request at 2026-12-08T16:24:36.180952+00:00 returned HTTP 200. Only the 100 returned feed items and textual/embed material were checked; media and full history were not reviewed. Returned native-record dates span 2026-10-22T20:26:50.758Z to 2026-12-07T20:37:20.033Z, not a complete action/timeline interval."
+      },
+      {
+        "url": "https://bsky.app/profile/brooklynda.org/post/3n446snlics2v",
+        "access": "The official office homepage links this account. The native caption says Gonzalez shared remarks following the Liang murder indictment. The full embedded video and audio were not reviewed. This corroborates announcement provenance only; substantive reported evidence remains necessary, and upload time is not the news-conference time."
+      }
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "update-dec8-gonzalez-native-announcement"
+    ],
+    "accessGaps": [
+      "Only the enumerated returned sources, selected originals and bounded feeds were reviewed. Private/protected content, inaccessible stories, unreviewed full media and complete platform histories are not covered. Bounded completion is not an exhaustive response audit.",
+      "Fresh actual homepage, official-linked Bluesky feed and full Documented court report read. Native announcement caption verified, full video/audio not reviewed. Separate Family Court prosecution is not attributed to the DA."
+    ],
+    "notes": "The actual bounded review window was 2026-12-08T16:16:32.487Z through 2026-12-08T17:08:16.197094+00:00. The recorded check timestamp is packet closure, not every request time. Source-backed additions or corroborations from these checks are linked separately; older and later distinct responses remain in the timeline. Returned new international reports of already-recorded December7 indictment; no second new indictment/event inferred. Assisted public-source review is not independent human approval and did not access the private submission inbox.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "public-update-final-grace-lee-2026-12-08",
+    "personId": "grace-lee",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T17:08:16.197094+00:00",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Fresh bounded public update review of the listed website sources, established public social accounts or account-discovery checks, finite native feeds and actual case-news queries. This completes the enumerated checks for this profile in the pinned 57-person review, not a full platform, story, media or cross-platform history. Earlier documented responses remain in the record.",
+    "queries": [
+      "\"Grace Lee\" \"Jacky Liang\""
+    ],
+    "checkedUrls": [
+      "https://nyassembly.gov/mem/Grace-Lee/",
+      "https://www.instagram.com/amgracelee/",
+      "https://www.instagram.com/amgracelee/p/Dgqgp9WP5uW/"
+    ],
+    "visits": [
+      {
+        "url": "https://nyassembly.gov/mem/Grace-Lee/",
+        "access": "Fresh anonymous request at 2026-12-08T16:22:02.499503+00:00 returned HTTP 200. A successful source retrieval or text match alone is not a verified case response; qualifying evidence is separately attributed."
+      },
+      {
+        "url": "https://www.instagram.com/amgracelee/",
+        "access": "Actual established government profile/grid read, latest exposed December7 item followed."
+      },
+      {
+        "url": "https://www.instagram.com/amgracelee/p/Dgqgp9WP5uW/",
+        "access": "Actual original December7 caption concerns unrelated sexual-assault legislation, not Liang. No family or victim details retained."
+      }
+    ],
+    "outcome": "response-found",
+    "sourceIds": [],
+    "accessGaps": [
+      "Only the enumerated returned sources, selected originals and bounded feeds were reviewed. Private/protected content, inaccessible stories, unreviewed full media and complete platform histories are not covered. Bounded completion is not an exhaustive response audit."
+    ],
+    "notes": "The actual bounded review window was 2026-12-08T16:16:32.487Z through 2026-12-08T17:08:16.197094+00:00. The recorded check timestamp is packet closure, not every request time. No new qualifying response or source upgrade was verified in these enumerated checks; this is not a finding of silence and does not erase existing responses. Returned a general case page and a podcast episode featuring Grace Meng, not Grace Lee. Namesakes/other officials not attributed. Assisted public-source review is not independent human approval and did not access the private submission inbox.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "public-update-final-grace-meng-2026-12-08",
+    "personId": "grace-meng",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T17:08:16.197094+00:00",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Fresh bounded public update review of the listed website sources, established public social accounts or account-discovery checks, finite native feeds and actual case-news queries. This completes the enumerated checks for this profile in the pinned 57-person review, not a full platform, story, media or cross-platform history. Earlier documented responses remain in the record.",
+    "queries": [
+      "\"Grace Meng\" \"Liang\" \"December 8\"",
+      "CAPAC Grace Meng Liang December 1 2026 statement official"
+    ],
+    "checkedUrls": [
+      "https://public.api.bsky.app/xrpc/app.bsky.feed.getPostThread?uri=at%3A%2F%2Fdid%3Aplc%3Ahonwu3zwt277hgg46s24amta%2Fapp.bsky.feed.post%2F3n3msd4jof22l&depth=1&parentHeight=0",
+      "https://bsky.social/xrpc/com.atproto.repo.getRecord?repo=did%3Aplc%3Ahonwu3zwt277hgg46s24amta&collection=app.bsky.feed.repost&rkey=3n3zl3v6t6d2n",
+      "https://meng.house.gov/",
+      "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=meng.house.gov&limit=100",
+      "https://visibletogether.com/liang-jie-cai-nyc-subway-attack-capac-language-access/",
+      "https://bsky.app/profile/meng.house.gov/post/3n3msd4jof22l",
+      "https://bsky.app/profile/meng.house.gov/post/3n3v2ifzv2k2o",
+      "https://bsky.app/profile/capac.house.gov/post/3n3zito4qik2j",
+      "https://blog.aabany.org/2026/12/07/aabany-joins-thousands-in-honoring-jie-cai-jacky-liang-and-rallying-against-anti-asian-violence/"
+    ],
+    "visits": [
+      {
+        "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.getPostThread?uri=at%3A%2F%2Fdid%3Aplc%3Ahonwu3zwt277hgg46s24amta%2Fapp.bsky.feed.post%2F3n3msd4jof22l&depth=1&parentHeight=0",
+        "access": "Fresh anonymous request at 2026-12-08T16:26:10.926590+00:00 returned HTTP 200. A successful source retrieval or text match alone is not a verified case response; qualifying evidence is separately attributed."
+      },
+      {
+        "url": "https://bsky.social/xrpc/com.atproto.repo.getRecord?repo=did%3Aplc%3Ahonwu3zwt277hgg46s24amta&collection=app.bsky.feed.repost&rkey=3n3zl3v6t6d2n",
+        "access": "Fresh anonymous request at 2026-12-08T16:25:44.906235+00:00 returned HTTP 200. A successful source retrieval or text match alone is not a verified case response; qualifying evidence is separately attributed. The actual public repost record establishes Meng's account DID, the CAPAC subject and creation at 2026-12-06T19:39:15.601Z. The matching official-linked author feed corroborates the actor. Original-post and feed-index times are different; no new Meng wording or reviewed video is established."
+      },
+      {
+        "url": "https://meng.house.gov/",
+        "access": "Fresh anonymous request at 2026-12-08T16:22:02.499503+00:00 returned HTTP 200. A successful source retrieval or text match alone is not a verified case response; qualifying evidence is separately attributed."
+      },
+      {
+        "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=meng.house.gov&limit=100",
+        "access": "Fresh anonymous request at 2026-12-08T16:24:36.180707+00:00 returned HTTP 200. Only the 100 returned feed items and textual/embed material were checked; media and full history were not reviewed. Returned native-record dates span 2026-11-11T03:56:43.074Z to 2026-12-08T15:24:49.659Z, not a complete action/timeline interval."
+      },
+      {
+        "url": "https://visibletogether.com/liang-jie-cai-nyc-subway-attack-capac-language-access/",
+        "access": "Actual December3 community article read, specifically describing a December1 statement. Used as lead/corroboration; new substantive evidence comes from actual primary native records."
+      },
+      {
+        "url": "https://bsky.app/profile/meng.house.gov/post/3n3msd4jof22l",
+        "access": "The current House homepage links this account. The native root and same-author continuation were read: 2026-12-01T17:43:57.853Z and one millisecond later. They form one statement. The continuation advocates translators and language access; it does not establish a filed or passed measure. Other authors' replies are excluded."
+      },
+      {
+        "url": "https://bsky.app/profile/meng.house.gov/post/3n3v2ifzv2k2o",
+        "access": "The official-linked account's original text and native creation time were read. 2026-12-05T00:31:23.434Z is December 4 at 7:31 PM in New York, not December 5 locally. This is distinct from the December 1 statement and December 5 rally."
+      },
+      {
+        "url": "https://bsky.app/profile/capac.house.gov/post/3n3zito4qik2j",
+        "access": "Meng's actual official-linked author feed and public repository record establish the pure CAPAC repost. The original CAPAC text concerns Liang and public-safety funding. No new authored Meng wording is visible; full video/audio remains unreviewed and the repost is not proof of an earlier rally speech."
+      },
+      {
+        "url": "https://blog.aabany.org/2026/12/07/aabany-joins-thousands-in-honoring-jie-cai-jacky-liang-and-rallying-against-anti-asian-violence/",
+        "access": "The full participating-organization report explicitly dates the rally December 5, identifies Zhuang as organizer and names Menin, Meng, Williams, Liu and Larry He as attendees. It corroborates existing participation, not extra events, additional speeches or co-organizing by every attendee."
+      }
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "update-dec8-meng-bluesky-dec1",
+      "update-dec8-meng-bluesky-dec4",
+      "update-dec8-meng-repost-record",
+      "update-dec8-meng-capac-repost",
+      "update-dec8-aabany-rally-report"
+    ],
+    "accessGaps": [
+      "Only the enumerated returned sources, selected originals and bounded feeds were reviewed. Private/protected content, inaccessible stories, unreviewed full media and complete platform histories are not covered. Bounded completion is not an exhaustive response audit.",
+      "Actual100-item feed and December1 self-reply thread read. Actual repost creation fetched from public repository record, not confused with indexing/original author date. No full embedded video or stories review."
+    ],
+    "notes": "The actual bounded review window was 2026-12-08T16:16:32.487Z through 2026-12-08T17:08:16.197094+00:00. The recorded check timestamp is packet closure, not every request time. Source-backed additions or corroborations from these checks are linked separately; older and later distinct responses remain in the timeline. Returned a partisan recap of known rally remarks and a VisibleTogether lead to an earlier December1 statement. Returned VisibleTogether's actual specific-source reporting and an unrelated official museum release. The actual original statement was independently retrieved from official-linked Bluesky, not inferred from snippets. Assisted public-source review is not independent human approval and did not access the private submission inbox.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "public-update-final-hakeem-jeffries-2026-12-08",
+    "personId": "hakeem-jeffries",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T17:08:16.197094+00:00",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Fresh bounded public update review of the listed website sources, established public social accounts or account-discovery checks, finite native feeds and actual case-news queries. This completes the enumerated checks for this profile in the pinned 57-person review, not a full platform, story, media or cross-platform history. Earlier documented responses remain in the record.",
+    "queries": [
+      "\"Hakeem Jeffries\" \"Liang\" \"visas\" \"December 8\""
+    ],
+    "checkedUrls": [
+      "https://www.aol.com/articles/effort-bring-brooklyn-subway-victim-205224000.html",
+      "https://jeffries.house.gov/",
+      "https://www.instagram.com/repjeffries/"
+    ],
+    "visits": [
+      {
+        "url": "https://www.aol.com/articles/effort-bring-brooklyn-subway-victim-205224000.html",
+        "access": "Fresh anonymous request at 2026-12-08T16:57:46.888172+00:00 returned HTTP 200. A successful source retrieval or text match alone is not a verified case response; qualifying evidence is separately attributed. Actual full credited PIX11/Nexstar article now read, resolving the earlier discovery lead. Explicit December1 Tuesday attribution says Zhuang was working with Jeffries/his office on family visas; earlier reported ongoing casework retained, not issued visas or his own statement. The full credited PIX11 report is dated Tuesday, December 1. It reports Zhuang visited Liang in hospital Monday, November 30, and attributes to her ongoing work with Jeffries and his office on family visas. It does not establish a casework start instant, visa issuance or travel."
+      },
+      {
+        "url": "https://jeffries.house.gov/",
+        "access": "Fresh anonymous request at 2026-12-08T16:22:02.499658+00:00 returned HTTP 200. A successful source retrieval or text match alone is not a verified case response; qualifying evidence is separately attributed."
+      },
+      {
+        "url": "https://www.instagram.com/repjeffries/",
+        "access": "Actual official-linked profile/grid read exposing December7/6/5 videos. No verified new case-specific caption or completed family-assistance result; video/audio not exhaustively reviewed."
+      }
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "update-dec8-pix11-visa-work-dec1"
+    ],
+    "accessGaps": [
+      "Only the enumerated returned sources, selected originals and bounded feeds were reviewed. Private/protected content, inaccessible stories, unreviewed full media and complete platform histories are not covered. Bounded completion is not an exhaustive response audit."
+    ],
+    "notes": "The actual bounded review window was 2026-12-08T16:16:32.487Z through 2026-12-08T17:08:16.197094+00:00. The recorded check timestamp is packet closure, not every request time. Source-backed additions or corroborations from these checks are linked separately; older and later distinct responses remain in the timeline. Returned current approval reporting and a December1 PIX11 visa-work article. Neither snippet proves completed issuance or travel; original article is a further lead only at this checkpoint. Assisted public-source review is not independent human approval and did not access the private submission inbox.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "public-update-final-inna-vernikov-2026-12-08",
+    "personId": "inna-vernikov",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T17:08:16.197094+00:00",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Fresh bounded public update review of the listed website sources, established public social accounts or account-discovery checks, finite native feeds and actual case-news queries. This completes the enumerated checks for this profile in the pinned 57-person review, not a full platform, story, media or cross-platform history. Earlier documented responses remain in the record.",
+    "queries": [
+      "\"Inna Vernikov\" \"Liang\" \"December 8\""
+    ],
+    "checkedUrls": [
+      "https://council.nyc.gov/inna-vernikov/",
+      "https://www.instagram.com/councilwoman_inna_vernikov/"
+    ],
+    "visits": [
+      {
+        "url": "https://council.nyc.gov/inna-vernikov/",
+        "access": "Fresh anonymous request at 2026-12-08T16:22:02.499800+00:00 returned HTTP 403. Access limit: HTTP Error 403: Forbidden. Actual office biography read through web_fetch after raw403. No current case-response archive contents in this page."
+      },
+      {
+        "url": "https://www.instagram.com/councilwoman_inna_vernikov/",
+        "access": "Actual established profile and further grid range read. Older pins and the same December5 original already recorded are visible; no new verified statement."
+      }
+    ],
+    "outcome": "response-found",
+    "sourceIds": [],
+    "accessGaps": [
+      "Only the enumerated returned sources, selected originals and bounded feeds were reviewed. Private/protected content, inaccessible stories, unreviewed full media and complete platform histories are not covered. Bounded completion is not an exhaustive response audit."
+    ],
+    "notes": "The actual bounded review window was 2026-12-08T16:16:32.487Z through 2026-12-08T17:08:16.197094+00:00. The recorded check timestamp is packet closure, not every request time. No new qualifying response or source upgrade was verified in these enumerated checks; this is not a finding of silence and does not erase existing responses. Returned her general biography and unrelated official press archive titles; no new native case item established. Assisted public-source review is not independent human approval and did not access the private submission inbox.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "public-update-final-jessica-scarcella-spanton-2026-12-08",
+    "personId": "jessica-scarcella-spanton",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T17:08:16.197094+00:00",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Fresh bounded public update review of the listed website sources, established public social accounts or account-discovery checks, finite native feeds and actual case-news queries. This completes the enumerated checks for this profile in the pinned 57-person review, not a full platform, story, media or cross-platform history. Earlier documented responses remain in the record.",
+    "queries": [
+      "\"Jessica Scarcella-Spanton\" \"Liang\""
+    ],
+    "checkedUrls": [
+      "https://www.nysenate.gov/senators/jessica-scarcella-spanton",
+      "https://www.instagram.com/nysenator_jss/"
+    ],
+    "visits": [
+      {
+        "url": "https://www.nysenate.gov/senators/jessica-scarcella-spanton",
+        "access": "Fresh anonymous request at 2026-12-08T16:22:02.500307+00:00 returned HTTP 403. Access limit: HTTP Error 403: Forbidden. Actual official homepage web_fetch fallback exposed latest newsroom December3 veterans-tax item and older unrelated news."
+      },
+      {
+        "url": "https://www.instagram.com/nysenator_jss/",
+        "access": "Actual established profile and additional grid range read, exposing the same recorded December7 case statement plus other December7 items and older pins. No full current media/story coverage."
+      }
+    ],
+    "outcome": "response-found",
+    "sourceIds": [],
+    "accessGaps": [
+      "Only the enumerated returned sources, selected originals and bounded feeds were reviewed. Private/protected content, inaccessible stories, unreviewed full media and complete platform histories are not covered. Bounded completion is not an exhaustive response audit."
+    ],
+    "notes": "The actual bounded review window was 2026-12-08T16:16:32.487Z through 2026-12-08T17:08:16.197094+00:00. The recorded check timestamp is packet closure, not every request time. No new qualifying response or source upgrade was verified in these enumerated checks; this is not a finding of silence and does not erase existing responses. Returned unrelated biography/staff material, not case-specific news. Assisted public-source review is not independent human approval and did not access the private submission inbox.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "public-update-final-john-liu-2026-12-08",
+    "personId": "john-liu",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T17:08:16.197094+00:00",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Fresh bounded public update review of the listed website sources, established public social accounts or account-discovery checks, finite native feeds and actual case-news queries. This completes the enumerated checks for this profile in the pinned 57-person review, not a full platform, story, media or cross-platform history. Earlier documented responses remain in the record.",
+    "queries": [
+      "\"John Liu\" \"Liang\" \"December 8\""
+    ],
+    "checkedUrls": [
+      "https://www.nysenate.gov/senators/john-c-liu",
+      "https://x.com/LiuNewYork",
+      "https://blog.aabany.org/2026/12/07/aabany-joins-thousands-in-honoring-jie-cai-jacky-liang-and-rallying-against-anti-asian-violence/"
+    ],
+    "visits": [
+      {
+        "url": "https://www.nysenate.gov/senators/john-c-liu",
+        "access": "Fresh anonymous request at 2026-12-08T16:22:02.527410+00:00 returned HTTP 403. Access limit: HTTP Error 403: Forbidden. Both ordinary raw request and one normal web_fetch attempt returned403; no bypass or full website coverage claimed."
+      },
+      {
+        "url": "https://x.com/LiuNewYork",
+        "access": "Actual established senator profile/backlink visible, timeline posts unavailable. No no-response or timeline-completion inference."
+      },
+      {
+        "url": "https://blog.aabany.org/2026/12/07/aabany-joins-thousands-in-honoring-jie-cai-jacky-liang-and-rallying-against-anti-asian-violence/",
+        "access": "The full participating-organization report explicitly dates the rally December 5, identifies Zhuang as organizer and names Menin, Meng, Williams, Liu and Larry He as attendees. It corroborates existing participation, not extra events, additional speeches or co-organizing by every attendee."
+      }
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "update-dec8-aabany-rally-report"
+    ],
+    "accessGaps": [
+      "Only the enumerated returned sources, selected originals and bounded feeds were reviewed. Private/protected content, inaccessible stories, unreviewed full media and complete platform histories are not covered. Bounded completion is not an exhaustive response audit."
+    ],
+    "notes": "The actual bounded review window was 2026-12-08T16:16:32.487Z through 2026-12-08T17:08:16.197094+00:00. The recorded check timestamp is packet closure, not every request time. Source-backed additions or corroborations from these checks are linked separately; older and later distinct responses remain in the timeline. Returned AABANY's specific first-party event report and general international news. Actual full AABANY report read and retained as corroboration of existing attendance. Assisted public-source review is not independent human approval and did not access the private submission inbox.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "public-update-final-julie-menin-2026-12-08",
+    "personId": "julie-menin",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T17:08:16.197094+00:00",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Fresh bounded public update review of the listed website sources, established public social accounts or account-discovery checks, finite native feeds and actual case-news queries. This completes the enumerated checks for this profile in the pinned 57-person review, not a full platform, story, media or cross-platform history. Earlier documented responses remain in the record.",
+    "queries": [
+      "\"Julie Menin\" \"Jacky Liang\" update"
+    ],
+    "checkedUrls": [
+      "https://council.nyc.gov/julie-menin/",
+      "https://www.instagram.com/speakermenin/",
+      "https://www.instagram.com/cmsusanzhuang/p/DgqT7vdhNy6/",
+      "https://blog.aabany.org/2026/12/07/aabany-joins-thousands-in-honoring-jie-cai-jacky-liang-and-rallying-against-anti-asian-violence/"
+    ],
+    "visits": [
+      {
+        "url": "https://council.nyc.gov/julie-menin/",
+        "access": "Fresh anonymous request at 2026-12-08T16:22:28.378785+00:00 returned HTTP 403. Access limit: HTTP Error 403: Forbidden. Actual homepage read after raw403; directly authenticates speakermenin Instagram/X/Facebook."
+      },
+      {
+        "url": "https://www.instagram.com/speakermenin/",
+        "access": "Actual official-linked profile/grid read, exposing a joint December7 Zhuang/Menin flyer."
+      },
+      {
+        "url": "https://www.instagram.com/cmsusanzhuang/p/DgqT7vdhNy6/",
+        "access": "Actual collaboration caption read and exact non-graphic flyer downloaded and visually read. Names both as hosts of a FUTURE December9 public-safety town hall; caption includes Liang justice tag. No meeting held/attendance inferred. The actual collaborative caption links Liang through a case tag. The full 1320-by-1716 flyer was visually read and names Zhuang and Menin, FDNY/NYPD and a December 9, 7 PM public-safety town hall. It concerns broader neighborhood safety; scheduled participation and interpretation are promises, not delivered services."
+      },
+      {
+        "url": "https://blog.aabany.org/2026/12/07/aabany-joins-thousands-in-honoring-jie-cai-jacky-liang-and-rallying-against-anti-asian-violence/",
+        "access": "The full participating-organization report explicitly dates the rally December 5, identifies Zhuang as organizer and names Menin, Meng, Williams, Liu and Larry He as attendees. It corroborates existing participation, not extra events, additional speeches or co-organizing by every attendee."
+      }
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "update-dec8-aabany-rally-report",
+      "update-dec8-zhuang-menin-forum-post"
+    ],
+    "accessGaps": [
+      "Only the enumerated returned sources, selected originals and bounded feeds were reviewed. Private/protected content, inaccessible stories, unreviewed full media and complete platform histories are not covered. Bounded completion is not an exhaustive response audit."
+    ],
+    "notes": "The actual bounded review window was 2026-12-08T16:16:32.487Z through 2026-12-08T17:08:16.197094+00:00. The recorded check timestamp is packet closure, not every request time. Source-backed additions or corroborations from these checks are linked separately; older and later distinct responses remain in the timeline. Returned known December5 rally coverage and the actual AABANY report; no second march inferred. Assisted public-source review is not independent human approval and did not access the private submission inbox.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "public-update-final-julie-won-2026-12-08",
+    "personId": "julie-won",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T17:08:16.197094+00:00",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Fresh bounded public update review of the listed website sources, established public social accounts or account-discovery checks, finite native feeds and actual case-news queries. This completes the enumerated checks for this profile in the pinned 57-person review, not a full platform, story, media or cross-platform history. Earlier documented responses remain in the record.",
+    "queries": [
+      "\"Julie Won\" \"Jacky Liang\""
+    ],
+    "checkedUrls": [
+      "https://council.nyc.gov/julie-won/",
+      "https://x.com/juliej_won"
+    ],
+    "visits": [
+      {
+        "url": "https://council.nyc.gov/julie-won/",
+        "access": "Fresh anonymous request at 2026-12-08T16:22:28.437445+00:00 returned HTTP 403. Access limit: HTTP Error 403: Forbidden. Actual official biography page read after raw403; no current case-press index exposed."
+      },
+      {
+        "url": "https://x.com/juliej_won",
+        "access": "Actual previously authenticated political/personal account profile visible; post timeline not exposed. Its campaign wording does not change current office chronology."
+      }
+    ],
+    "outcome": "response-found",
+    "sourceIds": [],
+    "accessGaps": [
+      "Only the enumerated returned sources, selected originals and bounded feeds were reviewed. Private/protected content, inaccessible stories, unreviewed full media and complete platform histories are not covered. Bounded completion is not an exhaustive response audit."
+    ],
+    "notes": "The actual bounded review window was 2026-12-08T16:16:32.487Z through 2026-12-08T17:08:16.197094+00:00. The recorded check timestamp is packet closure, not every request time. No new qualifying response or source upgrade was verified in these enumerated checks; this is not a finding of silence and does not erase existing responses. Returned general protest/AABANY reporting, not a new specifically attributed Won response. Assisted public-source review is not independent human approval and did not access the private submission inbox.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "public-update-final-jumaane-williams-2026-12-08",
+    "personId": "jumaane-williams",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T17:08:16.197094+00:00",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Fresh bounded public update review of the listed website sources, established public social accounts or account-discovery checks, finite native feeds and actual case-news queries. This completes the enumerated checks for this profile in the pinned 57-person review, not a full platform, story, media or cross-platform history. Earlier documented responses remain in the record.",
+    "queries": [
+      "\"Jumaane Williams\" \"Liang\" \"December 8\""
+    ],
+    "checkedUrls": [
+      "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=advocate.nyc.gov&limit=100",
+      "https://advocate.nyc.gov/",
+      "https://bsky.app/profile/advocate.nyc.gov/post/3n3rs4og56m2x",
+      "https://bsky.app/profile/advocate.nyc.gov/post/3n43qejskrc2f",
+      "https://bsky.app/profile/advocate.nyc.gov/post/3n43n4xoeli2x",
+      "https://blog.aabany.org/2026/12/07/aabany-joins-thousands-in-honoring-jie-cai-jacky-liang-and-rallying-against-anti-asian-violence/"
+    ],
+    "visits": [
+      {
+        "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=advocate.nyc.gov&limit=100",
+        "access": "Fresh anonymous request at 2026-12-08T16:30:39.291119+00:00 returned HTTP 200. Only the 100 returned feed items and textual/embed material were checked; media and full history were not reviewed. Returned native-record dates span 2026-10-22T20:34:36.544Z to 2026-12-08T14:00:25.722504105Z, not a complete action/timeline interval."
+      },
+      {
+        "url": "https://advocate.nyc.gov/",
+        "access": "Fresh anonymous request at 2026-12-08T16:22:28.384852+00:00 returned HTTP 200. A successful source retrieval or text match alone is not a verified case response; qualifying evidence is separately attributed."
+      },
+      {
+        "url": "https://bsky.app/profile/advocate.nyc.gov/post/3n3rs4og56m2x",
+        "access": "The official homepage links this account. Its actual standalone native caption was read with creation time 2026-12-03T17:23:40.302965112Z. It condemns the assault before Liang's death, not a completed prevention program."
+      },
+      {
+        "url": "https://bsky.app/profile/advocate.nyc.gov/post/3n43qejskrc2f",
+        "access": "The actual authored quote-post and quoted mayoral announcement were read. Williams thanks the mayor for Liang-family advocacy; Williams's separately mentioned visa advocacy concerns building-collapse families. It does not establish his own Liang visa casework, issuance or family arrival."
+      },
+      {
+        "url": "https://bsky.app/profile/advocate.nyc.gov/post/3n43n4xoeli2x",
+        "access": "The actual standalone caption published December 7 was read. It recaps the existing December 5 appearance and calls for community support and prevention; it is not another rally held December 7."
+      },
+      {
+        "url": "https://blog.aabany.org/2026/12/07/aabany-joins-thousands-in-honoring-jie-cai-jacky-liang-and-rallying-against-anti-asian-violence/",
+        "access": "The full participating-organization report explicitly dates the rally December 5, identifies Zhuang as organizer and names Menin, Meng, Williams, Liu and Larry He as attendees. It corroborates existing participation, not extra events, additional speeches or co-organizing by every attendee."
+      }
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "update-dec8-williams-bluesky-dec3",
+      "update-dec8-williams-bluesky-visa-quote",
+      "update-dec8-williams-rally-recap",
+      "update-dec8-aabany-rally-report"
+    ],
+    "accessGaps": [
+      "Only the enumerated returned sources, selected originals and bounded feeds were reviewed. Private/protected content, inaccessible stories, unreviewed full media and complete platform histories are not covered. Bounded completion is not an exhaustive response audit.",
+      "Actual fresh official homepage and100-item authenticated author feed read. Visas mentioned in the quoted mayoral announcement are not proof of issuance/travel, and Williams's separate advocacy for building-collapse families is not attributed to Liang's family."
+    ],
+    "notes": "The actual bounded review window was 2026-12-08T16:16:32.487Z through 2026-12-08T17:08:16.197094+00:00. The recorded check timestamp is packet closure, not every request time. Source-backed additions or corroborations from these checks are linked separately; older and later distinct responses remain in the timeline. Returned general international case reports, not a new specifically attributed statement. Assisted public-source review is not independent human approval and did not access the private submission inbox.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "public-update-final-kathy-hochul-2026-12-08",
+    "personId": "kathy-hochul",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T17:08:16.197094+00:00",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Fresh bounded public update review of the listed website sources, established public social accounts or account-discovery checks, finite native feeds and actual case-news queries. This completes the enumerated checks for this profile in the pinned 57-person review, not a full platform, story, media or cross-platform history. Earlier documented responses remain in the record.",
+    "queries": [
+      "\"Kathy Hochul\" \"Liang\" \"December 8\""
+    ],
+    "checkedUrls": [
+      "https://www.governor.ny.gov/",
+      "https://www.governor.ny.gov/news",
+      "https://x.com/GovKathyHochul"
+    ],
+    "visits": [
+      {
+        "url": "https://www.governor.ny.gov/",
+        "access": "Fresh anonymous request at 2026-12-08T16:22:28.385171+00:00 returned HTTP 403. Access limit: HTTP Error 403: Forbidden."
+      },
+      {
+        "url": "https://www.governor.ny.gov/news",
+        "access": "Actual official pressroom read after homepage raw403; exposed December8 live child-care webcast and December7/6 releases, not a case-specific new action in that limited index."
+      },
+      {
+        "url": "https://x.com/GovKathyHochul",
+        "access": "Actual authenticated governor profile/backlink visible, no timeline post text."
+      }
+    ],
+    "outcome": "response-found",
+    "sourceIds": [],
+    "accessGaps": [
+      "Only the enumerated returned sources, selected originals and bounded feeds were reviewed. Private/protected content, inaccessible stories, unreviewed full media and complete platform histories are not covered. Bounded completion is not an exhaustive response audit."
+    ],
+    "notes": "The actual bounded review window was 2026-12-08T16:16:32.487Z through 2026-12-08T17:08:16.197094+00:00. The recorded check timestamp is packet closure, not every request time. No new qualifying response or source upgrade was verified in these enumerated checks; this is not a finding of silence and does not erase existing responses. Returned a mixed-topic daily news brief and recap of her already-recorded condolences. Pre-incident transit funding is not a new Liang action. Assisted public-source review is not independent human approval and did not access the private submission inbox.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "public-update-final-larry-he-2026-12-08",
+    "personId": "larry-he",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T17:08:16.197094+00:00",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Fresh bounded public update review of the listed website sources, established public social accounts or account-discovery checks, finite native feeds and actual case-news queries. This completes the enumerated checks for this profile in the pinned 57-person review, not a full platform, story, media or cross-platform history. Earlier documented responses remain in the record.",
+    "queries": [
+      "\"Larry He\" \"Liang\" \"December 8\"",
+      "\"Larry He\" \"Senate\" \"Instagram\" website"
+    ],
+    "checkedUrls": [
+      "https://www.larryhe.com/",
+      "https://linktr.ee/friendsoflarryhe",
+      "https://www.instagram.com/dr.larry_he/",
+      "https://www.instagram.com/dr.larry_he/p/Dgk5s5qTWgL/",
+      "https://blog.aabany.org/2026/12/07/aabany-joins-thousands-in-honoring-jie-cai-jacky-liang-and-rallying-against-anti-asian-violence/"
+    ],
+    "visits": [
+      {
+        "url": "https://www.larryhe.com/",
+        "access": "Fresh anonymous request at 2026-12-08T16:23:17.852441+00:00 returned HTTP 200. A successful source retrieval or text match alone is not a verified case response; qualifying evidence is separately attributed. Actual page read and current link inventory persisted; directly links dr.larry_he Instagram and established Facebook profile."
+      },
+      {
+        "url": "https://linktr.ee/friendsoflarryhe",
+        "access": "Actual public channel hub read; links back to same political website. Stale candidate labels do not change independently verified senator-elect status."
+      },
+      {
+        "url": "https://www.instagram.com/dr.larry_he/",
+        "access": "Actual correct-person profile/grid read; same site/link hub backlink and December5 statement exposed."
+      },
+      {
+        "url": "https://www.instagram.com/dr.larry_he/p/Dgk5s5qTWgL/",
+        "access": "Actual original authored caption read; new primary December5 statement retained, no full timeline claim. The original authored caption and displayed December 5 date were read from the account linked by Larry He's political website. Exact publication time and display timezone are unknown. This is separate from the earlier visit, casework and march organization."
+      },
+      {
+        "url": "https://blog.aabany.org/2026/12/07/aabany-joins-thousands-in-honoring-jie-cai-jacky-liang-and-rallying-against-anti-asian-violence/",
+        "access": "The full participating-organization report explicitly dates the rally December 5, identifies Zhuang as organizer and names Menin, Meng, Williams, Liu and Larry He as attendees. It corroborates existing participation, not extra events, additional speeches or co-organizing by every attendee."
+      }
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "update-dec8-larry-instagram-dec5",
+      "update-dec8-aabany-rally-report"
+    ],
+    "accessGaps": [
+      "Only the enumerated returned sources, selected originals and bounded feeds were reviewed. Private/protected content, inaccessible stories, unreviewed full media and complete platform histories are not covered. Bounded completion is not an exhaustive response audit."
+    ],
+    "notes": "The actual bounded review window was 2026-12-08T16:16:32.487Z through 2026-12-08T17:08:16.197094+00:00. The recorded check timestamp is packet closure, not every request time. Source-backed additions or corroborations from these checks are linked separately; older and later distinct responses remain in the timeline. Returned the AABANY specific event report, actually read, plus unrelated general reporting. Located the actual correct-person political website and linked channel hub; those originals were read to authenticate the native account. Assisted public-source review is not independent human approval and did not access the private submission inbox.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "public-update-final-lester-chang-2026-12-08",
+    "personId": "lester-chang",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T17:08:16.197094+00:00",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Fresh bounded public update review of the listed website sources, established public social accounts or account-discovery checks, finite native feeds and actual case-news queries. This completes the enumerated checks for this profile in the pinned 57-person review, not a full platform, story, media or cross-platform history. Earlier documented responses remain in the record.",
+    "queries": [
+      "\"郑永佳\" \"梁杰财\" \"12月8日\""
+    ],
+    "checkedUrls": [
+      "https://nyassembly.gov/mem/Lester-Chang/",
+      "https://www.instagram.com/lester4ny/"
+    ],
+    "visits": [
+      {
+        "url": "https://nyassembly.gov/mem/Lester-Chang/",
+        "access": "Fresh anonymous request at 2026-12-08T16:22:28.379406+00:00 returned HTTP 200. A successful source retrieval or text match alone is not a verified case response; qualifying evidence is separately attributed."
+      },
+      {
+        "url": "https://www.instagram.com/lester4ny/",
+        "access": "Actual established account/profile and grid read; same December4 source plus other December4 references visible. Older news still retained; no full media/story review."
+      }
+    ],
+    "outcome": "response-found",
+    "sourceIds": [],
+    "accessGaps": [
+      "Only the enumerated returned sources, selected originals and bounded feeds were reviewed. Private/protected content, inaccessible stories, unreviewed full media and complete platform histories are not covered. Bounded completion is not an exhaustive response audit."
+    ],
+    "notes": "The actual bounded review window was 2026-12-08T16:16:32.487Z through 2026-12-08T17:08:16.197094+00:00. The recorded check timestamp is packet closure, not every request time. No new qualifying response or source upgrade was verified in these enumerated checks; this is not a finding of silence and does not erase existing responses. Returned general updated-charge reporting, not a newly attributable Chang response. Assisted public-source review is not independent human approval and did not access the private submission inbox.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "public-update-final-letitia-james-2026-12-08",
+    "personId": "letitia-james",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T17:08:16.197094+00:00",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Fresh bounded public update review of the listed website sources, established public social accounts or account-discovery checks, finite native feeds and actual case-news queries. This completes the enumerated checks for this profile in the pinned 57-person review, not a full platform, story, media or cross-platform history. Earlier documented responses remain in the record.",
+    "queries": [
+      "\"Letitia James\" \"Liang\" \"December 8\""
+    ],
+    "checkedUrls": [
+      "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=newyorkstateag.bsky.social&limit=100",
+      "https://ag.ny.gov/"
+    ],
+    "visits": [
+      {
+        "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=newyorkstateag.bsky.social&limit=100",
+        "access": "Fresh anonymous request at 2026-12-08T16:30:39.290958+00:00 returned HTTP 200. Only the 100 returned feed items and textual/embed material were checked; media and full history were not reviewed. Returned native-record dates span 2026-10-30T01:07:31.091Z to 2026-12-08T15:10:34.132Z, not a complete action/timeline interval."
+      },
+      {
+        "url": "https://ag.ny.gov/",
+        "access": "Fresh anonymous request at 2026-12-08T16:22:28.379702+00:00 returned HTTP 200. A successful source retrieval or text match alone is not a verified case response; qualifying evidence is separately attributed."
+      }
+    ],
+    "outcome": "response-found",
+    "sourceIds": [],
+    "accessGaps": [
+      "Only the enumerated returned sources, selected originals and bounded feeds were reviewed. Private/protected content, inaccessible stories, unreviewed full media and complete platform histories are not covered. Bounded completion is not an exhaustive response audit.",
+      "Fresh official homepage and100-item official-linked feed read. All three native case posts map to already-recorded Dec2/4/7 New York events; no duplicate or date shifted to UTC next day."
+    ],
+    "notes": "The actual bounded review window was 2026-12-08T16:16:32.487Z through 2026-12-08T17:08:16.197094+00:00. The recorded check timestamp is packet closure, not every request time. No new qualifying response or source upgrade was verified in these enumerated checks; this is not a finding of silence and does not erase existing responses. Returned partisan recaps of her existing December4 comments and other users' notes. Those are not new James remarks or factual motive/sincerity evidence. Assisted public-source review is not independent human approval and did not access the private submission inbox.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "public-update-final-linda-lee-2026-12-08",
+    "personId": "linda-lee",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T17:08:16.197094+00:00",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Fresh bounded public update review of the listed website sources, established public social accounts or account-discovery checks, finite native feeds and actual case-news queries. This completes the enumerated checks for this profile in the pinned 57-person review, not a full platform, story, media or cross-platform history. Earlier documented responses remain in the record.",
+    "queries": [
+      "\"Linda Lee\" \"Jacky Liang\""
+    ],
+    "checkedUrls": [
+      "https://council.nyc.gov/linda-lee/",
+      "https://www.instagram.com/cmlindalee/",
+      "https://www.instagram.com/cmlindalee/p/DgsasGOHzP_/"
+    ],
+    "visits": [
+      {
+        "url": "https://council.nyc.gov/linda-lee/",
+        "access": "Fresh anonymous request at 2026-12-08T16:22:28.384053+00:00 returned HTTP 403. Access limit: HTTP Error 403: Forbidden. Actual official biography read after raw403, not promoted to a full response search."
+      },
+      {
+        "url": "https://www.instagram.com/cmlindalee/",
+        "access": "Actual established government profile and extra grid range read; same December5 case post plus December8/7 references."
+      },
+      {
+        "url": "https://www.instagram.com/cmlindalee/p/DgsasGOHzP_/",
+        "access": "Actual December8 caption concerns the Queens Civic Congress anniversary, not Liang."
+      }
+    ],
+    "outcome": "response-found",
+    "sourceIds": [],
+    "accessGaps": [
+      "Only the enumerated returned sources, selected originals and bounded feeds were reviewed. Private/protected content, inaccessible stories, unreviewed full media and complete platform histories are not covered. Bounded completion is not an exhaustive response audit."
+    ],
+    "notes": "The actual bounded review window was 2026-12-08T16:16:32.487Z through 2026-12-08T17:08:16.197094+00:00. The recorded check timestamp is packet closure, not every request time. No new qualifying response or source upgrade was verified in these enumerated checks; this is not a finding of silence and does not erase existing responses. Returned a civilian named Linda Nguyen Lee and unrelated academic material. Civilian/name overlap not attributed to the councilor. Assisted public-source review is not independent human approval and did not access the private submission inbox.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "public-update-final-marcela-mitaynes-2026-12-08",
+    "personId": "marcela-mitaynes",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T17:08:16.197094+00:00",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Fresh bounded public update review of the listed website sources, established public social accounts or account-discovery checks, finite native feeds and actual case-news queries. This completes the enumerated checks for this profile in the pinned 57-person review, not a full platform, story, media or cross-platform history. Earlier documented responses remain in the record.",
+    "queries": [
+      "\"Marcela Mitaynes\" \"Liang\""
+    ],
+    "checkedUrls": [
+      "https://nyassembly.gov/mem/Marcela-Mitaynes/",
+      "https://www.instagram.com/mmitaynes/",
+      "https://www.instagram.com/mmitaynes/p/DgllpwuFNGt/"
+    ],
+    "visits": [
+      {
+        "url": "https://nyassembly.gov/mem/Marcela-Mitaynes/",
+        "access": "Fresh anonymous request at 2026-12-08T16:22:28.422745+00:00 returned HTTP 200. A successful source retrieval or text match alone is not a verified case response; qualifying evidence is separately attributed."
+      },
+      {
+        "url": "https://www.instagram.com/mmitaynes/",
+        "access": "Actual office-linked profile/grid read; same December5 case statement and another selected same-day item visible."
+      },
+      {
+        "url": "https://www.instagram.com/mmitaynes/p/DgllpwuFNGt/",
+        "access": "Actual original caption concerns Pioneer Works/Palantir, unrelated to Liang; no case action inferred from generic justice language."
+      }
+    ],
+    "outcome": "response-found",
+    "sourceIds": [],
+    "accessGaps": [
+      "Only the enumerated returned sources, selected originals and bounded feeds were reviewed. Private/protected content, inaccessible stories, unreviewed full media and complete platform histories are not covered. Bounded completion is not an exhaustive response audit."
+    ],
+    "notes": "The actual bounded review window was 2026-12-08T16:16:32.487Z through 2026-12-08T17:08:16.197094+00:00. The recorded check timestamp is packet closure, not every request time. No new qualifying response or source upgrade was verified in these enumerated checks; this is not a finding of silence and does not erase existing responses. Returned general biography/legislative pages, not an attributable case update. Assisted public-source review is not independent human approval and did not access the private submission inbox.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "public-update-final-mark-levine-2026-12-08",
+    "personId": "mark-levine",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T17:08:16.197094+00:00",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Fresh bounded public update review of the listed website sources, established public social accounts or account-discovery checks, finite native feeds and actual case-news queries. This completes the enumerated checks for this profile in the pinned 57-person review, not a full platform, story, media or cross-platform history. Earlier documented responses remain in the record.",
+    "queries": [
+      "\"Mark Levine\" \"Jacky Liang\""
+    ],
+    "checkedUrls": [
+      "https://comptroller.nyc.gov/",
+      "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=nyccomptroller.bsky.social&limit=100",
+      "https://bsky.app/profile/nyccomptroller.bsky.social/post/3n3x5qfevs52r"
+    ],
+    "visits": [
+      {
+        "url": "https://comptroller.nyc.gov/",
+        "access": "Fresh anonymous request at 2026-12-08T16:22:28.392026+00:00 returned HTTP 200. A successful source retrieval or text match alone is not a verified case response; qualifying evidence is separately attributed."
+      },
+      {
+        "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=nyccomptroller.bsky.social&limit=100",
+        "access": "Fresh anonymous request at 2026-12-08T16:30:39.291189+00:00 returned HTTP 200. Only the 100 returned feed items and textual/embed material were checked; media and full history were not reviewed. Returned native-record dates span 2026-08-16T23:40:56.621Z to 2026-12-07T14:51:06.285Z, not a complete action/timeline interval."
+      },
+      {
+        "url": "https://bsky.app/profile/nyccomptroller.bsky.social/post/3n3x5qfevs52r",
+        "access": "The official Comptroller homepage links the account. The actual same-day original caption honors Liang and urges safety and respect. It supports Levine's own written public remarks, not a podium speech or another appearance; earlier reporting remains the attendance evidence."
+      }
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "update-dec8-levine-rally-recap"
+    ],
+    "accessGaps": [
+      "Only the enumerated returned sources, selected originals and bounded feeds were reviewed. Private/protected content, inaccessible stories, unreviewed full media and complete platform histories are not covered. Bounded completion is not an exhaustive response audit.",
+      "Official homepage directly authenticates nyccomptroller.bsky.social; actual100-item feed includes his own dated December5 case wording. Existing rally attendance and recap should be combined, not a second appearance. No ancestry review or inferred new official role."
+    ],
+    "notes": "The actual bounded review window was 2026-12-08T16:16:32.487Z through 2026-12-08T17:08:16.197094+00:00. The recorded check timestamp is packet closure, not every request time. Source-backed additions or corroborations from these checks are linked separately; older and later distinct responses remain in the timeline. Returned general case articles without new specifically attributed Levine remarks. Actual original statement instead found in authenticated public feed. Assisted public-source review is not independent human approval and did not access the private submission inbox.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "public-update-final-michael-novakhov-2026-12-08",
+    "personId": "michael-novakhov",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T17:08:16.197094+00:00",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Fresh bounded public update review of the listed website sources, established public social accounts or account-discovery checks, finite native feeds and actual case-news queries. This completes the enumerated checks for this profile in the pinned 57-person review, not a full platform, story, media or cross-platform history. Earlier documented responses remain in the record.",
+    "queries": [
+      "\"Michael Novakhov\" \"Liang\" \"December\""
+    ],
+    "checkedUrls": [
+      "https://nyassembly.gov/mem/Michael-Novakhov/",
+      "https://www.instagram.com/michaelforny/"
+    ],
+    "visits": [
+      {
+        "url": "https://nyassembly.gov/mem/Michael-Novakhov/",
+        "access": "Fresh anonymous request at 2026-12-08T16:22:28.390609+00:00 returned HTTP 200. A successful source retrieval or text match alone is not a verified case response; qualifying evidence is separately attributed."
+      },
+      {
+        "url": "https://www.instagram.com/michaelforny/",
+        "access": "Actual established profile/grid read; old pinned items/highlights and limited current references only, no full timeline/media coverage."
+      }
+    ],
+    "outcome": "response-found",
+    "sourceIds": [],
+    "accessGaps": [
+      "Only the enumerated returned sources, selected originals and bounded feeds were reviewed. Private/protected content, inaccessible stories, unreviewed full media and complete platform histories are not covered. Bounded completion is not an exhaustive response audit."
+    ],
+    "notes": "The actual bounded review window was 2026-12-08T16:16:32.487Z through 2026-12-08T17:08:16.197094+00:00. The recorded check timestamp is packet closure, not every request time. No new qualifying response or source upgrade was verified in these enumerated checks; this is not a finding of silence and does not erase existing responses. Returned a derivative translation of the already-read march-policy report and unrelated inauguration coverage. No new response source used from the derivative. Assisted public-source review is not independent human approval and did not access the private submission inbox.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "public-update-final-nicole-malliotakis-2026-12-08",
+    "personId": "nicole-malliotakis",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T17:08:16.197094+00:00",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Fresh bounded public update review of the listed website sources, established public social accounts or account-discovery checks, finite native feeds and actual case-news queries. This completes the enumerated checks for this profile in the pinned 57-person review, not a full platform, story, media or cross-platform history. Earlier documented responses remain in the record.",
+    "queries": [
+      "\"Nicole Malliotakis\" \"Liang\" \"December 8\""
+    ],
+    "checkedUrls": [
+      "https://malliotakis.house.gov/",
+      "https://malliotakis.house.gov/media/in-the-news/rep-malliotakis-feds-must-step-get-justice-jie-cai-jacky-liang",
+      "https://nypost.com/2026/12/07/opinion/rep-malliotakis-the-feds-must-step-in-to-get-justice-for-jie-cai-jacky-liang/",
+      "https://nypost.com/2026/12/07/opinion/the-feds-must-step-in-to-get-justice-for-jie-cai-jacky-liang/",
+      "https://malliotakis.house.gov/media/press-releases/malliotakis-calls-federal-charges-against-jie-cai-liangs-attackers-his-murder",
+      "https://drive.google.com/file/d/1Vobg5cF4psXvbjmlJm2mDpiuIVsb9x8d/view?usp=share_link",
+      "https://x.com/RepNicole"
+    ],
+    "visits": [
+      {
+        "url": "https://malliotakis.house.gov/",
+        "access": "Fresh anonymous request at 2026-12-08T16:22:28.409393+00:00 returned HTTP 200. A successful source retrieval or text match alone is not a verified case response; qualifying evidence is separately attributed."
+      },
+      {
+        "url": "https://malliotakis.house.gov/media/in-the-news/rep-malliotakis-feds-must-step-get-justice-jie-cai-jacky-liang",
+        "access": "Actual full official reprint read; links exact authored original column. The actual full official House reprint links the exact original New York Post authored column. It is the same opinion publication, not another letter or response."
+      },
+      {
+        "url": "https://nypost.com/2026/12/07/opinion/rep-malliotakis-the-feds-must-step-in-to-get-justice-for-jie-cai-jacky-liang/",
+        "access": "Actual original byline/date and article text read; same column as official reprint, counted once. The original byline and December 7, 12:46 PM ET publication display were read, along with the full official House reprint. The time has minute precision, with no supplied seconds. This is the politician's authored opinion, not independent verification of its legal, statistical, motive or guilt assertions."
+      },
+      {
+        "url": "https://nypost.com/2026/12/07/opinion/the-feds-must-step-in-to-get-justice-for-jie-cai-jacky-liang/",
+        "access": "One guessed route returned404 before exact office-linked original was extracted; no absence inference."
+      },
+      {
+        "url": "https://malliotakis.house.gov/media/press-releases/malliotakis-calls-federal-charges-against-jie-cai-liangs-attackers-his-murder",
+        "access": "Actual full existing release freshly read; direct public Drive letter attachment followed."
+      },
+      {
+        "url": "https://drive.google.com/file/d/1Vobg5cF4psXvbjmlJm2mDpiuIVsb9x8d/view?usp=share_link",
+        "access": "Public viewer exposed a preview URL, but fetching the purported image returned HTML, not an actual letter image. Attachment not visually verified; no completed-delivery claim or login/bypass."
+      },
+      {
+        "url": "https://x.com/RepNicole",
+        "access": "Actual newly official-linked account/profile visible, timeline posts unavailable. Existing statements retained."
+      }
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "update-dec8-malliotakis-authored-column",
+      "update-dec8-malliotakis-column-reprint"
+    ],
+    "accessGaps": [
+      "Only the enumerated returned sources, selected originals and bounded feeds were reviewed. Private/protected content, inaccessible stories, unreviewed full media and complete platform histories are not covered. Bounded completion is not an exhaustive response audit."
+    ],
+    "notes": "The actual bounded review window was 2026-12-08T16:16:32.487Z through 2026-12-08T17:08:16.197094+00:00. The recorded check timestamp is packet closure, not every request time. Source-backed additions or corroborations from these checks are linked separately; older and later distinct responses remain in the timeline. Returned the actual official column reprint and already-recorded federal-letter release; no subsequent opened federal investigation verified. Assisted public-source review is not independent human approval and did not access the private submission inbox.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "public-update-final-phil-wong-2026-12-08",
+    "personId": "phil-wong",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T17:08:16.197094+00:00",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Fresh bounded public update review of the listed website sources, established public social accounts or account-discovery checks, finite native feeds and actual case-news queries. This completes the enumerated checks for this profile in the pinned 57-person review, not a full platform, story, media or cross-platform history. Earlier documented responses remain in the record.",
+    "queries": [
+      "\"Phil Wong\" \"Liang\" \"2026\""
+    ],
+    "checkedUrls": [
+      "https://council.nyc.gov/phil-wong/",
+      "https://www.instagram.com/philwongnyc/",
+      "https://www.instagram.com/philwongnyc/p/DgqonCrmMNj/",
+      "https://www.instagram.com/philwongnyc/reel/Dgqwb9iMOBC/",
+      "https://www.instagram.com/philwongnyc/p/DgsLhlDR2Dv/"
+    ],
+    "visits": [
+      {
+        "url": "https://council.nyc.gov/phil-wong/",
+        "access": "Fresh anonymous request at 2026-12-08T16:22:28.383236+00:00 returned HTTP 403. Access limit: HTTP Error 403: Forbidden. Actual correct Council biography read after raw403; no current case-feed contents exposed."
+      },
+      {
+        "url": "https://www.instagram.com/philwongnyc/",
+        "access": "Actual established government profile/grid read with December8/7 material; selected actual originals followed."
+      },
+      {
+        "url": "https://www.instagram.com/philwongnyc/p/DgqonCrmMNj/",
+        "access": "Actual December7 caption concerns education/community visit, unrelated."
+      },
+      {
+        "url": "https://www.instagram.com/philwongnyc/reel/Dgqwb9iMOBC/",
+        "access": "Actual December7 own caption explicitly says he joined NewsNation that night to discuss Liang and requests stronger public safety/accountability. Caption verified, not full interview audio; new dated publication distinct from earlier undated reporting. The established government account's original December 7 caption names Liang and calls for policing, criminal consequences and accountability. Only the written caption was read; no complete NewsNation interview or transcript was reviewed. The earlier undated reported statement remains undated."
+      },
+      {
+        "url": "https://www.instagram.com/philwongnyc/p/DgsLhlDR2Dv/",
+        "access": "Actual December8 caption concerns separate neighborhood fires, not Liang."
+      }
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "update-dec8-wong-newsnation-caption"
+    ],
+    "accessGaps": [
+      "Only the enumerated returned sources, selected originals and bounded feeds were reviewed. Private/protected content, inaccessible stories, unreviewed full media and complete platform histories are not covered. Bounded completion is not an exhaustive response audit."
+    ],
+    "notes": "The actual bounded review window was 2026-12-08T16:16:32.487Z through 2026-12-08T17:08:16.197094+00:00. The recorded check timestamp is packet closure, not every request time. Source-backed additions or corroborations from these checks are linked separately; older and later distinct responses remain in the timeline. Returned unrelated engineers named Philip Wong; not the Council member or a no-response conclusion. Assisted public-source review is not independent human approval and did not access the private submission inbox.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "public-update-final-ritchie-torres-2026-12-08",
+    "personId": "ritchie-torres",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T17:08:16.197094+00:00",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Fresh bounded public update review of the listed website sources, established public social accounts or account-discovery checks, finite native feeds and actual case-news queries. This completes the enumerated checks for this profile in the pinned 57-person review, not a full platform, story, media or cross-platform history. Earlier documented responses remain in the record.",
+    "queries": [
+      "\"Ritchie Torres\" \"Liang\" \"December 8\""
+    ],
+    "checkedUrls": [
+      "https://ritchietorres.house.gov/",
+      "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=repritchie.bsky.social&limit=100"
+    ],
+    "visits": [
+      {
+        "url": "https://ritchietorres.house.gov/",
+        "access": "Fresh anonymous request at 2026-12-08T16:23:00.819634+00:00 returned HTTP 200. A successful source retrieval or text match alone is not a verified case response; qualifying evidence is separately attributed."
+      },
+      {
+        "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=repritchie.bsky.social&limit=100",
+        "access": "Fresh anonymous request at 2026-12-08T16:31:51.067567+00:00 returned HTTP 200. Only the 100 returned feed items and textual/embed material were checked; media and full history were not reviewed. Returned native-record dates span 2026-04-20T13:47:24.417Z to 2026-12-05T03:45:33.206Z, not a complete action/timeline interval."
+      }
+    ],
+    "outcome": "response-found",
+    "sourceIds": [],
+    "accessGaps": [
+      "Only the enumerated returned sources, selected originals and bounded feeds were reviewed. Private/protected content, inaccessible stories, unreviewed full media and complete platform histories are not covered. Bounded completion is not an exhaustive response audit.",
+      "Actual freshly official-linked repritchie.bsky.social100-item feed text/embeds checked; latest returned Dec5, no case match. Known case response is on his separate established RitchieTorres X account and remains recorded; official-feed misses do not erase it."
+    ],
+    "notes": "The actual bounded review window was 2026-12-08T16:16:32.487Z through 2026-12-08T17:08:16.197094+00:00. The recorded check timestamp is packet closure, not every request time. No new qualifying response or source upgrade was verified in these enumerated checks; this is not a finding of silence and does not erase existing responses. Returned general international reports, not a new Torres statement. Assisted public-source review is not independent human approval and did not access the private submission inbox.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "public-update-final-ron-kim-2026-12-08",
+    "personId": "ron-kim",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T17:08:16.197094+00:00",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Fresh bounded public update review of the listed website sources, established public social accounts or account-discovery checks, finite native feeds and actual case-news queries. This completes the enumerated checks for this profile in the pinned 57-person review, not a full platform, story, media or cross-platform history. Earlier documented responses remain in the record.",
+    "queries": [
+      "\"Ron Kim\" \"Jacky Liang\""
+    ],
+    "checkedUrls": [
+      "https://nyassembly.gov/mem/Ron-Kim/",
+      "https://www.instagram.com/rk4ny/"
+    ],
+    "visits": [
+      {
+        "url": "https://nyassembly.gov/mem/Ron-Kim/",
+        "access": "Fresh anonymous request at 2026-12-08T16:23:00.827180+00:00 returned HTTP 200. A successful source retrieval or text match alone is not a verified case response; qualifying evidence is separately attributed."
+      },
+      {
+        "url": "https://www.instagram.com/rk4ny/",
+        "access": "Actual established profile/highlights read; excerpt did not expose a complete current post sequence. No timeline-completion or silence claim."
+      }
+    ],
+    "outcome": "response-found",
+    "sourceIds": [],
+    "accessGaps": [
+      "Only the enumerated returned sources, selected originals and bounded feeds were reviewed. Private/protected content, inaccessible stories, unreviewed full media and complete platform histories are not covered. Bounded completion is not an exhaustive response audit."
+    ],
+    "notes": "The actual bounded review window was 2026-12-08T16:16:32.487Z through 2026-12-08T17:08:16.197094+00:00. The recorded check timestamp is packet closure, not every request time. No new qualifying response or source upgrade was verified in these enumerated checks; this is not a finding of silence and does not erase existing responses. Returned general case reporting and an academic namesake, not a new response. Assisted public-source review is not independent human approval and did not access the private submission inbox.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "public-update-final-sandra-ung-2026-12-08",
+    "personId": "sandra-ung",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T17:08:16.197094+00:00",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Fresh bounded public update review of the listed website sources, established public social accounts or account-discovery checks, finite native feeds and actual case-news queries. This completes the enumerated checks for this profile in the pinned 57-person review, not a full platform, story, media or cross-platform history. Earlier documented responses remain in the record.",
+    "queries": [
+      "\"黄敏仪\" \"梁杰财\""
+    ],
+    "checkedUrls": [
+      "https://council.nyc.gov/sandra-ung/",
+      "https://x.com/CMSandraUng"
+    ],
+    "visits": [
+      {
+        "url": "https://council.nyc.gov/sandra-ung/",
+        "access": "Fresh anonymous request at 2026-12-08T16:23:00.796193+00:00 returned HTTP 403. Access limit: HTTP Error 403: Forbidden. Actual current office biography read after raw403, no complete case/news archive exposed."
+      },
+      {
+        "url": "https://x.com/CMSandraUng",
+        "access": "Actual authenticated District20 account/profile/backlink visible; timeline not exposed."
+      }
+    ],
+    "outcome": "response-found",
+    "sourceIds": [],
+    "accessGaps": [
+      "Only the enumerated returned sources, selected originals and bounded feeds were reviewed. Private/protected content, inaccessible stories, unreviewed full media and complete platform histories are not covered. Bounded completion is not an exhaustive response audit."
+    ],
+    "notes": "The actual bounded review window was 2026-12-08T16:16:32.487Z through 2026-12-08T17:08:16.197094+00:00. The recorded check timestamp is packet closure, not every request time. No new qualifying response or source upgrade was verified in these enumerated checks; this is not a finding of silence and does not erase existing responses. Returned case Wikipedia descriptions of the known joint statement. Not used to change the primary-verified December3 date or infer a new statement. Assisted public-source review is not independent human approval and did not access the private submission inbox.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "public-update-final-shahana-hanif-2026-12-08",
+    "personId": "shahana-hanif",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T17:08:16.197094+00:00",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Fresh bounded public update review of the listed website sources, established public social accounts or account-discovery checks, finite native feeds and actual case-news queries. This completes the enumerated checks for this profile in the pinned 57-person review, not a full platform, story, media or cross-platform history. Earlier documented responses remain in the record.",
+    "queries": [
+      "\"Shahana Hanif\" \"Liang\""
+    ],
+    "checkedUrls": [
+      "https://council.nyc.gov/shahana-hanif/",
+      "https://x.com/cmshahanahanif"
+    ],
+    "visits": [
+      {
+        "url": "https://council.nyc.gov/shahana-hanif/",
+        "access": "Fresh anonymous request at 2026-12-08T16:23:00.815399+00:00 returned HTTP 403. Access limit: HTTP Error 403: Forbidden. Actual official biography/legislative context read after raw403; no fresh case archive content exposed."
+      },
+      {
+        "url": "https://x.com/cmshahanahanif",
+        "access": "Actual authenticated government account/profile visible; timeline unavailable."
+      }
+    ],
+    "outcome": "response-found",
+    "sourceIds": [],
+    "accessGaps": [
+      "Only the enumerated returned sources, selected originals and bounded feeds were reviewed. Private/protected content, inaccessible stories, unreviewed full media and complete platform histories are not covered. Bounded completion is not an exhaustive response audit."
+    ],
+    "notes": "The actual bounded review window was 2026-12-08T16:16:32.487Z through 2026-12-08T17:08:16.197094+00:00. The recorded check timestamp is packet closure, not every request time. No new qualifying response or source upgrade was verified in these enumerated checks; this is not a finding of silence and does not erase existing responses. Returned general biographical profiles, not an attributable update. Assisted public-source review is not independent human approval and did not access the private submission inbox.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "public-update-final-shekar-krishnan-2026-12-08",
+    "personId": "shekar-krishnan",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T17:08:16.197094+00:00",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Fresh bounded public update review of the listed website sources, established public social accounts or account-discovery checks, finite native feeds and actual case-news queries. This completes the enumerated checks for this profile in the pinned 57-person review, not a full platform, story, media or cross-platform history. Earlier documented responses remain in the record.",
+    "queries": [
+      "\"Shekar Krishnan\" \"Liang\""
+    ],
+    "checkedUrls": [
+      "https://council.nyc.gov/shekar-krishnan/",
+      "https://www.instagram.com/cmshekar25/",
+      "https://www.instagram.com/cmshekar25/p/Dgqc8BOJrA5/"
+    ],
+    "visits": [
+      {
+        "url": "https://council.nyc.gov/shekar-krishnan/",
+        "access": "Fresh anonymous request at 2026-12-08T16:23:00.835735+00:00 returned HTTP 403. Access limit: HTTP Error 403: Forbidden. Actual Council biography read after raw403. No current case-response archive read is inferred from biography alone."
+      },
+      {
+        "url": "https://www.instagram.com/cmshekar25/",
+        "access": "Actual established government profile/grid read, including the already-recorded joint statement."
+      },
+      {
+        "url": "https://www.instagram.com/cmshekar25/p/Dgqc8BOJrA5/",
+        "access": "Actual December7 caption concerns a future tree lighting, not Liang."
+      }
+    ],
+    "outcome": "response-found",
+    "sourceIds": [],
+    "accessGaps": [
+      "Only the enumerated returned sources, selected originals and bounded feeds were reviewed. Private/protected content, inaccessible stories, unreviewed full media and complete platform histories are not covered. Bounded completion is not an exhaustive response audit."
+    ],
+    "notes": "The actual bounded review window was 2026-12-08T16:16:32.487Z through 2026-12-08T17:08:16.197094+00:00. The recorded check timestamp is packet closure, not every request time. No new qualifying response or source upgrade was verified in these enumerated checks; this is not a finding of silence and does not erase existing responses. Returned an unrelated academic and official general news index; not a new case statement. Assisted public-source review is not independent human approval and did not access the private submission inbox.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "public-update-final-stephen-t-chan-2026-12-08",
+    "personId": "stephen-t-chan",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T17:08:16.197094+00:00",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Fresh bounded public update review of the listed website sources, established public social accounts or account-discovery checks, finite native feeds and actual case-news queries. This completes the enumerated checks for this profile in the pinned 57-person review, not a full platform, story, media or cross-platform history. Earlier documented responses remain in the record.",
+    "queries": [
+      "\"Steve Chan\" \"Jacky Law\""
+    ],
+    "checkedUrls": [
+      "https://www.nysenate.gov/senators/stephen-t-chan",
+      "https://pubfiles.nysenate.gov/crm/chan/view/a68eeab69989a6ee",
+      "https://www.nysenate.gov/legislation/bills/2025/S9938",
+      "https://x.com/stevechanforny",
+      "https://www.foxnews.com/video/6409395460112"
+    ],
+    "visits": [
+      {
+        "url": "https://www.nysenate.gov/senators/stephen-t-chan",
+        "access": "Fresh anonymous request at 2026-12-08T16:23:00.797875+00:00 returned HTTP 403. Access limit: HTTP Error 403: Forbidden. Actual homepage read after raw403; latest linked newsletter followed and earlier original case release remains."
+      },
+      {
+        "url": "https://pubfiles.nysenate.gov/crm/chan/view/a68eeab69989a6ee",
+        "access": "Actual public office-linked newsletter read; concerns Mother's Day and spring events, not incident-period coverage despite homepage's latest-newsletter label."
+      },
+      {
+        "url": "https://www.nysenate.gov/legislation/bills/2025/S9938",
+        "access": "Actual current bill status/action table read: in Codes with April16 referral only. No verified new Jacky amendment, completed rename or passage."
+      },
+      {
+        "url": "https://x.com/stevechanforny",
+        "access": "Actual established account profile visible, timeline not exposed. Stale senator-elect biography not used to undo current official incumbency evidence."
+      },
+      {
+        "url": "https://www.foxnews.com/video/6409395460112",
+        "access": "Actual publisher page dates December7 and describes Chan's case interview; video duration5:52 is not a posting time. Full audio/transcript not read, held as lead."
+      }
+    ],
+    "outcome": "response-found",
+    "sourceIds": [],
+    "accessGaps": [
+      "Only the enumerated returned sources, selected originals and bounded feeds were reviewed. Private/protected content, inaccessible stories, unreviewed full media and complete platform histories are not covered. Bounded completion is not an exhaustive response audit."
+    ],
+    "notes": "The actual bounded review window was 2026-12-08T16:16:32.487Z through 2026-12-08T17:08:16.197094+00:00. The recorded check timestamp is packet closure, not every request time. No new qualifying response or source upgrade was verified in these enumerated checks; this is not a finding of silence and does not erase existing responses. Located a specific December7 Fox interview page. Actual page read, but full video/transcript not exposed; no unreviewed legislative detail adopted. Assisted public-source review is not independent human approval and did not access the private submission inbox.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "public-update-final-susan-zhuang-2026-12-08",
+    "personId": "susan-zhuang",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T17:08:16.197094+00:00",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Fresh bounded public update review of the listed website sources, established public social accounts or account-discovery checks, finite native feeds and actual case-news queries. This completes the enumerated checks for this profile in the pinned 57-person review, not a full platform, story, media or cross-platform history. Earlier documented responses remain in the record.",
+    "queries": [
+      "\"Susan Zhuang\" \"Liang\" \"December 8\""
+    ],
+    "checkedUrls": [
+      "https://publish.x.com/oembed?url=https%3A%2F%2Fx.com%2FCMSusanZhuang%2Fstatus%2F2128961118282346500&omit_script=true",
+      "https://council.nyc.gov/district-43/",
+      "https://www.instagram.com/cmsusanzhuang/",
+      "https://www.instagram.com/cmsusanzhuang/p/DgqT7vdhNy6/",
+      "https://www.instagram.com/cmsusanzhuang/reel/DgsTffnBPoN/",
+      "https://www.instagram.com/cmsusanzhuang/reel/Dgdi_3rBYP-/",
+      "https://x.com/CMSusanZhuang/status/2128961118282346500",
+      "https://www.aol.com/articles/effort-bring-brooklyn-subway-victim-205224000.html",
+      "https://www.cbsnews.com/newyork/news/liang-jie-cai-brooklyn-subway-beating-victim-dies/",
+      "https://qz.com/susan-zhuang-city-failed-brooklyn-subway-victim-120426",
+      "https://blog.aabany.org/2026/12/07/aabany-joins-thousands-in-honoring-jie-cai-jacky-liang-and-rallying-against-anti-asian-violence/"
+    ],
+    "visits": [
+      {
+        "url": "https://publish.x.com/oembed?url=https%3A%2F%2Fx.com%2FCMSusanZhuang%2Fstatus%2F2128961118282346500&omit_script=true",
+        "access": "Fresh anonymous request at 2026-12-08T16:57:46.887990+00:00 returned HTTP 200. A successful source retrieval or text match alone is not a verified case response; qualifying evidence is separately attributed. Actual provider JSON verifies correct author and December4 date; no display timezone/exact time invented. The actual X provider response identifies Zhuang, the exact original post and December 4, 2026. It supplies neither an exact clock/display timezone nor the attachment's complete text."
+      },
+      {
+        "url": "https://council.nyc.gov/district-43/",
+        "access": "Fresh anonymous request at 2026-12-08T16:23:00.851750+00:00 returned HTTP 403. Access limit: HTTP Error 403: Forbidden. Actual official district biography read after raw403. No committee or program action inferred from biography."
+      },
+      {
+        "url": "https://www.instagram.com/cmsusanzhuang/",
+        "access": "Actual established government grid read with December8/7 material."
+      },
+      {
+        "url": "https://www.instagram.com/cmsusanzhuang/p/DgqT7vdhNy6/",
+        "access": "Actual joint Zhuang/Menin caption and full non-graphic flyer read. It advertises a future December9 forum in case-linked caption context, not a held event. The actual collaborative caption links Liang through a case tag. The full 1320-by-1716 flyer was visually read and names Zhuang and Menin, FDNY/NYPD and a December 9, 7 PM public-safety town hall. It concerns broader neighborhood safety; scheduled participation and interpretation are promises, not delivered services."
+      },
+      {
+        "url": "https://www.instagram.com/cmsusanzhuang/reel/DgsTffnBPoN/",
+        "access": "Actual December8 caption reiterates tomorrow's public-safety forum, not completed attendance. Video/audio not reviewed. The original December 8 caption says the same safety forum is tomorrow. It is a distinct follow-up publication about the same planned forum, not a second forum or verified attendance. The full video and audio were not reviewed."
+      },
+      {
+        "url": "https://www.instagram.com/cmsusanzhuang/reel/Dgdi_3rBYP-/",
+        "access": "Actual December2 caption invites people to a public-safety rally without naming Liang. No family visit or visa action inferred from collaboration/media thumbnail."
+      },
+      {
+        "url": "https://x.com/CMSusanZhuang/status/2128961118282346500",
+        "access": "Actual separate condolence/death-statement caption read. Full image not exposed; detailed statement words separately quoted in actual CBS article. The original short memorial caption was read; the complete attached statement image was not exposed. The provider corroborates the December 4 display date. Complete statement wording is supported by attributed CBS quotations, not a claimed image transcription."
+      },
+      {
+        "url": "https://www.aol.com/articles/effort-bring-brooklyn-subway-victim-205224000.html",
+        "access": "Actual full December1 credited local report read; explicit Tuesday visa work and hospital visit Monday imply November30 visit, with exact time unknown. Also mentions already-scheduled Dec9 forum, not an announcement time or Menin involvement Dec1. The full credited PIX11 report is dated Tuesday, December 1. It reports Zhuang visited Liang in hospital Monday, November 30, and attributes to her ongoing work with Jeffries and his office on family visas. It does not establish a casework start instant, visa issuance or travel."
+      },
+      {
+        "url": "https://www.cbsnews.com/newyork/news/liang-jie-cai-brooklyn-subway-beating-victim-dies/",
+        "access": "Actual underlying report quotes her full death-statement requests. Native/provider supplies Dec4 event date; CBS's Dec5 update time not substituted. The full report directly quotes Zhuang's grief, accountability, policing, subway-safety and language-access demands. Its December 5 update is not the statement date; the original caption and provider support December 4."
+      },
+      {
+        "url": "https://qz.com/susan-zhuang-city-failed-brooklyn-subway-victim-120426",
+        "access": "Actual summary read as discovery; followed its underlying CBS source before using the specific Zhuang quotation."
+      },
+      {
+        "url": "https://blog.aabany.org/2026/12/07/aabany-joins-thousands-in-honoring-jie-cai-jacky-liang-and-rallying-against-anti-asian-violence/",
+        "access": "The full participating-organization report explicitly dates the rally December 5, identifies Zhuang as organizer and names Menin, Meng, Williams, Liu and Larry He as attendees. It corroborates existing participation, not extra events, additional speeches or co-organizing by every attendee."
+      }
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "update-dec8-aabany-rally-report",
+      "update-dec8-pix11-visa-work-dec1",
+      "update-dec8-cbs-zhuang-death-statement",
+      "update-dec8-zhuang-death-post",
+      "update-dec8-zhuang-death-oembed",
+      "update-dec8-zhuang-menin-forum-post",
+      "update-dec8-zhuang-forum-reminder"
+    ],
+    "accessGaps": [
+      "Only the enumerated returned sources, selected originals and bounded feeds were reviewed. Private/protected content, inaccessible stories, unreviewed full media and complete platform histories are not covered. Bounded completion is not an exhaustive response audit."
+    ],
+    "notes": "The actual bounded review window was 2026-12-08T16:16:32.487Z through 2026-12-08T17:08:16.197094+00:00. The recorded check timestamp is packet closure, not every request time. Source-backed additions or corroborations from these checks are linked separately; older and later distinct responses remain in the timeline. Returned partisan commentary and a specific earlier statement lead. Commentary is not used to assess sincerity; primary current originals were followed separately. Assisted public-source review is not independent human approval and did not access the private submission inbox.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "public-update-final-vickie-paladino-2026-12-08",
+    "personId": "vickie-paladino",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T17:08:16.197094+00:00",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Fresh bounded public update review of the listed website sources, established public social accounts or account-discovery checks, finite native feeds and actual case-news queries. This completes the enumerated checks for this profile in the pinned 57-person review, not a full platform, story, media or cross-platform history. Earlier documented responses remain in the record.",
+    "queries": [
+      "\"Vickie Paladino\" \"Liang\" \"December 8\""
+    ],
+    "checkedUrls": [
+      "https://council.nyc.gov/vickie-paladino/",
+      "https://www.foxnews.com/politics/dems-crime-double-standard-display-wake-chinese-migrant-murder-lawmakers-decry",
+      "https://x.com/VickieforNYC"
+    ],
+    "visits": [
+      {
+        "url": "https://council.nyc.gov/vickie-paladino/",
+        "access": "Fresh anonymous request at 2026-12-08T16:23:00.801018+00:00 returned HTTP 403. Access limit: HTTP Error 403: Forbidden. Actual correct office biography read after raw403; no full current case archive exposed."
+      },
+      {
+        "url": "https://www.foxnews.com/politics/dems-crime-double-standard-display-wake-chinese-migrant-murder-lawmakers-decry",
+        "access": "Fresh anonymous request at 2026-12-08T16:57:46.888630+00:00 returned HTTP 200. A successful source retrieval or text match alone is not a verified case response; qualifying evidence is separately attributed. Actual specific interview article freshly read. Quotes Paladino speaking directly to the reporter in different words from her already-recorded December5 post. Interview date not supplied; new record retained undated, canonical source reused. The actual article specifically quotes Fine's case commentary without an interview date. Political claims remain attributed views; article publication is not the event date."
+      },
+      {
+        "url": "https://x.com/VickieforNYC",
+        "access": "Actual established political account/profile visible with an official-government @CMVPaladino link newly observed. Timeline not readable; no secondary account timeline check claimed."
+      }
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "pass2-fox-case-interviews-dec7"
+    ],
+    "accessGaps": [
+      "Only the enumerated returned sources, selected originals and bounded feeds were reviewed. Private/protected content, inaccessible stories, unreviewed full media and complete platform histories are not covered. Bounded completion is not an exhaustive response audit."
+    ],
+    "notes": "The actual bounded review window was 2026-12-08T16:16:32.487Z through 2026-12-08T17:08:16.197094+00:00. The recorded check timestamp is packet closure, not every request time. Source-backed additions or corroborations from these checks are linked separately; older and later distinct responses remain in the timeline. Returned the already-known Fox December6 article and syndication about her December5 post, not a new native statement. Assisted public-source review is not independent human approval and did not access the private submission inbox.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "public-update-final-william-colton-2026-12-08",
+    "personId": "william-colton",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T17:08:16.197094+00:00",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Fresh bounded public update review of the listed website sources, established public social accounts or account-discovery checks, finite native feeds and actual case-news queries. This completes the enumerated checks for this profile in the pinned 57-person review, not a full platform, story, media or cross-platform history. Earlier documented responses remain in the record.",
+    "queries": [
+      "\"寇顿\" \"梁杰财\" \"12月8日\"",
+      "Assemblymember William Colton official Facebook Instagram website",
+      "\"William Colton\" \"Facebook\" official"
+    ],
+    "checkedUrls": [
+      "https://nyassembly.gov/mem/William-Colton/",
+      "https://nyassembly.gov/mem/William-Colton/press/",
+      "https://www.assembly.state.ny.us/mem/William-Colton/newsroom/",
+      "https://ballotpedia.org/William_Colton",
+      "https://www.ballotready.org/people/william-colton",
+      "https://www.ballotready.org/people/william-a-colton"
+    ],
+    "visits": [
+      {
+        "url": "https://nyassembly.gov/mem/William-Colton/",
+        "access": "Fresh anonymous request at 2026-12-08T16:23:00.800524+00:00 returned HTTP 200. A successful source retrieval or text match alone is not a verified case response; qualifying evidence is separately attributed."
+      },
+      {
+        "url": "https://nyassembly.gov/mem/William-Colton/press/",
+        "access": "Fresh anonymous request at 2026-12-08T16:33:05.277114+00:00 returned HTTP 200. A successful source retrieval or text match alone is not a verified case response; qualifying evidence is separately attributed."
+      },
+      {
+        "url": "https://www.assembly.state.ny.us/mem/William-Colton/newsroom/",
+        "access": "Actual official newsroom read; exposed latest press releases in May2026 and later summer publications, not incident-period coverage."
+      },
+      {
+        "url": "https://ballotpedia.org/William_Colton",
+        "access": "Actual public fetch could not simplify/expose content; no linked social handle verified from it."
+      },
+      {
+        "url": "https://www.ballotready.org/people/william-colton",
+        "access": "One public discovery route returned404; not proof no account exists."
+      },
+      {
+        "url": "https://www.ballotready.org/people/william-a-colton",
+        "access": "Second distinct correct-name discovery route returned404; no guessed account opened."
+      }
+    ],
+    "outcome": "response-found",
+    "sourceIds": [],
+    "accessGaps": [
+      "Only the enumerated returned sources, selected originals and bounded feeds were reviewed. Private/protected content, inaccessible stories, unreviewed full media and complete platform histories are not covered. Bounded completion is not an exhaustive response audit.",
+      "No authenticated personal social account resolved this pass; prior independently reported organizing remains recorded. Official site/news were actually checked, but social content remains incomplete."
+    ],
+    "notes": "The actual bounded review window was 2026-12-08T16:16:32.487Z through 2026-12-08T17:08:16.197094+00:00. The recorded check timestamp is packet closure, not every request time. No new qualifying response or source upgrade was verified in these enumerated checks; this is not a finding of silence and does not erase existing responses. Returned general charge reports, not a new Colton response. Assisted public-source review is not independent human approval and did not access the private submission inbox.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "public-update-final-yvette-clarke-2026-12-08",
+    "personId": "yvette-clarke",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T17:08:16.197094+00:00",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Fresh bounded public update review of the listed website sources, established public social accounts or account-discovery checks, finite native feeds and actual case-news queries. This completes the enumerated checks for this profile in the pinned 57-person review, not a full platform, story, media or cross-platform history. Earlier documented responses remain in the record.",
+    "queries": [
+      "\"Yvette Clarke\" \"Liang\""
+    ],
+    "checkedUrls": [
+      "https://clarke.house.gov/",
+      "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=repyvetteclarke.bsky.social&limit=100"
+    ],
+    "visits": [
+      {
+        "url": "https://clarke.house.gov/",
+        "access": "Fresh anonymous request at 2026-12-08T16:23:00.797904+00:00 returned HTTP 200. A successful source retrieval or text match alone is not a verified case response; qualifying evidence is separately attributed."
+      },
+      {
+        "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=repyvetteclarke.bsky.social&limit=100",
+        "access": "Fresh anonymous request at 2026-12-08T16:31:51.067919+00:00 returned HTTP 200. Only the 100 returned feed items and textual/embed material were checked; media and full history were not reviewed. Returned native-record dates span 2026-01-27T01:49:49.850Z to 2026-11-13T21:06:55.098Z, not a complete action/timeline interval."
+      }
+    ],
+    "outcome": "response-found",
+    "sourceIds": [],
+    "accessGaps": [
+      "Only the enumerated returned sources, selected originals and bounded feeds were reviewed. Private/protected content, inaccessible stories, unreviewed full media and complete platform histories are not covered. Bounded completion is not an exhaustive response audit.",
+      "Fresh actual homepage contains same dated X excerpt and full matching Facebook text. Official-linked Bluesky100-item feed latest returned November13, before incident; no incident-period feed coverage inferred."
+    ],
+    "notes": "The actual bounded review window was 2026-12-08T16:16:32.487Z through 2026-12-08T17:08:16.197094+00:00. The recorded check timestamp is packet closure, not every request time. No new qualifying response or source upgrade was verified in these enumerated checks; this is not a finding of silence and does not erase existing responses. Returned actual official homepage embedding the existing statement and an unrelated election article. Assisted public-source review is not independent human approval and did not access the private submission inbox.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "public-update-final-zohran-kwame-mamdani-2026-12-08",
+    "personId": "zohran-kwame-mamdani",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T17:08:16.197094+00:00",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Fresh bounded public update review of the listed website sources, established public social accounts or account-discovery checks, finite native feeds and actual case-news queries. This completes the enumerated checks for this profile in the pinned 57-person review, not a full platform, story, media or cross-platform history. Earlier documented responses remain in the record.",
+    "queries": [
+      "\"Zohran Mamdani\" \"Liang\" \"visas\" \"December 8\""
+    ],
+    "checkedUrls": [
+      "https://www.nyc.gov/office-of-the-mayor/",
+      "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=mayor.nyc.gov&limit=100",
+      "https://public.api.bsky.app/xrpc/com.atproto.identity.resolveHandle?handle=mayor.nyc.gov",
+      "https://abcnews.com/US/chef-assaulted-new-york-city-subway-platform-dies/story?id=138670549",
+      "https://bsky.app/profile/mayor.nyc.gov/post/3n3pqks7f522p",
+      "https://bsky.app/profile/mayor.nyc.gov/post/3n3vjlr6jis2p",
+      "https://bsky.app/profile/mayor.nyc.gov/post/3n42eok65sc2r"
+    ],
+    "visits": [
+      {
+        "url": "https://www.nyc.gov/office-of-the-mayor/",
+        "access": "Fresh anonymous request at 2026-12-08T16:23:00.848905+00:00 returned HTTP 403. Access limit: HTTP Error 403: Forbidden. Ordinary raw and one web_fetch request returned403; no bypass."
+      },
+      {
+        "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=mayor.nyc.gov&limit=100",
+        "access": "Fresh anonymous request at 2026-12-08T16:31:51.067562+00:00 returned HTTP 200. Only the 100 returned feed items and textual/embed material were checked; media and full history were not reviewed. Returned native-record dates span 2026-11-13T00:59:04.452Z to 2026-12-08T13:40:07.806Z, not a complete action/timeline interval."
+      },
+      {
+        "url": "https://public.api.bsky.app/xrpc/com.atproto.identity.resolveHandle?handle=mayor.nyc.gov",
+        "access": "Fresh anonymous request at 2026-12-08T16:40:31.662907+00:00 returned HTTP 200. A successful source retrieval or text match alone is not a verified case response; qualifying evidence is separately attributed."
+      },
+      {
+        "url": "https://abcnews.com/US/chef-assaulted-new-york-city-subway-platform-dies/story?id=138670549",
+        "access": "Actual full underlying article read to verify a Quartz December3 remark lead. The current item contains the known Dec4 family-visit statement, not that specific Dec3 passage, so no additional earlier event manufactured."
+      },
+      {
+        "url": "https://bsky.app/profile/mayor.nyc.gov/post/3n3pqks7f522p",
+        "access": "The government-domain handle resolves to the same verified mayoral account quoted by the official Public Advocate. The full original non-graphic English statement image was retrieved and visually read. This is another primary copy of the existing December 2 statement, not a new event."
+      },
+      {
+        "url": "https://bsky.app/profile/mayor.nyc.gov/post/3n3vjlr6jis2p",
+        "access": "The full original English statement image was visually read. This copy was published December 5 at 00:01 New York but repeats the already-recorded December 4 condolences and family visit. The later crosspost is not another visit or a replacement for the earlier occurrence date."
+      },
+      {
+        "url": "https://bsky.app/profile/mayor.nyc.gov/post/3n42eok65sc2r",
+        "access": "The full original statement image was visually read. It reports the mayor's visa requests and the president's agreement, and says the families will reunite. The December 6 crosspost is not the phone-call instant, direct Trump confirmation, consular issuance or proof of arrival."
+      }
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "update-dec8-mayor-assault-bluesky",
+      "update-dec8-mayor-condolences-bluesky",
+      "update-dec8-mayor-visas-bluesky"
+    ],
+    "accessGaps": [
+      "Only the enumerated returned sources, selected originals and bounded feeds were reviewed. Private/protected content, inaccessible stories, unreviewed full media and complete platform histories are not covered. Bounded completion is not an exhaustive response audit.",
+      "Actual established official Bluesky100-item feed checked. Three exact original non-graphic English statement images downloaded and visually read; Chinese versions' metadata text also read but not claimed visually read. Native crosspost timestamps do not move earlier original statements/visit dates or establish completed visas."
+    ],
+    "notes": "The actual bounded review window was 2026-12-08T16:16:32.487Z through 2026-12-08T17:08:16.197094+00:00. The recorded check timestamp is packet closure, not every request time. Source-backed additions or corroborations from these checks are linked separately; older and later distinct responses remain in the timeline. Returned reporting of the same authorization/approval, not confirmed issuance or arrival. Assisted public-source review is not independent human approval and did not access the private submission inbox.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "public-update-final-bobby-scott-2026-12-08",
+    "personId": "bobby-scott",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T17:08:16.197094+00:00",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Fresh bounded public update review of the listed website sources, established public social accounts or account-discovery checks, finite native feeds and actual case-news queries. This completes the enumerated checks for this profile in the pinned 57-person review, not a full platform, story, media or cross-platform history. Earlier documented responses remain in the record.",
+    "queries": [
+      "\"Bobby Scott\" \"Jacky Liang\""
+    ],
+    "checkedUrls": [
+      "https://bobbyscott.house.gov/media-center/press-releases",
+      "https://bobbyscott.house.gov/",
+      "https://www.instagram.com/repbobbyscott/"
+    ],
+    "visits": [
+      {
+        "url": "https://bobbyscott.house.gov/media-center/press-releases",
+        "access": "Fresh anonymous request at 2026-12-08T16:20:22.976530+00:00 returned HTTP 200. A successful source retrieval or text match alone is not a verified case response; qualifying evidence is separately attributed."
+      },
+      {
+        "url": "https://bobbyscott.house.gov/",
+        "access": "Fresh anonymous request at 2026-12-08T16:19:15.581334+00:00 returned HTTP 200. A successful source retrieval or text match alone is not a verified case response; qualifying evidence is separately attributed."
+      },
+      {
+        "url": "https://www.instagram.com/repbobbyscott/",
+        "access": "Actual official-linked profile/grid read, exposing a December 7 reel and December 4 items. No new case-specific authored caption verified; incomplete media and timeline access."
+      }
+    ],
+    "outcome": "research-incomplete",
+    "sourceIds": [],
+    "accessGaps": [
+      "Only the enumerated returned sources, selected originals and bounded feeds were reviewed. Private/protected content, inaccessible stories, unreviewed full media and complete platform histories are not covered. Bounded completion is not an exhaustive response audit.",
+      "Fresh actual homepage and press index text checked, not the earlier stale RSS feed reused as current coverage. No full social video or story review."
+    ],
+    "notes": "The actual bounded review window was 2026-12-08T16:16:32.487Z through 2026-12-08T17:08:16.197094+00:00. The recorded check timestamp is packet closure, not every request time. No new qualifying response or source upgrade was verified in these enumerated checks; this is not a finding of silence and does not erase existing responses. Returned general case articles without Scott-specific evidence. Assisted public-source review is not independent human approval and did not access the private submission inbox.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "public-update-final-dave-min-2026-12-08",
+    "personId": "dave-min",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T17:08:16.197094+00:00",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Fresh bounded public update review of the listed website sources, established public social accounts or account-discovery checks, finite native feeds and actual case-news queries. This completes the enumerated checks for this profile in the pinned 57-person review, not a full platform, story, media or cross-platform history. Earlier documented responses remain in the record.",
+    "queries": [
+      "\"Dave Min\" \"Jacky Liang\""
+    ],
+    "checkedUrls": [
+      "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=congressmin.bsky.social&limit=100",
+      "https://min.house.gov/media/press-releases",
+      "https://min.house.gov/",
+      "https://www.instagram.com/repdavemin/"
+    ],
+    "visits": [
+      {
+        "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=congressmin.bsky.social&limit=100",
+        "access": "Fresh anonymous request at 2026-12-08T16:19:56.704936+00:00 returned HTTP 200. Only the 100 returned feed items and textual/embed material were checked; media and full history were not reviewed. Returned native-record dates span 2026-09-21T14:36:17.003Z to 2026-12-04T23:46:54.266Z, not a complete action/timeline interval."
+      },
+      {
+        "url": "https://min.house.gov/media/press-releases",
+        "access": "Fresh anonymous request at 2026-12-08T16:20:22.976730+00:00 returned HTTP 200. A successful source retrieval or text match alone is not a verified case response; qualifying evidence is separately attributed."
+      },
+      {
+        "url": "https://min.house.gov/",
+        "access": "Fresh anonymous request at 2026-12-08T16:19:15.587116+00:00 returned HTTP 200. A successful source retrieval or text match alone is not a verified case response; qualifying evidence is separately attributed."
+      },
+      {
+        "url": "https://www.instagram.com/repdavemin/",
+        "access": "Actual profile and additional grid range read; exposed December 4/2 items and older pins, no verified new case statement."
+      }
+    ],
+    "outcome": "research-incomplete",
+    "sourceIds": [],
+    "accessGaps": [
+      "Only the enumerated returned sources, selected originals and bounded feeds were reviewed. Private/protected content, inaccessible stories, unreviewed full media and complete platform histories are not covered. Bounded completion is not an exhaustive response audit.",
+      "Fresh official homepage directly authenticates congressmin.bsky.social; actual 100-item feed and press index text were freshly checked. A lack of a text match is not a full media/platform absence claim."
+    ],
+    "notes": "The actual bounded review window was 2026-12-08T16:16:32.487Z through 2026-12-08T17:08:16.197094+00:00. The recorded check timestamp is packet closure, not every request time. No new qualifying response or source upgrade was verified in these enumerated checks; this is not a finding of silence and does not erase existing responses. Returned generic case and older assault coverage, not an attributable Min statement. Assisted public-source review is not independent human approval and did not access the private submission inbox.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "public-update-final-doris-matsui-2026-12-08",
+    "personId": "doris-matsui",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T17:08:16.197094+00:00",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Fresh bounded public update review of the listed website sources, established public social accounts or account-discovery checks, finite native feeds and actual case-news queries. This completes the enumerated checks for this profile in the pinned 57-person review, not a full platform, story, media or cross-platform history. Earlier documented responses remain in the record.",
+    "queries": [
+      "\"Doris Matsui\" \"Jacky Liang\""
+    ],
+    "checkedUrls": [
+      "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=dorismatsui.bsky.social&limit=100",
+      "https://matsui.house.gov/media/press-releases",
+      "https://matsui.house.gov/",
+      "https://www.instagram.com/repdorismatsui/"
+    ],
+    "visits": [
+      {
+        "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=dorismatsui.bsky.social&limit=100",
+        "access": "Fresh anonymous request at 2026-12-08T16:19:56.703196+00:00 returned HTTP 200. Only the 100 returned feed items and textual/embed material were checked; media and full history were not reviewed. Returned native-record dates span 2026-09-14T22:10:30.435Z to 2026-12-05T00:37:17.904Z, not a complete action/timeline interval."
+      },
+      {
+        "url": "https://matsui.house.gov/media/press-releases",
+        "access": "Fresh anonymous request at 2026-12-08T16:20:22.977118+00:00 returned HTTP 200. A successful source retrieval or text match alone is not a verified case response; qualifying evidence is separately attributed."
+      },
+      {
+        "url": "https://matsui.house.gov/",
+        "access": "Fresh anonymous request at 2026-12-08T16:19:15.592473+00:00 returned HTTP 200. A successful source retrieval or text match alone is not a verified case response; qualifying evidence is separately attributed."
+      },
+      {
+        "url": "https://www.instagram.com/repdorismatsui/",
+        "access": "Actual profile and extra grid range read. Visible World AIDS Day post and November 26/25 items; no verified new case statement. Image alt labels not treated as full image reading."
+      }
+    ],
+    "outcome": "research-incomplete",
+    "sourceIds": [],
+    "accessGaps": [
+      "Only the enumerated returned sources, selected originals and bounded feeds were reviewed. Private/protected content, inaccessible stories, unreviewed full media and complete platform histories are not covered. Bounded completion is not an exhaustive response audit.",
+      "Fresh homepage authenticates dorismatsui.bsky.social; actual 100-item feed text/embeds and press index freshly checked. Social stories/media remain incomplete."
+    ],
+    "notes": "The actual bounded review window was 2026-12-08T16:16:32.487Z through 2026-12-08T17:08:16.197094+00:00. The recorded check timestamp is packet closure, not every request time. No new qualifying response or source upgrade was verified in these enumerated checks; this is not a finding of silence and does not erase existing responses. Returned an unrelated election profile and general AABANY memorial report, not a Matsui response. Assisted public-source review is not independent human approval and did not access the private submission inbox.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "public-update-final-gene-wu-2026-12-08",
+    "personId": "gene-wu",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T17:08:16.197094+00:00",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Fresh bounded public update review of the listed website sources, established public social accounts or account-discovery checks, finite native feeds and actual case-news queries. This completes the enumerated checks for this profile in the pinned 57-person review, not a full platform, story, media or cross-platform history. Earlier documented responses remain in the record.",
+    "queries": [
+      "\"Gene Wu\" \"Jacky Liang\""
+    ],
+    "checkedUrls": [
+      "https://house.texas.gov/members/137",
+      "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=genefortexas.bsky.social&limit=100",
+      "https://www.instagram.com/genefortexas/",
+      "https://www.instagram.com/genefortexas/p/DgobP0GO5N5/",
+      "https://www.instagram.com/genefortexas/p/DgoGrHmCPub/"
+    ],
+    "visits": [
+      {
+        "url": "https://house.texas.gov/members/137",
+        "access": "Fresh anonymous request at 2026-12-08T16:19:15.577745+00:00 returned HTTP 403. Access limit: HTTP Error 403: Forbidden. Actual official page read through web_fetch after ordinary raw HTTP403. Correct current District 137 page exposes legislative links but no case statement; no restriction bypass or private information used."
+      },
+      {
+        "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=genefortexas.bsky.social&limit=100",
+        "access": "Fresh anonymous request at 2026-12-08T16:19:56.704769+00:00 returned HTTP 200. Only the 99 returned feed items and textual/embed material were checked; media and full history were not reviewed. Returned native-record dates span 2025-02-08T12:36:10.724Z to 2026-11-07T21:01:40.540Z, not a complete action/timeline interval."
+      },
+      {
+        "url": "https://www.instagram.com/genefortexas/",
+        "access": "Actual established account profile and additional grid range read; selected December 6 originals followed."
+      },
+      {
+        "url": "https://www.instagram.com/genefortexas/p/DgobP0GO5N5/",
+        "access": "Actual original caption invites lawyers to a breakfast event, not Liang. Third-party abusive comments were ignored and not retained as evidence."
+      },
+      {
+        "url": "https://www.instagram.com/genefortexas/p/DgoGrHmCPub/",
+        "access": "Actual original caption concerns a Texas fundraiser, not Liang. Third-party comments were not evidence."
+      }
+    ],
+    "outcome": "research-incomplete",
+    "sourceIds": [],
+    "accessGaps": [
+      "Only the enumerated returned sources, selected originals and bounded feeds were reviewed. Private/protected content, inaccessible stories, unreviewed full media and complete platform histories are not covered. Bounded completion is not an exhaustive response audit.",
+      "Actual freshly retrieved established Bluesky feed's latest returned post is November 7, before the incident, so no incident-period feed coverage is claimed. Social media/stories not exhaustive."
+    ],
+    "notes": "The actual bounded review window was 2026-12-08T16:16:32.487Z through 2026-12-08T17:08:16.197094+00:00. The recorded check timestamp is packet closure, not every request time. No new qualifying response or source upgrade was verified in these enumerated checks; this is not a finding of silence and does not erase existing responses. Returned general case/fundraiser articles and an unrelated aggregator; no attributable Gene Wu response. Assisted public-source review is not independent human approval and did not access the private submission inbox.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "public-update-final-marilyn-strickland-2026-12-08",
+    "personId": "marilyn-strickland",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T17:08:16.197094+00:00",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Fresh bounded public update review of the listed website sources, established public social accounts or account-discovery checks, finite native feeds and actual case-news queries. This completes the enumerated checks for this profile in the pinned 57-person review, not a full platform, story, media or cross-platform history. Earlier documented responses remain in the record.",
+    "queries": [
+      "\"Marilyn Strickland\" \"Jacky Liang\""
+    ],
+    "checkedUrls": [
+      "https://strickland.house.gov/",
+      "https://strickland.house.gov/category/press_release/",
+      "https://www.instagram.com/repstricklandwa/",
+      "https://www.instagram.com/repstricklandwa/p/DgdhV8vpW_4/"
+    ],
+    "visits": [
+      {
+        "url": "https://strickland.house.gov/",
+        "access": "Fresh anonymous request at 2026-12-08T16:19:15.586367+00:00 returned HTTP 200. A successful source retrieval or text match alone is not a verified case response; qualifying evidence is separately attributed."
+      },
+      {
+        "url": "https://strickland.house.gov/category/press_release/",
+        "access": "Fresh anonymous request at 2026-12-08T16:20:22.976590+00:00 returned HTTP 200. A successful source retrieval or text match alone is not a verified case response; qualifying evidence is separately attributed."
+      },
+      {
+        "url": "https://www.instagram.com/repstricklandwa/",
+        "access": "Actual profile and grid range read, including December 4/2/1 items and older pins."
+      },
+      {
+        "url": "https://www.instagram.com/repstricklandwa/p/DgdhV8vpW_4/",
+        "access": "Actual December 2 original caption concerns election to a caucus leadership role, not Liang."
+      }
+    ],
+    "outcome": "research-incomplete",
+    "sourceIds": [],
+    "accessGaps": [
+      "Only the enumerated returned sources, selected originals and bounded feeds were reviewed. Private/protected content, inaccessible stories, unreviewed full media and complete platform histories are not covered. Bounded completion is not an exhaustive response audit.",
+      "Actual new homepage/press-index retrieval, not old RSS findings copied with a new date. Full stories/video/media unavailable."
+    ],
+    "notes": "The actual bounded review window was 2026-12-08T16:16:32.487Z through 2026-12-08T17:08:16.197094+00:00. The recorded check timestamp is packet closure, not every request time. No new qualifying response or source upgrade was verified in these enumerated checks; this is not a finding of silence and does not erase existing responses. Returned general case/juvenile-law reporting, not a Strickland statement. Assisted public-source review is not independent human approval and did not access the private submission inbox.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "public-update-final-michelle-wu-2026-12-08",
+    "personId": "michelle-wu",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T17:08:16.197094+00:00",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Fresh bounded public update review of the listed website sources, established public social accounts or account-discovery checks, finite native feeds and actual case-news queries. This completes the enumerated checks for this profile in the pinned 57-person review, not a full platform, story, media or cross-platform history. Earlier documented responses remain in the record.",
+    "queries": [
+      "\"Michelle Wu\" \"Jacky Liang\" \"December 8\""
+    ],
+    "checkedUrls": [
+      "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=mayorwu.boston.gov&limit=100",
+      "https://www.boston.gov/departments/mayors-office/michelle-wu",
+      "https://www.boston.gov/news?title=Liang&field_contact_target_id%5B%5D=446",
+      "https://www.instagram.com/mayorwu/",
+      "https://www.instagram.com/mayorwu/p/Dgi7O0iMmIO/"
+    ],
+    "visits": [
+      {
+        "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=mayorwu.boston.gov&limit=100",
+        "access": "Fresh anonymous request at 2026-12-08T16:19:56.705291+00:00 returned HTTP 200. Only the 100 returned feed items and textual/embed material were checked; media and full history were not reviewed. Returned native-record dates span 2026-06-22T17:48:02.375Z to 2026-12-01T19:24:31.625Z, not a complete action/timeline interval."
+      },
+      {
+        "url": "https://www.boston.gov/departments/mayors-office/michelle-wu",
+        "access": "Fresh anonymous request at 2026-12-08T16:19:15.590104+00:00 returned HTTP 200. A successful source retrieval or text match alone is not a verified case response; qualifying evidence is separately attributed."
+      },
+      {
+        "url": "https://www.boston.gov/news?title=Liang&field_contact_target_id%5B%5D=446",
+        "access": "Fresh anonymous request at 2026-12-08T16:20:22.976844+00:00 returned HTTP 200. A successful source retrieval or text match alone is not a verified case response; qualifying evidence is separately attributed."
+      },
+      {
+        "url": "https://www.instagram.com/mayorwu/",
+        "access": "Actual official-linked profile and additional grid range read; December 6 collaborations and December 4 post references visible."
+      },
+      {
+        "url": "https://www.instagram.com/mayorwu/p/Dgi7O0iMmIO/",
+        "access": "Actual December 4 native caption is a Hanukkah greeting, not Liang."
+      }
+    ],
+    "outcome": "research-incomplete",
+    "sourceIds": [],
+    "accessGaps": [
+      "Only the enumerated returned sources, selected originals and bounded feeds were reviewed. Private/protected content, inaccessible stories, unreviewed full media and complete platform histories are not covered. Bounded completion is not an exhaustive response audit.",
+      "Actual fresh official page, mayoral news-title filter and 100-item official Bluesky feed checked. Latest returned Bluesky action December 1; not continuous current coverage. Councilors Flynn/Murphy's proposal remains theirs, not the mayor's."
+    ],
+    "notes": "The actual bounded review window was 2026-12-08T16:16:32.487Z through 2026-12-08T17:08:16.197094+00:00. The recorded check timestamp is packet closure, not every request time. No new qualifying response or source upgrade was verified in these enumerated checks; this is not a finding of silence and does not erase existing responses. Returned general international/celebrity reporting, not an attributable mayoral statement. Michelle Yeoh and unrelated Wu references are not Mayor Wu. Assisted public-source review is not independent human approval and did not access the private submission inbox.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "public-update-final-tammy-duckworth-2026-12-08",
+    "personId": "tammy-duckworth",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T17:08:16.197094+00:00",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Fresh bounded public update review of the listed website sources, established public social accounts or account-discovery checks, finite native feeds and actual case-news queries. This completes the enumerated checks for this profile in the pinned 57-person review, not a full platform, story, media or cross-platform history. Earlier documented responses remain in the record.",
+    "queries": [
+      "\"Tammy Duckworth\" \"Liang\" \"December\" \"2026\""
+    ],
+    "checkedUrls": [
+      "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=duckworth.senate.gov&limit=100",
+      "https://www.duckworth.senate.gov/news/press-releases",
+      "https://www.instagram.com/senduckworth/",
+      "https://www.instagram.com/senduckworth/reel/DgqC4Z0onvv/"
+    ],
+    "visits": [
+      {
+        "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=duckworth.senate.gov&limit=100",
+        "access": "Fresh anonymous request at 2026-12-08T16:19:56.704091+00:00 returned HTTP 200. Only the 100 returned feed items and textual/embed material were checked; media and full history were not reviewed. Returned native-record dates span 2026-10-07T13:21:01.798Z to 2026-12-07T23:38:42.714Z, not a complete action/timeline interval."
+      },
+      {
+        "url": "https://www.duckworth.senate.gov/news/press-releases",
+        "access": "Fresh anonymous request at 2026-12-08T16:19:15.577708+00:00 returned HTTP 200. A successful source retrieval or text match alone is not a verified case response; qualifying evidence is separately attributed."
+      },
+      {
+        "url": "https://www.instagram.com/senduckworth/",
+        "access": "Actual public profile and additional grid range read. Visible December 7 items and older pinned posts; media/stories and entire timeline not reviewed."
+      },
+      {
+        "url": "https://www.instagram.com/senduckworth/reel/DgqC4Z0onvv/",
+        "access": "Actual December 7 caption concerns ending the war, not Liang; full video/audio not reviewed."
+      }
+    ],
+    "outcome": "research-incomplete",
+    "sourceIds": [],
+    "accessGaps": [
+      "Only the enumerated returned sources, selected originals and bounded feeds were reviewed. Private/protected content, inaccessible stories, unreviewed full media and complete platform histories are not covered. Bounded completion is not an exhaustive response audit.",
+      "Actual official pressroom and 100-item authenticated Bluesky feed were freshly retrieved; bounded text/embed checks have no case match. Instagram stories/video/media remain incomplete. No inference of silence."
+    ],
+    "notes": "The actual bounded review window was 2026-12-08T16:16:32.487Z through 2026-12-08T17:08:16.197094+00:00. The recorded check timestamp is packet closure, not every request time. No new qualifying response or source upgrade was verified in these enumerated checks; this is not a finding of silence and does not erase existing responses. Returned unrelated Taiwan travel and Iran-funding reporting, not an attributable case statement. Search snippets not evidence. Assisted public-source review is not independent human approval and did not access the private submission inbox.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "public-update-final-vince-fong-2026-12-08",
+    "personId": "vince-fong",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T17:08:16.197094+00:00",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Fresh bounded public update review of the listed website sources, established public social accounts or account-discovery checks, finite native feeds and actual case-news queries. This completes the enumerated checks for this profile in the pinned 57-person review, not a full platform, story, media or cross-platform history. Earlier documented responses remain in the record.",
+    "queries": [
+      "\"Vince Fong\" \"Jacky Liang\""
+    ],
+    "checkedUrls": [
+      "https://fong.house.gov/media/press-releases",
+      "https://fong.house.gov/",
+      "https://www.instagram.com/repvincefong/"
+    ],
+    "visits": [
+      {
+        "url": "https://fong.house.gov/media/press-releases",
+        "access": "Fresh anonymous request at 2026-12-08T16:20:22.977366+00:00 returned HTTP 200. A successful source retrieval or text match alone is not a verified case response; qualifying evidence is separately attributed."
+      },
+      {
+        "url": "https://fong.house.gov/",
+        "access": "Fresh anonymous request at 2026-12-08T16:19:15.576838+00:00 returned HTTP 200. A successful source retrieval or text match alone is not a verified case response; qualifying evidence is separately attributed."
+      },
+      {
+        "url": "https://www.instagram.com/repvincefong/",
+        "access": "Actual authenticated account profile and grid range read; old pinned items and a December 7 video reference exposed. One range beyond the response returned no more content; not an empty timeline or proof of no response."
+      }
+    ],
+    "outcome": "research-incomplete",
+    "sourceIds": [],
+    "accessGaps": [
+      "Only the enumerated returned sources, selected originals and bounded feeds were reviewed. Private/protected content, inaccessible stories, unreviewed full media and complete platform histories are not covered. Bounded completion is not an exhaustive response audit.",
+      "Actual fresh homepage and press index checked. No full video/audio/story review; pinned-profile order is not chronological coverage."
+    ],
+    "notes": "The actual bounded review window was 2026-12-08T16:16:32.487Z through 2026-12-08T17:08:16.197094+00:00. The recorded check timestamp is packet closure, not every request time. No new qualifying response or source upgrade was verified in these enumerated checks; this is not a finding of silence and does not erase existing responses. Returned general case and memorial reporting without Fong-specific evidence. Assisted public-source review is not independent human approval and did not access the private submission inbox.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "public-update-final-young-kim-2026-12-08",
+    "personId": "young-kim",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T17:08:16.197094+00:00",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Fresh bounded public update review of the listed website sources, established public social accounts or account-discovery checks, finite native feeds and actual case-news queries. This completes the enumerated checks for this profile in the pinned 57-person review, not a full platform, story, media or cross-platform history. Earlier documented responses remain in the record.",
+    "queries": [
+      "\"Young Kim\" \"Jacky Liang\""
+    ],
+    "checkedUrls": [
+      "https://youngkim.house.gov/",
+      "https://youngkim.house.gov/media/press-releases/",
+      "https://www.instagram.com/repyoungkim/"
+    ],
+    "visits": [
+      {
+        "url": "https://youngkim.house.gov/",
+        "access": "Fresh anonymous request at 2026-12-08T16:19:15.579907+00:00 returned HTTP 200. A successful source retrieval or text match alone is not a verified case response; qualifying evidence is separately attributed."
+      },
+      {
+        "url": "https://youngkim.house.gov/media/press-releases/",
+        "access": "Fresh anonymous request at 2026-12-08T16:20:22.976861+00:00 returned HTTP 200. A successful source retrieval or text match alone is not a verified case response; qualifying evidence is separately attributed."
+      },
+      {
+        "url": "https://www.instagram.com/repyoungkim/",
+        "access": "Actual official-linked profile/grid read; latest exposed dated item October 29 and older videos. This does not cover the incident window or establish an empty/current timeline."
+      }
+    ],
+    "outcome": "research-incomplete",
+    "sourceIds": [],
+    "accessGaps": [
+      "Only the enumerated returned sources, selected originals and bounded feeds were reviewed. Private/protected content, inaccessible stories, unreviewed full media and complete platform histories are not covered. Bounded completion is not an exhaustive response audit.",
+      "Actual homepage and current press index freshly retrieved, with no case-term match in returned text. Social content/story access remains incomplete."
+    ],
+    "notes": "The actual bounded review window was 2026-12-08T16:16:32.487Z through 2026-12-08T17:08:16.197094+00:00. The recorded check timestamp is packet closure, not every request time. No new qualifying response or source upgrade was verified in these enumerated checks; this is not a finding of silence and does not erase existing responses. Returned general case reporting without Young Kim-specific response evidence. Assisted public-source review is not independent human approval and did not access the private submission inbox.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "public-update-final-andy-kim-2026-12-08",
+    "personId": "andy-kim",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T17:08:16.197094+00:00",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Fresh bounded public update review of the listed website sources, established public social accounts or account-discovery checks, finite native feeds and actual case-news queries. This completes the enumerated checks for this profile in the pinned 57-person review, not a full platform, story, media or cross-platform history. Earlier documented responses remain in the record.",
+    "queries": [
+      "\"Andy Kim\" \"Liang\" \"December 8\""
+    ],
+    "checkedUrls": [
+      "https://public.api.bsky.app/xrpc/app.bsky.feed.getPostThread?uri=at%3A%2F%2Fdid%3Aplc%3Armbfqraibpzbhjghsxrvksyr%2Fapp.bsky.feed.post%2F3n3uw7adywc24&depth=1&parentHeight=0",
+      "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=kim.senate.gov&limit=100",
+      "https://www.kim.senate.gov/",
+      "https://bsky.app/profile/kim.senate.gov/post/3n3uw7adywc24"
+    ],
+    "visits": [
+      {
+        "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.getPostThread?uri=at%3A%2F%2Fdid%3Aplc%3Armbfqraibpzbhjghsxrvksyr%2Fapp.bsky.feed.post%2F3n3uw7adywc24&depth=1&parentHeight=0",
+        "access": "Fresh anonymous request at 2026-12-08T16:40:31.662388+00:00 returned HTTP 200. A successful source retrieval or text match alone is not a verified case response; qualifying evidence is separately attributed."
+      },
+      {
+        "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=kim.senate.gov&limit=100",
+        "access": "Fresh anonymous request at 2026-12-08T16:35:14.690806+00:00 returned HTTP 200. Only the 100 returned feed items and textual/embed material were checked; media and full history were not reviewed. Returned native-record dates span 2026-11-19T22:38:22.422Z to 2026-12-08T14:13:39.498Z, not a complete action/timeline interval."
+      },
+      {
+        "url": "https://www.kim.senate.gov/",
+        "access": "Fresh anonymous request at 2026-12-08T16:34:36.441910+00:00 returned HTTP 200. A successful source retrieval or text match alone is not a verified case response; qualifying evidence is separately attributed."
+      },
+      {
+        "url": "https://bsky.app/profile/kim.senate.gov/post/3n3uw7adywc24",
+        "access": "The official Senate homepage links the account. The actual December 4 root and same-author continuation were read and match the existing X statement. Native-copy timing is not assigned to the X copy; the thread remains one response."
+      }
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "update-dec8-andy-kim-bluesky-thread"
+    ],
+    "accessGaps": [
+      "Only the enumerated returned sources, selected originals and bounded feeds were reviewed. Private/protected content, inaccessible stories, unreviewed full media and complete platform histories are not covered. Bounded completion is not an exhaustive response audit.",
+      "Actual fresh official homepage authenticates kim.senate.gov;100-item feed root verified. Native self-reply continuation handled with its actual thread, not inferred from index."
+    ],
+    "notes": "The actual bounded review window was 2026-12-08T16:16:32.487Z through 2026-12-08T17:08:16.197094+00:00. The recorded check timestamp is packet closure, not every request time. Source-backed additions or corroborations from these checks are linked separately; older and later distinct responses remain in the timeline. Returned a Substack copy of the known December4 statement and commentary. No new separate case action verified. Assisted public-source review is not independent human approval and did not access the private submission inbox.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "public-update-final-derek-tran-2026-12-08",
+    "personId": "derek-tran",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T17:08:16.197094+00:00",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Fresh bounded public update review of the listed website sources, established public social accounts or account-discovery checks, finite native feeds and actual case-news queries. This completes the enumerated checks for this profile in the pinned 57-person review, not a full platform, story, media or cross-platform history. Earlier documented responses remain in the record.",
+    "queries": [
+      "\"Derek Tran\" \"Jacky Liang\""
+    ],
+    "checkedUrls": [
+      "https://tran.house.gov/",
+      "https://www.instagram.com/repderektran/"
+    ],
+    "visits": [
+      {
+        "url": "https://tran.house.gov/",
+        "access": "Fresh anonymous request at 2026-12-08T16:34:36.461776+00:00 returned HTTP 200. A successful source retrieval or text match alone is not a verified case response; qualifying evidence is separately attributed."
+      },
+      {
+        "url": "https://www.instagram.com/repderektran/",
+        "access": "Actual official-linked profile and additional grid range read, exposing the same recorded December6 statement image and December4/3 items. No new case item or full media/story coverage established."
+      }
+    ],
+    "outcome": "response-found",
+    "sourceIds": [],
+    "accessGaps": [
+      "Only the enumerated returned sources, selected originals and bounded feeds were reviewed. Private/protected content, inaccessible stories, unreviewed full media and complete platform histories are not covered. Bounded completion is not an exhaustive response audit."
+    ],
+    "notes": "The actual bounded review window was 2026-12-08T16:16:32.487Z through 2026-12-08T17:08:16.197094+00:00. The recorded check timestamp is packet closure, not every request time. No new qualifying response or source upgrade was verified in these enumerated checks; this is not a finding of silence and does not erase existing responses. Returned a case article quoting a different person named Tran and general case reporting. Not misattributed to the congressman. Assisted public-source review is not independent human approval and did not access the private submission inbox.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "public-update-final-donald-trump-2026-12-08",
+    "personId": "donald-trump",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T17:08:16.197094+00:00",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Fresh bounded public update review of the listed website sources, established public social accounts or account-discovery checks, finite native feeds and actual case-news queries. This completes the enumerated checks for this profile in the pinned 57-person review, not a full platform, story, media or cross-platform history. Earlier documented responses remain in the record.",
+    "queries": [
+      "\"Donald Trump\" \"Jacky Liang\" \"December 8\""
+    ],
+    "checkedUrls": [
+      "https://www.whitehouse.gov/",
+      "https://truthsocial.com/@realDonaldTrump",
+      "https://x.com/FoxNews/status/2130107068203843800",
+      "https://www.usatoday.com/story/news/politics/2026/12/08/trump-demands-retribution-nyc-subway-chef/93142676007/",
+      "https://time.com/article/2026/12/08/jacky-liang-subway-killing-calls-for-harsh-punishment-trump-china-minors-crime-asian-violence/",
+      "https://bsky.app/profile/mayor.nyc.gov/post/3n42eok65sc2r"
+    ],
+    "visits": [
+      {
+        "url": "https://www.whitehouse.gov/",
+        "access": "Fresh anonymous request at 2026-12-08T16:34:36.441930+00:00 returned HTTP 200. A successful source retrieval or text match alone is not a verified case response; qualifying evidence is separately attributed."
+      },
+      {
+        "url": "https://truthsocial.com/@realDonaldTrump",
+        "access": "Actual public native request exposed a dynamic HTML shell, not a readable timeline."
+      },
+      {
+        "url": "https://x.com/FoxNews/status/2130107068203843800",
+        "access": "Actual reporting-account post text specifically quotes Trump on harsher punishment in Liang's case. It is publisher-reported, not Trump's own native authored post or a full video review. The actual publisher-account caption specifically quotes Trump's further Liang-case punishment remarks. It is reporting, not Trump's own authored primary account. Full video was not reviewed; the Monday event date comes from TIME, not an exposed native posting clock."
+      },
+      {
+        "url": "https://www.usatoday.com/story/news/politics/2026/12/08/trump-demands-retribution-nyc-subway-chef/93142676007/",
+        "access": "HTTP402; not read or bypassed. Its snippet not used as evidence."
+      },
+      {
+        "url": "https://time.com/article/2026/12/08/jacky-liang-subway-killing-calls-for-harsh-punishment-trump-china-minors-crime-asian-violence/",
+        "access": "Actual full accessible independent report read; explicitly dates further punishment remarks Monday,December7 and links reporting-account quote. Separate from December6 visa approval and federal-help social offer. The full accessible report explicitly dates Trump's further punishment remarks Monday, December 7, and links a specifically quoting Fox reporting post. Its December 8 publication is not statement time. The remarks are attributed views, not guilt findings or implemented sentencing policy."
+      },
+      {
+        "url": "https://bsky.app/profile/mayor.nyc.gov/post/3n42eok65sc2r",
+        "access": "The full original statement image was visually read. It reports the mayor's visa requests and the president's agreement, and says the families will reunite. The December 6 crosspost is not the phone-call instant, direct Trump confirmation, consular issuance or proof of arrival."
+      }
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "update-dec8-mayor-visas-bluesky",
+      "update-dec8-time-trump-comments",
+      "update-dec8-fox-trump-specific-quote"
+    ],
+    "accessGaps": [
+      "Only the enumerated returned sources, selected originals and bounded feeds were reviewed. Private/protected content, inaccessible stories, unreviewed full media and complete platform histories are not covered. Bounded completion is not an exhaustive response audit."
+    ],
+    "notes": "The actual bounded review window was 2026-12-08T16:16:32.487Z through 2026-12-08T17:08:16.197094+00:00. The recorded check timestamp is packet closure, not every request time. Source-backed additions or corroborations from these checks are linked separately; older and later distinct responses remain in the timeline. Located specific USA Today and TIME reports of his further case comments; accessible independent report and linked publisher post actually read. Assisted public-source review is not independent human approval and did not access the private submission inbox.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "public-update-final-ed-flynn-2026-12-08",
+    "personId": "ed-flynn",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T17:08:16.197094+00:00",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Fresh bounded public update review of the listed website sources, established public social accounts or account-discovery checks, finite native feeds and actual case-news queries. This completes the enumerated checks for this profile in the pinned 57-person review, not a full platform, story, media or cross-platform history. Earlier documented responses remain in the record.",
+    "queries": [
+      "\"Ed Flynn\" \"Liang\" \"December 8\""
+    ],
+    "checkedUrls": [
+      "https://www.boston.gov/departments/city-council/edward-m-flynn",
+      "https://www.instagram.com/edforboston/",
+      "https://www.instagram.com/edforboston/p/Dgido4wGv-l/",
+      "https://www.epochtimes.com/gb/26/12/8/n14902971.htm",
+      "https://www.instagram.com/erinforboston/p/DgqoeFjoMi8/"
+    ],
+    "visits": [
+      {
+        "url": "https://www.boston.gov/departments/city-council/edward-m-flynn",
+        "access": "Fresh anonymous request at 2026-12-08T16:34:36.460304+00:00 returned HTTP 200. A successful source retrieval or text match alone is not a verified case response; qualifying evidence is separately attributed."
+      },
+      {
+        "url": "https://www.instagram.com/edforboston/",
+        "access": "Actual established profile/new returned original links read, not a complete dated timeline."
+      },
+      {
+        "url": "https://www.instagram.com/edforboston/p/Dgido4wGv-l/",
+        "access": "Actual December4 caption concerns a recovery fundraiser, not Liang."
+      },
+      {
+        "url": "https://www.epochtimes.com/gb/26/12/8/n14902971.htm",
+        "access": "Actual full local report freshly read. Explicitly dates Flynn/Murphy interviews December6; Flynn discusses accountability and possible federal civil-rights role. New interview distinct from December5 quoted statement. The full Chinese-language local report explicitly dates the Flynn and Murphy interviews December 6. Flynn's prosecution and possible federal civil-rights comments are attributed views, not findings of motive, a federal case or attendance at the separately advertised future community forum."
+      },
+      {
+        "url": "https://www.instagram.com/erinforboston/p/DgqoeFjoMi8/",
+        "access": "The correct Boston councilor's actual December 7 caption says she will bring the Liang resolution forward Wednesday. It corroborates future/proposed status, not completed filing or adoption. The original shared draft's unresolved date remains unchanged."
+      }
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "update-dec8-murphy-future-resolution-caption",
+      "update-dec8-boston-dec6-interviews"
+    ],
+    "accessGaps": [
+      "Only the enumerated returned sources, selected originals and bounded feeds were reviewed. Private/protected content, inaccessible stories, unreviewed full media and complete platform histories are not covered. Bounded completion is not an exhaustive response audit.",
+      "Future December9 agenda remains future; no resolution adoption or mayoral attribution. No full native video/story review."
+    ],
+    "notes": "The actual bounded review window was 2026-12-08T16:16:32.487Z through 2026-12-08T17:08:16.197094+00:00. The recorded check timestamp is packet closure, not every request time. Source-backed additions or corroborations from these checks are linked separately; older and later distinct responses remain in the timeline. Returned generic international feeds, not a fresh attributable item. Followed actual previously known Boston local source separately. Assisted public-source review is not independent human approval and did not access the private submission inbox.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "public-update-final-erin-murphy-2026-12-08",
+    "personId": "erin-murphy",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T17:08:16.197094+00:00",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Fresh bounded public update review of the listed website sources, established public social accounts or account-discovery checks, finite native feeds and actual case-news queries. This completes the enumerated checks for this profile in the pinned 57-person review, not a full platform, story, media or cross-platform history. Earlier documented responses remain in the record.",
+    "queries": [
+      "\"Erin Murphy\" \"Liang\" \"December 8\""
+    ],
+    "checkedUrls": [
+      "https://www.boston.gov/departments/city-council/erin-j-murphy",
+      "https://erinforboston.com/press-releases/f/councilor-erin-murphy-mourns-jacky-jie-cai-liang-and-stands-with",
+      "https://www.instagram.com/erinforboston/",
+      "https://www.instagram.com/erinforboston/p/DgqoeFjoMi8/",
+      "https://www.epochtimes.com/gb/26/12/8/n14902971.htm"
+    ],
+    "visits": [
+      {
+        "url": "https://www.boston.gov/departments/city-council/erin-j-murphy",
+        "access": "Fresh anonymous request at 2026-12-08T16:34:36.442422+00:00 returned HTTP 200. A successful source retrieval or text match alone is not a verified case response; qualifying evidence is separately attributed."
+      },
+      {
+        "url": "https://erinforboston.com/press-releases/f/councilor-erin-murphy-mourns-jacky-jie-cai-liang-and-stands-with",
+        "access": "Actual public browser page reloaded and full body freshly read. December6 header/filing claim and December9 footer still conflict. No adoption verified."
+      },
+      {
+        "url": "https://www.instagram.com/erinforboston/",
+        "access": "Actual established profile and further current grid range read."
+      },
+      {
+        "url": "https://www.instagram.com/erinforboston/p/DgqoeFjoMi8/",
+        "access": "Actual December7 original caption explicitly says she WILL bring forward the resolution this Wednesday. Strong fresh evidence for future/proposed status, not completed passage; also mentions translation work. The correct Boston councilor's actual December 7 caption says she will bring the Liang resolution forward Wednesday. It corroborates future/proposed status, not completed filing or adoption. The original shared draft's unresolved date remains unchanged."
+      },
+      {
+        "url": "https://www.epochtimes.com/gb/26/12/8/n14902971.htm",
+        "access": "Actual local report dates interview December6 and corroborates condolences/accountability stance. Same-day known public statement not duplicated."
+      }
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "update-dec8-murphy-future-resolution-caption"
+    ],
+    "accessGaps": [
+      "Only the enumerated returned sources, selected originals and bounded feeds were reviewed. Private/protected content, inaccessible stories, unreviewed full media and complete platform histories are not covered. Bounded completion is not an exhaustive response audit."
+    ],
+    "notes": "The actual bounded review window was 2026-12-08T16:16:32.487Z through 2026-12-08T17:08:16.197094+00:00. The recorded check timestamp is packet closure, not every request time. Source-backed additions or corroborations from these checks are linked separately; older and later distinct responses remain in the timeline. Returned specific Boston local interview article and original established political-site release, both actually revisited. Assisted public-source review is not independent human approval and did not access the private submission inbox.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "public-update-final-judy-chu-2026-12-08",
+    "personId": "judy-chu",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T17:08:16.197094+00:00",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Fresh bounded public update review of the listed website sources, established public social accounts or account-discovery checks, finite native feeds and actual case-news queries. This completes the enumerated checks for this profile in the pinned 57-person review, not a full platform, story, media or cross-platform history. Earlier documented responses remain in the record.",
+    "queries": [
+      "\"Judy Chu\" \"Liang\" \"December 8\""
+    ],
+    "checkedUrls": [
+      "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=chu.house.gov&limit=100",
+      "https://chu.house.gov/",
+      "https://bsky.app/profile/chu.house.gov/post/3n43swnwouk2e",
+      "https://bsky.app/profile/chu.house.gov/post/3n465lanw2c2x",
+      "https://bsky.app/profile/chu.house.gov/post/3n465lbkacc2x"
+    ],
+    "visits": [
+      {
+        "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=chu.house.gov&limit=100",
+        "access": "Fresh anonymous request at 2026-12-08T16:35:14.689469+00:00 returned HTTP 200. Only the 100 returned feed items and textual/embed material were checked; media and full history were not reviewed. Returned native-record dates span 2026-11-13T16:00:43.545Z to 2026-12-08T15:20:37.331Z, not a complete action/timeline interval."
+      },
+      {
+        "url": "https://chu.house.gov/",
+        "access": "Fresh anonymous request at 2026-12-08T16:34:36.490349+00:00 returned HTTP 200. A successful source retrieval or text match alone is not a verified case response; qualifying evidence is separately attributed."
+      },
+      {
+        "url": "https://bsky.app/profile/chu.house.gov/post/3n43swnwouk2e",
+        "access": "The official House homepage links this account. The original caption and same-author release-link continuation were read. They match the already-recorded December 7 statement and are not another response."
+      },
+      {
+        "url": "https://bsky.app/profile/chu.house.gov/post/3n465lanw2c2x",
+        "access": "The actual traditional-Chinese caption and its same-author thread relationship were read. Published December 8, it gives the same condolences, investigation, accountability and anti-hate message as December 7; it does not move the earlier response date."
+      },
+      {
+        "url": "https://bsky.app/profile/chu.house.gov/post/3n465lbkacc2x",
+        "access": "The actual simplified-Chinese caption was read. It follows the traditional version by one millisecond in the same authored thread and preserves the same substance. This is a language-source update, not another political response."
+      }
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "update-dec8-chu-bluesky-english",
+      "update-dec8-chu-bluesky-traditional",
+      "update-dec8-chu-bluesky-simplified"
+    ],
+    "accessGaps": [
+      "Only the enumerated returned sources, selected originals and bounded feeds were reviewed. Private/protected content, inaccessible stories, unreviewed full media and complete platform histories are not covered. Bounded completion is not an exhaustive response audit.",
+      "Fresh official site and100-item official-linked Bluesky feed actually read. December8 simplified/traditional Chinese posts repeat the same December7 statement; keep them as source/language updates, not two extra response events or a new response start date."
+    ],
+    "notes": "The actual bounded review window was 2026-12-08T16:16:32.487Z through 2026-12-08T17:08:16.197094+00:00. The recorded check timestamp is packet closure, not every request time. Source-backed additions or corroborations from these checks are linked separately; older and later distinct responses remain in the timeline. Returned the already-recorded official December7 statement/index; no new substantive statement inferred from repeated reporting. Assisted public-source review is not independent human approval and did not access the private submission inbox.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "public-update-final-mark-takano-2026-12-08",
+    "personId": "mark-takano",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T17:08:16.197094+00:00",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Fresh bounded public update review of the listed website sources, established public social accounts or account-discovery checks, finite native feeds and actual case-news queries. This completes the enumerated checks for this profile in the pinned 57-person review, not a full platform, story, media or cross-platform history. Earlier documented responses remain in the record.",
+    "queries": [
+      "\"Mark Takano\" \"Jacky Liang\""
+    ],
+    "checkedUrls": [
+      "https://takano.house.gov/",
+      "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=repmarktakano.bsky.social&limit=100",
+      "https://www.instagram.com/repmarktakano/"
+    ],
+    "visits": [
+      {
+        "url": "https://takano.house.gov/",
+        "access": "Fresh anonymous request at 2026-12-08T16:34:36.443005+00:00 returned HTTP 200. A successful source retrieval or text match alone is not a verified case response; qualifying evidence is separately attributed."
+      },
+      {
+        "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=repmarktakano.bsky.social&limit=100",
+        "access": "Fresh anonymous request at 2026-12-08T16:35:14.693555+00:00 returned HTTP 200. Only the 99 returned feed items and textual/embed material were checked; media and full history were not reviewed. Returned native-record dates span 2025-05-23T15:42:22.358Z to 2026-08-19T19:08:33.384Z, not a complete action/timeline interval."
+      },
+      {
+        "url": "https://www.instagram.com/repmarktakano/",
+        "access": "Actual freshly official-linked profile/grid read, exposing December7 case statement and other same-day items among old pinned posts; full captions/media/stories not all reviewed."
+      }
+    ],
+    "outcome": "response-found",
+    "sourceIds": [],
+    "accessGaps": [
+      "Only the enumerated returned sources, selected originals and bounded feeds were reviewed. Private/protected content, inaccessible stories, unreviewed full media and complete platform histories are not covered. Bounded completion is not an exhaustive response audit.",
+      "Fresh99-item Bluesky feed's latest returned action August19, before incident. That feed result is not incident-period absence evidence; accepted Instagram statement preserved."
+    ],
+    "notes": "The actual bounded review window was 2026-12-08T16:16:32.487Z through 2026-12-08T17:08:16.197094+00:00. The recorded check timestamp is packet closure, not every request time. No new qualifying response or source upgrade was verified in these enumerated checks; this is not a finding of silence and does not erase existing responses. Returned general case/protest reporting, not a new Takano response. Assisted public-source review is not independent human approval and did not access the private submission inbox.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "public-update-final-mazie-hirono-2026-12-08",
+    "personId": "mazie-hirono",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T17:08:16.197094+00:00",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Fresh bounded public update review of the listed website sources, established public social accounts or account-discovery checks, finite native feeds and actual case-news queries. This completes the enumerated checks for this profile in the pinned 57-person review, not a full platform, story, media or cross-platform history. Earlier documented responses remain in the record.",
+    "queries": [
+      "\"Mazie Hirono\" \"Jacky Liang\""
+    ],
+    "checkedUrls": [
+      "https://www.hirono.senate.gov/",
+      "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=hirono.senate.gov&limit=100"
+    ],
+    "visits": [
+      {
+        "url": "https://www.hirono.senate.gov/",
+        "access": "Fresh anonymous request at 2026-12-08T16:34:36.466657+00:00 returned HTTP 200. A successful source retrieval or text match alone is not a verified case response; qualifying evidence is separately attributed."
+      },
+      {
+        "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=hirono.senate.gov&limit=100",
+        "access": "Fresh anonymous request at 2026-12-08T16:35:14.723911+00:00 returned HTTP 200. Only the 100 returned feed items and textual/embed material were checked; media and full history were not reviewed. Returned native-record dates span 2026-07-22T13:43:03.134Z to 2026-12-08T15:01:49.983Z, not a complete action/timeline interval."
+      }
+    ],
+    "outcome": "response-found",
+    "sourceIds": [],
+    "accessGaps": [
+      "Only the enumerated returned sources, selected originals and bounded feeds were reviewed. Private/protected content, inaccessible stories, unreviewed full media and complete platform histories are not covered. Bounded completion is not an exhaustive response audit.",
+      "Actual fresh official homepage and100-item official Bluesky feed checked, latest Dec8. No case-text/embed matches in that feed; existing December7 Instagram statement remains recorded. Other social/story/media access not exhaustive."
+    ],
+    "notes": "The actual bounded review window was 2026-12-08T16:16:32.487Z through 2026-12-08T17:08:16.197094+00:00. The recorded check timestamp is packet closure, not every request time. No new qualifying response or source upgrade was verified in these enumerated checks; this is not a finding of silence and does not erase existing responses. Returned general case/protest reporting, not new specifically attributed Hirono evidence. Assisted public-source review is not independent human approval and did not access the private submission inbox.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "public-update-final-pat-fallon-2026-12-08",
+    "personId": "pat-fallon",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T17:08:16.197094+00:00",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Fresh bounded public update review of the listed website sources, established public social accounts or account-discovery checks, finite native feeds and actual case-news queries. This completes the enumerated checks for this profile in the pinned 57-person review, not a full platform, story, media or cross-platform history. Earlier documented responses remain in the record.",
+    "queries": [
+      "\"Pat Fallon\" \"Liang\" \"December 8\""
+    ],
+    "checkedUrls": [
+      "https://fallon.house.gov/",
+      "https://www.instagram.com/reppatfallon/"
+    ],
+    "visits": [
+      {
+        "url": "https://fallon.house.gov/",
+        "access": "Fresh anonymous request at 2026-12-08T16:34:36.488831+00:00 returned HTTP 200. A successful source retrieval or text match alone is not a verified case response; qualifying evidence is separately attributed."
+      },
+      {
+        "url": "https://www.instagram.com/reppatfallon/",
+        "access": "Actual freshly official-linked profile/grid ranges read; dynamic/highlight-heavy output did not expose a resolved new case item. No full media/timeline coverage or date resolution."
+      }
+    ],
+    "outcome": "response-found",
+    "sourceIds": [],
+    "accessGaps": [
+      "Only the enumerated returned sources, selected originals and bounded feeds were reviewed. Private/protected content, inaccessible stories, unreviewed full media and complete platform histories are not covered. Bounded completion is not an exhaustive response audit.",
+      "Existing specifically reported case commentary remains Date unknown; a fresh unrelated profile read is not a new statement date."
+    ],
+    "notes": "The actual bounded review window was 2026-12-08T16:16:32.487Z through 2026-12-08T17:08:16.197094+00:00. The recorded check timestamp is packet closure, not every request time. No new qualifying response or source upgrade was verified in these enumerated checks; this is not a finding of silence and does not erase existing responses. Returned unrelated biographical/business reporting, not a native case post/date. Assisted public-source review is not independent human approval and did not access the private submission inbox.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "public-update-final-pramila-jayapal-2026-12-08",
+    "personId": "pramila-jayapal",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T17:08:16.197094+00:00",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Fresh bounded public update review of the listed website sources, established public social accounts or account-discovery checks, finite native feeds and actual case-news queries. This completes the enumerated checks for this profile in the pinned 57-person review, not a full platform, story, media or cross-platform history. Earlier documented responses remain in the record.",
+    "queries": [
+      "\"Pramila Jayapal\" \"Liang\" statement"
+    ],
+    "checkedUrls": [
+      "https://jayapal.house.gov/?s=Liang",
+      "https://jayapal.house.gov/",
+      "https://www.instagram.com/repjayapal/",
+      "https://www.instagram.com/repjayapal/p/Dgp_SpZlyoy/",
+      "https://www.instagram.com/repjayapal/p/Dgp68w8EVdG/",
+      "https://www.instagram.com/repjayapal/p/DgnxBZEGBJa/"
+    ],
+    "visits": [
+      {
+        "url": "https://jayapal.house.gov/?s=Liang",
+        "access": "Fresh anonymous request at 2026-12-08T16:37:11.424098+00:00 returned HTTP 200. A successful source retrieval or text match alone is not a verified case response; qualifying evidence is separately attributed."
+      },
+      {
+        "url": "https://jayapal.house.gov/",
+        "access": "Fresh anonymous request at 2026-12-08T16:34:36.467774+00:00 returned HTTP 200. A successful source retrieval or text match alone is not a verified case response; qualifying evidence is separately attributed."
+      },
+      {
+        "url": "https://www.instagram.com/repjayapal/",
+        "access": "Actual official-linked profile and additional grid range read with December7/6 items."
+      },
+      {
+        "url": "https://www.instagram.com/repjayapal/p/Dgp_SpZlyoy/",
+        "access": "Actual caption concerns an unrelated Gaza briefing, not Liang."
+      },
+      {
+        "url": "https://www.instagram.com/repjayapal/p/Dgp68w8EVdG/",
+        "access": "Actual caption concerns FISA legislation, not Liang."
+      },
+      {
+        "url": "https://www.instagram.com/repjayapal/p/DgnxBZEGBJa/",
+        "access": "Actual caption concerns a Washington immigration roundtable, not Liang."
+      }
+    ],
+    "outcome": "response-found",
+    "sourceIds": [],
+    "accessGaps": [
+      "Only the enumerated returned sources, selected originals and bounded feeds were reviewed. Private/protected content, inaccessible stories, unreviewed full media and complete platform histories are not covered. Bounded completion is not an exhaustive response audit.",
+      "Fresh office public search returned only search/navigation text; URL/search term itself is not a case-statement match. Earlier documented reported statement remains undated and preserved; no native date invented."
+    ],
+    "notes": "The actual bounded review window was 2026-12-08T16:16:32.487Z through 2026-12-08T17:08:16.197094+00:00. The recorded check timestamp is packet closure, not every request time. No new qualifying response or source upgrade was verified in these enumerated checks; this is not a finding of silence and does not erase existing responses. Returned unrelated Diwali reporting, not the known case original/date. Assisted public-source review is not independent human approval and did not access the private submission inbox.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "public-update-final-randy-fine-2026-12-08",
+    "personId": "randy-fine",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T17:08:16.197094+00:00",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Fresh bounded public update review of the listed website sources, established public social accounts or account-discovery checks, finite native feeds and actual case-news queries. This completes the enumerated checks for this profile in the pinned 57-person review, not a full platform, story, media or cross-platform history. Earlier documented responses remain in the record.",
+    "queries": [
+      "\"Randy Fine\" \"Liang\" \"December 8\""
+    ],
+    "checkedUrls": [
+      "https://fine.house.gov/",
+      "https://www.instagram.com/repfine/",
+      "https://www.instagram.com/repfine/p/DgsTggExZNH/",
+      "https://www.foxnews.com/politics/dems-crime-double-standard-display-wake-chinese-migrant-murder-lawmakers-decry"
+    ],
+    "visits": [
+      {
+        "url": "https://fine.house.gov/",
+        "access": "Fresh anonymous request at 2026-12-08T16:34:36.442788+00:00 returned HTTP 200. A successful source retrieval or text match alone is not a verified case response; qualifying evidence is separately attributed."
+      },
+      {
+        "url": "https://www.instagram.com/repfine/",
+        "access": "Actual newly official-linked profile and extra grid range read, including December8/7 items."
+      },
+      {
+        "url": "https://www.instagram.com/repfine/p/DgsTggExZNH/",
+        "access": "Actual December8 caption concerns NBC/FCC referral, not Liang. Tagging a journalist is not case relevance."
+      },
+      {
+        "url": "https://www.foxnews.com/politics/dems-crime-double-standard-display-wake-chinese-migrant-murder-lawmakers-decry",
+        "access": "The actual article specifically quotes Fine's case commentary without an interview date. Political claims remain attributed views; article publication is not the event date."
+      }
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "pass2-fox-case-interviews-dec7"
+    ],
+    "accessGaps": [
+      "Only the enumerated returned sources, selected originals and bounded feeds were reviewed. Private/protected content, inaccessible stories, unreviewed full media and complete platform histories are not covered. Bounded completion is not an exhaustive response audit.",
+      "Earlier specifically quoted Liang interview remains reported and undated; no speech time inferred from unrelated social activity."
+    ],
+    "notes": "The actual bounded review window was 2026-12-08T16:16:32.487Z through 2026-12-08T17:08:16.197094+00:00. The recorded check timestamp is packet closure, not every request time. No new qualifying response or source upgrade was verified in these enumerated checks; this is not a finding of silence and does not erase existing responses. Returned unrelated court/biographical results, not a new case item. Assisted public-source review is not independent human approval and did not access the private submission inbox.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "public-update-final-ted-lieu-2026-12-08",
+    "personId": "ted-lieu",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T17:08:16.197094+00:00",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Fresh bounded public update review of the listed website sources, established public social accounts or account-discovery checks, finite native feeds and actual case-news queries. This completes the enumerated checks for this profile in the pinned 57-person review, not a full platform, story, media or cross-platform history. Earlier documented responses remain in the record.",
+    "queries": [
+      "\"Ted Lieu\" \"Jacky Liang\""
+    ],
+    "checkedUrls": [
+      "https://lieu.house.gov/",
+      "https://www.instagram.com/reptedlieu/",
+      "https://x.com/tedlieu/status/2129616194768707812"
+    ],
+    "visits": [
+      {
+        "url": "https://lieu.house.gov/",
+        "access": "Fresh anonymous request at 2026-12-08T16:34:36.470803+00:00 returned HTTP 200. A successful source retrieval or text match alone is not a verified case response; qualifying evidence is separately attributed."
+      },
+      {
+        "url": "https://www.instagram.com/reptedlieu/",
+        "access": "Actual newly official-linked profile and grid range read; no resolved new case caption or full timeline coverage."
+      },
+      {
+        "url": "https://x.com/tedlieu/status/2129616194768707812",
+        "access": "Actual original already-admitted quote-post freshly read, including Lieu's own text and quoted Jeffries context; same December6 displayed date/time with timezone still unknown. No duplicate event, visa work transferred from Jeffries, or new moderation action."
+      }
+    ],
+    "outcome": "research-incomplete",
+    "sourceIds": [],
+    "accessGaps": [
+      "Only the enumerated returned sources, selected originals and bounded feeds were reviewed. Private/protected content, inaccessible stories, unreviewed full media and complete platform histories are not covered. Bounded completion is not an exhaustive response audit."
+    ],
+    "notes": "The actual bounded review window was 2026-12-08T16:16:32.487Z through 2026-12-08T17:08:16.197094+00:00. The recorded check timestamp is packet closure, not every request time. No new qualifying response or source upgrade was verified in these enumerated checks; this is not a finding of silence and does not erase existing responses. The already-admitted Ted Lieu quote-post was freshly read and remains exactly one separate public overlay record. This bounded-history log does not create a duplicate static response or change that admission. Returned general case reporting, no new Lieu item. Assisted public-source review is not independent human approval and did not access the private submission inbox.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
   }
 ]

@@ -23,7 +23,12 @@ const reviewIds = new Set(batch.reviewIds);
 const before = {
   ...dataset,
   events: dataset.events.filter((event) => !eventIds.has(event.id)),
-  reviews: dataset.reviews.filter((review) => !reviewIds.has(review.id)),
+  reviews: dataset.reviews.filter(
+    (review) =>
+      !reviewIds.has(review.id) &&
+      (!review.checkedAt ||
+        Date.parse(review.checkedAt) <= Date.parse(batch.cutoff!)),
+  ),
 };
 
 describe("partial additional response-search checkpoint", () => {
@@ -102,7 +107,12 @@ describe("partial additional response-search checkpoint", () => {
       });
       expect(event.actions).not.toContain("official-action");
       expect(event.actions).not.toContain("rally");
-      expect(latestSearch(personId, dataset.reviews)).toMatchObject({
+      expect(
+        latestSearch(
+          personId,
+          dataset.reviews.filter((review) => reviewIds.has(review.id)),
+        ),
+      ).toMatchObject({
         checkedOn: "2026-12-08",
         checkedAt: batch.cutoff,
         outcome: "response-found",
@@ -147,7 +157,7 @@ describe("partial additional response-search checkpoint", () => {
         scopedBatches.some((item) => item.reviewIds?.includes(review.id)),
       ),
     ).toBe(true);
-    expect(latestSearch("andy-kim", dataset.reviews)!.checkedOn).toBe(
+    expect(latestSearch("aisha-wahab", dataset.reviews)!.checkedOn).toBe(
       "2026-12-07",
     );
     const noScope = {
@@ -188,7 +198,7 @@ describe("partial additional response-search checkpoint", () => {
         events: [
           {
             ...dataset.events[0],
-            review: { ...dataset.events[0].review, checkedOn: "2026-12-08" },
+            review: { ...dataset.events[0].review, checkedOn: "2026-12-09" },
           },
           ...dataset.events.slice(1),
         ],

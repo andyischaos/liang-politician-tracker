@@ -92,11 +92,12 @@ for (const width of [390, 1280]) {
     );
     await page.getByRole("link", { name: "Grace Meng", exact: true }).click();
     const dialog = page.getByRole("dialog");
-    await expect(dialog.locator(".timeline-entry")).toHaveCount(3);
+    await expect(dialog.locator(".timeline-entry")).toHaveCount(4);
     await expect(dialog.locator(".timeline-entry time")).toHaveText([
       "Dec 1, 2026 · 12:43 PM EST",
       "Dec 4, 2026 · 7:31 PM EST",
       "Dec 5, 2026",
+      "Dec 6, 2026 · 2:39 PM EST",
     ]);
     await expect(dialog.locator(".event-timing-note").nth(1)).toContainText(
       "Same day as Liang’s death",
@@ -141,5 +142,101 @@ for (const width of [390, 1280]) {
         () => document.documentElement.scrollWidth <= innerWidth,
       ),
     ).toBe(true);
+  });
+
+  test(`the final review preserves older dates, full followups and pure re-share attribution at ${width}px`, async ({
+    page,
+  }) => {
+    await page.setViewportSize({ width, height: 900 });
+    await page.route("http://127.0.0.1:8787/v1/public", (route) =>
+      route.fulfill({ json: { records: [], suppressedStarterIds: [] } }),
+    );
+    await page.goto("./");
+    const search = page.getByLabel("Search politicians or offices");
+    const card = page.locator(".politician-row");
+    const dialog = page.getByRole("dialog");
+    for (const person of [
+      {
+        query: "Susan Zhuang",
+        delay: "4 days before Liang’s death",
+        date: "Nov 30, 2026",
+        entries: 7,
+      },
+      {
+        query: "Hakeem Jeffries",
+        delay: "3 days before Liang’s death",
+        date: "Dec 1, 2026",
+        entries: 3,
+      },
+      {
+        query: "Jumaane",
+        delay: "1 day before Liang’s death",
+        date: "Dec 3, 2026 · 12:23 PM EST",
+        entries: 5,
+      },
+    ]) {
+      await search.fill(person.query);
+      await expect(card).toHaveCount(1);
+      await expect(card.locator("time")).toHaveText(person.delay);
+      await expect(card.locator(".card-response-timing")).toHaveClass(
+        /timing-early/,
+      );
+      await card.locator("a.politician-card").click();
+      await expect(dialog.locator(".timeline-entry")).toHaveCount(
+        person.entries,
+      );
+      await expect(dialog.locator(".timeline-entry time").first()).toHaveText(
+        person.date,
+      );
+      expect(
+        await page.evaluate(
+          () => document.documentElement.scrollWidth <= innerWidth,
+        ),
+      ).toBe(true);
+      await page.keyboard.press("Escape");
+    }
+
+    await search.fill("Grace Meng");
+    await card.locator("a.politician-card").click();
+    const repost = dialog.locator(".timeline-entry").filter({
+      has: page.getByRole("heading", {
+        name: "Re-shared CAPAC's case-specific public-safety post",
+        exact: true,
+      }),
+    });
+    await expect(repost.locator("time")).toHaveAttribute(
+      "datetime",
+      "2026-12-06T19:39:15.601Z",
+    );
+    await expect(repost.locator(".statement-note")).toHaveCount(0);
+    await expect(repost).toContainText("no new authored Meng wording");
+    await page.keyboard.press("Escape");
+
+    await search.fill("Mark Levine");
+    await expect(card.locator(".card-action-summary")).toContainText(
+      "Public statement",
+    );
+    await expect(
+      page
+        .getByTestId("state-map")
+        .locator('path[aria-label^="Select New York,"]'),
+    ).toHaveAttribute("data-statement-count", "1");
+    await card.locator("a.politician-card").click();
+    await expect(dialog.locator(".timeline-entry")).toHaveCount(1);
+    await expect(dialog).toContainText("no podium speech");
+    await page.keyboard.press("Escape");
+
+    await search.fill("Susan Zhuang");
+    await card.locator("a.politician-card").click();
+    const planned = dialog.locator(".timeline-entry").filter({
+      has: page.getByRole("heading", {
+        name: "Jointly advertised a forthcoming public-safety forum",
+        exact: true,
+      }),
+    });
+    await expect(planned).toContainText("Announced commitment");
+    await expect(planned).toContainText("scheduled for December 9 at 7 PM");
+    await expect(planned.locator("time")).toHaveText("Dec 7, 2026");
+    await expect(planned.locator(".statement-note")).toHaveCount(0);
   });
 }

@@ -112,7 +112,7 @@ for (const width of [390, 1280]) {
       .getByRole("link", { name: "Erin J. Murphy", exact: true })
       .click();
     const dialog = page.getByRole("dialog");
-    await expect(dialog.locator(".timeline-entry")).toHaveCount(2);
+    await expect(dialog.locator(".timeline-entry")).toHaveCount(3);
     const proposal = dialog.locator(".timeline-entry").filter({
       has: page.getByRole("heading", {
         name: "Co-proposed a resolution honoring Liang",
@@ -147,7 +147,7 @@ for (const width of [390, 1280]) {
     ).toHaveCount(1);
     await expect(
       page.getByRole("button", {
-        name: "Select New York, 33 politicians with a sourced public statement",
+        name: "Select New York, 34 politicians with a sourced public statement",
         exact: true,
       }),
     ).toHaveCount(1);

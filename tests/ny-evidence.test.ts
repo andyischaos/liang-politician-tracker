@@ -101,7 +101,7 @@ describe("partial New York evidence checkpoint", () => {
     ).toBe("commitment");
   });
   it("does not treat attendance or organizing as a spoken statement, and deduplicates each speaker", () => {
-    for (const id of ["john-liu", "mark-levine", "william-colton"]) {
+    for (const id of ["john-liu", "william-colton"]) {
       const events = dataset.events.filter((event) => event.personId === id);
       expect(events.length).toBeGreaterThan(0);
       expect(
@@ -117,17 +117,17 @@ describe("partial New York evidence checkpoint", () => {
       ).toBe(0);
     }
     const counts = statementCounts(dataset, emptyFilters);
-    expect(counts.NY).toBe(33);
+    expect(counts.NY).toBe(34);
     expect(counts.CA).toBe(3);
     expect(Object.values(counts).reduce((sum, count) => sum + count, 0)).toBe(
-      44,
+      45,
     );
     const totals = summarize(dataset);
     expect(totals.people).toBe(57);
     expect(totals.documented).toBe(47);
     expect(totals.unresearched).toBe(0);
     expect(totals.researchIncomplete).toBe(10);
-    expect(totals.events).toBe(74);
+    expect(totals.events).toBe(90);
   });
 });
 
@@ -352,9 +352,9 @@ describe("completed bounded New York evidence batch", () => {
             dataset,
           ).map((person) => person.id),
         ).toEqual(expect.arrayContaining(batch.updatedMarkerIds));
-        expect(dataset.events).toHaveLength(74);
+        expect(dataset.events).toHaveLength(90);
         expect(summarize(dataset).people).toBe(57);
-        expect(statementCounts(dataset, emptyFilters).NY).toBe(33);
+        expect(statementCounts(dataset, emptyFilters).NY).toBe(34);
       });
       it("records Chan's explicit self-identification without adding a release as a Liang response or particular ancestry", () => {
         const person = dataset.people.find(
@@ -405,7 +405,7 @@ describe("completed bounded New York evidence batch", () => {
         expect(
           integrityErrors({
             ...dataset,
-            events: [{ ...dataset.events[0], date: "2026-12-08" }],
+            events: [{ ...dataset.events[0], date: "2026-12-09" }],
           }),
         ).toContain(
           `${dataset.events[0].id}: date exceeds the explicit research cutoff`,
@@ -479,9 +479,9 @@ describe("final bounded respondent biography review", () => {
     expect(summarize(dataset)).toMatchObject({
       people: 57,
       documented: 47,
-      events: 74,
+      events: 90,
     });
-    expect(statementCounts(dataset, emptyFilters).NY).toBe(33);
+    expect(statementCounts(dataset, emptyFilters).NY).toBe(34);
   });
   it("records completion of the finite review without duplicating the earlier checkpoint or claiming human approval", () => {
     const batch = dataset.meta.biographyBatches!.find(

@@ -1,78 +1,108 @@
 [
   {
     "id": "mamdani-dec2-statement",
-    "actions": ["statement"],
+    "actions": [
+      "statement"
+    ],
     "dateBasis": "new-york",
     "personId": "zohran-kwame-mamdani",
     "date": "2026-12-02",
-    "dateNote": "ABC News reports the statement was released Wednesday, December 2. Exact time not established.",
+    "dateNote": "ABC News reports the statement was released Wednesday, December 2. Exact time not established. The full original English Bluesky statement image was additionally read and corroborates the December 2 wording; it is a cross-publication, not another response or a replacement exact time for the original.",
     "kind": "statement",
     "title": "Condemned the assault while Liang was hospitalized",
-    "summary": "ABC News reported that Mayor Mamdani condemned the assault, expressed concern for Liang and his loved ones, and acknowledged the police investigation. This is the earliest response documented by this project, not a claim that no earlier response exists.",
-    "evidence": "reported",
-    "sourceIds": ["abc-dec2"],
+    "summary": "Mamdani's original statement condemned the assault, expressed concern for Liang and his loved ones, acknowledged the police investigation and called for accountability and safer journeys. ABC News also reported the December 2 statement. It remains the earliest dated response documented here, not a definitive first-response claim.",
+    "evidence": "primary",
+    "sourceIds": [
+      "abc-dec2",
+      "update-dec8-mayor-assault-bluesky"
+    ],
     "review": {
-      "checkedOn": "2026-12-07",
-      "reviewer": "Copilot-assisted initial source reading",
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted final bounded public-source review; original records and attributed evidence retained; maintainer review pending",
       "humanReviewed": false
-    }
+    },
+    "originalUrl": "https://bsky.app/profile/mayor.nyc.gov/post/3n3pqks7f522p"
   },
   {
     "id": "mamdani-dec4-visit",
-    "actions": ["meeting"],
+    "actions": [
+      "meeting"
+    ],
     "dateBasis": "new-york",
     "personId": "zohran-kwame-mamdani",
     "date": "2026-12-04",
-    "dateNote": "AP and WABC place the family meeting on Friday, December 4. This is the event date, not the articles' December 5 publication date. Finite-roster source upgrade: Previously reported post/family visit now supported by actually retrieved original mayoral text. Native timestamp not exposed; retain existing local-date provenance and do not invent an exact time.",
+    "dateNote": "AP and WABC place the family meeting on Friday, December 4. This is the event date, not the articles' December 5 publication date. Finite-roster source upgrade: Previously reported post/family visit now supported by actually retrieved original mayoral text. Native timestamp not exposed; retain existing local-date provenance and do not invent an exact time. The full English Bluesky copy was additionally read. Its December 5, 00:01 New York publication repeats the existing December 4 statement and reported visit; it does not establish another visit or change the earlier date.",
     "kind": "action",
     "title": "Met with Liang's family",
     "summary": "AP reported that Mamdani spoke with Liang's loved ones and offered condolences. WABC separately reported a private family meeting and a photograph supplied by the family's attorney.",
     "evidence": "primary",
-    "sourceIds": ["ap-dec5", "abc-rally", "x-audit-mamdani-visit-original"],
+    "sourceIds": [
+      "ap-dec5",
+      "abc-rally",
+      "x-audit-mamdani-visit-original",
+      "update-dec8-mayor-condolences-bluesky"
+    ],
     "review": {
-      "checkedOn": "2026-12-07",
-      "reviewer": "Copilot-assisted finite-roster X audit; original/reporting evidence read; maintainer human review pending",
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted final bounded public-source review; original records and attributed evidence retained; maintainer review pending",
       "humanReviewed": false
     },
     "originalUrl": "https://x.com/NYCMayor/status/2129078068656456059"
   },
   {
     "id": "mamdani-dec4-condolences",
-    "actions": ["statement"],
+    "actions": [
+      "statement"
+    ],
     "dateBasis": "new-york",
     "personId": "zohran-kwame-mamdani",
     "date": "2026-12-04",
-    "dateNote": "AP attributes this statement to Friday, December 4. TheWrap's embed displays December 5; its display timezone was not established. No exact time is claimed. Finite-roster source upgrade: Previously reported post/family visit now supported by actually retrieved original mayoral text. Native timestamp not exposed; retain existing local-date provenance and do not invent an exact time.",
+    "dateNote": "AP attributes this statement to Friday, December 4. TheWrap's embed displays December 5; its display timezone was not established. No exact time is claimed. Finite-roster source upgrade: Previously reported post/family visit now supported by actually retrieved original mayoral text. Native timestamp not exposed; retain existing local-date provenance and do not invent an exact time. The full English Bluesky copy was additionally read. Its December 5, 00:01 New York publication repeats the existing December 4 statement and reported visit; it does not establish another visit or change the earlier date.",
     "kind": "statement",
     "title": "Expressed condolences and addressed late-night workers' safety",
     "summary": "AP reported a mayoral statement recognizing the grief of Liang's family, Asian-American and Chinese-American communities, and service workers, and emphasizing safe journeys home.",
     "evidence": "primary",
-    "sourceIds": ["ap-dec5", "wrap-dec5", "x-audit-mamdani-visit-original"],
+    "sourceIds": [
+      "ap-dec5",
+      "wrap-dec5",
+      "x-audit-mamdani-visit-original",
+      "update-dec8-mayor-condolences-bluesky"
+    ],
     "originalUrl": "https://x.com/NYCMayor/status/2129078068656456059",
     "review": {
-      "checkedOn": "2026-12-07",
-      "reviewer": "Copilot-assisted finite-roster X audit; original/reporting evidence read; maintainer human review pending",
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted final bounded public-source review; original records and attributed evidence retained; maintainer review pending",
       "humanReviewed": false
     }
   },
   {
     "id": "kim-dec4-statement",
-    "actions": ["statement"],
+    "actions": [
+      "statement"
+    ],
     "dateBasis": "source-date",
     "personId": "andy-kim",
     "date": "2026-12-04",
-    "dateNote": "December 4 is the post date displayed by TheWrap's embed. The local timezone and exact time were not independently established. Finite-roster source upgrade: Actually retrieved original text supports the already-known condolences and call for widespread condemnation, not only a newspaper embed. Native timestamp not exposed; retain the existing date precision and do not equate media publication time with posting time.",
+    "dateNote": "December 4 is the post date displayed by TheWrap's embed. The local timezone and exact time were not independently established. Finite-roster source upgrade: Actually retrieved original text supports the already-known condolences and call for widespread condemnation, not only a newspaper embed. Native timestamp not exposed; retain the existing date precision and do not equate media publication time with posting time. The official-linked native Bluesky root and same-author continuation were additionally read and match the existing X wording. They remain one statement; their native publication time is not assigned to the X copy.",
     "kind": "statement",
     "title": "Condemned the killing and recognized community grief",
     "summary": "TheWrap reported that Senator Kim expressed grief for Liang and his family and called for widespread condemnation, recognizing the impact on Asian-American communities in New York, New Jersey and nationwide.",
     "evidence": "primary",
-    "sourceIds": ["wrap-dec5", "x-audit-andy-kim-original"],
+    "sourceIds": [
+      "wrap-dec5",
+      "x-audit-andy-kim-original",
+      "update-dec8-andy-kim-bluesky-thread"
+    ],
     "originalUrl": "https://x.com/SenatorAndyKim/status/2128991014891450671",
     "review": {
-      "checkedOn": "2026-12-07",
-      "reviewer": "Copilot-assisted finite-roster X audit; original/reporting evidence read; maintainer human review pending",
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted final bounded public-source review; original records and attributed evidence retained; maintainer review pending",
       "humanReviewed": false
-    }
+    },
+    "additionalEvidenceUrls": [
+      "https://bsky.app/profile/kim.senate.gov/post/3n3uw7adywc24",
+      "https://bsky.app/profile/kim.senate.gov/post/3n3uw7alo2224"
+    ]
   },
   {
     "id": "jeffries-dec5-statement",
@@ -268,11 +298,13 @@
   },
   {
     "id": "mamdani-dec6-visas",
-    "actions": ["family-assistance"],
+    "actions": [
+      "family-assistance"
+    ],
     "dateBasis": "new-york",
     "personId": "zohran-kwame-mamdani",
     "date": "2026-12-06",
-    "dateNote": "The Hill's December 7 article places the phone call and mayor's account on Sunday, December 6. Finite-roster source upgrade: Actually retrieved the mayor's own account of requesting family visas and the President granting the requests. Both actions already exist in the public dataset. Retain the reported Sunday-night December 6 New York event date; a December 7 platform/news-embed date is not a resolved local event date. No proof of completed consular issuance or travel is supplied.",
+    "dateNote": "The Hill's December 7 article places the phone call and mayor's account on Sunday, December 6. Finite-roster source upgrade: Actually retrieved the mayor's own account of requesting family visas and the President granting the requests. Both actions already exist in the public dataset. Retain the reported Sunday-night December 6 New York event date; a December 7 platform/news-embed date is not a resolved local event date. No proof of completed consular issuance or travel is supplied. The full native mayoral visa image was additionally read as another copy of this announcement. It is not a second request or proof of visa issuance, family arrival or the phone-call instant.",
     "kind": "action",
     "title": "Reported requesting visas in a call with the president",
     "summary": "In his own public post, Mamdani reported requesting family visas during a call with President Trump and said the requests were granted. The Hill and Mother Jones place the call/account on Sunday night, December 6. This is direct evidence of the mayor's account, not independent consular confirmation, visa issuance or completed family travel.",
@@ -280,22 +312,25 @@
     "sourceIds": [
       "hill-visas",
       "x-audit-mamdani-visas-original",
-      "x-audit-mojo-visas-dec7"
+      "x-audit-mojo-visas-dec7",
+      "update-dec8-mayor-visas-bluesky"
     ],
     "originalUrl": "https://x.com/NYCMayor/status/2129774219688812555",
     "review": {
-      "checkedOn": "2026-12-07",
-      "reviewer": "Copilot-assisted finite-roster X audit; original/reporting evidence read; maintainer human review pending",
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted final bounded public-source review; original records and attributed evidence retained; maintainer review pending",
       "humanReviewed": false
     }
   },
   {
     "id": "trump-dec6-visas",
-    "actions": ["family-assistance"],
+    "actions": [
+      "family-assistance"
+    ],
     "dateBasis": "new-york",
     "personId": "donald-trump",
     "date": "2026-12-06",
-    "dateNote": "The Hill reports the mayor's Sunday, December 6 account and the family's acknowledgment, published December 7. Finite-roster source upgrade: An additional actually read participant account supports the already-known reported presidential visa authorization. This is the mayor speaking about Trump, not a direct Trump confirmation. Retain attribution and existing Sunday-night date provenance; do not promote authorization into verified consular issuance or arrival.",
+    "dateNote": "The Hill reports the mayor's Sunday, December 6 account and the family's acknowledgment, published December 7. Finite-roster source upgrade: An additional actually read participant account supports the already-known reported presidential visa authorization. This is the mayor speaking about Trump, not a direct Trump confirmation. Retain attribution and existing Sunday-night date provenance; do not promote authorization into verified consular issuance or arrival. The full native mayoral visa image was additionally read. It remains attributed evidence about Trump's agreement, not direct Trump confirmation, consular issuance, family arrival or an exact phone-call time.",
     "kind": "action",
     "title": "Visa authorization reported by the mayor and family",
     "summary": "Mamdani's own post says Trump granted his request for family visas; The Hill and Mother Jones report the mayor's account, and the family acknowledged being informed. This remains attributed evidence about authorization, not direct confirmation from Trump, independent consular issuance or proof of arrival.",
@@ -303,11 +338,12 @@
     "sourceIds": [
       "hill-visas",
       "x-audit-mamdani-visas-original",
-      "x-audit-mojo-visas-dec7"
+      "x-audit-mojo-visas-dec7",
+      "update-dec8-mayor-visas-bluesky"
     ],
     "review": {
-      "checkedOn": "2026-12-07",
-      "reviewer": "Copilot-assisted finite-roster X audit; original/reporting evidence read; maintainer human review pending",
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted final bounded public-source review; original records and attributed evidence retained; maintainer review pending",
       "humanReviewed": false
     }
   },
@@ -572,7 +608,7 @@
     "id": "murphy-undated-liang-resolution-proposal",
     "personId": "erin-murphy",
     "date": null,
-    "dateNote": "Named proposer in the actual published draft. December 6 release header/filing claim conflicts with December 9 filed footer and future agenda; proposal date and completed filing unknown, not passed.",
+    "dateNote": "Named proposer in the actual published draft. December 6 release header/filing claim conflicts with December 9 filed footer and future agenda; proposal date and completed filing unknown, not passed. Murphy's separate December 7 caption says she will bring the same resolution forward Wednesday, corroborating future status. It is her follow-up wording, not a statement attributed to Flynn or proof of the original draft's filing date or adoption.",
     "kind": "commitment",
     "publicStatement": false,
     "actions": [
@@ -583,12 +619,13 @@
     "evidence": "primary",
     "sourceIds": [
       "pass2-boston-murphy-release-dec6",
-      "pass2-boston-agenda-dec9"
+      "pass2-boston-agenda-dec9",
+      "update-dec8-murphy-future-resolution-caption"
     ],
     "originalUrl": "https://erinforboston.com/press-releases/f/councilor-erin-murphy-mourns-jacky-jie-cai-liang-and-stands-with",
     "review": {
       "checkedOn": "2026-12-08",
-      "reviewer": "Copilot-assisted actual joint draft/agenda reading; maintainer review pending",
+      "reviewer": "Copilot-assisted final bounded public-source review; original records and attributed evidence retained; maintainer review pending",
       "humanReviewed": false
     },
     "sharedEvidenceId": "boston-liang-murphy-flynn-proposed-resolution"
@@ -597,7 +634,7 @@
     "id": "flynn-undated-liang-resolution-proposal",
     "personId": "ed-flynn",
     "date": null,
-    "dateNote": "Named co-proposer in the same actual public draft as Murphy. Conflicting December 6 header and December 9 filed footer/future agenda leave proposal/filing date unknown. Not passed and not a Mayor Wu action.",
+    "dateNote": "Named co-proposer in the same actual public draft as Murphy. Conflicting December 6 header and December 9 filed footer/future agenda leave proposal/filing date unknown. Not passed and not a Mayor Wu action. Murphy's separate December 7 caption says she will bring the same resolution forward Wednesday, corroborating future status. It is her follow-up wording, not a statement attributed to Flynn or proof of the original draft's filing date or adoption.",
     "kind": "commitment",
     "publicStatement": false,
     "actions": [
@@ -608,12 +645,13 @@
     "evidence": "primary",
     "sourceIds": [
       "pass2-boston-murphy-release-dec6",
-      "pass2-boston-agenda-dec9"
+      "pass2-boston-agenda-dec9",
+      "update-dec8-murphy-future-resolution-caption"
     ],
     "originalUrl": "https://erinforboston.com/press-releases/f/councilor-erin-murphy-mourns-jacky-jie-cai-liang-and-stands-with",
     "review": {
       "checkedOn": "2026-12-08",
-      "reviewer": "Copilot-assisted actual joint draft author-line and official agenda reading; maintainer review pending",
+      "reviewer": "Copilot-assisted final bounded public-source review; original records and attributed evidence retained; maintainer review pending",
       "humanReviewed": false
     },
     "sharedEvidenceId": "boston-liang-murphy-flynn-proposed-resolution"
@@ -803,5 +841,411 @@
       "humanReviewed": false
     },
     "occurredAt": "2026-12-07T12:46-05:00"
+  },
+  {
+    "id": "zhuang-nov30-reported-hospital-visit",
+    "personId": "susan-zhuang",
+    "date": "2026-11-30",
+    "dateBasis": "new-york",
+    "dateNote": "Actual PIX11 article published Tuesday,December1 explicitly says Zhuang visited Liang in hospital Monday. Resolved relative local date is November30. Exact visit time unknown; article publication is not visit time.",
+    "kind": "action",
+    "publicStatement": false,
+    "actions": [
+      "meeting"
+    ],
+    "title": "Reportedly visited Liang in hospital",
+    "summary": "PIX11 reported that Zhuang visited Liang in hospital on Monday, November 30, before its Tuesday, December 1 report. No exact visit time is established.",
+    "evidence": "reported",
+    "sourceIds": [
+      "update-dec8-pix11-visa-work-dec1"
+    ],
+    "review": {
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted actual full credited local report; relative Monday date explicitly resolved; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "zhuang-dec1-reported-visa-casework",
+    "personId": "susan-zhuang",
+    "date": "2026-12-01",
+    "dateBasis": "new-york",
+    "dateNote": "Actual December1 local report explicitly says Zhuang said Tuesday she was working with Jeffries/his office on visas. Dates the report of ongoing assistance, not its start, authorization, issuance or family arrival.",
+    "kind": "action",
+    "publicStatement": false,
+    "actions": [
+      "family-assistance"
+    ],
+    "title": "Reported ongoing visa work with Jeffries's office",
+    "summary": "PIX11 attributed to Zhuang that she was working with Jeffries and his office to help Liang's family obtain visas so they could join him. This is documented reported ongoing casework; no completed visa issuance, authorization, travel or guaranteed outcome is inferred.",
+    "evidence": "reported",
+    "sourceIds": [
+      "update-dec8-pix11-visa-work-dec1"
+    ],
+    "sharedEvidenceId": "zhuang-jeffries-dec1-reported-visa-work",
+    "review": {
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted actual full local report with explicit Tuesday attribution; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "jeffries-dec1-reported-visa-casework",
+    "personId": "hakeem-jeffries",
+    "date": "2026-12-01",
+    "dateBasis": "new-york",
+    "dateNote": "Actual December1 PIX11 report says Zhuang was working with Jeffries and his office on family visas. This earlier reported casework predates his already-recorded December5 announcement. Start/completion and an own Jeffries statement that day are not established.",
+    "kind": "action",
+    "publicStatement": false,
+    "actions": [
+      "family-assistance"
+    ],
+    "title": "Office's earlier visa assistance reported",
+    "summary": "PIX11 reported, attributing the information to Zhuang, that Jeffries and his office were working with her to help Liang's family obtain visas. This is earlier reported assistance, not Jeffries's own December 1 public statement or proof of completed issuance or travel.",
+    "evidence": "reported",
+    "sourceIds": [
+      "update-dec8-pix11-visa-work-dec1"
+    ],
+    "sharedEvidenceId": "zhuang-jeffries-dec1-reported-visa-work",
+    "review": {
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted actual specifically attributed local report, not a transferred visa-success claim; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "zhuang-dec4-reported-death-statement",
+    "personId": "susan-zhuang",
+    "date": "2026-12-04",
+    "dateBasis": "source-date",
+    "dateNote": "Actual original short X caption and X's own oEmbed display December4. Full statement words are quoted in actual CBS reporting; the image itself was not exposed. Exact source display timezone/time unknown; CBS's later update date is not her statement date.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "accountability"
+    ],
+    "title": "Mourned Liang and demanded safety and language access",
+    "summary": "In her separate statement after Liang's death, Zhuang expressed grief and outrage and called for justice, accountability, more police, safer subways and meaningful language access, according to direct CBS quotations. The actual native caption offers a memorial blessing. This is distinct from the earlier joint statement and later march; the image's complete contents are not claimed primary-verified.",
+    "evidence": "reported",
+    "sourceIds": [
+      "update-dec8-cbs-zhuang-death-statement",
+      "update-dec8-zhuang-death-post",
+      "update-dec8-zhuang-death-oembed"
+    ],
+    "originalUrl": "https://x.com/CMSusanZhuang/status/2128961118282346500",
+    "review": {
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted original caption/provider-date and full underlying CBS quotation verification; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "paladino-undated-reported-case-interview",
+    "personId": "vickie-paladino",
+    "date": null,
+    "dateNote": "The actual article specifically quotes Paladino speaking to Fox News Digital about Liang, but does not date the interview. Keep Date unknown, not the December7 publication timestamp or her separate December5 post date.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "accountability"
+    ],
+    "title": "Criticized officials' response and urged accountability in an interview",
+    "summary": "In a separately attributed case interview, Paladino criticized other officials' handling of Liang's death and their approach to criminal accountability. These are her political views, not verified claims of another person's motives or sincerity, findings of guilt, or a completed official action.",
+    "evidence": "reported",
+    "sourceIds": [
+      "pass2-fox-case-interviews-dec7"
+    ],
+    "review": {
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted fresh full article reading; canonical existing source reused; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "williams-dec3-bluesky-assault-statement",
+    "personId": "jumaane-williams",
+    "date": "2026-12-03",
+    "dateBasis": "new-york",
+    "dateNote": "Actual native record created December3 17:23:40.302965112 UTC, which is December3 in New York. Separate older pre-death statement, not the December4 condolences. No exact event time beyond this publication is inferred.",
+    "timeZone": "America/New_York",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement"
+    ],
+    "title": "Condemned the assault while Liang was hospitalized",
+    "summary": "Williams called the attack unconscionable, recognized the family's suffering and public fear, and urged prevention. This distinct December3 public statement precedes his already-recorded December4 death statement; no completed prevention program is inferred.",
+    "evidence": "primary",
+    "sourceIds": [
+      "update-dec8-williams-bluesky-dec3"
+    ],
+    "originalUrl": "https://bsky.app/profile/advocate.nyc.gov/post/3n3rs4og56m2x",
+    "review": {
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted actual official-linked native feed record reading; maintainer review pending",
+      "humanReviewed": false
+    },
+    "occurredAt": "2026-12-03T17:23:40.302965112Z"
+  },
+  {
+    "id": "williams-dec7-visa-quote-statement",
+    "personId": "jumaane-williams",
+    "date": "2026-12-07",
+    "dateBasis": "new-york",
+    "dateNote": "Native own quote-post created December7 16:18:53.920 UTC, or11:18:53.920a.m. New York. The mayor's quoted announcement was published earlier; its time is not Williams's response time.",
+    "occurredAt": "2026-12-07T16:18:53.920Z",
+    "timeZone": "America/New_York",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "reshare"
+    ],
+    "title": "Welcomed the reported visa approval in an authored quote-post",
+    "summary": "Williams said grieving families should be able to mourn together and thanked the mayor for advocating for Liang's family while quoting the mayor's visa announcement. Williams's separately mentioned visa advocacy concerns building-collapse families, not documented assistance to Liang. This is his own follow-up statement, not proof visas were issued or relatives arrived.",
+    "evidence": "primary",
+    "sourceIds": [
+      "update-dec8-williams-bluesky-visa-quote"
+    ],
+    "originalUrl": "https://bsky.app/profile/advocate.nyc.gov/post/3n43qejskrc2f",
+    "review": {
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted actual authored caption and distinct quoted record reading; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "williams-dec7-rally-recap-statement",
+    "personId": "jumaane-williams",
+    "date": "2026-12-07",
+    "dateBasis": "new-york",
+    "dateNote": "Native original recap published December7 at15:20:58.683924865 UTC. It refers back to the already-recorded December5 rally; this records the separate authored December7 publication, not another appearance or a changed attendance date.",
+    "timeZone": "America/New_York",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement"
+    ],
+    "title": "Published a follow-up calling for community support and prevention",
+    "summary": "In a distinct authored memorial recap, Williams said the community mourned Liang and called for resources to support Asian New Yorkers, healing and prevention. The later caption remains in the timeline under its own December7 date while the separate rally appearance keeps its December5 date.",
+    "evidence": "primary",
+    "sourceIds": [
+      "update-dec8-williams-rally-recap"
+    ],
+    "originalUrl": "https://bsky.app/profile/advocate.nyc.gov/post/3n43n4xoeli2x",
+    "review": {
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted actual native caption reading; chronology clarification applied; maintainer review pending",
+      "humanReviewed": false
+    },
+    "occurredAt": "2026-12-07T15:20:58.683924865Z"
+  },
+  {
+    "id": "meng-dec6-capac-repost",
+    "personId": "grace-meng",
+    "date": "2026-12-06",
+    "dateBasis": "new-york",
+    "dateNote": "Actual public repost repository record created December6 at19:39:15.601 UTC, or14:39:15.601 New York. CAPAC's original post18:58:52.348 UTC and feed index19:39:15.846 UTC are distinct, not Meng's action time.",
+    "occurredAt": "2026-12-06T19:39:15.601Z",
+    "timeZone": "America/New_York",
+    "kind": "action",
+    "publicStatement": false,
+    "actions": [
+      "reshare"
+    ],
+    "title": "Re-shared CAPAC's case-specific public-safety post",
+    "summary": "Meng's authenticated account re-shared a CAPAC post about Liang and funding for public safety, violence intervention and hate-crime prevention. This records a dated amplification action with no new authored Meng wording. The attached video's full contents were not reviewed, and the re-share is not another rally speech, attendance or a statement by every caucus member.",
+    "evidence": "primary",
+    "sourceIds": [
+      "update-dec8-meng-repost-record",
+      "update-dec8-meng-capac-repost"
+    ],
+    "originalUrl": "https://bsky.app/profile/capac.house.gov/post/3n3zito4qik2j",
+    "additionalEvidenceUrls": [
+      "https://bsky.social/xrpc/com.atproto.repo.getRecord?repo=did%3Aplc%3Ahonwu3zwt277hgg46s24amta&collection=app.bsky.feed.repost&rkey=3n3zl3v6t6d2n",
+      "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=meng.house.gov&limit=100"
+    ],
+    "review": {
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted actual author-feed reason and public repost record reading; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "wong-dec7-newsnation-caption",
+    "personId": "phil-wong",
+    "date": "2026-12-07",
+    "dateBasis": "source-date",
+    "dateNote": "Actual native post displays December7; caption says he joined NewsNation that night. Exact time/display timezone unknown. This dates the authored caption, not every remark in an unreviewed full interview, and does not backdate the older undated reported statement.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "accountability"
+    ],
+    "title": "Posted about Liang and criminal-justice accountability",
+    "summary": "In his own caption about a NewsNation appearance, Wong called for more police, serious consequences for lawbreaking and accountability while explicitly discussing Liang's death. The caption itself is verified; the full interview was not transcribed or reviewed and no new law, charge or guilt finding is asserted.",
+    "evidence": "primary",
+    "sourceIds": [
+      "update-dec8-wong-newsnation-caption"
+    ],
+    "originalUrl": "https://www.instagram.com/philwongnyc/reel/Dgqwb9iMOBC/",
+    "review": {
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted actual established government account caption reading; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "zhuang-dec7-safety-forum-announcement",
+    "personId": "susan-zhuang",
+    "date": "2026-12-07",
+    "dateBasis": "source-date",
+    "dateNote": "Actual joint post displays December7; forum is scheduled December9 at19:00 New York and is still future at cutoff. The response is the dated announcement/commitment, not the future meeting's occurrence.",
+    "kind": "commitment",
+    "publicStatement": false,
+    "actions": [
+      "other"
+    ],
+    "sharedEvidenceId": "zhuang-menin-dec9-proposed-safety-forum",
+    "title": "Jointly advertised a forthcoming public-safety forum",
+    "summary": "Zhuang and Menin jointly publicized a public-safety town hall scheduled for December9, with Liang-related justice tags in the actual caption. The broader safety flyer names both officials and promises agency participation and interpretation. This is an announced plan, not proof the forum occurred or promised services were delivered.",
+    "evidence": "primary",
+    "sourceIds": [
+      "update-dec8-zhuang-menin-forum-post",
+      "update-dec8-zhuang-forum-reminder"
+    ],
+    "originalUrl": "https://www.instagram.com/cmsusanzhuang/p/DgqT7vdhNy6/",
+    "review": {
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted actual collaboration caption and full non-graphic flyer visual reading; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "menin-dec7-safety-forum-announcement",
+    "personId": "julie-menin",
+    "date": "2026-12-07",
+    "dateBasis": "source-date",
+    "dateNote": "Same actual joint December7 post and named-host flyer as Zhuang, not another independent publication. December9 forum remains future, with no completed participation/attendance inferred.",
+    "kind": "commitment",
+    "publicStatement": false,
+    "actions": [
+      "other"
+    ],
+    "sharedEvidenceId": "zhuang-menin-dec9-proposed-safety-forum",
+    "title": "Jointly advertised a forthcoming public-safety forum",
+    "summary": "The actual joint post and full flyer explicitly name Speaker Menin with Council Member Zhuang as hosts of the planned December9 public-safety town hall, promoted in Liang-related caption context. One shared announced plan is documented, not a held event or a second separate publication.",
+    "evidence": "primary",
+    "sourceIds": [
+      "update-dec8-zhuang-menin-forum-post"
+    ],
+    "originalUrl": "https://www.instagram.com/cmsusanzhuang/p/DgqT7vdhNy6/",
+    "review": {
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted official-linked Menin collaboration and full flyer visual reading; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "zhuang-dec8-forum-reminder",
+    "personId": "susan-zhuang",
+    "date": "2026-12-08",
+    "dateBasis": "source-date",
+    "dateNote": "Actual native reminder displays December8 and explicitly says tomorrow. Exact publication time/display timezone unknown. This preserves the distinct next-day follow-up without marking December9's forum held.",
+    "kind": "commitment",
+    "publicStatement": false,
+    "actions": [
+      "other"
+    ],
+    "title": "Published a next-day reminder for the planned safety forum",
+    "summary": "In a separate December8 caption, Zhuang urged residents to register and submit questions for the next day's public-safety forum. It is a follow-up to the case-linked joint announcement, not another forum, verified attendance, delivered interpretation or a new statement of condolences.",
+    "evidence": "primary",
+    "sourceIds": [
+      "update-dec8-zhuang-forum-reminder",
+      "update-dec8-zhuang-menin-forum-post"
+    ],
+    "originalUrl": "https://www.instagram.com/cmsusanzhuang/reel/DgsTffnBPoN/",
+    "review": {
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted actual original reminder caption reading; chronology clarification applied; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "murphy-dec7-resolution-followup",
+    "personId": "erin-murphy",
+    "date": "2026-12-07",
+    "dateBasis": "source-date",
+    "dateNote": "Actual original post displays December7 and says This Wednesday, I will bring forward the resolution. It dates this distinct follow-up publication, not the earlier draft's creation/filing or future adoption. Earlier undated proposal date remains unknown.",
+    "kind": "commitment",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "policy"
+    ],
+    "title": "Announced plans to bring the resolution forward Wednesday",
+    "summary": "In a distinct follow-up, Murphy said she would bring forward the Liang memorial/anti-hate resolution on Wednesday, reiterated condolences and said the statement and resolution had been translated into Chinese. Her post supports future/proposed status, not completed adoption or a verified earlier filing date. The same shared Murphy/Flynn proposal is not duplicated as a new document.",
+    "evidence": "primary",
+    "sourceIds": [
+      "update-dec8-murphy-future-resolution-caption"
+    ],
+    "originalUrl": "https://www.instagram.com/erinforboston/p/DgqoeFjoMi8/",
+    "review": {
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted actual correct-person original caption and fresh rendered underlying draft reading; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "flynn-dec6-reported-interview",
+    "personId": "ed-flynn",
+    "date": "2026-12-06",
+    "dateBasis": "source-date",
+    "dateNote": "Actual December8 local article explicitly dates its interviews December6. Exact interview time/timezone unknown. Not the article publication time or a changed date for Flynn's earlier December5 statement.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "accountability"
+    ],
+    "title": "Discussed prosecution and a possible federal civil-rights role",
+    "summary": "In a separately dated local interview, Flynn condemned Liang's killing, called for strong prosecution and discussed a possible federal role in civil-rights cases. These are his requests/views, not an established hate-crime motive, an opened federal case or confirmed attendance at a future community forum.",
+    "evidence": "reported",
+    "sourceIds": [
+      "update-dec8-boston-dec6-interviews"
+    ],
+    "review": {
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted actual full local report with explicit interview date; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "trump-dec7-reported-punishment-remarks",
+    "personId": "donald-trump",
+    "date": "2026-12-07",
+    "dateBasis": "source-date",
+    "dateNote": "Actual TIME report explicitly dates the further punishment comments Monday,December7 and links a specifically quoting publisher post. Exact statement time not exposed. TIME's December8 publication time is not event time.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "accountability"
+    ],
+    "title": "Called for harsher punishment in further public remarks",
+    "summary": "TIME and a specifically quoting Fox News post report that Trump called for a substantially harsher punishment for the youngest suspect in Liang's killing. This records distinct December7 public remarks, separate from his already-recorded December6 visa approval and federal-help social offer. His punitive/legal assertions are attributed views, not findings of guilt or an implemented policy.",
+    "evidence": "reported",
+    "sourceIds": [
+      "update-dec8-time-trump-comments",
+      "update-dec8-fox-trump-specific-quote"
+    ],
+    "review": {
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted actual full independent article and specifically quoting publisher post; maintainer review pending",
+      "humanReviewed": false
+    }
   }
 ]

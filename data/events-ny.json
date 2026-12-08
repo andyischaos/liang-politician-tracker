@@ -177,23 +177,26 @@
     "personId": "mark-levine",
     "date": "2026-12-05",
     "dateBasis": "new-york",
-    "dateNote": "World Journal explicitly dates the New York rally December 5; the article was published the following morning. No individual arrival or speaking time is established.",
+    "dateNote": "World Journal explicitly dates the New York rally December 5; the article was published the following morning. No individual arrival or speaking time is established. The separately read official-linked native caption was published December 5 and supports his own written public remarks. Its timestamp is not an arrival or podium-speaking time; the existing reported attendance date remains unchanged.",
     "kind": "action",
-    "publicStatement": false,
+    "publicStatement": true,
     "actions": [
-      "rally"
+      "rally",
+      "statement"
     ],
-    "title": "Attended the memorial rally",
-    "summary": "World Journal named City Comptroller Mark Levine among the elected officials attending the memorial rally. The passage supplies no speech; attendance alone does not count as a public statement.",
+    "title": "Attended the memorial rally and published a recap",
+    "summary": "World Journal documented Levine's attendance at the December 5 memorial rally. In his own same-day original caption, he honored Liang, expressed concern for his loved ones and called for safety and respect. The written caption is directly supported; no podium speech or second appearance is established.",
     "evidence": "reported",
     "sourceIds": [
-      "worldjournal-rally-dec6"
+      "worldjournal-rally-dec6",
+      "update-dec8-levine-rally-recap"
     ],
     "review": {
-      "checkedOn": "2026-12-07",
-      "reviewer": "Copilot-assisted NY research checkpoint; report and current official office page re-read",
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted final bounded public-source review; original records and attributed evidence retained; maintainer review pending",
       "humanReviewed": false
-    }
+    },
+    "originalUrl": "https://bsky.app/profile/nyccomptroller.bsky.social/post/3n3x5qfevs52r"
   },
   {
     "id": "williams-dec5-rally-attendance",
@@ -275,7 +278,7 @@
     "personId": "judy-chu",
     "date": "2026-12-07",
     "dateBasis": "new-york",
-    "dateNote": "Date printed on the official House release issued in Washington, D.C. No exact release or speaking time is supplied.",
+    "dateNote": "Date printed on the official House release issued in Washington, D.C. No exact release or speaking time is supplied. The original native English caption and same-author release-link continuation were additionally read, along with December 8 traditional- and simplified-Chinese versions in the same thread. These sources preserve the same substance and do not add response events or move the December 7 response date.",
     "kind": "statement",
     "publicStatement": true,
     "actions": [
@@ -286,12 +289,15 @@
     "summary": "Chu mourned Liang, expressed solidarity with the family and marchers, and called for a thorough investigation, accountability and opposition to anti-Asian hate. Solidarity with the New York march is not treated as attendance.",
     "evidence": "primary",
     "sourceIds": [
-      "chu-house-statement-dec7"
+      "chu-house-statement-dec7",
+      "update-dec8-chu-bluesky-english",
+      "update-dec8-chu-bluesky-traditional",
+      "update-dec8-chu-bluesky-simplified"
     ],
     "originalUrl": "https://chu.house.gov/media-center/press-releases/rep-chus-statement-death-jie-cai-jacky-liang",
     "review": {
-      "checkedOn": "2026-12-07",
-      "reviewer": "Copilot-assisted NY research checkpoint; incidental official House statement re-read",
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted final bounded public-source review; original records and attributed evidence retained; maintainer review pending",
       "humanReviewed": false
     }
   },
