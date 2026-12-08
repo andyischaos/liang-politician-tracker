@@ -106,7 +106,7 @@
     "personId": "eric-gonzalez",
     "date": "2026-12-07",
     "dateBasis": "new-york",
-    "dateNote": "Gothamist's same-day report attributes the announcement to a Monday news conference in New York. Its article publication and modification times are not adopted as the conference time.",
+    "dateNote": "Gothamist's same-day report attributes the announcement to a Monday news conference in New York. Its article publication and modification times are not adopted as the conference time. The separately read native caption corroborates only announcement provenance; the full video/audio was not reviewed and its upload timestamp is not the conference time. Detailed charges remain supported by the linked report.",
     "kind": "action",
     "publicStatement": true,
     "actions": [
@@ -116,11 +116,12 @@
     "summary": "Gothamist reported that Gonzalez announced a grand-jury indictment of the oldest juvenile defendant on second-degree murder, manslaughter and assault charges. This is a new procedural development beyond the December 4 commitment to seek upgraded charges, not a finding of guilt. The separate Family Court prosecution is not attributed to the district attorney.",
     "evidence": "reported",
     "sourceIds": [
-      "gothamist-charges-dec7"
+      "gothamist-charges-dec7",
+      "update-dec8-gonzalez-native-announcement"
     ],
     "review": {
-      "checkedOn": "2026-12-07",
-      "reviewer": "Copilot-assisted NY research checkpoint and full report re-reading",
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted native announcement-caption reading only; substantive reported evidence retained; maintainer review pending",
       "humanReviewed": false
     }
   },
@@ -152,7 +153,7 @@
     "personId": "john-liu",
     "date": "2026-12-05",
     "dateBasis": "new-york",
-    "dateNote": "World Journal, published December 6, explicitly identifies the New York rally as December 5. No individual arrival or speaking time is supplied.",
+    "dateNote": "World Journal, published December 6, explicitly identifies the New York rally as December 5. No individual arrival or speaking time is supplied. AABANY's participant-organization report additionally corroborates December 5 attendance only; existing sources remain the basis for any separately documented speech or organizing role.",
     "kind": "action",
     "publicStatement": false,
     "actions": [
@@ -162,11 +163,12 @@
     "summary": "World Journal named State Senator John Liu among the elected officials attending the December 5 memorial rally. The cited passage does not establish a speech or its content, so this attendance alone does not count on the spoken-up map.",
     "evidence": "reported",
     "sourceIds": [
-      "worldjournal-rally-dec6"
+      "worldjournal-rally-dec6",
+      "update-dec8-aabany-rally-report"
     ],
     "review": {
-      "checkedOn": "2026-12-07",
-      "reviewer": "Copilot-assisted NY research checkpoint; Chinese-language report re-read",
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted participating-organization corroboration; earlier sources and participation categories retained; maintainer review pending",
       "humanReviewed": false
     }
   },
@@ -198,7 +200,7 @@
     "personId": "jumaane-williams",
     "date": "2026-12-05",
     "dateBasis": "new-york",
-    "dateNote": "World Journal explicitly identifies the New York rally as December 5. The article does not establish an individual speaking time.",
+    "dateNote": "World Journal explicitly identifies the New York rally as December 5. The article does not establish an individual speaking time. AABANY's participant-organization report additionally corroborates December 5 attendance only; existing sources remain the basis for any separately documented speech or organizing role.",
     "kind": "action",
     "publicStatement": false,
     "actions": [
@@ -208,11 +210,12 @@
     "summary": "World Journal named Public Advocate Jumaane Williams among the elected officials attending the memorial rally. This is distinct from his December 4 official statement; no additional speech is inferred from attendance.",
     "evidence": "reported",
     "sourceIds": [
-      "worldjournal-rally-dec6"
+      "worldjournal-rally-dec6",
+      "update-dec8-aabany-rally-report"
     ],
     "review": {
-      "checkedOn": "2026-12-07",
-      "reviewer": "Copilot-assisted NY research checkpoint; Chinese-language report re-read",
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted participating-organization corroboration; earlier sources and participation categories retained; maintainer review pending",
       "humanReviewed": false
     }
   },
@@ -244,7 +247,7 @@
     "personId": "grace-meng",
     "date": "2026-12-05",
     "dateBasis": "new-york",
-    "dateNote": "World Journal and Sing Tao explicitly date the New York rally December 5. Original X text says Today, but its extraction did not expose a timestamp. No rally start time is assigned to Meng's individual remarks.",
+    "dateNote": "World Journal and Sing Tao explicitly date the New York rally December 5. Original X text says Today, but its extraction did not expose a timestamp. No rally start time is assigned to Meng's individual remarks. AABANY's participant-organization report additionally corroborates December 5 attendance only; existing sources remain the basis for any separately documented speech or organizing role.",
     "kind": "statement",
     "publicStatement": true,
     "actions": [
@@ -257,12 +260,13 @@
     "sourceIds": [
       "ny-meng-x-dec5",
       "worldjournal-rally-dec6",
-      "singtao-rally-dec6"
+      "singtao-rally-dec6",
+      "update-dec8-aabany-rally-report"
     ],
     "originalUrl": "https://x.com/RepGraceMeng/status/2129326704438980941",
     "review": {
-      "checkedOn": "2026-12-07",
-      "reviewer": "Copilot-assisted NY research checkpoint; original post text and two full reports re-read",
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted participating-organization corroboration; earlier sources and participation categories retained; maintainer review pending",
       "humanReviewed": false
     }
   },
@@ -813,7 +817,7 @@
     "id": "larry-he-dec5-rally-organizing",
     "personId": "larry-he",
     "date": "2026-12-05",
-    "dateNote": "World Journal names He as a co-organizer of the December 5 march. When organizing work began is unknown.",
+    "dateNote": "World Journal names He as a co-organizer of the December 5 march. When organizing work began is unknown. AABANY's participant-organization report additionally corroborates December 5 attendance only; existing sources remain the basis for any separately documented speech or organizing role.",
     "kind": "action",
     "publicStatement": false,
     "actions": [
@@ -823,11 +827,12 @@
     "summary": "World Journal identified Senator-elect Larry He as one of the co-organizers of the memorial rally and march, alongside Zhuang, Colton, Joyce Xie and local community figures.",
     "evidence": "reported",
     "sourceIds": [
-      "worldjournal-rally-dec6"
+      "worldjournal-rally-dec6",
+      "update-dec8-aabany-rally-report"
     ],
     "review": {
-      "checkedOn": "2026-12-07",
-      "reviewer": "Copilot-assisted completed bounded New York source review; maintainer human review pending",
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted participating-organization corroboration; earlier sources and participation categories retained; maintainer review pending",
       "humanReviewed": false
     },
     "dateBasis": "new-york"

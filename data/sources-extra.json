@@ -410,5 +410,94 @@
     "type": "official",
     "accessedOn": "2026-12-08",
     "note": "The actual bill record names Chan as sponsor and records an April 16, 2026 referral to Codes. It does not verify a later Liang amendment, renaming, passage or signature."
+  },
+  {
+    "id": "update-dec8-larry-political-site",
+    "title": "Dr. Larry He for State Senate - established political website",
+    "publisher": "Larry He political office/campaign",
+    "url": "https://www.larryhe.com/",
+    "type": "official",
+    "accessedOn": "2026-12-08",
+    "note": "The established District 17 political website links the exact dr.larry_he Instagram account. The profile links back through Friends of Larry He to this site. Its campaign labels do not change the separately verified senator-elect office record."
+  },
+  {
+    "id": "update-dec8-larry-instagram-dec5",
+    "title": "Statement from Senator-elect Larry He on Liang's killing",
+    "publisher": "Senator-elect Larry He",
+    "url": "https://www.instagram.com/dr.larry_he/p/Dgk5s5qTWgL/",
+    "type": "official",
+    "accessedOn": "2026-12-08",
+    "note": "The original authored caption and displayed December 5 date were read from the account linked by Larry He's political website. Exact publication time and display timezone are unknown. This is separate from the earlier visit, casework and march organization.",
+    "publishedOn": "2026-12-05"
+  },
+  {
+    "id": "update-dec8-meng-bluesky-dec1",
+    "title": "Grace Meng's original December 1 statement and language-access continuation",
+    "publisher": "Office of Representative Grace Meng",
+    "url": "https://bsky.app/profile/meng.house.gov/post/3n3msd4jof22l",
+    "type": "official",
+    "accessedOn": "2026-12-08",
+    "note": "The current House homepage links this account. The native root and same-author continuation were read: 2026-12-01T17:43:57.853Z and one millisecond later. They form one statement. The continuation advocates translators and language access; it does not establish a filed or passed measure. Other authors' replies are excluded.",
+    "publishedOn": "2026-12-01"
+  },
+  {
+    "id": "update-dec8-meng-bluesky-dec4",
+    "title": "Grace Meng's original condolences after Liang's death",
+    "publisher": "Office of Representative Grace Meng",
+    "url": "https://bsky.app/profile/meng.house.gov/post/3n3v2ifzv2k2o",
+    "type": "official",
+    "accessedOn": "2026-12-08",
+    "note": "The official-linked account's original text and native creation time were read. 2026-12-05T00:31:23.434Z is December 4 at 7:31 PM in New York, not December 5 locally. This is distinct from the December 1 statement and December 5 rally.",
+    "publishedOn": "2026-12-04"
+  },
+  {
+    "id": "update-dec8-schumer-bluesky-thread",
+    "title": "Schumer's original pre-death statement and ongoing visa-work thread",
+    "publisher": "Office of Senator Chuck Schumer",
+    "url": "https://bsky.app/profile/schumer.senate.gov/post/3n3ucst36zc2v",
+    "type": "official",
+    "accessedOn": "2026-12-08",
+    "note": "The official Senate homepage links this account. The actual root and same-author reply were read at native times 2026-12-04T17:27:42.849Z and one millisecond later. While Liang remained hospitalized, Schumer described ongoing visa work and requested accountability. Publication time is not the casework start, visa issuance or travel.",
+    "publishedOn": "2026-12-04"
+  },
+  {
+    "id": "update-dec8-malliotakis-authored-column",
+    "title": "Rep. Malliotakis: The feds must step in to get justice for Jie Cai 'Jacky' Liang",
+    "publisher": "Nicole Malliotakis / New York Post Opinion",
+    "url": "https://nypost.com/2026/12/07/opinion/rep-malliotakis-the-feds-must-step-in-to-get-justice-for-jie-cai-jacky-liang/",
+    "type": "official",
+    "accessedOn": "2026-12-08",
+    "note": "The original byline and December 7, 12:46 PM ET publication display were read, along with the full official House reprint. The time has minute precision, with no supplied seconds. This is the politician's authored opinion, not independent verification of its legal, statistical, motive or guilt assertions.",
+    "publishedOn": "2026-12-07"
+  },
+  {
+    "id": "update-dec8-malliotakis-column-reprint",
+    "title": "Official House reprint of Malliotakis's authored Liang column",
+    "publisher": "Office of Representative Nicole Malliotakis",
+    "url": "https://malliotakis.house.gov/media/in-the-news/rep-malliotakis-feds-must-step-get-justice-jie-cai-jacky-liang",
+    "type": "official",
+    "accessedOn": "2026-12-08",
+    "note": "The actual full official House reprint links the exact original New York Post authored column. It is the same opinion publication, not another letter or response.",
+    "publishedOn": "2026-12-07"
+  },
+  {
+    "id": "update-dec8-gonzalez-native-announcement",
+    "title": "DA Gonzalez shares remarks following the Liang murder indictment",
+    "publisher": "Brooklyn District Attorney's Office",
+    "url": "https://bsky.app/profile/brooklynda.org/post/3n446snlics2v",
+    "type": "official",
+    "accessedOn": "2026-12-08",
+    "note": "The official office homepage links this account. The native caption says Gonzalez shared remarks following the Liang murder indictment. The full embedded video and audio were not reviewed. This corroborates announcement provenance only; substantive reported evidence remains necessary, and upload time is not the news-conference time.",
+    "publishedOn": "2026-12-07"
+  },
+  {
+    "id": "update-dec8-aabany-rally-report",
+    "title": "AABANY Joins Thousands in Honoring Jie Cai ('Jacky') Liang",
+    "publisher": "Asian American Bar Association of New York / Madie Lee",
+    "url": "https://blog.aabany.org/2026/12/07/aabany-joins-thousands-in-honoring-jie-cai-jacky-liang-and-rallying-against-anti-asian-violence/",
+    "type": "reporting",
+    "accessedOn": "2026-12-08",
+    "note": "The full participating-organization report explicitly dates the rally December 5, identifies Zhuang as organizer and names Menin, Meng, Williams, Liu and Larry He as attendees. It corroborates existing participation, not extra events, additional speeches or co-organizing by every attendee.",
+    "publishedOn": "2026-12-07"
   }
 ]

@@ -41,10 +41,12 @@ describe("sourced starter data", () => {
       "2026-12-04",
     );
     expect(
-      dataset.events
-        .filter((event) => event.occurredAt)
-        .map((event) => event.personId),
-    ).toEqual(["letitia-james", "letitia-james", "letitia-james"]);
+      new Set(
+        dataset.events
+          .filter((event) => event.occurredAt)
+          .map((event) => event.personId),
+      ),
+    ).toEqual(new Set(["letitia-james", "grace-meng", "nicole-malliotakis"]));
   });
   it("derives totals from data rather than treating missing records as silence", () => {
     const totals = summarize(dataset);

@@ -117,7 +117,9 @@ export function responseTiming(
     calendarDays,
     band: responseTimingBand(date),
     precision: timeText
-      ? "New York time"
+      ? /T\d{2}:\d{2}(?:Z|[+-]\d{2}:\d{2})$/.test(event.occurredAt ?? "")
+        ? "New York time · minute precision"
+        : "New York time"
       : event.dateBasis === "new-york"
         ? "Date only · time not recorded"
         : "Source date · time / timezone unverified",

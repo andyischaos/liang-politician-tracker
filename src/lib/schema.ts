@@ -105,7 +105,10 @@ export const eventSchema = z
     sourceIds,
     originalUrl: z.url().startsWith("https://").optional(),
     communityId: id.optional(),
-    occurredAt: z.iso.datetime({ offset: true }).optional(),
+    occurredAt: z.iso
+      .datetime({ offset: true })
+      .or(z.iso.datetime({ offset: true, precision: -1 }))
+      .optional(),
     timeZone: z.string().optional(),
     additionalEvidenceUrls: z.array(z.url().startsWith("https://")).optional(),
     review: z

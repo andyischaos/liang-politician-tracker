@@ -614,6 +614,64 @@
         "george-borrello"
       ],
       "note": "Completed bounded response-search pass for the original twelve listed profiles plus seven supported new profiles and two existing-respondent followups. The earlier three primary statements and review records are reused unchanged. This final integration adds seven profiles and twelve entries: six primary, six reported; seven dated and five undated. Nine original profiles remain research-incomplete, not proved silent. Eight preliminary expansion leads remain held, not active profiles or completed negative searches. Two Boston participation entries refer to one undated joint proposal, with filing/adoption unresolved; two Chan/Chang entries refer to one station occurrence. Earlier bill histories do not establish new filings, amendments or passage. Only the explicit response scope and seven new office profiles receive later check dates; the historical 68-person X audit and all earlier facts, display flags, responses and the admitted Ted Lieu record remain unchanged. Source reading is assisted and human review is pending."
+    },
+    {
+      "id": "public-update-2026-12-08-checkpoint-1",
+      "stage": "partial-checkpoint",
+      "researchedOn": "2026-12-08",
+      "cutoff": "2026-12-08T16:45:49.013Z",
+      "packetSha256": "3ad652f15d545435f620cee2595cc93ae5689152603fc253712b5e018152cf90",
+      "profileIds": [],
+      "eventIds": [
+        "larry-he-dec5-primary-statement",
+        "meng-dec1-investigation-language-statement",
+        "meng-dec4-bluesky-condolences",
+        "malliotakis-dec7-authored-column"
+      ],
+      "upgradedEventIds": [
+        "schumer-dec4-casework",
+        "gonzalez-dec7-murder-indictment",
+        "zhuang-dec5-rally",
+        "menin-dec5-rally",
+        "meng-dec5-rally-speech",
+        "williams-dec5-rally-attendance",
+        "liu-dec5-rally-attendance",
+        "larry-he-dec5-rally-organizing"
+      ],
+      "sourceIds": [
+        "update-dec8-larry-political-site",
+        "update-dec8-larry-instagram-dec5",
+        "update-dec8-meng-bluesky-dec1",
+        "update-dec8-meng-bluesky-dec4",
+        "update-dec8-schumer-bluesky-thread",
+        "update-dec8-malliotakis-authored-column",
+        "update-dec8-malliotakis-column-reprint",
+        "update-dec8-gonzalez-native-announcement",
+        "update-dec8-aabany-rally-report"
+      ],
+      "reviewIds": [
+        "public-update-checkpoint-1-larry-he-2026-12-08",
+        "public-update-checkpoint-1-grace-meng-2026-12-08",
+        "public-update-checkpoint-1-nicole-malliotakis-2026-12-08",
+        "public-update-checkpoint-1-chuck-schumer-2026-12-08",
+        "public-update-checkpoint-1-eric-gonzalez-2026-12-08",
+        "public-update-checkpoint-1-susan-zhuang-2026-12-08",
+        "public-update-checkpoint-1-julie-menin-2026-12-08",
+        "public-update-checkpoint-1-jumaane-williams-2026-12-08",
+        "public-update-checkpoint-1-john-liu-2026-12-08"
+      ],
+      "responsePersonIds": [
+        "larry-he",
+        "grace-meng",
+        "nicole-malliotakis",
+        "chuck-schumer",
+        "eric-gonzalez",
+        "susan-zhuang",
+        "julie-menin",
+        "jumaane-williams",
+        "john-liu"
+      ],
+      "note": "Partial checkpoint from the ongoing finite 57-profile public update review; pinned roster SHA-256 a67de8ca9ed1b2e626a8776f76340aad6f417ec62c7e11174658aefac15d67f2. Four distinct older responses/publications are added and eight existing entries receive nine new sources without duplication. Only these nine existing people's selected evidence is checked here, not all 57 or the nine still-incomplete no-record profiles. Meng's December 1 root and same-author continuation form one statement, followed by separate December 4 condolences and retained December 5 rally remarks. Malliotakis's original column and official reprint form one opinion publication, distinct from her earlier recorded letter; the original supplied minute precision is preserved without invented seconds. Schumer's pre-death thread upgrades only his own description of ongoing casework, not issuance, travel or a known work-start instant. Gonzalez's unreviewed video remains caption-only corroboration, and AABANY supports existing participation rather than extra speeches. The proposed CAPAC pure-repost/video source upgrade is held, not attached to Meng's rally speech or counted as a new event. Larry already counted as a distinct speaker through earlier reported remarks, so the new standalone statement does not add another speaker. All profile/office/identity/display facts, prior response dates and private admissions remain unchanged. Human review remains pending."
     }
   ],
   "sharedStatements": [

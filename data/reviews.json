@@ -1556,5 +1556,353 @@
     "notes": " The recorded timestamp is this bounded batch's compilation cutoff, not the exact time of every source visit. Assisted source reading is not independent human approval.",
     "reviewer": "Copilot-assisted public-source reading; maintainer review pending",
     "humanReviewed": false
+  },
+  {
+    "id": "public-update-checkpoint-1-larry-he-2026-12-08",
+    "personId": "larry-he",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T16:45:49.013Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Targeted partial public-update checkpoint: only the listed new statements, native records, author/account links or participant-organization corroboration were read for these existing response records. The separate finite 57-profile multichannel review remains ongoing; this log does not claim complete platform or cross-platform coverage.",
+    "queries": [],
+    "discovery": "Followed exact original-source and official account links supplied in the pinned public evidence delta, reading the actual relevant items. No unperformed query or full timeline review is invented.",
+    "checkedUrls": [
+      "https://www.instagram.com/dr.larry_he/p/Dgk5s5qTWgL/",
+      "https://blog.aabany.org/2026/12/07/aabany-joins-thousands-in-honoring-jie-cai-jacky-liang-and-rallying-against-anti-asian-violence/",
+      "https://www.larryhe.com/",
+      "https://www.instagram.com/dr.larry_he/",
+      "https://linktr.ee/friendsoflarryhe"
+    ],
+    "visits": [
+      {
+        "url": "https://www.instagram.com/dr.larry_he/p/Dgk5s5qTWgL/",
+        "access": "The original authored caption and displayed December 5 date were read from the account linked by Larry He's political website. Exact publication time and display timezone are unknown. This is separate from the earlier visit, casework and march organization."
+      },
+      {
+        "url": "https://blog.aabany.org/2026/12/07/aabany-joins-thousands-in-honoring-jie-cai-jacky-liang-and-rallying-against-anti-asian-violence/",
+        "access": "The full participating-organization report explicitly dates the rally December 5, identifies Zhuang as organizer and names Menin, Meng, Williams, Liu and Larry He as attendees. It corroborates existing participation, not extra events, additional speeches or co-organizing by every attendee."
+      },
+      {
+        "url": "https://www.larryhe.com/",
+        "access": "The established District 17 political website links the exact dr.larry_he Instagram account. The profile links back through Friends of Larry He to this site. Its campaign labels do not change the separately verified senator-elect office record."
+      },
+      {
+        "url": "https://www.instagram.com/dr.larry_he/",
+        "access": "Read the correct-person profile and its December 5 post display; current campaign label does not change canonical senator-elect status."
+      },
+      {
+        "url": "https://linktr.ee/friendsoflarryhe",
+        "access": "Read the profile-linked page and matching Larry He website backlink for account identity."
+      }
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "update-dec8-larry-instagram-dec5",
+      "update-dec8-aabany-rally-report",
+      "update-dec8-larry-political-site"
+    ],
+    "accessGaps": [
+      "This is a targeted evidence checkpoint, not a completed full-roster or full-platform response search.",
+      "The Instagram source exposes a calendar day, not a verified exact publication instant or display timezone."
+    ],
+    "notes": "The timestamp is this selected-source checkpoint's compilation cutoff, not an exact time for every source visit. Older newly located responses retain their actual dates and do not overwrite later responses. Earlier source reviews remain separately recorded. Assisted reading is not independent human approval.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "public-update-checkpoint-1-grace-meng-2026-12-08",
+    "personId": "grace-meng",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T16:45:49.013Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Targeted partial public-update checkpoint: only the listed new statements, native records, author/account links or participant-organization corroboration were read for these existing response records. The separate finite 57-profile multichannel review remains ongoing; this log does not claim complete platform or cross-platform coverage.",
+    "queries": [],
+    "discovery": "Followed exact original-source and official account links supplied in the pinned public evidence delta, reading the actual relevant items. No unperformed query or full timeline review is invented.",
+    "checkedUrls": [
+      "https://bsky.app/profile/meng.house.gov/post/3n3msd4jof22l",
+      "https://bsky.app/profile/meng.house.gov/post/3n3v2ifzv2k2o",
+      "https://blog.aabany.org/2026/12/07/aabany-joins-thousands-in-honoring-jie-cai-jacky-liang-and-rallying-against-anti-asian-violence/",
+      "https://meng.house.gov/",
+      "https://public.api.bsky.app/xrpc/app.bsky.feed.getPostThread?uri=at%3A%2F%2Fdid%3Aplc%3Ahonwu3zwt277hgg46s24amta%2Fapp.bsky.feed.post%2F3n3msd4jof22l&depth=1&parentHeight=0",
+      "https://public.api.bsky.app/xrpc/app.bsky.feed.getPostThread?uri=at%3A%2F%2Fdid%3Aplc%3Ahonwu3zwt277hgg46s24amta%2Fapp.bsky.feed.post%2F3n3v2ifzv2k2o&depth=1&parentHeight=0"
+    ],
+    "visits": [
+      {
+        "url": "https://bsky.app/profile/meng.house.gov/post/3n3msd4jof22l",
+        "access": "The current House homepage links this account. The native root and same-author continuation were read: 2026-12-01T17:43:57.853Z and one millisecond later. They form one statement. The continuation advocates translators and language access; it does not establish a filed or passed measure. Other authors' replies are excluded."
+      },
+      {
+        "url": "https://bsky.app/profile/meng.house.gov/post/3n3v2ifzv2k2o",
+        "access": "The official-linked account's original text and native creation time were read. 2026-12-05T00:31:23.434Z is December 4 at 7:31 PM in New York, not December 5 locally. This is distinct from the December 1 statement and December 5 rally."
+      },
+      {
+        "url": "https://blog.aabany.org/2026/12/07/aabany-joins-thousands-in-honoring-jie-cai-jacky-liang-and-rallying-against-anti-asian-violence/",
+        "access": "The full participating-organization report explicitly dates the rally December 5, identifies Zhuang as organizer and names Menin, Meng, Williams, Liu and Larry He as attendees. It corroborates existing participation, not extra events, additional speeches or co-organizing by every attendee."
+      },
+      {
+        "url": "https://meng.house.gov/",
+        "access": "Read the actual official homepage link to meng.house.gov on Bluesky."
+      },
+      {
+        "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.getPostThread?uri=at%3A%2F%2Fdid%3Aplc%3Ahonwu3zwt277hgg46s24amta%2Fapp.bsky.feed.post%2F3n3msd4jof22l&depth=1&parentHeight=0",
+        "access": "Read the actual native root record; included only the same-author continuation and excluded other authors' comments."
+      },
+      {
+        "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.getPostThread?uri=at%3A%2F%2Fdid%3Aplc%3Ahonwu3zwt277hgg46s24amta%2Fapp.bsky.feed.post%2F3n3v2ifzv2k2o&depth=1&parentHeight=0",
+        "access": "Read the actual native root record; included only the same-author continuation and excluded other authors' comments."
+      }
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "update-dec8-meng-bluesky-dec1",
+      "update-dec8-meng-bluesky-dec4",
+      "update-dec8-aabany-rally-report"
+    ],
+    "accessGaps": [
+      "This is a targeted evidence checkpoint, not a completed full-roster or full-platform response search.",
+      "The pure CAPAC repost and unreviewed video are not attached as proof of the earlier rally speech or another authored statement."
+    ],
+    "notes": "The timestamp is this selected-source checkpoint's compilation cutoff, not an exact time for every source visit. Older newly located responses retain their actual dates and do not overwrite later responses. Earlier source reviews remain separately recorded. Assisted reading is not independent human approval.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "public-update-checkpoint-1-nicole-malliotakis-2026-12-08",
+    "personId": "nicole-malliotakis",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T16:45:49.013Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Targeted partial public-update checkpoint: only the listed new statements, native records, author/account links or participant-organization corroboration were read for these existing response records. The separate finite 57-profile multichannel review remains ongoing; this log does not claim complete platform or cross-platform coverage.",
+    "queries": [],
+    "discovery": "Followed exact original-source and official account links supplied in the pinned public evidence delta, reading the actual relevant items. No unperformed query or full timeline review is invented.",
+    "checkedUrls": [
+      "https://nypost.com/2026/12/07/opinion/rep-malliotakis-the-feds-must-step-in-to-get-justice-for-jie-cai-jacky-liang/",
+      "https://malliotakis.house.gov/media/in-the-news/rep-malliotakis-feds-must-step-get-justice-jie-cai-jacky-liang"
+    ],
+    "visits": [
+      {
+        "url": "https://nypost.com/2026/12/07/opinion/rep-malliotakis-the-feds-must-step-in-to-get-justice-for-jie-cai-jacky-liang/",
+        "access": "The original byline and December 7, 12:46 PM ET publication display were read, along with the full official House reprint. The time has minute precision, with no supplied seconds. This is the politician's authored opinion, not independent verification of its legal, statistical, motive or guilt assertions."
+      },
+      {
+        "url": "https://malliotakis.house.gov/media/in-the-news/rep-malliotakis-feds-must-step-get-justice-jie-cai-jacky-liang",
+        "access": "The actual full official House reprint links the exact original New York Post authored column. It is the same opinion publication, not another letter or response."
+      }
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "update-dec8-malliotakis-authored-column",
+      "update-dec8-malliotakis-column-reprint"
+    ],
+    "accessGaps": [
+      "This is a targeted evidence checkpoint, not a completed full-roster or full-platform response search."
+    ],
+    "notes": "The timestamp is this selected-source checkpoint's compilation cutoff, not an exact time for every source visit. Older newly located responses retain their actual dates and do not overwrite later responses. Earlier source reviews remain separately recorded. Assisted reading is not independent human approval.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "public-update-checkpoint-1-chuck-schumer-2026-12-08",
+    "personId": "chuck-schumer",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T16:45:49.013Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Targeted partial public-update checkpoint: only the listed new statements, native records, author/account links or participant-organization corroboration were read for these existing response records. The separate finite 57-profile multichannel review remains ongoing; this log does not claim complete platform or cross-platform coverage.",
+    "queries": [],
+    "discovery": "Followed exact original-source and official account links supplied in the pinned public evidence delta, reading the actual relevant items. No unperformed query or full timeline review is invented.",
+    "checkedUrls": [
+      "https://bsky.app/profile/schumer.senate.gov/post/3n3ucst36zc2v",
+      "https://www.schumer.senate.gov/",
+      "https://public.api.bsky.app/xrpc/app.bsky.feed.getPostThread?uri=at%3A%2F%2Fdid%3Aplc%3Azlgotdjaxzuhw4nefvkxxvxa%2Fapp.bsky.feed.post%2F3n3ucst36zc2v&depth=1&parentHeight=0"
+    ],
+    "visits": [
+      {
+        "url": "https://bsky.app/profile/schumer.senate.gov/post/3n3ucst36zc2v",
+        "access": "The official Senate homepage links this account. The actual root and same-author reply were read at native times 2026-12-04T17:27:42.849Z and one millisecond later. While Liang remained hospitalized, Schumer described ongoing visa work and requested accountability. Publication time is not the casework start, visa issuance or travel."
+      },
+      {
+        "url": "https://www.schumer.senate.gov/",
+        "access": "Read the current official homepage's direct link to the exact Bluesky account."
+      },
+      {
+        "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.getPostThread?uri=at%3A%2F%2Fdid%3Aplc%3Azlgotdjaxzuhw4nefvkxxvxa%2Fapp.bsky.feed.post%2F3n3ucst36zc2v&depth=1&parentHeight=0",
+        "access": "Read the native pre-death root and same-author ongoing-casework reply; no completed visa outcome or casework start instant established."
+      }
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "update-dec8-schumer-bluesky-thread"
+    ],
+    "accessGaps": [
+      "This is a targeted evidence checkpoint, not a completed full-roster or full-platform response search."
+    ],
+    "notes": "The timestamp is this selected-source checkpoint's compilation cutoff, not an exact time for every source visit. Older newly located responses retain their actual dates and do not overwrite later responses. Earlier source reviews remain separately recorded. Assisted reading is not independent human approval.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "public-update-checkpoint-1-eric-gonzalez-2026-12-08",
+    "personId": "eric-gonzalez",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T16:45:49.013Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Targeted partial public-update checkpoint: only the listed new statements, native records, author/account links or participant-organization corroboration were read for these existing response records. The separate finite 57-profile multichannel review remains ongoing; this log does not claim complete platform or cross-platform coverage.",
+    "queries": [],
+    "discovery": "Followed exact original-source and official account links supplied in the pinned public evidence delta, reading the actual relevant items. No unperformed query or full timeline review is invented.",
+    "checkedUrls": [
+      "https://bsky.app/profile/brooklynda.org/post/3n446snlics2v",
+      "https://www.brooklynda.org/",
+      "https://public.api.bsky.app/xrpc/app.bsky.feed.getPostThread?uri=at%3A%2F%2Fdid%3Aplc%3Ab4juaw7brawpedsx5jvsytnl%2Fapp.bsky.feed.post%2F3n446snlics2v&depth=0&parentHeight=0"
+    ],
+    "visits": [
+      {
+        "url": "https://bsky.app/profile/brooklynda.org/post/3n446snlics2v",
+        "access": "The official office homepage links this account. The native caption says Gonzalez shared remarks following the Liang murder indictment. The full embedded video and audio were not reviewed. This corroborates announcement provenance only; substantive reported evidence remains necessary, and upload time is not the news-conference time."
+      },
+      {
+        "url": "https://www.brooklynda.org/",
+        "access": "Read the current official homepage's direct link to the exact Bluesky account."
+      },
+      {
+        "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.getPostThread?uri=at%3A%2F%2Fdid%3Aplc%3Ab4juaw7brawpedsx5jvsytnl%2Fapp.bsky.feed.post%2F3n446snlics2v&depth=0&parentHeight=0",
+        "access": "Read the original announcement caption only; full video/audio not reviewed and upload time not used as conference time."
+      }
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "update-dec8-gonzalez-native-announcement"
+    ],
+    "accessGaps": [
+      "This is a targeted evidence checkpoint, not a completed full-roster or full-platform response search.",
+      "Full video/audio was not reviewed; announcement text does not substantiate all detailed charges or policy assertions."
+    ],
+    "notes": "The timestamp is this selected-source checkpoint's compilation cutoff, not an exact time for every source visit. Older newly located responses retain their actual dates and do not overwrite later responses. Earlier source reviews remain separately recorded. Assisted reading is not independent human approval.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "public-update-checkpoint-1-susan-zhuang-2026-12-08",
+    "personId": "susan-zhuang",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T16:45:49.013Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Targeted partial public-update checkpoint: only the listed new statements, native records, author/account links or participant-organization corroboration were read for these existing response records. The separate finite 57-profile multichannel review remains ongoing; this log does not claim complete platform or cross-platform coverage.",
+    "queries": [],
+    "discovery": "Followed exact original-source and official account links supplied in the pinned public evidence delta, reading the actual relevant items. No unperformed query or full timeline review is invented.",
+    "checkedUrls": [
+      "https://blog.aabany.org/2026/12/07/aabany-joins-thousands-in-honoring-jie-cai-jacky-liang-and-rallying-against-anti-asian-violence/"
+    ],
+    "visits": [
+      {
+        "url": "https://blog.aabany.org/2026/12/07/aabany-joins-thousands-in-honoring-jie-cai-jacky-liang-and-rallying-against-anti-asian-violence/",
+        "access": "The full participating-organization report explicitly dates the rally December 5, identifies Zhuang as organizer and names Menin, Meng, Williams, Liu and Larry He as attendees. It corroborates existing participation, not extra events, additional speeches or co-organizing by every attendee."
+      }
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "update-dec8-aabany-rally-report"
+    ],
+    "accessGaps": [
+      "This is a targeted evidence checkpoint, not a completed full-roster or full-platform response search."
+    ],
+    "notes": "The timestamp is this selected-source checkpoint's compilation cutoff, not an exact time for every source visit. Older newly located responses retain their actual dates and do not overwrite later responses. Earlier source reviews remain separately recorded. Assisted reading is not independent human approval.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "public-update-checkpoint-1-julie-menin-2026-12-08",
+    "personId": "julie-menin",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T16:45:49.013Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Targeted partial public-update checkpoint: only the listed new statements, native records, author/account links or participant-organization corroboration were read for these existing response records. The separate finite 57-profile multichannel review remains ongoing; this log does not claim complete platform or cross-platform coverage.",
+    "queries": [],
+    "discovery": "Followed exact original-source and official account links supplied in the pinned public evidence delta, reading the actual relevant items. No unperformed query or full timeline review is invented.",
+    "checkedUrls": [
+      "https://blog.aabany.org/2026/12/07/aabany-joins-thousands-in-honoring-jie-cai-jacky-liang-and-rallying-against-anti-asian-violence/"
+    ],
+    "visits": [
+      {
+        "url": "https://blog.aabany.org/2026/12/07/aabany-joins-thousands-in-honoring-jie-cai-jacky-liang-and-rallying-against-anti-asian-violence/",
+        "access": "The full participating-organization report explicitly dates the rally December 5, identifies Zhuang as organizer and names Menin, Meng, Williams, Liu and Larry He as attendees. It corroborates existing participation, not extra events, additional speeches or co-organizing by every attendee."
+      }
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "update-dec8-aabany-rally-report"
+    ],
+    "accessGaps": [
+      "This is a targeted evidence checkpoint, not a completed full-roster or full-platform response search."
+    ],
+    "notes": "The timestamp is this selected-source checkpoint's compilation cutoff, not an exact time for every source visit. Older newly located responses retain their actual dates and do not overwrite later responses. Earlier source reviews remain separately recorded. Assisted reading is not independent human approval.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "public-update-checkpoint-1-jumaane-williams-2026-12-08",
+    "personId": "jumaane-williams",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T16:45:49.013Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Targeted partial public-update checkpoint: only the listed new statements, native records, author/account links or participant-organization corroboration were read for these existing response records. The separate finite 57-profile multichannel review remains ongoing; this log does not claim complete platform or cross-platform coverage.",
+    "queries": [],
+    "discovery": "Followed exact original-source and official account links supplied in the pinned public evidence delta, reading the actual relevant items. No unperformed query or full timeline review is invented.",
+    "checkedUrls": [
+      "https://blog.aabany.org/2026/12/07/aabany-joins-thousands-in-honoring-jie-cai-jacky-liang-and-rallying-against-anti-asian-violence/"
+    ],
+    "visits": [
+      {
+        "url": "https://blog.aabany.org/2026/12/07/aabany-joins-thousands-in-honoring-jie-cai-jacky-liang-and-rallying-against-anti-asian-violence/",
+        "access": "The full participating-organization report explicitly dates the rally December 5, identifies Zhuang as organizer and names Menin, Meng, Williams, Liu and Larry He as attendees. It corroborates existing participation, not extra events, additional speeches or co-organizing by every attendee."
+      }
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "update-dec8-aabany-rally-report"
+    ],
+    "accessGaps": [
+      "This is a targeted evidence checkpoint, not a completed full-roster or full-platform response search."
+    ],
+    "notes": "The timestamp is this selected-source checkpoint's compilation cutoff, not an exact time for every source visit. Older newly located responses retain their actual dates and do not overwrite later responses. Earlier source reviews remain separately recorded. Assisted reading is not independent human approval.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "public-update-checkpoint-1-john-liu-2026-12-08",
+    "personId": "john-liu",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T16:45:49.013Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Targeted partial public-update checkpoint: only the listed new statements, native records, author/account links or participant-organization corroboration were read for these existing response records. The separate finite 57-profile multichannel review remains ongoing; this log does not claim complete platform or cross-platform coverage.",
+    "queries": [],
+    "discovery": "Followed exact original-source and official account links supplied in the pinned public evidence delta, reading the actual relevant items. No unperformed query or full timeline review is invented.",
+    "checkedUrls": [
+      "https://blog.aabany.org/2026/12/07/aabany-joins-thousands-in-honoring-jie-cai-jacky-liang-and-rallying-against-anti-asian-violence/"
+    ],
+    "visits": [
+      {
+        "url": "https://blog.aabany.org/2026/12/07/aabany-joins-thousands-in-honoring-jie-cai-jacky-liang-and-rallying-against-anti-asian-violence/",
+        "access": "The full participating-organization report explicitly dates the rally December 5, identifies Zhuang as organizer and names Menin, Meng, Williams, Liu and Larry He as attendees. It corroborates existing participation, not extra events, additional speeches or co-organizing by every attendee."
+      }
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "update-dec8-aabany-rally-report"
+    ],
+    "accessGaps": [
+      "This is a targeted evidence checkpoint, not a completed full-roster or full-platform response search."
+    ],
+    "notes": "The timestamp is this selected-source checkpoint's compilation cutoff, not an exact time for every source visit. Older newly located responses retain their actual dates and do not overwrite later responses. Earlier source reviews remain separately recorded. Assisted reading is not independent human approval.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
   }
 ]

@@ -229,8 +229,8 @@ describe("completed additional response-search batch", () => {
   it("dates exactly the actual response scope and seven new office profiles, leaving nine unresolved original searches incomplete", () => {
     expect(batch.responsePersonIds).toHaveLength(21);
     expect(batch.reviewIds).toHaveLength(21);
-    const later = dataset.reviews.filter(
-      (review) => review.checkedOn > dataset.meta.researchAsOf,
+    const later = dataset.reviews.filter((review) =>
+      batch.reviewIds!.includes(review.id),
     );
     expect(later).toHaveLength(21);
     expect(new Set(later.map((review) => review.personId))).toEqual(
@@ -298,7 +298,7 @@ describe("completed additional response-search batch", () => {
     expect(summarize(dataset)).toMatchObject({
       people: 57,
       documented: 47,
-      events: 70,
+      events: 74,
       researchIncomplete: 10,
     });
     expect(statementCounts(dataset, emptyFilters)).toEqual({

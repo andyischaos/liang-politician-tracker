@@ -188,31 +188,45 @@
   },
   {
     "id": "schumer-dec4-casework",
-    "actions": ["family-assistance"],
+    "actions": [
+      "family-assistance"
+    ],
     "dateBasis": "new-york",
     "publicStatement": true,
     "personId": "chuck-schumer",
     "date": "2026-12-04",
-    "dateNote": "AP reports that Schumer described his office's work earlier Friday, December 4; when the casework began is not established.",
+    "dateNote": "The original root was posted December 4 at 17:27:42.849 UTC (12:27 PM New York), with the same-author casework continuation one millisecond later. Its hospitalization wording predates Liang's death. The publication time does not establish the start of ongoing casework, visa issuance or travel; no exact casework timestamp is assigned. Earlier reporting remains linked.",
     "kind": "action",
-    "title": "Reported ongoing visa casework",
-    "summary": "AP reported that Schumer said his office was working to obtain visas for Liang's family. This documents ongoing assistance as reported, not completed issuance or travel.",
-    "evidence": "reported",
-    "sourceIds": ["ap-dec5", "gothamist-rally"],
+    "title": "Described ongoing visa casework",
+    "summary": "While Liang was hospitalized, Schumer's original December 4 thread described his office's ongoing work to obtain visas for the family and called for accountability. This is self-reported assistance, not completed issuance or travel; the post does not establish when casework began. AP and Gothamist also reported the work.",
+    "evidence": "primary",
+    "sourceIds": [
+      "ap-dec5",
+      "gothamist-rally",
+      "update-dec8-schumer-bluesky-thread"
+    ],
     "review": {
-      "checkedOn": "2026-12-07",
-      "reviewer": "Copilot-assisted initial source reading",
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted official-linked original thread reading; earlier reporting retained; maintainer review pending",
       "humanReviewed": false
-    }
+    },
+    "originalUrl": "https://bsky.app/profile/schumer.senate.gov/post/3n3ucst36zc2v",
+    "additionalEvidenceUrls": [
+      "https://bsky.app/profile/schumer.senate.gov/post/3n3ucst4kxk2v"
+    ]
   },
   {
     "id": "zhuang-dec5-rally",
-    "actions": ["rally", "statement", "accountability"],
+    "actions": [
+      "rally",
+      "statement",
+      "accountability"
+    ],
     "dateBasis": "new-york",
     "publicStatement": true,
     "personId": "susan-zhuang",
     "date": "2026-12-05",
-    "dateNote": "Gothamist's same-day report identifies the Saturday, December 5 rally.",
+    "dateNote": "Gothamist's same-day report identifies the Saturday, December 5 rally. AABANY's participant-organization report additionally corroborates the December 5 rally and Zhuang's organizing role; it is not a second event.",
     "kind": "action",
     "title": "Organized and addressed the memorial rally and march",
     "summary": "AP identified Zhuang as the rally and march organizer and reported her calls for investigation, accountability, more patrols and language-accessible services. Gothamist and World Journal separately documented her participation and remarks about Liang as a constituent and the experiences of immigrant workers and families. These advocacy requests do not establish an investigation result or completed policy change.",
@@ -220,29 +234,35 @@
     "sourceIds": [
       "gothamist-rally",
       "ap-march-dec5",
-      "worldjournal-rally-dec6"
+      "worldjournal-rally-dec6",
+      "update-dec8-aabany-rally-report"
     ],
     "review": {
-      "checkedOn": "2026-12-07",
-      "reviewer": "Copilot-assisted completed bounded New York source review; maintainer human review pending",
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted participating-organization corroboration; earlier sources and participation categories retained; maintainer review pending",
       "humanReviewed": false
     }
   },
   {
     "id": "menin-dec5-rally",
-    "actions": ["rally"],
+    "actions": [
+      "rally"
+    ],
     "dateBasis": "new-york",
     "personId": "julie-menin",
     "date": "2026-12-05",
-    "dateNote": "Gothamist's same-day report identifies the Saturday rally.",
+    "dateNote": "Gothamist's same-day report identifies the Saturday rally. AABANY's participant-organization report additionally corroborates December 5 attendance only; existing sources remain the basis for any separately documented speech or organizing role.",
     "kind": "action",
     "title": "Attended the memorial rally",
     "summary": "Gothamist named Speaker Menin among the elected officials attending the Cadman Plaza rally. The article does not establish the content of any speech by her.",
     "evidence": "reported",
-    "sourceIds": ["gothamist-rally"],
+    "sourceIds": [
+      "gothamist-rally",
+      "update-dec8-aabany-rally-report"
+    ],
     "review": {
-      "checkedOn": "2026-12-07",
-      "reviewer": "Copilot-assisted initial source reading",
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted participating-organization corroboration; earlier sources and participation categories retained; maintainer review pending",
       "humanReviewed": false
     }
   },
@@ -670,5 +690,118 @@
       "reviewer": "Copilot-assisted actual attributed-intent report and official bill-history reading; maintainer review pending",
       "humanReviewed": false
     }
+  },
+  {
+    "id": "larry-he-dec5-primary-statement",
+    "personId": "larry-he",
+    "date": "2026-12-05",
+    "dateBasis": "source-date",
+    "dateNote": "Actual native Instagram post and profile display December 5. Exact time and display timezone unknown. This older missed authored statement is distinct from already-recorded visits, casework and march organization; not a definitive first response.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "accountability"
+    ],
+    "title": "Mourned Liang and demanded accountability and safety resources",
+    "summary": "Senator-elect He expressed grief and outrage over Liang's killing, called on the Brooklyn district attorney to hold those responsible accountable and requested greater public-safety resources. He remains elected but not yet seated; this is a public statement, not legislation or a new government investigation.",
+    "evidence": "primary",
+    "sourceIds": [
+      "update-dec8-larry-instagram-dec5"
+    ],
+    "originalUrl": "https://www.instagram.com/dr.larry_he/p/Dgk5s5qTWgL/",
+    "review": {
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted actual native caption and correct-person account-link reading; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "meng-dec1-investigation-language-statement",
+    "personId": "grace-meng",
+    "date": "2026-12-01",
+    "dateBasis": "new-york",
+    "dateNote": "Native original root created December 1 at 17:43:57.853 UTC, which is 12:43:57.853 p.m. New York. Same-author continuation one millisecond later is part of this one statement, not another event.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "accountability"
+    ],
+    "title": "Expressed sympathy and advocated investigation and language access",
+    "summary": "While Liang was hospitalized, Meng expressed sympathy for his family, said her team was following the investigation, asked witnesses to come forward and advocated language access for the family. Her characterization of the attack is attributed opinion, not a verified hate-crime finding. Advocacy in Congress is not proof of a filed or passed measure.",
+    "evidence": "primary",
+    "sourceIds": [
+      "update-dec8-meng-bluesky-dec1"
+    ],
+    "originalUrl": "https://bsky.app/profile/meng.house.gov/post/3n3msd4jof22l",
+    "additionalEvidenceUrls": [
+      "https://bsky.app/profile/meng.house.gov/post/3n3msd5f2ec2l"
+    ],
+    "occurredAt": "2026-12-01T17:43:57.853Z",
+    "timeZone": "America/New_York",
+    "review": {
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted actual public native root/self-reply records; official-linked author authenticated; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "meng-dec4-bluesky-condolences",
+    "personId": "grace-meng",
+    "date": "2026-12-04",
+    "dateBasis": "new-york",
+    "dateNote": "Native record created December 5 at 00:31:23.434 UTC, which is December 4 at 7:31:23.434 p.m. America/New_York. Not December 5 local or the article's publication date.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "accountability"
+    ],
+    "title": "Offered condolences after Liang's death",
+    "summary": "Meng expressed sadness after Liang's death, offered thoughts for his family, called for accountability and said all New Yorkers deserve safety. This distinct December 4 statement precedes her already-recorded December 5 rally remarks and recap.",
+    "evidence": "primary",
+    "sourceIds": [
+      "update-dec8-meng-bluesky-dec4"
+    ],
+    "originalUrl": "https://bsky.app/profile/meng.house.gov/post/3n3v2ifzv2k2o",
+    "occurredAt": "2026-12-05T00:31:23.434Z",
+    "timeZone": "America/New_York",
+    "review": {
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted actual authenticated public author-feed record reading; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "malliotakis-dec7-authored-column",
+    "personId": "nicole-malliotakis",
+    "date": "2026-12-07",
+    "dateBasis": "new-york",
+    "dateNote": "Original authored column displays December 7 at 12:46 p.m. ET. Publication time is minute precision, not an exact second or the date of sending her separate already-recorded letter. Official reprint is the same column, not another event.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "accountability"
+    ],
+    "title": "Published an authored column calling for federal review",
+    "summary": "In an authored opinion column, Malliotakis urged DOJ and the FBI to examine possible federal hate-crime or mass-transit charges and criticized New York's juvenile-justice policies. This documents her separate public opinion publication, not another letter, an opened investigation, an established hate-crime motive or an adjudication of guilt.",
+    "evidence": "primary",
+    "sourceIds": [
+      "update-dec8-malliotakis-authored-column",
+      "update-dec8-malliotakis-column-reprint"
+    ],
+    "originalUrl": "https://nypost.com/2026/12/07/opinion/rep-malliotakis-the-feds-must-step-in-to-get-justice-for-jie-cai-jacky-liang/",
+    "additionalEvidenceUrls": [
+      "https://malliotakis.house.gov/media/in-the-news/rep-malliotakis-feds-must-step-get-justice-jie-cai-jacky-liang"
+    ],
+    "timeZone": "America/New_York",
+    "review": {
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted original author byline/date and full official reprint reading; maintainer review pending",
+      "humanReviewed": false
+    },
+    "occurredAt": "2026-12-07T12:46-05:00"
   }
 ]

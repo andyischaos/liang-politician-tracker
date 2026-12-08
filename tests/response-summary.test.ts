@@ -116,4 +116,35 @@ describe("per-politician card summaries", () => {
     expect(missing.earliest).toBeUndefined();
     expect(responseCardStatus("andy-kim", dataset).label).toBe("Responded");
   });
+  it("retains undated followups without replacing the earliest known response with their review date", () => {
+    const entries = [
+      eventSchema.parse({
+        ...original,
+        id: "known-earlier-response",
+        date: "2026-12-01",
+      }),
+      eventSchema.parse({
+        ...original,
+        id: "known-followup-response",
+        date: "2026-12-05",
+      }),
+      eventSchema.parse({
+        ...original,
+        id: "unknown-followup-response",
+        date: null,
+        review: { ...original.review, checkedOn: "2026-12-08" },
+      }),
+    ];
+    const data = { events: [...entries].reverse(), reviews: [] };
+    const status = responseCardStatus(original.personId, data);
+    expect(status.responded).toBe(true);
+    expect(status.earliest!.id).toBe("known-earlier-response");
+    expect(status.note).toBe("Earliest dated evidence here");
+    expect(data.events).toHaveLength(3);
+    expect(responseTiming(entries[2], dataset.meta.deathDate)).toMatchObject({
+      date: null,
+      calendarDays: null,
+      compactLabel: "Date unknown",
+    });
+  });
 });

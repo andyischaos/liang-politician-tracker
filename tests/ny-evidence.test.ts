@@ -127,7 +127,7 @@ describe("partial New York evidence checkpoint", () => {
     expect(totals.documented).toBe(47);
     expect(totals.unresearched).toBe(0);
     expect(totals.researchIncomplete).toBe(10);
-    expect(totals.events).toBe(70);
+    expect(totals.events).toBe(74);
   });
 });
 
@@ -352,7 +352,7 @@ describe("completed bounded New York evidence batch", () => {
             dataset,
           ).map((person) => person.id),
         ).toEqual(expect.arrayContaining(batch.updatedMarkerIds));
-        expect(dataset.events).toHaveLength(70);
+        expect(dataset.events).toHaveLength(74);
         expect(summarize(dataset).people).toBe(57);
         expect(statementCounts(dataset, emptyFilters).NY).toBe(33);
       });
@@ -479,7 +479,7 @@ describe("final bounded respondent biography review", () => {
     expect(summarize(dataset)).toMatchObject({
       people: 57,
       documented: 47,
-      events: 70,
+      events: 74,
     });
     expect(statementCounts(dataset, emptyFilters).NY).toBe(33);
   });
