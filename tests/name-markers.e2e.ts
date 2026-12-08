@@ -38,6 +38,19 @@ for (const width of [360, 390, 1280]) {
       const card = page.locator(".politician-row");
       await expect(card).toHaveCount(1);
       await expect(card.locator("h3 .asian-marker")).toHaveText("Asian");
+      const faces = await page.evaluate(async () =>
+        (
+          await document.fonts.load(
+            'italic 500 12px "DM Sans Variable"',
+            "Asian",
+          )
+        ).map((face) => ({ style: face.style, status: face.status })),
+      );
+      expect(
+        faces.some(
+          (face) => face.style === "italic" && face.status === "loaded",
+        ),
+      ).toBe(true);
       const geometry = await card.evaluate((row) => {
         const heading = row.querySelector("h3")!;
         const name = heading.querySelector("span")!;
