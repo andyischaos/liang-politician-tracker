@@ -128,6 +128,23 @@ export const metaSchema = z
     deathDate: isoDate,
     reviewNote: z.string().min(1),
     rosterNote: z.string().min(1),
+    researchBatches: z
+      .array(
+        z
+          .object({
+            id,
+            stage: z.literal("partial-checkpoint"),
+            researchedOn: isoDate,
+            packetSha256: z.string().regex(/^[a-f0-9]{64}$/),
+            profileIds: z.array(id),
+            eventIds: z.array(id),
+            upgradedEventIds: z.array(id),
+            sourceIds: z.array(id),
+            note: z.string().min(1),
+          })
+          .strict(),
+      )
+      .optional(),
   })
   .strict();
 

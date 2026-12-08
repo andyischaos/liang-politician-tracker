@@ -35,7 +35,7 @@ describe("sourced starter data", () => {
   it("derives totals from data rather than treating missing records as silence", () => {
     const totals = summarize(dataset);
     expect(totals.documented + totals.unresearched).toBe(dataset.people.length);
-    expect(responseStatus("grace-meng", dataset)).toBe("not-researched");
+    expect(responseStatus("tammy-duckworth", dataset)).toBe("not-researched");
     expect(responseStatus("andy-kim", dataset)).toBe("documented");
   });
   it("only derives absence from a complete, dated search review", () => {
@@ -139,10 +139,10 @@ describe("directory filtering", () => {
 describe("map and GitHub fallback", () => {
   it("counts distinct politicians with sourced statements, not posts, actions or all profiles", () => {
     const counts = statementCounts(dataset, emptyFilters);
-    expect(counts.NY).toBe(7);
+    expect(counts.NY).toBe(12);
     expect(counts.NJ).toBe(1);
     expect(counts.US).toBe(1);
-    expect(counts.CA ?? 0).toBe(0);
+    expect(counts.CA).toBe(1);
     expect(
       statementCounts(dataset, { ...emptyFilters, query: "Mamdani" }).NY,
     ).toBe(1);

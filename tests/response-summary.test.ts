@@ -97,7 +97,7 @@ describe("per-politician card summaries", () => {
     ).toBe(true);
   });
   it("never converts missing research into a claim of never responding", () => {
-    const missing = responseCardStatus("grace-meng", dataset);
+    const missing = responseCardStatus("tammy-duckworth", dataset);
     expect(missing.label).toBe("No response recorded");
     expect(missing.note).toContain("Not yet researched");
     expect(missing.earliest).toBeUndefined();

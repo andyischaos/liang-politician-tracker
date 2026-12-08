@@ -230,7 +230,9 @@ export function ProfileDialog({
                     target="_blank"
                     rel="noopener noreferrer"
                   >
-                    Original post (not directly checked){" "}
+                    {event.evidence === "primary"
+                      ? "Original source (text read; see date notes)"
+                      : "Original post (not directly checked)"}{" "}
                     <ArrowUpRight size={12} />
                   </a>
                 )}

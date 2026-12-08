@@ -1,0 +1,167 @@
+[
+  {
+    "id": "nyc-menin-statement-dec4",
+    "title": "Statement from Speaker Julie Menin on the Death of Liang Jie Cai",
+    "publisher": "New York City Council",
+    "url": "https://council.nyc.gov/press/2026/12/04/3409/",
+    "type": "official",
+    "accessedOn": "2026-12-07",
+    "publishedOn": "2026-12-04",
+    "note": "Official statement re-read in full during integration of the partial New York research checkpoint. The date supports a public statement before the existing December 5 rally attendance. No exact time is given, and the mention of a future rally is not proof of attendance."
+  },
+  {
+    "id": "ny-hochul-x-dec5",
+    "title": "Governor Kathy Hochul on X: condolences to Jacky Liang's family",
+    "publisher": "Governor Kathy Hochul",
+    "url": "https://x.com/GovKathyHochul/status/2129340948458926555",
+    "type": "official",
+    "accessedOn": "2026-12-07",
+    "publishedOn": "2026-12-05",
+    "note": "Original post text was read directly despite login links. The extraction did not expose a timestamp or display timezone; the December 5 date is corroborated by the retrieved Yahoo article rather than independently observed X time metadata."
+  },
+  {
+    "id": "yahoo-liang-remembrance-dec7",
+    "title": "'Jacky' Liang Jie Cai was an immigrant, father and chef remembered as 'cheerful and outgoing'",
+    "publisher": "Yahoo News, Neia Balao",
+    "url": "https://www.yahoo.com/news/us/article/jacky-liang-jie-cai-was-an-immigrant-father-and-chef-remembered-as-cheerful-and-outgoing-after-his-death-following-a-nyc-subway-attack-000826197.html",
+    "type": "reporting",
+    "accessedOn": "2026-12-07",
+    "publishedOn": "2026-12-07",
+    "note": "Relevant reporting was read in full. Displayed publication is December 8, 2026 at 00:08 UTC, which is December 7 in New York. The article explicitly links and dates Hochul's December 5 post. Article publication is not the politician's response time."
+  },
+  {
+    "id": "ny-chan-statement-version-dec3",
+    "title": "Statement from the Office of State Senator Stephen T. Chan on the Fort Hamilton Parkway Subway Attack",
+    "publisher": "New York State Senate / Steve Chan",
+    "url": "https://www.nysenate.gov/newsroom/press-releases/2026/stephen-t-chan/statement-office-state-senator-stephen-t-chan-fort",
+    "type": "official",
+    "accessedOn": "2026-12-07",
+    "publishedOn": "2026-11-26",
+    "note": "Official HTML re-read. The page lists initial publication November 26 but explicitly marks the inspected wording Edited December 03, 2026 and includes subsequent developments. The response record uses that version date, not a backdated claim that the current text existed November 26. The statement's inconsistent suspect details and misspelling of Liang's name are not reproduced. Requests, offered support and a possible-motive investigation are not completed services or findings."
+  },
+  {
+    "id": "ny-malliotakis-letter-dec7",
+    "title": "Malliotakis Calls for Federal Charges Against Jie Cai Liang's Attackers for His Murder",
+    "publisher": "Office of Representative Nicole Malliotakis",
+    "url": "https://malliotakis.house.gov/media/press-releases/malliotakis-calls-federal-charges-against-jie-cai-liangs-attackers-his-murder",
+    "type": "official",
+    "accessedOn": "2026-12-07",
+    "publishedOn": "2026-12-07",
+    "note": "Official release read directly. It identifies Congresswoman Malliotakis (NY-11) and reports sending a letter requesting federal examination of possible charges. The linked letter attachment and independent delivery were not inspected. A sent request is not an opened investigation, brought charge or conclusion."
+  },
+  {
+    "id": "gothamist-charges-dec7",
+    "title": "2 boys face murder charges in fatal Brooklyn subway beating",
+    "publisher": "Gothamist / WNYC, Brittany Kriegstein, Walter Wuthmann and Charles Lane",
+    "url": "https://gothamist.com/news/prosecutors-plan-murder-charges-against-2-boys-fatal-brooklyn-subway-beating",
+    "type": "reporting",
+    "accessedOn": "2026-12-07",
+    "publishedOn": "2026-12-07",
+    "note": "Full report re-read. Published 2:54 p.m. ET and modified 4:38 p.m. ET; neither is an established conference time. Distinguishes Gonzalez's grand-jury indictment from Law Department Family Court charges and separately reports a legislative-change request. The site records procedural actions and requests without minor identities, graphic details or a guilt finding."
+  },
+  {
+    "id": "worldjournal-rally-dec6",
+    "title": "Thousands march across the bridge for justice for Liang",
+    "publisher": "World Journal, Liu Ziqi",
+    "url": "https://www.worldjournal.com/wj/story/121172/9923124",
+    "type": "reporting",
+    "accessedOn": "2026-12-07",
+    "publishedOn": "2026-12-06",
+    "note": "Original Chinese-language reporting re-read; displayed publication December 6 at 05:19 ET. Explicitly identifies the December 5 rally, elected attendees, Colton as a co-organizer and Meng's remarks. Attendance is not inferred as speech. Candidates described as elected but not sworn in are not made current officeholders."
+  },
+  {
+    "id": "singtao-rally-dec6",
+    "title": "Chef Liang's death prompts a large New York demonstration",
+    "publisher": "Sing Tao USA, Lin Yishan",
+    "url": "https://www.singtaousa.com/2026/12/06/news/usa/chef-leung-dies-ny-protests/",
+    "type": "reporting",
+    "accessedOn": "2026-12-07",
+    "publishedOn": "2026-12-06",
+    "note": "Original Chinese-language reporting re-read and corroborates Meng's December 5 speech. The reported event start time is not adopted as the time of any individual politician's remarks. No article images or graphic material are retained."
+  },
+  {
+    "id": "ny-meng-x-dec5",
+    "title": "Grace Meng on X: stood with Councilmember Zhuang and the community",
+    "publisher": "Representative Grace Meng",
+    "url": "https://x.com/RepGraceMeng/status/2129326704438980941",
+    "type": "official",
+    "accessedOn": "2026-12-07",
+    "publishedOn": "2026-12-05",
+    "note": "Original post text was read directly. Its Today wording is linked to the December 5 rally by two retrieved news reports; an X timestamp was not exposed. The post explicitly says hate-crime status was not yet known. The social recap and rally remarks are kept in one entry."
+  },
+  {
+    "id": "chu-house-statement-dec7",
+    "title": "Rep. Chu's Statement on the Death of Jie Cai Jacky Liang",
+    "publisher": "Office of Representative Judy Chu",
+    "url": "https://chu.house.gov/media-center/press-releases/rep-chus-statement-death-jie-cai-jacky-liang",
+    "type": "official",
+    "accessedOn": "2026-12-07",
+    "publishedOn": "2026-12-07",
+    "note": "Official release re-read in full. Incidental source discovery for an existing California profile in the partial New York packet. Calls for investigation and accountability; solidarity is not evidence that Chu attended the New York march. Exact release time is not given."
+  },
+  {
+    "id": "brooklyn-da-statement-dec4-primary",
+    "title": "Statement by Brooklyn DA Eric Gonzalez Following Today's Death of Jacky Jie Cai Liang",
+    "publisher": "Brooklyn District Attorney's Office",
+    "url": "https://www.brooklynda.org/2026/12/04/statement-by-brooklyn-da-eric-gonzalez-following-todays-death-of-jacky-jie-cai-liang/",
+    "type": "official",
+    "accessedOn": "2026-12-07",
+    "publishedOn": "2026-12-04",
+    "note": "Primary text re-read and added to both existing December 4 Gonzalez entries without creating duplicates. A tooltip shows 9:42 pm without an established timezone; no exact event time is adopted. The statement supports condemnation and an intention to seek an upgraded charge after the examiner's report."
+  },
+  {
+    "id": "ny-chan-bio-2026",
+    "title": "About Steve Chan",
+    "publisher": "New York State Senate",
+    "url": "https://www.nysenate.gov/senators/stephen-t-chan/about",
+    "type": "biography",
+    "accessedOn": "2026-12-07",
+    "note": "Current official biography re-read; confirms State Senator Stephen T. Chan and District 17. Hong Kong birth alone is not adopted as ancestry proof. No future senator-elect is substituted for the current incumbent."
+  },
+  {
+    "id": "ny-liu-office-2026",
+    "title": "Senator John C. Liu",
+    "publisher": "New York State Senate",
+    "url": "https://www.nysenate.gov/senators/john-c-liu",
+    "type": "official",
+    "accessedOn": "2026-12-07",
+    "note": "Current official homepage re-read with November 2026 releases identifying the sitting senator. District numbering is not taken from a release explicitly describing the next term."
+  },
+  {
+    "id": "ny-senate-aapi-election-2026",
+    "title": "Largest Number of Asian Americans Ever Set to Take Office in the New York State Senate",
+    "publisher": "New York State Senate / John Liu",
+    "url": "https://www.nysenate.gov/newsroom/press-releases/2026/john-c-liu/largest-number-asian-americans-ever-set-take-office-new",
+    "type": "official",
+    "accessedOn": "2026-12-07",
+    "publishedOn": "2026-11-23",
+    "note": "Official release re-read. Explicitly identifies Asian-American senators, including Liu, but the listed new term starts January 1, 2027. Senator-elect offices and future district descriptions are not adopted as December incumbency facts."
+  },
+  {
+    "id": "nyc-comptroller-office-2026",
+    "title": "Office of the New York City Comptroller",
+    "publisher": "Office of the New York City Comptroller",
+    "url": "https://comptroller.nyc.gov/",
+    "type": "official",
+    "accessedOn": "2026-12-07",
+    "note": "Current official homepage re-read; identifies Mark Levine as Comptroller and includes a December 7, 2026 office statement. His former Manhattan borough-president role is not presented as current."
+  },
+  {
+    "id": "ny-assembly-directory-2026",
+    "title": "Assembly Member Directory",
+    "publisher": "New York State Assembly",
+    "url": "https://nyassembly.gov/mem/",
+    "type": "registry",
+    "accessedOn": "2026-12-07",
+    "note": "Current official directory was read through the William Colton entry, confirming District 47. No contact details are copied, and older committee lists are not treated as current-office evidence."
+  },
+  {
+    "id": "ny-colton-bio-2026",
+    "title": "William Colton — Biography",
+    "publisher": "New York State Assembly",
+    "url": "https://nyassembly.gov/mem/William-Colton/bio/",
+    "type": "biography",
+    "accessedOn": "2026-12-07",
+    "note": "Official biography re-read; supports District 47 and southern Brooklyn association. The page includes 2013–14 committee information, which is excluded. Club memberships do not establish ancestry."
+  }
+]

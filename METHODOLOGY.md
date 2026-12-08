@@ -38,7 +38,11 @@ Ancestry needs explicit reliable biographical evidence or self-identification. I
 
 ## Starting dataset
 
-The source-reading roster now contains 41 profiles, 16 entries for 10 politicians, eleven represented states plus national roles, and 31 politicians not yet researched for responses. Source reading and extraction were assisted by Copilot on **December 7, 2026** and await human review. The expansion checks current House/Senate XML, explicit heritage fields and selected official biographies; it is not an exhaustive census or a completed response search for the added profiles.
+The source-reading roster now contains 46 profiles, 28 entries for 18 politicians, eleven represented states plus national roles, and 28 politicians not yet researched for responses. Source reading and extraction were assisted by Copilot on **December 7, 2026** and await human review. The expansion checks current House/Senate XML, explicit heritage fields and selected official biographies; it is not an exhaustive census or a completed response search for every added profile.
+
+The first New York evidence integration is explicitly a **partial checkpoint**: five profiles, twelve additional entries and two primary-source upgrades without duplicate December 4 Gonzalez events. `data/meta.json` records its stable profile/event/source identifiers and source-packet SHA-256. Its original evidence was re-read before integration; its existence alone is not approval. Later research may add or refine records under the same identifiers.
+
+Menin's official December 4 statement is separate from December 5 rally attendance. Chan's inspected statement is explicitly the version edited December 3; its present text is not assigned to the page's initial November 26 date. Malliotakis's release reports a sent letter requesting federal examination, not an opened investigation or brought charge. Rally attendance or organizing alone does not count as a public statement. Office records preserve incumbent versus senator-elect chronology, and unverified ancestry remains unverified.
 
 Selected heritage facts come from the explicit fields in AAUC's public 2025 elected-official registry, which AAUC attributes to APAICS. That registry's last edit date is not a new office check. Separate official House/Senate XML, state/local office pages and biographies support the seeded office/status and jurisdiction facts. Missing identity evidence stays unverified.
 

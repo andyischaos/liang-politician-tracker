@@ -3,7 +3,11 @@ import AxeBuilder from "@axe-core/playwright";
 import { mkdir } from "node:fs/promises";
 import { readFileSync } from "node:fs";
 import path from "node:path";
-const starterCount = ["people.json", "people-extra.json"].reduce(
+const starterCount = [
+  "people.json",
+  "people-extra.json",
+  "people-ny.json",
+].reduce(
   (total, file) =>
     total +
     JSON.parse(
@@ -11,6 +15,13 @@ const starterCount = ["people.json", "people-extra.json"].reduce(
     ).length,
   0,
 );
+const documentedCount = new Set(
+  ["events.json", "events-ny.json"].flatMap((file) =>
+    JSON.parse(
+      readFileSync(new URL(`../data/${file}`, import.meta.url), "utf8"),
+    ).map((event: { personId: string }) => event.personId),
+  ),
+).size;
 
 for (const viewport of [
   { width: 1280, height: 720 },
@@ -281,7 +292,7 @@ test("politician cards show supported short identities, structured actions and f
   expect(
     await card.locator("time").evaluate((time) => getComputedStyle(time).color),
   ).toBe("rgb(119, 83, 0)");
-  await search.fill("Grace Meng");
+  await search.fill("Tammy Duckworth");
   await expect(card.locator(".response-badge")).toHaveText(
     "No response recorded",
   );
@@ -301,7 +312,10 @@ test("politician cards show supported short identities, structured actions and f
       .getByRole("combobox", { name: "Response research", exact: true })
       .selectOption("documented");
     await page
-      .getByRole("button", { name: "Show 10 politicians", exact: true })
+      .getByRole("button", {
+        name: `Show ${documentedCount} politicians`,
+        exact: true,
+      })
       .click();
     await page.locator(".politician-panel").screenshot({
       path: path.join(process.env.ARTIFACT_DIR, "tracker-response-cards.png"),

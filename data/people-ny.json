@@ -1,0 +1,119 @@
+[
+  {
+    "id": "stephen-t-chan",
+    "name": "Steve Chan",
+    "aliases": ["Stephen T. Chan", "Stephen Chan"],
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified by this project",
+      "sourceIds": [],
+      "note": "The official biography documents Hong Kong birth, which is not sufficient by itself to classify ancestry."
+    },
+    "offices": [
+      {
+        "title": "New York State Senator · District 17",
+        "region": "NY",
+        "level": "state",
+        "status": "current",
+        "asOf": "2026-12-07",
+        "sourceIds": ["ny-chan-bio-2026"],
+        "note": "The current official Senate biography identifies District 17. A senator-elect for the term beginning January 2027 does not replace the incumbent early."
+      }
+    ],
+    "inclusion": "Southwest Brooklyn state senator with a case-specific official statement concerning the attack in his district.",
+    "website": "https://www.nysenate.gov/senators/stephen-t-chan"
+  },
+  {
+    "id": "john-liu",
+    "name": "John C. Liu",
+    "aliases": ["John Liu"],
+    "identity": {
+      "category": "asian",
+      "heritage": "Asian American; specific ancestry not newly verified in this checkpoint",
+      "sourceIds": ["ny-senate-aapi-election-2026"],
+      "note": "The official Senate release explicitly identifies Asian-American senators, rather than merely listing caucus members. No NH/PI identity is inferred."
+    },
+    "offices": [
+      {
+        "title": "New York State Senator",
+        "region": "NY",
+        "level": "state",
+        "status": "current",
+        "asOf": "2026-12-07",
+        "sourceIds": ["ny-liu-office-2026"],
+        "note": "Current Senate office is confirmed. District numbering is omitted because the cited election release describes the term beginning January 1, 2027, not necessarily the current district."
+      }
+    ],
+    "inclusion": "New York state legislator and documented participant at the memorial rally; attendance alone is not treated as a speech.",
+    "website": "https://www.nysenate.gov/senators/john-c-liu"
+  },
+  {
+    "id": "mark-levine",
+    "name": "Mark Levine",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified by this project",
+      "sourceIds": [],
+      "note": "Included for citywide elected office, not an inferred ancestry label."
+    },
+    "offices": [
+      {
+        "title": "New York City Comptroller",
+        "region": "NY",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-07",
+        "sourceIds": ["nyc-comptroller-office-2026"],
+        "note": "The official homepage and its December 7, 2026 release identify Comptroller Mark Levine. This is not his former Manhattan borough-president role."
+      }
+    ],
+    "inclusion": "Citywide elected official and documented memorial-rally attendee.",
+    "website": "https://comptroller.nyc.gov/"
+  },
+  {
+    "id": "william-colton",
+    "name": "William Colton",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified by this project",
+      "sourceIds": [],
+      "note": "Club memberships and a name are not used to infer ancestry."
+    },
+    "offices": [
+      {
+        "title": "New York State Assembly Member · District 47",
+        "region": "NY",
+        "level": "state",
+        "status": "current",
+        "asOf": "2026-12-07",
+        "sourceIds": ["ny-assembly-directory-2026", "ny-colton-bio-2026"],
+        "note": "The current official member directory confirms District 47. Historical committee assignments on the biography are not adopted as current roles."
+      }
+    ],
+    "inclusion": "Southern Brooklyn state legislator and reported co-organizer of the December 5 memorial march.",
+    "website": "https://nyassembly.gov/mem/William-Colton/"
+  },
+  {
+    "id": "nicole-malliotakis",
+    "name": "Nicole Malliotakis",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified in this checkpoint",
+      "sourceIds": [],
+      "note": "Included for the Brooklyn/Staten Island congressional jurisdiction and a documented official request, not an ancestry inference."
+    },
+    "offices": [
+      {
+        "title": "U.S. Representative · NY-11",
+        "region": "NY",
+        "level": "federal",
+        "status": "current",
+        "asOf": "2026-12-07",
+        "sourceIds": ["ny-malliotakis-letter-dec7"],
+        "note": "The December 7 official release identifies Congresswoman Nicole Malliotakis (NY-11). No incoming congressional term is treated as already begun."
+      }
+    ],
+    "inclusion": "Representative for Staten Island and parts of southern Brooklyn whose office reported sending a case-specific federal-investigation request.",
+    "website": "https://malliotakis.house.gov/"
+  }
+]

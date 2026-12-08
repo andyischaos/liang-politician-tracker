@@ -1,8 +1,11 @@
 import rawPeople from "../../data/people.json";
 import morePeople from "../../data/people-extra.json";
+import newYorkPeople from "../../data/people-ny.json";
 import rawSources from "../../data/sources.json";
 import moreSources from "../../data/sources-extra.json";
+import newYorkSources from "../../data/sources-ny.json";
 import rawEvents from "../../data/events.json";
+import newYorkEvents from "../../data/events-ny.json";
 import rawReviews from "../../data/reviews.json";
 import rawMeta from "../../data/meta.json";
 import {
@@ -15,9 +18,13 @@ import {
 } from "./schema";
 
 export const dataset: Dataset = {
-  people: personSchema.array().parse([...rawPeople, ...morePeople]),
-  sources: sourceSchema.array().parse([...rawSources, ...moreSources]),
-  events: eventSchema.array().parse(rawEvents),
+  people: personSchema
+    .array()
+    .parse([...rawPeople, ...morePeople, ...newYorkPeople]),
+  sources: sourceSchema
+    .array()
+    .parse([...rawSources, ...moreSources, ...newYorkSources]),
+  events: eventSchema.array().parse([...rawEvents, ...newYorkEvents]),
   reviews: searchReviewSchema.array().parse(rawReviews),
   meta: metaSchema.parse(rawMeta),
 };

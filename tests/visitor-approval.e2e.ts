@@ -41,15 +41,23 @@ test("a missing-politician form can be enriched in moderation and becomes a stru
     .filter({ has: page.getByRole("heading", { name, exact: true }) });
   await expect(entry).toBeVisible();
   await expect(
-    entry.getByRole("combobox", { name: "Represented state or jurisdiction", exact: true }),
+    entry.getByRole("combobox", {
+      name: "Represented state or jurisdiction",
+      exact: true,
+    }),
   ).toHaveValue("");
   await expect(
     entry.getByLabel("Office information accurate as of", { exact: true }),
   ).toHaveValue("");
   await entry
-    .getByRole("combobox", { name: "Represented state or jurisdiction", exact: true })
+    .getByRole("combobox", {
+      name: "Represented state or jurisdiction",
+      exact: true,
+    })
     .selectOption("CA");
-  await entry  .getByRole("combobox", { name: "Office level", exact: true }).selectOption("state");
+  await entry
+    .getByRole("combobox", { name: "Office level", exact: true })
+    .selectOption("state");
   await entry
     .getByLabel("Office information accurate as of", { exact: true })
     .fill("2026-12-07");

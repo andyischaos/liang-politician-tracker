@@ -11,7 +11,11 @@
     "summary": "ABC News reported that Mayor Mamdani condemned the assault, expressed concern for Liang and his loved ones, and acknowledged the police investigation. This is the earliest response documented by this project, not a claim that no earlier response exists.",
     "evidence": "reported",
     "sourceIds": ["abc-dec2"],
-    "review": { "checkedOn": "2026-12-07", "reviewer": "Copilot-assisted initial source reading", "humanReviewed": false }
+    "review": {
+      "checkedOn": "2026-12-07",
+      "reviewer": "Copilot-assisted initial source reading",
+      "humanReviewed": false
+    }
   },
   {
     "id": "mamdani-dec4-visit",
@@ -25,7 +29,11 @@
     "summary": "AP reported that Mamdani spoke with Liang's loved ones and offered condolences. WABC separately reported a private family meeting and a photograph supplied by the family's attorney.",
     "evidence": "reported",
     "sourceIds": ["ap-dec5", "abc-rally"],
-    "review": { "checkedOn": "2026-12-07", "reviewer": "Copilot-assisted initial source reading", "humanReviewed": false }
+    "review": {
+      "checkedOn": "2026-12-07",
+      "reviewer": "Copilot-assisted initial source reading",
+      "humanReviewed": false
+    }
   },
   {
     "id": "mamdani-dec4-condolences",
@@ -40,7 +48,11 @@
     "evidence": "reported",
     "sourceIds": ["ap-dec5", "wrap-dec5"],
     "originalUrl": "https://x.com/NYCMayor/status/2129078068656456059",
-    "review": { "checkedOn": "2026-12-07", "reviewer": "Copilot-assisted initial source reading", "humanReviewed": false }
+    "review": {
+      "checkedOn": "2026-12-07",
+      "reviewer": "Copilot-assisted initial source reading",
+      "humanReviewed": false
+    }
   },
   {
     "id": "kim-dec4-statement",
@@ -55,7 +67,11 @@
     "evidence": "reported",
     "sourceIds": ["wrap-dec5"],
     "originalUrl": "https://x.com/SenatorAndyKim/status/2128991014891450671",
-    "review": { "checkedOn": "2026-12-07", "reviewer": "Copilot-assisted initial source reading", "humanReviewed": false }
+    "review": {
+      "checkedOn": "2026-12-07",
+      "reviewer": "Copilot-assisted initial source reading",
+      "humanReviewed": false
+    }
   },
   {
     "id": "jeffries-dec5-statement",
@@ -70,7 +86,11 @@
     "evidence": "reported",
     "sourceIds": ["wrap-dec5"],
     "originalUrl": "https://x.com/RepJeffries/status/2129014631012114730",
-    "review": { "checkedOn": "2026-12-07", "reviewer": "Copilot-assisted initial source reading", "humanReviewed": false }
+    "review": {
+      "checkedOn": "2026-12-07",
+      "reviewer": "Copilot-assisted initial source reading",
+      "humanReviewed": false
+    }
   },
   {
     "id": "jeffries-dec5-visas",
@@ -85,7 +105,11 @@
     "evidence": "reported",
     "sourceIds": ["wrap-dec5"],
     "originalUrl": "https://x.com/RepJeffries/status/2129014631012114730",
-    "review": { "checkedOn": "2026-12-07", "reviewer": "Copilot-assisted initial source reading", "humanReviewed": false }
+    "review": {
+      "checkedOn": "2026-12-07",
+      "reviewer": "Copilot-assisted initial source reading",
+      "humanReviewed": false
+    }
   },
   {
     "id": "torres-dec5-statement",
@@ -100,7 +124,11 @@
     "evidence": "reported",
     "sourceIds": ["wrap-dec5"],
     "originalUrl": "https://x.com/RitchieTorres/status/2129222738979991568",
-    "review": { "checkedOn": "2026-12-07", "reviewer": "Copilot-assisted initial source reading", "humanReviewed": false }
+    "review": {
+      "checkedOn": "2026-12-07",
+      "reviewer": "Copilot-assisted initial source reading",
+      "humanReviewed": false
+    }
   },
   {
     "id": "williams-dec4-statement",
@@ -114,7 +142,11 @@
     "summary": "Williams expressed grief for Liang's family and called for resources to support Asian New Yorkers, community healing and prevention of further harm.",
     "evidence": "primary",
     "sourceIds": ["williams-statement"],
-    "review": { "checkedOn": "2026-12-07", "reviewer": "Copilot-assisted initial source reading", "humanReviewed": false }
+    "review": {
+      "checkedOn": "2026-12-07",
+      "reviewer": "Copilot-assisted initial source reading",
+      "humanReviewed": false
+    }
   },
   {
     "id": "gonzalez-dec4-statement",
@@ -122,13 +154,17 @@
     "dateBasis": "new-york",
     "personId": "eric-gonzalez",
     "date": "2026-12-04",
-    "dateNote": "AP's December 5 article attributes the statement to Friday, December 4.",
+    "dateNote": "The original DA statement is dated Friday, December 4 and was re-read during the New York checkpoint; AP reported it December 5. A page tooltip time has no established timezone, so no exact event time is adopted.",
     "kind": "statement",
     "title": "Condemned the violence and emphasized public safety",
-    "summary": "AP reported Gonzalez's statement condemning the violence and affirming that New Yorkers should feel safe regardless of origin or language.",
-    "evidence": "reported",
-    "sourceIds": ["ap-dec5"],
-    "review": { "checkedOn": "2026-12-07", "reviewer": "Copilot-assisted initial source reading", "humanReviewed": false }
+    "summary": "Gonzalez's official statement condemned the violence and affirmed that New Yorkers should feel safe regardless of origin or language. AP separately reported the statement.",
+    "evidence": "primary",
+    "sourceIds": ["ap-dec5", "brooklyn-da-statement-dec4-primary"],
+    "review": {
+      "checkedOn": "2026-12-07",
+      "reviewer": "Copilot-assisted initial source reading",
+      "humanReviewed": false
+    }
   },
   {
     "id": "gonzalez-dec4-commitment",
@@ -137,13 +173,17 @@
     "publicStatement": true,
     "personId": "eric-gonzalez",
     "date": "2026-12-04",
-    "dateNote": "AP attributes the announcement to Friday, December 4. Later charging developments require separate evidence.",
+    "dateNote": "The original December 4 DA statement, also reported by AP, directly supports the announced intention. Later charging developments have separate evidence and are not backdated to this commitment.",
     "kind": "commitment",
     "title": "Announced intention to seek an upgraded charge",
-    "summary": "AP reported that Gonzalez planned to return to a grand jury after the medical examiner's report. This entry records an announced prosecutorial intention, not a completed charge, verdict or finding of guilt.",
-    "evidence": "reported",
-    "sourceIds": ["ap-dec5"],
-    "review": { "checkedOn": "2026-12-07", "reviewer": "Copilot-assisted initial source reading", "humanReviewed": false }
+    "summary": "The original DA statement said the office planned to return to a grand jury after the medical examiner's report. This entry records an announced prosecutorial intention, not a completed upgraded charge, verdict or finding of guilt. AP also reported this commitment.",
+    "evidence": "primary",
+    "sourceIds": ["ap-dec5", "brooklyn-da-statement-dec4-primary"],
+    "review": {
+      "checkedOn": "2026-12-07",
+      "reviewer": "Copilot-assisted initial source reading",
+      "humanReviewed": false
+    }
   },
   {
     "id": "schumer-dec4-casework",
@@ -158,7 +198,11 @@
     "summary": "AP reported that Schumer said his office was working to obtain visas for Liang's family. This documents ongoing assistance as reported, not completed issuance or travel.",
     "evidence": "reported",
     "sourceIds": ["ap-dec5", "gothamist-rally"],
-    "review": { "checkedOn": "2026-12-07", "reviewer": "Copilot-assisted initial source reading", "humanReviewed": false }
+    "review": {
+      "checkedOn": "2026-12-07",
+      "reviewer": "Copilot-assisted initial source reading",
+      "humanReviewed": false
+    }
   },
   {
     "id": "zhuang-dec5-rally",
@@ -173,7 +217,11 @@
     "summary": "Gothamist reported Zhuang's participation at Cadman Plaza and her remarks about Liang as a constituent and the experiences of immigrant workers and families.",
     "evidence": "reported",
     "sourceIds": ["gothamist-rally"],
-    "review": { "checkedOn": "2026-12-07", "reviewer": "Copilot-assisted initial source reading", "humanReviewed": false }
+    "review": {
+      "checkedOn": "2026-12-07",
+      "reviewer": "Copilot-assisted initial source reading",
+      "humanReviewed": false
+    }
   },
   {
     "id": "menin-dec5-rally",
@@ -187,7 +235,11 @@
     "summary": "Gothamist named Speaker Menin among the elected officials attending the Cadman Plaza rally. The article does not establish the content of any speech by her.",
     "evidence": "reported",
     "sourceIds": ["gothamist-rally"],
-    "review": { "checkedOn": "2026-12-07", "reviewer": "Copilot-assisted initial source reading", "humanReviewed": false }
+    "review": {
+      "checkedOn": "2026-12-07",
+      "reviewer": "Copilot-assisted initial source reading",
+      "humanReviewed": false
+    }
   },
   {
     "id": "mamdani-dec6-visas",
@@ -202,7 +254,11 @@
     "evidence": "reported",
     "sourceIds": ["hill-visas"],
     "originalUrl": "https://x.com/NYCMayor/status/2129774219688812555",
-    "review": { "checkedOn": "2026-12-07", "reviewer": "Copilot-assisted initial source reading", "humanReviewed": false }
+    "review": {
+      "checkedOn": "2026-12-07",
+      "reviewer": "Copilot-assisted initial source reading",
+      "humanReviewed": false
+    }
   },
   {
     "id": "trump-dec6-visas",
@@ -216,7 +272,11 @@
     "summary": "According to The Hill, Mamdani said Trump granted his request for visas for Liang's relatives, and the family acknowledged being informed. This is attributed reporting about authorization, not independent consular confirmation or proof of arrival.",
     "evidence": "reported",
     "sourceIds": ["hill-visas"],
-    "review": { "checkedOn": "2026-12-07", "reviewer": "Copilot-assisted initial source reading", "humanReviewed": false }
+    "review": {
+      "checkedOn": "2026-12-07",
+      "reviewer": "Copilot-assisted initial source reading",
+      "humanReviewed": false
+    }
   },
   {
     "id": "trump-dec6-offer",
@@ -232,6 +292,10 @@
     "evidence": "reported",
     "sourceIds": ["independent-offer", "hill-visas"],
     "originalUrl": "https://truthsocial.com/@realDonaldTrump/posts/117742003906964537",
-    "review": { "checkedOn": "2026-12-07", "reviewer": "Copilot-assisted initial source reading", "humanReviewed": false }
+    "review": {
+      "checkedOn": "2026-12-07",
+      "reviewer": "Copilot-assisted initial source reading",
+      "humanReviewed": false
+    }
   }
 ]

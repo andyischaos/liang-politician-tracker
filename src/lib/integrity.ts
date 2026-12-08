@@ -14,7 +14,7 @@ export function integrityErrors(data: Dataset): string[] {
   }
   const people = unique("person", data.people);
   const sources = unique("source", data.sources);
-  unique("event", data.events);
+  const events = unique("event", data.events);
   unique("review", data.reviews);
   function refs(owner: string, ids: string[]) {
     for (const id of ids)
@@ -23,6 +23,17 @@ export function integrityErrors(data: Dataset): string[] {
   function notFuture(owner: string, date: string) {
     if (date > data.meta.researchAsOf)
       errors.push(`${owner}: date exceeds the explicit research cutoff`);
+  }
+  unique("research batch", data.meta.researchBatches ?? []);
+  for (const batch of data.meta.researchBatches ?? []) {
+    notFuture(batch.id, batch.researchedOn);
+    refs(batch.id, batch.sourceIds);
+    for (const id of batch.profileIds)
+      if (!people.has(id))
+        errors.push(`${batch.id}: unknown integrated profile ${id}`);
+    for (const id of [...batch.eventIds, ...batch.upgradedEventIds])
+      if (!events.has(id))
+        errors.push(`${batch.id}: unknown integrated event ${id}`);
   }
   for (const source of data.sources) {
     notFuture(source.id, source.accessedOn);

@@ -3,6 +3,59 @@
   "researchAsOf": "2026-12-07",
   "incidentDate": "2026-11-25",
   "deathDate": "2026-12-04",
-  "reviewNote": "Initial source reading and structured extraction were assisted by Copilot on December 7, 2026. A maintainer's human review is pending. Source-backed does not mean independently verified or exhaustive.",
-  "rosterNote": "This is an intentionally small starter roster, not a census of Asian-American politicians or a list of everyone expected to respond. Expansion and verification are left to human contributors. Selected ancestry fields come from the explicit Ethnicity field of the AAUC 2025 registry, attributed by AAUC to APAICS; that field is not evidence of present office. Office and jurisdiction checks have separate, newer sources. Membership, name, appearance, birthplace and a spouse's ancestry are not ancestry evidence. National offices are not assigned to a state by birthplace. Former status refers to a particular listed role; historical campaigns are not active campaigns."
+  "reviewNote": "Source reading and structured extraction were assisted by Copilot on December 7, 2026, including a partial New York research checkpoint whose cited evidence was re-read before integration. A maintainer's human review is pending. This is not a final research cutoff, community-approved dataset or exhaustive response search.",
+  "rosterNote": "This is a non-exhaustive source-reading roster, not a census of Asian-American politicians or a list of everyone expected to respond. Research and verification are continuing. Selected ancestry fields come from the explicit Ethnicity field of the AAUC 2025 registry, attributed by AAUC to APAICS; that field is not evidence of present office. Office and jurisdiction checks have separate, newer sources. Membership, name, appearance, birthplace and a spouse's ancestry are not ancestry evidence. National offices are not assigned to a state by birthplace. Former status refers to a particular listed role; historical campaigns and incoming terms are not current incumbencies.",
+  "researchBatches": [
+    {
+      "id": "ny-checkpoint-2026-12-07-1",
+      "stage": "partial-checkpoint",
+      "researchedOn": "2026-12-07",
+      "packetSha256": "a551dc86458942a4568c7a6a61ee2b11f6fefa8fd9e9531aff9f117f9fc83342",
+      "profileIds": [
+        "stephen-t-chan",
+        "john-liu",
+        "mark-levine",
+        "william-colton",
+        "nicole-malliotakis"
+      ],
+      "eventIds": [
+        "menin-dec4-primary-statement",
+        "hochul-dec5-condolences",
+        "chan-dec3-statement-version",
+        "malliotakis-dec7-federal-letter",
+        "gonzalez-dec7-murder-indictment",
+        "gonzalez-dec7-juvenile-law-request",
+        "liu-dec5-rally-attendance",
+        "levine-dec5-rally-attendance",
+        "williams-dec5-rally-attendance",
+        "colton-dec5-rally-organizing",
+        "meng-dec5-rally-speech",
+        "chu-dec7-primary-statement"
+      ],
+      "upgradedEventIds": [
+        "gonzalez-dec4-statement",
+        "gonzalez-dec4-commitment"
+      ],
+      "sourceIds": [
+        "nyc-menin-statement-dec4",
+        "ny-hochul-x-dec5",
+        "yahoo-liang-remembrance-dec7",
+        "ny-chan-statement-version-dec3",
+        "ny-malliotakis-letter-dec7",
+        "gothamist-charges-dec7",
+        "worldjournal-rally-dec6",
+        "singtao-rally-dec6",
+        "ny-meng-x-dec5",
+        "chu-house-statement-dec7",
+        "brooklyn-da-statement-dec4-primary",
+        "ny-chan-bio-2026",
+        "ny-liu-office-2026",
+        "ny-senate-aapi-election-2026",
+        "nyc-comptroller-office-2026",
+        "ny-assembly-directory-2026",
+        "ny-colton-bio-2026"
+      ],
+      "note": "Integrated a coherent partial evidence packet snapshot by stable identifiers after re-reading its sources. Research continues; no negative-response searches or human/community approval are implied. Chan's inspected edited wording is dated December 3, not backdated to November 26. Attendance is not treated as speech, requests are not completed investigations, and future terms are not December incumbencies."
+    }
+  ]
 }

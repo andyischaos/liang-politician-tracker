@@ -18,7 +18,9 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md) for the short maintainer review process 
 
 ## What the starting data means
 
-The source-backed starter contains 41 politicians associated with eleven states plus national roles, 16 sourced entries for 10 politicians, and 31 politicians whose responses are not yet researched. It is not an exhaustive roster, a ranking or a list of people proved silent.
+The source-backed roster contains 46 politicians associated with eleven states plus national roles, 28 sourced entries for 18 politicians, and 28 politicians whose responses are not yet researched. It is not an exhaustive roster, a ranking or a list of people proved silent.
+
+The first partial New York checkpoint adds five profiles, twelve statement/action entries and original-source upgrades for two existing entries. It remains ongoing assisted research—not a final cutoff or community-approved dataset. Stable identifiers and checkpoint provenance are kept in the source data. Menin's December 4 statement predates her rally attendance; Chan's inspected December 3 edited text is not backdated to the page's initial November 26 publication.
 
 The state map goes from gray to yellow according to the number of **distinct politicians with a sourced public statement** in the current search/filter view. Each person counts once per represented jurisdiction, not once per post. An entry about an action or commitment counts only when the cited evidence explicitly includes public remarks; attendance alone does not count. Zero is not evidence of silence.
 

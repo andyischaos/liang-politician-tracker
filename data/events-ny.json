@@ -1,0 +1,240 @@
+[
+  {
+    "id": "menin-dec4-primary-statement",
+    "personId": "julie-menin",
+    "date": "2026-12-04",
+    "dateBasis": "new-york",
+    "dateNote": "Date printed on the official New York City Council statement. No exact publication or speaking time is supplied. This predates the separately documented December 5 rally attendance.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": ["statement", "accountability"],
+    "title": "Issued condolences and called for justice and safer travel",
+    "summary": "Menin mourned Liang, recognized fear in immigrant and Asian communities, expressed solidarity, and called for justice and improved public safety. Her reference to the next day's rally is not by itself proof of attendance.",
+    "evidence": "primary",
+    "sourceIds": ["nyc-menin-statement-dec4"],
+    "originalUrl": "https://council.nyc.gov/press/2026/12/04/3409/",
+    "review": {
+      "checkedOn": "2026-12-07",
+      "reviewer": "Copilot-assisted NY research checkpoint and primary-source re-reading",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "hochul-dec5-condolences",
+    "personId": "kathy-hochul",
+    "date": "2026-12-05",
+    "dateBasis": "source-date",
+    "dateNote": "Yahoo explicitly identifies the X post as December 5. Original X text was read, but its extraction did not expose a timestamp or display timezone. No exact time or independently observed New York posting date is claimed.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": ["statement", "accountability"],
+    "title": "Mourned Liang and called for justice",
+    "summary": "Hochul expressed sympathy for Liang's family and the marchers, recognized Asian-American grief and anger, and said Liang and his family deserved justice.",
+    "evidence": "primary",
+    "sourceIds": ["ny-hochul-x-dec5", "yahoo-liang-remembrance-dec7"],
+    "originalUrl": "https://x.com/GovKathyHochul/status/2129340948458926555",
+    "review": {
+      "checkedOn": "2026-12-07",
+      "reviewer": "Copilot-assisted NY research checkpoint; original post text and corroborating reporting read",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "chan-dec3-statement-version",
+    "personId": "stephen-t-chan",
+    "date": "2026-12-03",
+    "dateBasis": "source-date",
+    "dateNote": "This records the inspected version explicitly marked Edited December 03, 2026. The page labels its initial publication November 26 but the present wording includes later developments. Do not backdate that edited content to November 26 or treat December 3 as a proven first-speaking date. Exact edit time and timezone are not supplied.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": ["statement", "accountability"],
+    "title": "Edited statement version called for accountability and an investigation",
+    "summary": "In the inspected December 3 version, Chan's office called for accountability, requested investigation of possible anti-Asian targeting, advocated transit patrols and offered family support. These are demands and an offer, not completed services or an established motive. The offered support is not categorized as delivered family assistance.",
+    "evidence": "primary",
+    "sourceIds": ["ny-chan-statement-version-dec3"],
+    "originalUrl": "https://www.nysenate.gov/newsroom/press-releases/2026/stephen-t-chan/statement-office-state-senator-stephen-t-chan-fort",
+    "review": {
+      "checkedOn": "2026-12-07",
+      "reviewer": "Copilot-assisted NY research checkpoint; edited official HTML version re-read",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "malliotakis-dec7-federal-letter",
+    "personId": "nicole-malliotakis",
+    "date": "2026-12-07",
+    "dateBasis": "new-york",
+    "dateNote": "The official release dated December 7 reports that a letter was sent. No exact sending time is supplied. The linked letter attachment and independent delivery confirmation were not inspected.",
+    "kind": "action",
+    "publicStatement": true,
+    "actions": ["accountability", "official-action"],
+    "title": "Office reported sending a letter requesting federal examination of the case",
+    "summary": "Malliotakis's office reported sending the U.S. Attorney a letter requesting an independent federal investigation and consideration of possible charges, including possible hate-crime and transit-related charges. The documented action is the office's reported letter and request, not an opened investigation, brought charge, finding about motive or verdict.",
+    "evidence": "primary",
+    "sourceIds": ["ny-malliotakis-letter-dec7", "gothamist-charges-dec7"],
+    "originalUrl": "https://malliotakis.house.gov/media/press-releases/malliotakis-calls-federal-charges-against-jie-cai-liangs-attackers-his-murder",
+    "review": {
+      "checkedOn": "2026-12-07",
+      "reviewer": "Copilot-assisted NY research checkpoint; official release and corroborating report re-read",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "gonzalez-dec7-murder-indictment",
+    "personId": "eric-gonzalez",
+    "date": "2026-12-07",
+    "dateBasis": "new-york",
+    "dateNote": "Gothamist's same-day report attributes the announcement to a Monday news conference in New York. Its article publication and modification times are not adopted as the conference time.",
+    "kind": "action",
+    "publicStatement": true,
+    "actions": ["official-action"],
+    "title": "Announced a grand-jury murder indictment",
+    "summary": "Gothamist reported that Gonzalez announced a grand-jury indictment of the oldest juvenile defendant on second-degree murder, manslaughter and assault charges. This is a new procedural development beyond the December 4 commitment to seek upgraded charges, not a finding of guilt. The separate Family Court prosecution is not attributed to the district attorney.",
+    "evidence": "reported",
+    "sourceIds": ["gothamist-charges-dec7"],
+    "review": {
+      "checkedOn": "2026-12-07",
+      "reviewer": "Copilot-assisted NY research checkpoint and full report re-reading",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "gonzalez-dec7-juvenile-law-request",
+    "personId": "eric-gonzalez",
+    "date": "2026-12-07",
+    "dateBasis": "new-york",
+    "dateNote": "Gothamist attributes this separate policy request to its Monday news-conference coverage. No exact speaking time is supplied.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": ["statement"],
+    "title": "Requested changes to prosecution laws for serious juvenile violence",
+    "summary": "Gothamist reported that Gonzalez called on state lawmakers to change laws governing prosecution of children accused of serious violent crimes. This records a policy request alongside the charging announcement, not enacted legislation or a completed reform.",
+    "evidence": "reported",
+    "sourceIds": ["gothamist-charges-dec7"],
+    "review": {
+      "checkedOn": "2026-12-07",
+      "reviewer": "Copilot-assisted NY research checkpoint and full report re-reading",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "liu-dec5-rally-attendance",
+    "personId": "john-liu",
+    "date": "2026-12-05",
+    "dateBasis": "new-york",
+    "dateNote": "World Journal, published December 6, explicitly identifies the New York rally as December 5. No individual arrival or speaking time is supplied.",
+    "kind": "action",
+    "publicStatement": false,
+    "actions": ["rally"],
+    "title": "Attended the memorial rally",
+    "summary": "World Journal named State Senator John Liu among the elected officials attending the December 5 memorial rally. The cited passage does not establish a speech or its content, so this attendance alone does not count on the spoken-up map.",
+    "evidence": "reported",
+    "sourceIds": ["worldjournal-rally-dec6"],
+    "review": {
+      "checkedOn": "2026-12-07",
+      "reviewer": "Copilot-assisted NY research checkpoint; Chinese-language report re-read",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "levine-dec5-rally-attendance",
+    "personId": "mark-levine",
+    "date": "2026-12-05",
+    "dateBasis": "new-york",
+    "dateNote": "World Journal explicitly dates the New York rally December 5; the article was published the following morning. No individual arrival or speaking time is established.",
+    "kind": "action",
+    "publicStatement": false,
+    "actions": ["rally"],
+    "title": "Attended the memorial rally",
+    "summary": "World Journal named City Comptroller Mark Levine among the elected officials attending the memorial rally. The passage supplies no speech; attendance alone does not count as a public statement.",
+    "evidence": "reported",
+    "sourceIds": ["worldjournal-rally-dec6"],
+    "review": {
+      "checkedOn": "2026-12-07",
+      "reviewer": "Copilot-assisted NY research checkpoint; report and current official office page re-read",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "williams-dec5-rally-attendance",
+    "personId": "jumaane-williams",
+    "date": "2026-12-05",
+    "dateBasis": "new-york",
+    "dateNote": "World Journal explicitly identifies the New York rally as December 5. The article does not establish an individual speaking time.",
+    "kind": "action",
+    "publicStatement": false,
+    "actions": ["rally"],
+    "title": "Attended the memorial rally",
+    "summary": "World Journal named Public Advocate Jumaane Williams among the elected officials attending the memorial rally. This is distinct from his December 4 official statement; no additional speech is inferred from attendance.",
+    "evidence": "reported",
+    "sourceIds": ["worldjournal-rally-dec6"],
+    "review": {
+      "checkedOn": "2026-12-07",
+      "reviewer": "Copilot-assisted NY research checkpoint; Chinese-language report re-read",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "colton-dec5-rally-organizing",
+    "personId": "william-colton",
+    "date": "2026-12-05",
+    "dateBasis": "new-york",
+    "dateNote": "World Journal identifies the December 5 rally and its organizers. This is the event date, not a known start date for organizing work or an exact speaking time.",
+    "kind": "action",
+    "publicStatement": false,
+    "actions": ["rally"],
+    "title": "Reported as a co-organizer of the memorial march",
+    "summary": "World Journal identified Assemblymember William Colton as a co-organizer of the December 5 memorial rally and march alongside Susan Zhuang and other local figures. No particular speech is attributed here, and generic attendance is not added as a duplicate event.",
+    "evidence": "reported",
+    "sourceIds": ["worldjournal-rally-dec6"],
+    "review": {
+      "checkedOn": "2026-12-07",
+      "reviewer": "Copilot-assisted NY research checkpoint; report and official member directory re-read",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "meng-dec5-rally-speech",
+    "personId": "grace-meng",
+    "date": "2026-12-05",
+    "dateBasis": "new-york",
+    "dateNote": "World Journal and Sing Tao explicitly date the New York rally December 5. Original X text says Today, but its extraction did not expose a timestamp. No rally start time is assigned to Meng's individual remarks.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": ["statement", "rally"],
+    "title": "Spoke at the memorial rally and advocated safety resources",
+    "summary": "Meng spoke at the memorial rally and advocated resources for public safety, language services and violence prevention. Her original X recap mourned Liang, recognized immigrants' fears on the subway, and explicitly said the attack's hate-crime status was not yet known. One combined entry records the rally remarks and recap rather than counting them as duplicate reactions.",
+    "evidence": "primary",
+    "sourceIds": [
+      "ny-meng-x-dec5",
+      "worldjournal-rally-dec6",
+      "singtao-rally-dec6"
+    ],
+    "originalUrl": "https://x.com/RepGraceMeng/status/2129326704438980941",
+    "review": {
+      "checkedOn": "2026-12-07",
+      "reviewer": "Copilot-assisted NY research checkpoint; original post text and two full reports re-read",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "chu-dec7-primary-statement",
+    "personId": "judy-chu",
+    "date": "2026-12-07",
+    "dateBasis": "new-york",
+    "dateNote": "Date printed on the official House release issued in Washington, D.C. No exact release or speaking time is supplied.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": ["statement", "accountability"],
+    "title": "Condemned the killing and called for a thorough investigation",
+    "summary": "Chu mourned Liang, expressed solidarity with the family and marchers, and called for a thorough investigation, accountability and opposition to anti-Asian hate. Solidarity with the New York march is not treated as attendance.",
+    "evidence": "primary",
+    "sourceIds": ["chu-house-statement-dec7"],
+    "originalUrl": "https://chu.house.gov/media-center/press-releases/rep-chus-statement-death-jie-cai-jacky-liang",
+    "review": {
+      "checkedOn": "2026-12-07",
+      "reviewer": "Copilot-assisted NY research checkpoint; incidental official House statement re-read",
+      "humanReviewed": false
+    }
+  }
+]

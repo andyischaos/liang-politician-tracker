@@ -8,9 +8,14 @@ import {
   type DataPoint,
 } from "../shared/private-review";
 import { regions } from "../src/lib/regions";
-import starterEvents from "../data/events.json";
+import initialEvents from "../data/events.json";
+import newYorkEvents from "../data/events-ny.json";
 import starterPeople from "../data/people.json";
 import morePeople from "../data/people-extra.json";
+import newYorkPeople from "../data/people-ny.json";
+
+const starterEvents = [...initialEvents, ...newYorkEvents];
+const allStarterPeople = [...starterPeople, ...morePeople, ...newYorkPeople];
 
 export interface Env {
   DB: D1Database;
@@ -300,9 +305,7 @@ async function submit(request: Request, env: Env) {
     const starter =
       targetId &&
       (starterEvents.some((event) => event.id === targetId) ||
-        [...starterPeople, ...morePeople].some(
-          (person) => `profile-${person.id}` === targetId,
-        ));
+        allStarterPeople.some((person) => `profile-${person.id}` === targetId));
     const communityProfile = targetId?.startsWith("profile-")
       ? await env.DB.prepare(
           "SELECT id FROM submissions WHERE politician_id=? AND state='admitted' AND kind='datapoint' LIMIT 1",
