@@ -7,7 +7,7 @@ import {
   RefreshCw,
 } from "lucide-react";
 import type {
-  DataPoint,
+  ApprovalData,
   ModerationItem,
   PublishedData,
 } from "../../shared/private-review";
@@ -78,7 +78,7 @@ function ModerationEntry({
       );
       return;
     }
-    let approval: DataPoint | undefined;
+    let approval: ApprovalData | undefined;
     try {
       if (action === "approve" && draft) approval = draftToApproval(draft);
     } catch (error) {

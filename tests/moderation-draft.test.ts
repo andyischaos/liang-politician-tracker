@@ -47,6 +47,7 @@ describe("five-question visitor intake and moderator-only enrichment", () => {
     expect(draft.level).toBe("");
     expect(draft.asOf).toBe("");
     expect(draft.identityCategory).toBe("unverified");
+    expect(draft.showAsianTag).toBe(false);
     expect(draft.date).toBe("2026-12-05");
     expect(draft.time).toBe("");
     expect(draft.timeZone).toBe("");
@@ -61,6 +62,10 @@ describe("five-question visitor intake and moderator-only enrichment", () => {
     );
     expect(draft.time).toBe("");
     expect(draft.dateBasis).toBe("source-date");
+    expect(draft.showAsianTag).toBe(true);
+    expect(
+      draftToApproval({ ...draft, showAsianTag: false }).showAsianTag,
+    ).toBe(false);
   });
   it("retains omitted existing NY profiles for moderator enrichment", () => {
     const draft = initialApprovalDraft(item("alec-brook-krasny"), dataset);

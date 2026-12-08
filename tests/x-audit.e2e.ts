@@ -21,7 +21,7 @@ test("omitted NY profiles stay out of public search but remain available for dir
   ).toHaveCount(1);
 });
 
-test("the audit's AOC and undated Jayapal responses and Wahab office correction render honestly", async ({
+test("the audit's dated and undated responses remain visible, with retained office evidence accessible directly", async ({
   page,
 }) => {
   await page.goto("./");
@@ -45,11 +45,11 @@ test("the audit's AOC and undated Jayapal responses and Wahab office correction 
   await expect(card.locator(".timing-unknown")).toHaveText("Date unknown");
   await expect(card.locator("time")).toHaveCount(0);
   await search.fill("Aisha Wahab");
-  await expect(card.locator(".person-office")).toHaveText(
+  await expect(card).toHaveCount(0);
+  await page.goto("./#person=aisha-wahab");
+  await expect(page.getByRole("dialog")).toContainText(
     "U.S. Representative · CA-14",
   );
-  await expect(card.locator(".descent-tag")).toHaveText("Identity unverified");
-  await page.getByRole("link", { name: "Aisha Wahab", exact: true }).click();
   await page.getByRole("dialog").locator(".office-details summary").click();
   await expect(page.getByRole("dialog")).toContainText("Former office");
   await expect(page.getByRole("dialog")).toContainText(

@@ -6,7 +6,6 @@ import {
   isoDate,
   personSchema,
   searchReviewSchema,
-  type Office,
   type Person,
 } from "../src/lib/schema";
 import {
@@ -19,6 +18,7 @@ import {
   statementCounts,
   statementColor,
   isInPublicDirectory,
+  hasAsianTag,
 } from "../src/lib/tracker";
 import states from "../src/assets/us-states.json";
 import { fipsToRegion } from "../src/lib/regions";
@@ -93,6 +93,7 @@ describe("directory filtering", () => {
       ...original,
       id,
       name,
+      showAsianTag: true,
       offices: regions.map((region) => ({ ...original.offices[0], region })),
     });
     const people = [
@@ -115,7 +116,7 @@ describe("directory filtering", () => {
       ).map((person) => person.id),
     ).toEqual(["ny-a", "ny-b"]);
   });
-  it("combines response, state, descent and office filters", () => {
+  it("combines response, state, display and office filters", () => {
     const matches = filterPeople(
       dataset.people,
       {
@@ -131,10 +132,7 @@ describe("directory filtering", () => {
     expect(matches.map((person) => person.id).sort()).toEqual([
       "julie-won",
       "linda-lee",
-      "shahana-hanif",
-      "shekar-krishnan",
       "susan-zhuang",
-      "zohran-kwame-mamdani",
     ]);
   });
   it("does not satisfy state and level from different offices", () => {
@@ -154,12 +152,16 @@ describe("directory filtering", () => {
     expect(nonAsian.some((person) => person.id === "hakeem-jeffries")).toBe(
       false,
     );
+    const campaign = {
+      ...dataset.people.find((person) => person.id === "nikki-haley")!,
+      showAsianTag: true,
+    };
     const campaigns = filterPeople(
-      dataset.people,
+      [campaign],
       { ...emptyFilters, officeStatus: "candidate" },
       dataset,
     );
-    expect(campaigns.some((person) => person.id === "nikki-haley")).toBe(true);
+    expect(campaigns).toEqual([campaign]);
     expect(
       campaigns.every((person) =>
         person.offices.some((office) => office.status === "past-candidate"),
@@ -186,125 +188,115 @@ describe("directory filtering", () => {
     ).toBe("zohran-kwame-mamdani");
   });
 });
-describe("New York public-directory scope", () => {
-  const member = (
-    id: string,
-    category: Person["identity"]["category"],
-    region = "NY",
-    office: Partial<Office> = {},
-  ) =>
+describe("individual display flags and public membership", () => {
+  const member = (id: string, showAsianTag?: boolean): Person =>
     personSchema.parse({
       ...dataset.people[0],
       id,
-      name: `Scope fixture ${id}`,
-      identity: {
-        ...dataset.people.find((person) => person.id === "donald-trump")!
-          .identity,
-        category,
-      },
-      offices: [
-        {
-          ...dataset.people[0].offices[0],
-          title: "Test-only local office",
-          region,
-          seniorRole: undefined,
-          ...office,
-        },
-      ],
+      name: `Profile ${id}`,
+      showAsianTag,
     });
-  it.each(["non-asian", "unverified"] as const)(
-    "keeps responding lower-level %s NY officials, but omits their unresponding counterparts without deleting history",
-    (category) => {
-      const lower = member("scope-lower", category);
-      const empty = { ...dataset, people: [lower], events: [], reviews: [] };
-      expect(isInPublicDirectory(lower, empty)).toBe(false);
-      expect(filterPeople(empty.people, emptyFilters, empty)).toEqual([]);
-      expect(summarize(empty).people).toBe(0);
-      expect(empty.people).toEqual([lower]);
-      const action = {
-        ...dataset.events[0],
-        personId: lower.id,
-        kind: "action" as const,
-        publicStatement: false,
+  it.each([true, false, undefined])(
+    "uses only the explicit %s flag for the marker and matching filter",
+    (flag) => {
+      const person = member("display-fixture", flag);
+      const data = {
+        events: [{ ...dataset.events[0], personId: person.id }],
+        reviews: [],
       };
-      const responding = { ...empty, events: [action] };
+      expect(hasAsianTag(person)).toBe(flag === true);
       expect(
-        filterPeople(
-          responding.people,
-          { ...emptyFilters, response: "documented" },
-          responding,
-        ),
-      ).toEqual([lower]);
-      expect(summarize(responding)).toMatchObject({
-        people: 1,
-        documented: 1,
-        events: 1,
-      });
-      expect(statementCounts(responding, emptyFilters).NY ?? 0).toBe(0);
+        filterPeople([person], { ...emptyFilters, identity: "asian" }, data),
+      ).toEqual(flag === true ? [person] : []);
+      expect(person.identity).toEqual(dataset.people[0].identity);
       expect(
-        isInPublicDirectory(lower, { events: [{ ...action, sourceIds: [] }] }),
+        personSchema.safeParse({ ...person, showAsianTag: "true" }).success,
       ).toBe(false);
     },
   );
-  it.each(["non-asian", "unverified"] as const)(
-    "uses explicit current senior-role metadata for %s identities, not ordinary Senate/committee titles or incoming/former positions",
-    (category) => {
-      const senior = member("scope-senior", category, "NY", {
-        seniorRole: "legislative-leader",
-      });
-      expect(isInPublicDirectory(senior, { events: [] })).toBe(true);
-      for (const status of ["former", "elected"] as const) {
-        expect(
-          isInPublicDirectory(
-            { ...senior, offices: [{ ...senior.offices[0], status }] },
-            { events: [] },
-          ),
-        ).toBe(false);
-      }
-      const chair = member("scope-committee", category, "NY", {
-        title: "Test State Senator; Committee Chair",
-        level: "state",
-      });
-      expect(isInPublicDirectory(chair, { events: [] })).toBe(false);
-    },
-  );
-  it("keeps Asian NY and non-NY coverage unchanged while omitting unverified lower-level NY profiles until supported", () => {
-    const people = [
-      member("scope-hidden", "non-asian"),
-      member("scope-asian", "asian"),
-      member("scope-mixed", "asian-nhpi"),
-      member("scope-unknown", "unverified"),
-      member("scope-texas", "non-asian", "TX"),
-      member("scope-unknown-texas", "unverified", "TX"),
+  it("keeps flagged profiles without responses and sourced responders without flags, with no office or factual-category bypass", () => {
+    const flagged = member("flagged", true);
+    const responder = member("responder");
+    const neither = member("neither", false);
+    const events = [
+      {
+        ...dataset.events[0],
+        personId: responder.id,
+        date: null,
+        kind: "action" as const,
+        publicStatement: false,
+      },
     ];
-    const data = { ...dataset, people, events: [], reviews: [] };
-    const result = filterPeople(people, emptyFilters, data);
-    expect(result.map((person) => person.id).sort()).toEqual([
-      "scope-asian",
-      "scope-mixed",
-      "scope-texas",
-      "scope-unknown-texas",
+    const people = [flagged, responder, neither];
+    const data = { ...dataset, people, events, reviews: [] };
+    expect(filterPeople(people, emptyFilters, data)).toEqual([
+      flagged,
+      responder,
     ]);
-    expect(summarize(data)).toMatchObject({
-      people: 4,
-      unresearched: 4,
-      regions: 2,
-    });
     expect(
-      filterPeople(people, { ...emptyFilters, query: "scope-hidden" }, data),
+      filterPeople(people, { ...emptyFilters, identity: "asian" }, data),
+    ).toEqual([flagged]);
+    expect(
+      filterPeople(people, { ...emptyFilters, response: "documented" }, data),
+    ).toEqual([responder]);
+    expect(
+      filterPeople(people, { ...emptyFilters, query: neither.name }, data),
     ).toEqual([]);
+    expect(summarize(data)).toMatchObject({
+      people: 2,
+      documented: 1,
+      unresearched: 1,
+      events: 1,
+    });
+    expect(statementCounts(data, emptyFilters).NY ?? 0).toBe(0);
+    for (const region of ["NY", "TX", "US"]) {
+      const senior = {
+        ...neither,
+        offices: [
+          {
+            ...neither.offices[0],
+            region,
+            title: "Fixture senior office",
+            seniorRole: "congress" as const,
+          },
+        ],
+      };
+      expect(senior.identity.category).toBe("asian");
+      expect(isInPublicDirectory(senior, data)).toBe(false);
+    }
+    expect(data.people).toHaveLength(3);
+    expect(data.events).toEqual(events);
+  });
+  it("restores omitted profiles when a flag or sourced response is added, but not from unsourced entries", () => {
+    const person = member("restore-fixture");
+    expect(isInPublicDirectory(person, { events: [] })).toBe(false);
+    const response = { ...dataset.events[0], personId: person.id, date: null };
     expect(
-      filterPeople(people, { ...emptyFilters, identity: "asian" }, data).map(
-        (person) => person.id,
-      ),
-    ).toEqual(["scope-asian", "scope-mixed"]);
-    const unknown = people.find((person) => person.id === "scope-unknown")!;
-    expect(unknown.identity.category).toBe("unverified");
-    const restored = {
-      ...unknown,
-      identity: { ...unknown.identity, category: "asian" as const },
-    };
-    expect(isInPublicDirectory(restored, data)).toBe(true);
+      isInPublicDirectory(person, { events: [{ ...response, sourceIds: [] }] }),
+    ).toBe(false);
+    expect(
+      responseStatus(person.id, {
+        events: [{ ...response, sourceIds: [] }],
+        reviews: [],
+      }),
+    ).toBe("not-researched");
+    expect(isInPublicDirectory(person, { events: [response] })).toBe(true);
+    expect(
+      isInPublicDirectory({ ...person, showAsianTag: true }, { events: [] }),
+    ).toBe(true);
+    expect(person.showAsianTag).toBeUndefined();
+  });
+  it("uses the populated stored flags consistently for every display-filter result", () => {
+    const marked = dataset.people.filter(hasAsianTag);
+    expect(marked.length).toBeGreaterThan(0);
+    const filtered = filterPeople(
+      dataset.people,
+      { ...emptyFilters, identity: "asian" },
+      dataset,
+    );
+    expect(new Set(filtered.map((person) => person.id))).toEqual(
+      new Set(marked.map((person) => person.id)),
+    );
   });
 });
 describe("map and GitHub fallback", () => {

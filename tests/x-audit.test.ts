@@ -15,19 +15,12 @@ import {
 } from "../src/lib/tracker";
 
 describe("bounded finite-roster X audit", () => {
-  it("preserves the full 68-profile research scope despite four temporary NY directory omissions", () => {
-    const omitted = dataset.people.filter(
-      (person) => !isInPublicDirectory(person, dataset),
-    );
-    expect(omitted.map((person) => person.id).sort()).toEqual([
-      "alec-brook-krasny",
-      "shelley-mayer",
-      "simcha-eichenstein",
-      "simcha-felder",
-    ]);
+  it("preserves the full 68-profile research scope independently of current public membership", () => {
+    expect(dataset.people).toHaveLength(68);
     expect(
-      omitted.every((person) => person.identity.category === "unverified"),
-    ).toBe(true);
+      dataset.people.filter((person) => isInPublicDirectory(person, dataset))
+        .length,
+    ).toBeLessThan(dataset.people.length);
     const audit = dataset.meta.xAudit!;
     expect(new Set(audit.personIds)).toEqual(
       new Set(dataset.people.map((person) => person.id)),

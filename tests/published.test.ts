@@ -3,6 +3,7 @@ import { dataset } from "../src/lib/dataset";
 import { withPublishedData } from "../src/lib/published-dataset";
 import {
   publicDataSchema,
+  dataPointSchema,
   visitorSubmissionSchema,
 } from "../shared/private-review";
 
@@ -112,6 +113,9 @@ describe("private proposal and admitted-public data boundaries", () => {
       result.people.find((person) => person.id === original.id)!.identity,
     ).toEqual(original.identity);
     expect(
+      result.people.find((person) => person.id === original.id)!.showAsianTag,
+    ).toBe(original.showAsianTag);
+    expect(
       result.people.find((person) => person.id === original.id)!.offices[0]
         .seniorRole,
     ).toBe("congress");
@@ -129,5 +133,77 @@ describe("private proposal and admitted-public data boundaries", () => {
       result.sources.find((source) => event.sourceIds.includes(source.id))!
         .note,
     ).toContain(published.records[0].reviewNote);
+    for (const flag of [true, false, undefined]) {
+      const base = {
+        ...baseline,
+        people: baseline.people.map((person) =>
+          person.id === original.id
+            ? { ...person, showAsianTag: flag }
+            : person,
+        ),
+      };
+      expect(
+        withPublishedData(base, published).people.find(
+          (person) => person.id === original.id,
+        )!.showAsianTag,
+      ).toBe(flag ?? false);
+    }
+    const newRecord = {
+      ...published.records[0],
+      politicianId: "new-profile",
+      profile: { ...published.records[0].profile, name: "New fixture profile" },
+    };
+    const added = withPublishedData(dataset, {
+      ...published,
+      records: [newRecord],
+    }).people.find((person) => person.id === "new-profile")!;
+    expect(added.showAsianTag).toBe(false);
+    for (const flag of [true, false]) {
+      const current = withPublishedData(baseline, {
+        ...published,
+        records: [{ ...published.records[0], showAsianTag: flag }],
+      });
+      expect(
+        current.people.find((person) => person.id === original.id)!
+          .showAsianTag,
+      ).toBe(flag);
+    }
+    const approval = {
+      politicianId: newRecord.politicianId,
+      profile: newRecord.profile,
+      reaction: newRecord.reaction,
+      inclusion: newRecord.inclusion,
+    };
+    expect(dataPointSchema.safeParse(approval).success).toBe(true);
+    expect(
+      dataPointSchema.safeParse({
+        ...approval,
+        profile: { ...approval.profile, showAsianTag: true },
+      }).success,
+    ).toBe(false);
+    expect(
+      dataPointSchema.safeParse({ ...approval, showAsianTag: true }).success,
+    ).toBe(false);
+    const proposal = {
+      version: 2,
+      id: crypto.randomUUID(),
+      kind: "datapoint",
+      website: "",
+      data: {
+        name: "Fixture profile",
+        position: "Fixture office",
+        actions: ["statement"],
+        profileOnly: false,
+        when: "2026-12-05",
+        evidenceUrl: "https://example.org/evidence",
+      },
+    };
+    expect(visitorSubmissionSchema.safeParse(proposal).success).toBe(true);
+    expect(
+      visitorSubmissionSchema.safeParse({
+        ...proposal,
+        data: { ...proposal.data, showAsianTag: true },
+      }).success,
+    ).toBe(false);
   });
 });

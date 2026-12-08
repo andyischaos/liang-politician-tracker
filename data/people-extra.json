@@ -47,6 +47,7 @@
   },
   {
     "id": "derek-tran",
+    "showAsianTag": true,
     "name": "Derek Tran",
     "identity": {
       "category": "asian",
@@ -70,6 +71,7 @@
   },
   {
     "id": "dave-min",
+    "showAsianTag": true,
     "name": "Dave Min",
     "identity": {
       "category": "asian",
@@ -93,6 +95,7 @@
   },
   {
     "id": "young-kim",
+    "showAsianTag": true,
     "name": "Young Kim",
     "identity": {
       "category": "asian",
@@ -116,6 +119,7 @@
   },
   {
     "id": "mark-takano",
+    "showAsianTag": true,
     "name": "Mark Takano",
     "identity": {
       "category": "asian",
@@ -139,6 +143,7 @@
   },
   {
     "id": "ted-lieu",
+    "showAsianTag": true,
     "name": "Ted Lieu",
     "identity": {
       "category": "asian",
@@ -162,6 +167,7 @@
   },
   {
     "id": "vince-fong",
+    "showAsianTag": true,
     "name": "Vince Fong",
     "identity": {
       "category": "asian",
@@ -276,6 +282,7 @@
   },
   {
     "id": "doris-matsui",
+    "showAsianTag": true,
     "name": "Doris Matsui",
     "aliases": ["Doris O. Matsui"],
     "identity": {
@@ -300,6 +307,7 @@
   },
   {
     "id": "bobby-scott",
+    "showAsianTag": true,
     "name": "Bobby Scott",
     "aliases": ["Robert C. Scott", "Robert C. Bobby Scott"],
     "identity": {
@@ -324,6 +332,7 @@
   },
   {
     "id": "linda-lee",
+    "showAsianTag": true,
     "name": "Linda Lee",
     "identity": {
       "category": "asian",
@@ -347,6 +356,7 @@
   },
   {
     "id": "julie-won",
+    "showAsianTag": true,
     "name": "Julie Won",
     "identity": {
       "category": "asian",
@@ -485,6 +495,7 @@
   },
   {
     "id": "gene-wu",
+    "showAsianTag": true,
     "name": "Gene Wu",
     "identity": {
       "category": "asian",
@@ -508,6 +519,7 @@
   },
   {
     "id": "michelle-wu",
+    "showAsianTag": true,
     "name": "Michelle Wu",
     "identity": {
       "category": "asian",

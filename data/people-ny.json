@@ -306,6 +306,7 @@
   },
   {
     "id": "ron-kim",
+    "showAsianTag": true,
     "name": "Ron Kim",
     "aliases": [
       "Ron T. Kim"
@@ -337,6 +338,7 @@
   },
   {
     "id": "grace-lee",
+    "showAsianTag": true,
     "name": "Grace Lee",
     "identity": {
       "category": "asian",
@@ -377,6 +379,7 @@
   },
   {
     "id": "lester-chang",
+    "showAsianTag": true,
     "name": "Lester Chang",
     "identity": {
       "category": "asian",

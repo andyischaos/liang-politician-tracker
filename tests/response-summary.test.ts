@@ -1,8 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { dataset } from "../src/lib/dataset";
-import { eventSchema, type Person } from "../src/lib/schema";
+import { eventSchema } from "../src/lib/schema";
 import {
-  compactIdentityLabel,
   earliestDocumentedResponse,
   responseActionSummary,
   responseCalendarDate,
@@ -116,14 +115,5 @@ describe("per-politician card summaries", () => {
     expect(missing.note).toContain("research incomplete");
     expect(missing.earliest).toBeUndefined();
     expect(responseCardStatus("andy-kim", dataset).label).toBe("Responded");
-  });
-  it("uses short supported identity labels without converting unknown identity to not-Asian", () => {
-    const person = (id: string) =>
-      dataset.people.find((person) => person.id === id) as Person;
-    expect(compactIdentityLabel(person("andy-kim"))).toBe("Asian");
-    expect(compactIdentityLabel(person("donald-trump"))).toBe("non-Asian");
-    expect(compactIdentityLabel(person("hakeem-jeffries"))).toBe(
-      "Identity unverified",
-    );
   });
 });

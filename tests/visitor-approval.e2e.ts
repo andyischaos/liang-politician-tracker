@@ -44,6 +44,9 @@ test("a missing-politician form can be enriched in moderation and becomes a stru
     .filter({ has: page.getByRole("heading", { name, exact: true }) });
   await expect(entry).toBeVisible();
   await expect(
+    entry.getByRole("checkbox", { name: "Show Asian tag", exact: true }),
+  ).not.toBeChecked();
+  await expect(
     entry.getByRole("combobox", {
       name: "Represented state or jurisdiction",
       exact: true,
@@ -95,7 +98,7 @@ test("a missing-politician form can be enriched in moderation and becomes a stru
   const card = page.locator(".politician-row");
   await expect(card).toHaveCount(1);
   await expect(card.locator(".response-badge")).toHaveText("Responded");
-  await expect(card.locator(".descent-tag")).toHaveText("Identity unverified");
+  await expect(card.locator(".asian-marker, .descent-tag")).toHaveCount(0);
   await expect(card.locator(".card-action-summary")).toContainText(
     "Personal / substantive post",
   );
@@ -107,6 +110,11 @@ test("a missing-politician form can be enriched in moderation and becomes a stru
   const admitted = await (
     await fetch("http://127.0.0.1:8787/v1/public")
   ).json();
+  expect(
+    admitted.records.find(
+      (record: { profile: { name: string } }) => record.profile.name === name,
+    ).showAsianTag,
+  ).toBe(false);
   expect(
     admitted.records.find(
       (record: { profile: { name: string } }) => record.profile.name === name,

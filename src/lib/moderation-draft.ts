@@ -1,6 +1,6 @@
 import {
-  dataPointSchema,
-  type DataPoint,
+  approvalDataSchema,
+  type ApprovalData,
   type ModerationItem,
 } from "../../shared/private-review";
 import {
@@ -25,6 +25,7 @@ export type ApprovalDraft = {
   campaignYear: string;
   inclusion: string;
   profileOnly: boolean;
+  showAsianTag: boolean;
   actions: ResponseAction[];
   kind: string;
   publicStatement: boolean;
@@ -85,6 +86,7 @@ export function initialApprovalDraft(
     profileOnly: approval
       ? !approval.reaction
       : (simple?.profileOnly ?? !reaction),
+    showAsianTag: approval?.showAsianTag ?? person?.showAsianTag ?? false,
     actions: [...actions],
     kind:
       reaction?.kind ??
@@ -112,9 +114,10 @@ export function initialApprovalDraft(
     replacesId: approval?.replacesId ?? submission.data.replacesId ?? "",
   };
 }
-export function draftToApproval(draft: ApprovalDraft): DataPoint {
-  const result = dataPointSchema.safeParse({
+export function draftToApproval(draft: ApprovalDraft): ApprovalData {
+  const result = approvalDataSchema.safeParse({
     politicianId: draft.politicianId || undefined,
+    showAsianTag: draft.showAsianTag,
     replacesId: draft.profileOnly ? undefined : draft.replacesId || undefined,
     profile: {
       name: draft.name,

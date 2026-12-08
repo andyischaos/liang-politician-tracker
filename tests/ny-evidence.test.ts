@@ -120,10 +120,10 @@ describe("partial New York evidence checkpoint", () => {
       34,
     );
     const totals = summarize(dataset);
-    expect(totals.people).toBe(64);
+    expect(totals.people).toBe(50);
     expect(totals.documented).toBe(37);
     expect(totals.unresearched).toBe(0);
-    expect(totals.researchIncomplete).toBe(27);
+    expect(totals.researchIncomplete).toBe(13);
     expect(totals.events).toBe(55);
   });
 });

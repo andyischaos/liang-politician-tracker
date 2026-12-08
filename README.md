@@ -6,9 +6,7 @@ A community-built record of politicians' public responses to the death of Jacky 
 
 The desktop overview puts Liang's portrait, the project's purpose, the **Check your politicians** map and at least two complete default politician cards in the first viewport at 1280x720 and larger reference sizes. Response status and action badges share one wrapping row. On mobile the order is introduction, politician list, map, then contributions, with normal page scrolling.
 
-The directory keeps search and two visible independent toggles: **Asian only** and **Responded only**. Relevant New York officeholders come first, then everyone else; each group is alphabetical by displayed name. Click anywhere on a card for the full sourced profile. The smaller background badge is subordinate to response status; unverified ancestry never defaults to non-Asian.
-
-New York profiles appear in the public directory when they have sourced **Asian heritage**, a **documented response/action**, or an explicitly sourced **current senior role** (Congress, statewide/NYC citywide office, borough president or legislative leadership). Lower-level ancestry-unverified NY profiles with no recorded response are temporarily omitted—not relabeled non-Asian or proved silent. Source/history records, direct submissions and moderator access are retained; supporting heritage or response evidence can restore visibility. Non-NY coverage is unchanged. Public totals, search and map membership use the same inclusion rule.
+The directory keeps search and two visible independent toggles: **Asian only** and **Responded only**. Relevant New York officeholders come first, then everyone else; each group is alphabetical by displayed name. Click anywhere on a card for the full sourced profile.
 
 ## Contribute without coding
 
@@ -24,7 +22,7 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md) for the short maintainer review process 
 
 ## What the starting data means
 
-The retained source-history roster contains 68 politicians associated with thirteen states plus national roles. Under the NY visibility rule, the public starter directory currently includes 64 profiles, 55 sourced entries for 37 politicians, and 27 profiles without response entries whose searches remain incomplete. Live totals also include separately admitted community records. This is not an exhaustive roster, a ranking or a list of people proved silent.
+The retained source-history roster contains 68 politicians associated with thirteen states plus national roles. The public starter directory currently includes 50 profiles, 55 sourced entries for 37 politicians, and 13 profiles without response entries whose searches remain incomplete. Live totals also include separately admitted community records. This is not an exhaustive roster, a ranking or a list of people proved silent.
 
 The completed bounded New York batch was researched through **December 7, 2026, 10:16:47 PM New York time**. Relative to the earlier checkpoint, it adds 20 profiles, 23 dated entries, two documented statements with unknown dates, and 35 actual source-review logs. The earlier five profiles/twelve entries are not imported twice. Two reported incoming officeholders remain held pending independent election-status verification. Stable identifiers, source-packet hashes and holds are retained; human review is still pending.
 

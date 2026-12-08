@@ -2,10 +2,11 @@ import { z } from "zod";
 import { Temporal } from "@js-temporal/polyfill";
 import {
   decisionSchema,
-  dataPointSchema,
+  approvalDataSchema,
   storedSubmissionSchema,
   type ModerationItem,
   type DataPoint,
+  type ApprovalData,
 } from "../shared/private-review";
 import { regions } from "../src/lib/regions";
 import initialEvents from "../data/events.json";
@@ -218,9 +219,9 @@ function occurrence(data: DataPoint) {
     );
   }
 }
-function approvedData(value: Row): DataPoint | null {
+function approvedData(value: Row): ApprovalData | null {
   if (value.approval_json)
-    return dataPointSchema.parse(JSON.parse(value.approval_json));
+    return approvalDataSchema.parse(JSON.parse(value.approval_json));
   const legacy = storedSubmissionSchema.parse(JSON.parse(value.payload_json));
   return legacy.kind === "datapoint" && !("version" in legacy)
     ? legacy.data

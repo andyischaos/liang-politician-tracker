@@ -1,6 +1,6 @@
 import { responseActions } from "../../shared/response-actions";
 import type { ResponseAction } from "../../shared/response-actions";
-import type { Dataset, Person, ResponseEvent } from "./schema";
+import type { Dataset, ResponseEvent } from "./schema";
 import { latestSearch } from "./tracker";
 
 const newYork = "America/New_York";
@@ -72,17 +72,6 @@ export function responseActionSummary(
       },
     ];
   });
-}
-export function compactIdentityLabel(person: Person): string {
-  if (
-    person.identity.category === "asian" ||
-    person.identity.category === "asian-nhpi"
-  )
-    return "Asian";
-  if (person.identity.category === "non-asian") return "non-Asian";
-  return person.identity.category === "nhpi"
-    ? "NH/PI · Asian status unverified"
-    : "Identity unverified";
 }
 export function responseTiming(
   event: ResponseEvent,

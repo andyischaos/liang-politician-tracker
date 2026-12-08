@@ -313,6 +313,15 @@ test("five-question proposals need moderator enrichment, and only the enriched s
       evidenceUrl: `https://example.org/private-intake-${id}`,
     },
   };
+  expect(
+    (
+      await post("/v1/submissions", {
+        ...proposal,
+        id: crypto.randomUUID(),
+        data: { ...proposal.data, showAsianTag: true },
+      })
+    ).status,
+  ).toBe(400);
   expect((await post("/v1/submissions", proposal)).status).toBe(201);
   expect((await fetch(`${API}/v1/moderation`)).status).toBe(401);
   expect(await (await fetch(`${API}/v1/public`)).text()).not.toContain(id);
@@ -335,6 +344,7 @@ test("five-question proposals need moderator enrichment, and only the enriched s
     ).status,
   ).toBe(400);
   const approval = {
+    showAsianTag: true,
     profile: {
       name: proposal.data.name,
       office: proposal.data.position,
@@ -362,6 +372,16 @@ test("five-question proposals need moderator enrichment, and only the enriched s
     inclusion:
       "Local isolated test profile enriched only by an authenticated moderator.",
   };
+  expect(
+    (
+      await post("/v1/submissions", {
+        id: crypto.randomUUID(),
+        kind: "datapoint",
+        website: "",
+        data: approval,
+      })
+    ).status,
+  ).toBe(400);
   const invalid = structuredClone(approval);
   invalid.profile.region = "";
   expect(
@@ -399,6 +419,7 @@ test("five-question proposals need moderator enrichment, and only the enriched s
   );
   expect(record.profile.region).toBe("CA");
   expect(record.profile.identityCategory).toBe("unverified");
+  expect(record.showAsianTag).toBe(true);
   expect(record.occurredAt).toBeNull();
   expect(record.reaction.actions).toEqual(["statement", "meeting"]);
   expect(JSON.stringify(record)).not.toContain(proposal.data.evidenceUrl);

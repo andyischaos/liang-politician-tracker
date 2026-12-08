@@ -101,6 +101,12 @@ for (const viewport of [
       await document.fonts.ready;
     });
     await expect(page).toHaveTitle("Liang's politician tracker");
+    await expect(page.locator("h1")).toHaveText(
+      "A public record of politicians’ responses on the murder of Jacky Jie Cai Liang",
+    );
+    await expect(page.locator(".civic-stance strong")).toHaveText(
+      "We ask public officials for accountability because serving the public is their responsibility.",
+    );
     await expect(page.locator(".portrait figcaption")).toContainText(
       "In loving memory",
     );
@@ -441,14 +447,14 @@ test("a visitor can save a direct form while its content stays out of the public
   await expect(page.getByLabel("When?", { exact: true })).toHaveCount(0);
 });
 
-test("politician cards show supported short identities, structured actions and fixed timing colors", async ({
+test("politician cards show optional name markers, structured actions and fixed timing colors", async ({
   page,
 }) => {
   await page.goto("./");
   const search = page.getByLabel("Search politicians or offices");
   await search.fill("Andy Kim");
   let card = page.locator(".politician-row");
-  await expect(card.locator(".descent-tag")).toHaveText("Asian");
+  await expect(card.locator("h3 .asian-marker")).toHaveText("Asian");
   await expect(card.locator(".response-badge")).toHaveText("Responded");
   await expect(card.locator(".card-action-summary")).toContainText(
     "Public statement",
@@ -460,7 +466,7 @@ test("politician cards show supported short identities, structured actions and f
   ).toBe("rgb(23, 71, 162)");
   await search.fill("Donald Trump");
   card = page.locator(".politician-row");
-  await expect(card.locator(".descent-tag")).toHaveText("non-Asian");
+  await expect(card.locator(".asian-marker, .descent-tag")).toHaveCount(0);
   await expect(card).toContainText("Official action (announced)");
   await expect(card).toContainText("2 days after Liang’s death");
   expect(
@@ -528,9 +534,9 @@ test("final New York evidence keeps unknown dates, precise local times and incom
   ).toHaveText("Dec 4, 2026 · 8:29 PM EST");
   await page.keyboard.press("Escape");
 
-  await search.fill("DiNapoli");
+  await search.fill("Gene Wu");
   await expect(card).toContainText("Research incomplete");
-  await page.getByRole("link", { name: /DiNapoli/ }).click();
+  await page.getByRole("link", { name: "Gene Wu", exact: true }).click();
   await expect(page.getByRole("dialog")).toContainText(
     "This is not a finding of silence",
   );
@@ -619,7 +625,7 @@ test("the two requested Wu profiles are visible as Asian with explicitly incompl
     await search.fill(name);
     const card = page.locator(".politician-row");
     await expect(card).toHaveCount(1);
-    await expect(card.locator(".descent-tag")).toHaveText("Asian");
+    await expect(card.locator("h3 .asian-marker")).toHaveText("Asian");
     await expect(card.locator(".person-office")).toHaveText(office);
     await expect(card.locator(".response-badge")).toHaveText(
       "No response recorded",

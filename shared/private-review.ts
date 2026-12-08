@@ -23,6 +23,9 @@ export const dataPointSchema = z
     inclusion: z.string().trim().min(10).max(1000),
   })
   .strict();
+export const approvalDataSchema = dataPointSchema.extend({
+  showAsianTag: z.boolean().optional(),
+});
 export const errorReportSchema = z
   .object({
     targetId: safeId,
@@ -123,7 +126,7 @@ export const storedSubmissionSchema = z.union([
   visitorSubmissionSchema,
   legacySubmissionSchema,
 ]);
-export const publishedRecordSchema = dataPointSchema
+export const publishedRecordSchema = approvalDataSchema
   .extend({
     id: z.uuid(),
     politicianId: safeId,
@@ -143,7 +146,7 @@ export const moderationItemSchema = z.object({
   state: z.enum(["pending", "admitted", "rejected", "superseded", "resolved"]),
   contentHash: z.string().regex(/^[a-f0-9]{64}$/),
   submission: storedSubmissionSchema,
-  approval: dataPointSchema.nullable(),
+  approval: approvalDataSchema.nullable(),
   createdAt: z.iso.datetime(),
   reviewedAt: z.iso.datetime().nullable(),
   reviewNote: z.string(),
@@ -159,12 +162,13 @@ export const decisionSchema = z
     ]),
     contentHash: z.string().regex(/^[a-f0-9]{64}$/),
     reason: z.string().trim().min(10).max(1000),
-    approval: dataPointSchema.optional(),
+    approval: approvalDataSchema.optional(),
   })
   .strict();
 export type VisitorSubmission = z.infer<typeof visitorSubmissionSchema>;
 export type StoredSubmission = z.infer<typeof storedSubmissionSchema>;
 export type DataPoint = z.infer<typeof dataPointSchema>;
+export type ApprovalData = z.infer<typeof approvalDataSchema>;
 export type PublishedRecord = z.infer<typeof publishedRecordSchema>;
 export type ModerationItem = z.infer<typeof moderationItemSchema>;
 export type PublishedData = z.infer<typeof publicDataSchema>;

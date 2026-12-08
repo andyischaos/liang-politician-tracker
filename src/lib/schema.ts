@@ -65,6 +65,7 @@ export const personSchema = z
     id,
     name: z.string().min(2),
     aliases: z.array(z.string()).optional(),
+    showAsianTag: z.boolean().optional(),
     identity: z
       .object({
         category: z.enum([

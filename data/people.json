@@ -12,6 +12,7 @@
   },
   {
     "id": "andy-kim",
+    "showAsianTag": true,
     "name": "Andy Kim",
     "identity": { "category": "asian", "heritage": "Korean descent", "sourceIds": ["kim-bio"], "note": "Self-described son of Korean immigrants in the official Senate biography." },
     "offices": [
@@ -73,6 +74,7 @@
   },
   {
     "id": "susan-zhuang",
+    "showAsianTag": true,
     "name": "Susan Zhuang",
     "identity": { "category": "asian", "heritage": "Chinese descent; self-identifies as Asian American", "sourceIds": ["gothamist-rally", "aauc-2025"], "note": "The rally report quotes explicit Asian-American self-identification; the registry explicitly records Chinese heritage." },
     "offices": [
@@ -103,6 +105,7 @@
   },
   {
     "id": "grace-meng",
+    "showAsianTag": true,
     "name": "Grace Meng",
     "identity": { "category": "asian", "heritage": "Taiwanese descent", "sourceIds": ["aauc-2025"], "note": "Explicit Ethnicity field in the attributed registry; not inferred from caucus membership." },
     "offices": [
@@ -113,6 +116,7 @@
   },
   {
     "id": "tammy-duckworth",
+    "showAsianTag": true,
     "name": "Tammy Duckworth",
     "identity": { "category": "asian", "heritage": "Thai descent", "sourceIds": ["aauc-2025"], "note": "Explicit heritage field in the attributed registry." },
     "offices": [
@@ -123,6 +127,7 @@
   },
   {
     "id": "mazie-hirono",
+    "showAsianTag": true,
     "name": "Mazie Hirono",
     "identity": { "category": "asian", "heritage": "Japanese descent", "sourceIds": ["aauc-2025"], "note": "Explicit heritage field in the registry. Representing Hawaii does not imply Native Hawaiian ancestry." },
     "offices": [
@@ -133,6 +138,7 @@
   },
   {
     "id": "judy-chu",
+    "showAsianTag": true,
     "name": "Judy Chu",
     "identity": { "category": "asian", "heritage": "Chinese descent", "sourceIds": ["aauc-2025"], "note": "Explicit heritage field in the attributed registry, separate from an office or caucus role." },
     "offices": [
@@ -143,6 +149,7 @@
   },
   {
     "id": "marilyn-strickland",
+    "showAsianTag": true,
     "name": "Marilyn Strickland",
     "identity": { "category": "asian", "heritage": "Korean and Black heritage", "sourceIds": ["aauc-2025"], "note": "The registry explicitly documents mixed Korean and Black heritage; identities are not mutually exclusive." },
     "offices": [

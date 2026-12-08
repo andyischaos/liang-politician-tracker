@@ -1,7 +1,7 @@
 import type { ChangeEvent } from "react";
 import { responseActions } from "../../shared/response-actions";
 import { regions } from "../lib/regions";
-import { identityLabels, officeLabels } from "../lib/tracker";
+import { hasAsianTag, identityLabels, officeLabels } from "../lib/tracker";
 import type { ApprovalDraft } from "../lib/moderation-draft";
 import type { Dataset } from "../lib/schema";
 
@@ -46,6 +46,7 @@ export function ModeratorFields({
                 ? {
                     ...draft,
                     politicianId: person.id,
+                    showAsianTag: hasAsianTag(person),
                     name: person.name,
                     office: office.title,
                     region: office.region,
@@ -64,7 +65,11 @@ export function ModeratorFields({
                       )?.url ?? "",
                     inclusion: person.inclusion,
                   }
-                : { ...draft, politicianId: event.target.value },
+                : {
+                    ...draft,
+                    politicianId: event.target.value,
+                    showAsianTag: false,
+                  },
             );
           }}
         >
@@ -75,6 +80,16 @@ export function ModeratorFields({
             </option>
           ))}
         </select>
+      </label>
+      <label className="checkbox-field">
+        <input
+          type="checkbox"
+          checked={draft.showAsianTag}
+          onChange={(event) =>
+            onChange({ ...draft, showAsianTag: event.target.checked })
+          }
+        />
+        Show Asian tag
       </label>
       <div className="moderator-field-grid">
         <label>

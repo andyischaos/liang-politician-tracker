@@ -18,6 +18,9 @@ export const emptyFilters: Filters = {
   identity: "",
   response: "",
 };
+export function hasAsianTag(person: Pick<Person, "showAsianTag">) {
+  return person.showAsianTag === true;
+}
 export const identityLabels: Record<Person["identity"]["category"], string> = {
   asian: "Asian descent",
   nhpi: "Native Hawaiian / Pacific Islander",
@@ -63,13 +66,20 @@ export function responseStatus(
   personId: string,
   data: Pick<Dataset, "events" | "reviews">,
 ): ResponseStatus {
-  if (data.events.some((event) => event.personId === personId))
-    return "documented";
+  if (hasDocumentedResponse(personId, data)) return "documented";
   if (latestSearch(personId, data.reviews)?.outcome === "no-response-found")
     return "no-response-found";
   if (latestSearch(personId, data.reviews)?.outcome === "research-incomplete")
     return "research-incomplete";
   return "not-researched";
+}
+export function hasDocumentedResponse(
+  personId: string,
+  data: Pick<Dataset, "events">,
+) {
+  return data.events.some(
+    (event) => event.personId === personId && event.sourceIds.length > 0,
+  );
 }
 const normalize = (value: string) =>
   value
@@ -80,24 +90,7 @@ export function isInPublicDirectory(
   person: Person,
   data: Pick<Dataset, "events">,
 ) {
-  const newYork = person.offices.some((office) => office.region === "NY");
-  if (
-    !newYork ||
-    person.identity.category === "asian" ||
-    person.identity.category === "asian-nhpi"
-  )
-    return true;
-  return (
-    data.events.some(
-      (event) => event.personId === person.id && event.sourceIds.length > 0,
-    ) ||
-    person.offices.some(
-      (office) =>
-        office.region === "NY" &&
-        office.status === "current" &&
-        office.seniorRole !== undefined,
-    )
-  );
+  return hasAsianTag(person) || hasDocumentedResponse(person.id, data);
 }
 export function filterPeople(
   people: Person[],
@@ -127,11 +120,11 @@ export function filterPeople(
       );
       const identityMatch =
         !filters.identity ||
-        person.identity.category === filters.identity ||
-        (filters.identity === "asian" &&
-          person.identity.category === "asian-nhpi") ||
-        (filters.identity === "nhpi" &&
-          person.identity.category === "asian-nhpi");
+        (filters.identity === "asian"
+          ? hasAsianTag(person)
+          : person.identity.category === filters.identity ||
+            (filters.identity === "nhpi" &&
+              person.identity.category === "asian-nhpi"));
       return (
         (!query || text.includes(query)) &&
         officeMatch &&

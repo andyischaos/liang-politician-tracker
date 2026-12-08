@@ -14,6 +14,7 @@ import {
   eventsFor,
   formatDate,
   hasPublicRemarks,
+  hasAsianTag,
   identityLabels,
   latestSearch,
   officeLabels,
@@ -98,7 +99,14 @@ export function ProfileDialog({
             .join("")}
         </div>
         <div>
-          <h2 id="profile-name">{person.name}</h2>
+          <h2 id="profile-name">
+            {person.name}
+            {hasAsianTag(person) && (
+              <>
+                &nbsp;<em className="asian-marker">Asian</em>
+              </>
+            )}
+          </h2>
           <p>{person.offices[0].title}</p>
           <span className={`status-pill ${status}`}>
             {statusLabels[status]}

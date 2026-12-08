@@ -17,13 +17,13 @@ import { regions } from "./lib/regions";
 import {
   emptyFilters,
   filterPeople,
+  hasAsianTag,
   formatDate,
   summarize,
   statementCounts,
   type Filters,
 } from "./lib/tracker";
 import {
-  compactIdentityLabel,
   responseActionSummary,
   responseCardStatus,
   responseTiming,
@@ -228,18 +228,21 @@ export default function TrackerApp() {
             <span className="eyebrow">
               Remembering Jacky. Recording the response.
             </span>
-            <h1>A public record of politicians’ responses. Not assumptions.</h1>
+            <h1>
+              A public record of politicians’ responses on the murder of Jacky
+              Jie Cai Liang
+            </h1>
             <p>
               Track sourced statements, actions and research gaps after Jacky
               Jie Cai Liang’s death.
             </p>
             <p className="civic-stance">
+              Non-politician civilians, even celebrities, have the freedom to
+              remain silent.{" "}
               <strong>
-                Non-politician civilians, even celebrities, have the freedom to
-                remain silent.
-              </strong>{" "}
-              We ask public officials for accountability because serving the
-              public is their responsibility.
+                We ask public officials for accountability because serving the
+                public is their responsibility.
+              </strong>
             </p>
           </div>
           <div className="purpose-note">
@@ -332,9 +335,7 @@ export default function TrackerApp() {
                     (office) =>
                       !filters.region || office.region === filters.region,
                   ) ?? person.offices[0];
-                const asian =
-                  person.identity.category === "asian" ||
-                  person.identity.category === "asian-nhpi";
+                const marked = hasAsianTag(person);
                 return (
                   <article className="politician-row" key={person.id}>
                     <a
@@ -344,20 +345,30 @@ export default function TrackerApp() {
                         profileTrigger.current = event.currentTarget;
                       }}
                       aria-labelledby={`card-name-${person.id}`}
-                      aria-describedby={`card-status-${person.id} card-timing-${person.id}`}
+                      aria-describedby={`card-status-${person.id} card-timing-${person.id}${marked ? ` card-tag-${person.id}` : ""}`}
                     >
                       <div className="person-link">
-                        <h3 id={`card-name-${person.id}`}>{person.name}</h3>
+                        <h3>
+                          <span id={`card-name-${person.id}`}>
+                            {person.name}
+                          </span>
+                          {marked && (
+                            <>
+                              &nbsp;
+                              <em
+                                className="asian-marker"
+                                id={`card-tag-${person.id}`}
+                              >
+                                Asian
+                              </em>
+                            </>
+                          )}
+                        </h3>
                         <span aria-hidden="true">
                           {office.region === "US" ? "US" : office.region}{" "}
                           <ArrowUpRight size={13} />
                         </span>
                       </div>
-                      <span
-                        className={`descent-tag ${asian ? "asian" : "neutral"}`}
-                      >
-                        {compactIdentityLabel(person)}
-                      </span>
                       <p className="person-office">{office.title}</p>
                       <div
                         className="person-tags card-action-summary"
@@ -595,22 +606,8 @@ export default function TrackerApp() {
             )}
             <p>
               {totals.people} profiles and {totals.events} sourced entries are
-              currently displayed. This is intentionally a small start, not
-              exhaustive coverage; people can be included for public
-              jurisdiction, leadership or a documented response. Inclusion is
+              currently displayed. This is not exhaustive coverage. Inclusion is
               not evidence of wrongdoing or a different obligation.
-            </p>
-            <p>
-              New York profiles appear when Asian heritage is sourced, a
-              response/action is documented, or a current senior role is
-              verified: Congress, statewide/NYC citywide office, borough
-              president or legislative leadership. Ordinary legislators are not
-              automatically leadership. Unverified ancestry is not relabeled
-              non-Asian; lower-level profiles without a recorded response are
-              temporarily omitted until supporting heritage or response evidence
-              is added. This is a scope decision, not a finding of silence.
-              Source history, direct submissions and moderator access are
-              preserved. Non-New York coverage is unchanged.
             </p>
             <p>
               Forms stay folded until you choose one. No GitHub sign-in is

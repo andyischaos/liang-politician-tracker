@@ -60,6 +60,7 @@ export function withPublishedData(
       ...original,
       id: record.politicianId,
       name: record.profile.name,
+      showAsianTag: record.showAsianTag ?? original?.showAsianTag ?? false,
       identity:
         record.profile.identityCategory === "unverified" &&
         original?.identity.category !== "unverified" &&
