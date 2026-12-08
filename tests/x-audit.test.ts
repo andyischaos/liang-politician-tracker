@@ -16,16 +16,20 @@ import {
 
 describe("bounded finite-roster X audit", () => {
   it("preserves the full 68-profile research scope independently of current public membership", () => {
-    expect(dataset.people).toHaveLength(68);
     expect(
       dataset.people.filter((person) => isInPublicDirectory(person, dataset))
         .length,
     ).toBeLessThan(dataset.people.length);
     const audit = dataset.meta.xAudit!;
     expect(new Set(audit.personIds)).toEqual(
-      new Set(dataset.people.map((person) => person.id)),
+      new Set(
+        dataset.people
+          .filter((person) => audit.personIds.includes(person.id))
+          .map((person) => person.id),
+      ),
     );
     expect(audit.personIds).toHaveLength(68);
+    expect(dataset.people.length).toBeGreaterThan(audit.personIds.length);
     const reviews = dataset.reviews.filter((review) =>
       audit.reviewIds.includes(review.id),
     );
@@ -209,8 +213,14 @@ describe("bounded finite-roster X audit", () => {
         (review) => review.id === "ny-review-letitia-james-2026-12-07",
       ),
     ).toBe(true);
+    expect(latestSearch("tammy-duckworth", dataset.reviews)).toMatchObject({
+      checkedOn: "2026-12-08",
+      outcome: "research-incomplete",
+    });
     expect(
-      latestSearch("tammy-duckworth", dataset.reviews)!.xAudit!.outcome,
+      dataset.reviews.find(
+        (review) => review.personId === "tammy-duckworth" && review.xAudit,
+      )!.xAudit!.outcome,
     ).toBe("timeline-blocked");
   });
 });

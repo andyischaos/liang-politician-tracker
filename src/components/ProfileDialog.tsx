@@ -190,6 +190,13 @@ export function ProfileDialog({
       <div className="timeline">
         {events.map((event) => {
           const timing = responseTiming(event, data.meta.deathDate);
+          const sharedNote = event.sharedStatementId
+            ? data.meta.sharedStatements?.find(
+                (statement) => statement.id === event.sharedStatementId,
+              )?.note
+            : data.meta.sharedEvidence?.find(
+                (record) => record.id === event.sharedEvidenceId,
+              )?.note;
           return (
             <article className="timeline-entry" key={event.id}>
               <span
@@ -226,15 +233,7 @@ export function ProfileDialog({
                 ))}
               </div>
               <p>{event.summary}</p>
-              {event.sharedStatementId && (
-                <p className="small-note">
-                  {
-                    data.meta.sharedStatements?.find(
-                      (statement) => statement.id === event.sharedStatementId,
-                    )?.note
-                  }
-                </p>
-              )}
+              {sharedNote && <p className="small-note">{sharedNote}</p>}
               {hasPublicRemarks(event) && (
                 <small className="statement-note">
                   Includes a sourced public statement; this politician counts

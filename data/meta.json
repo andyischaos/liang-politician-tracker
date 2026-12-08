@@ -498,6 +498,122 @@
         "derek-tran"
       ],
       "note": "First partial checkpoint of the additional response-search pass: three existing politicians now have verified original statements. Only these three resolved profiles' new response checks are integrated here; the broader twelve-person pass and bounded expansion continue. No full platform timelines, new profiles, ancestry/display changes, exact publication instants or definitive first responses are claimed. Hirono and Takano co-publish separate authored statements with CAPAC, not one shared caucus response. Tran's full statement image was visually read; no cropped preview, caption guess, native X date, CDN hotlink, completed investigation or enacted appropriation is adopted. Human review remains pending."
+    },
+    {
+      "id": "response-pass2-2026-12-08-final",
+      "stage": "completed-bounded-review",
+      "researchedOn": "2026-12-08",
+      "cutoff": "2026-12-08T08:06:14.361970Z",
+      "packetSha256": "1cb1a737315329c804ca6b9f87e6537da0612fff8fe565782648e905dc8f8a74",
+      "projectionSha256": "40655f8ad362085774929a69d062ed23b945c3b70eb741f79c0420d30c792dab",
+      "profileIds": [
+        "yvette-clarke",
+        "michael-novakhov",
+        "inna-vernikov",
+        "ed-flynn",
+        "erin-murphy",
+        "randy-fine",
+        "pat-fallon"
+      ],
+      "eventIds": [
+        "clarke-dec5-x-statement",
+        "novakhov-dec5-instagram-statement",
+        "vernikov-dec5-instagram-statement",
+        "fine-undated-case-interview",
+        "fallon-undated-reported-x-commentary",
+        "murphy-dec6-public-statement",
+        "flynn-dec5-reported-statement",
+        "murphy-undated-liang-resolution-proposal",
+        "flynn-undated-liang-resolution-proposal",
+        "chan-dec5-station-condolence-appearance",
+        "chang-dec5-station-condolence-appearance",
+        "chan-undated-jacky-bill-intent"
+      ],
+      "upgradedEventIds": [],
+      "sourceIds": [
+        "pass2-clarke-bio",
+        "pass2-clarke-homepage",
+        "pass2-clarke-x-dec5",
+        "pass2-novakhov-bio",
+        "pass2-novakhov-instagram-dec5",
+        "pass2-novakhov-prior-bill-a10124",
+        "pass2-vernikov-bio",
+        "pass2-vernikov-instagram-dec5",
+        "pass2-flynn-bio",
+        "pass2-murphy-bio",
+        "pass2-boston-murphy-release-dec6",
+        "pass2-boston-murphy-instagram-dec6",
+        "pass2-boston-agenda-dec9",
+        "pass2-flynn-statement-reported-dec5",
+        "pass2-fine-bio",
+        "pass2-fallon-bio",
+        "pass2-fox-case-interviews-dec7",
+        "pass2-chan-chang-novakhov-reported-dec7",
+        "pass2-chan-preexisting-bill-s9938",
+        "x-audit-aoc-fox-dec7",
+        "house-2026",
+        "ny-assembly-directory-2026",
+        "pass2-hirono-instagram-dec7",
+        "pass2-takano-instagram-dec7",
+        "pass2-tran-instagram-dec6"
+      ],
+      "reviewIds": [
+        "response-pass2-final-tammy-duckworth-2026-12-08",
+        "response-pass2-mazie-hirono-2026-12-08",
+        "response-pass2-mark-takano-2026-12-08",
+        "response-pass2-derek-tran-2026-12-08",
+        "response-pass2-final-marilyn-strickland-2026-12-08",
+        "response-pass2-final-dave-min-2026-12-08",
+        "response-pass2-final-young-kim-2026-12-08",
+        "response-pass2-final-vince-fong-2026-12-08",
+        "response-pass2-final-doris-matsui-2026-12-08",
+        "response-pass2-final-bobby-scott-2026-12-08",
+        "response-pass2-final-gene-wu-2026-12-08",
+        "response-pass2-final-michelle-wu-2026-12-08",
+        "response-pass2-final-yvette-clarke-2026-12-08",
+        "response-pass2-final-michael-novakhov-2026-12-08",
+        "response-pass2-final-inna-vernikov-2026-12-08",
+        "response-pass2-final-ed-flynn-2026-12-08",
+        "response-pass2-final-erin-murphy-2026-12-08",
+        "response-pass2-final-randy-fine-2026-12-08",
+        "response-pass2-final-pat-fallon-2026-12-08",
+        "response-pass2-final-stephen-t-chan-2026-12-08",
+        "response-pass2-final-lester-chang-2026-12-08"
+      ],
+      "responsePersonIds": [
+        "tammy-duckworth",
+        "mazie-hirono",
+        "mark-takano",
+        "derek-tran",
+        "marilyn-strickland",
+        "dave-min",
+        "young-kim",
+        "vince-fong",
+        "doris-matsui",
+        "bobby-scott",
+        "gene-wu",
+        "michelle-wu",
+        "yvette-clarke",
+        "michael-novakhov",
+        "inna-vernikov",
+        "ed-flynn",
+        "erin-murphy",
+        "randy-fine",
+        "pat-fallon",
+        "stephen-t-chan",
+        "lester-chang"
+      ],
+      "heldProfileIds": [
+        "dan-goldman",
+        "nydia-velazquez",
+        "rob-ortt",
+        "joann-ariola",
+        "mike-lawler",
+        "david-carr",
+        "claudia-tenney",
+        "george-borrello"
+      ],
+      "note": "Completed bounded response-search pass for the original twelve listed profiles plus seven supported new profiles and two existing-respondent followups. The earlier three primary statements and review records are reused unchanged. This final integration adds seven profiles and twelve entries: six primary, six reported; seven dated and five undated. Nine original profiles remain research-incomplete, not proved silent. Eight preliminary expansion leads remain held, not active profiles or completed negative searches. Two Boston participation entries refer to one undated joint proposal, with filing/adoption unresolved; two Chan/Chang entries refer to one station occurrence. Earlier bill histories do not establish new filings, amendments or passage. Only the explicit response scope and seven new office profiles receive later check dates; the historical 68-person X audit and all earlier facts, display flags, responses and the admitted Ted Lieu record remain unchanged. Source reading is assisted and human review is pending."
     }
   ],
   "sharedStatements": [
@@ -534,6 +650,70 @@
       "reason": "Nexstar/PIX11 explicitly identifies member-elect for District 46 and links his original post. A current official election certification was not independently read. Keep separate from incumbent Alec Brook-Krasny until the new term.",
       "sourceIds": ["nexstar-accountability-dec5", "mccreight-x-march-dec5"],
       "eventIds": ["mccreight-dec5-march"]
+    },
+    {
+      "id": "dan-goldman",
+      "name": "Dan Goldman",
+      "reportedOffice": "Office not independently established for an active profile in this bounded pass",
+      "reason": "Preliminary checks did not verify a case-specific response. This lead remains incomplete and is not an active profile or a finding of silence.",
+      "sourceIds": [],
+      "eventIds": []
+    },
+    {
+      "id": "nydia-velazquez",
+      "name": "Nydia Velazquez",
+      "reportedOffice": "Office not independently established for an active profile in this bounded pass",
+      "reason": "Preliminary checks did not verify a case-specific response. This lead remains incomplete and is not an active profile or a finding of silence.",
+      "sourceIds": [],
+      "eventIds": []
+    },
+    {
+      "id": "rob-ortt",
+      "name": "Rob Ortt",
+      "reportedOffice": "Office not independently established for an active profile in this bounded pass",
+      "reason": "Preliminary checks did not verify a case-specific response. This lead remains incomplete and is not an active profile or a finding of silence.",
+      "sourceIds": [],
+      "eventIds": []
+    },
+    {
+      "id": "joann-ariola",
+      "name": "Joann Ariola",
+      "reportedOffice": "Office not independently established for an active profile in this bounded pass",
+      "reason": "Preliminary checks did not verify a case-specific response. This lead remains incomplete and is not an active profile or a finding of silence.",
+      "sourceIds": [],
+      "eventIds": []
+    },
+    {
+      "id": "mike-lawler",
+      "name": "Mike Lawler",
+      "reportedOffice": "Office not independently established for an active profile in this bounded pass",
+      "reason": "Preliminary checks did not verify a case-specific response. This lead remains incomplete and is not an active profile or a finding of silence.",
+      "sourceIds": [],
+      "eventIds": []
+    },
+    {
+      "id": "david-carr",
+      "name": "David Carr",
+      "reportedOffice": "Office not independently established for an active profile in this bounded pass",
+      "reason": "Preliminary checks did not verify a case-specific response. This lead remains incomplete and is not an active profile or a finding of silence.",
+      "sourceIds": [],
+      "eventIds": []
+    },
+    {
+      "id": "claudia-tenney",
+      "name": "Claudia Tenney",
+      "reportedOffice": "Office not independently established for an active profile in this bounded pass",
+      "reason": "Preliminary checks did not verify a case-specific response. This lead remains incomplete and is not an active profile or a finding of silence.",
+      "sourceIds": [],
+      "eventIds": []
+    },
+    {
+      "id": "george-borrello",
+      "name": "George Borrello",
+      "reportedOffice": "Office not independently established for an active profile in this bounded pass",
+      "reason": "Preliminary checks did not verify a case-specific response. This lead remains incomplete and is not an active profile or a finding of silence.",
+      "sourceIds": [],
+      "eventIds": []
     }
   ],
   "xAudit": {
@@ -698,5 +878,29 @@
       }
     ],
     "note": "A logged check is not an exhaustive response audit or a claim that no other accounts/posts exist. All 83 standardized exact-handle index queries returned no results, including accounts with independently read relevant posts. Supplemental full-name discovery found AOC's statement despite this; empty index output is demonstrably not a reliable absence test. Some supplemental results did not satisfy the requested actor/date/case filters and concerned an unrelated Diwali incident or a non-politician namesake; they were not treated as case evidence. Search-result metadata is not a full article read."
-  }
+  },
+  "sharedEvidence": [
+    {
+      "id": "boston-liang-murphy-flynn-proposed-resolution",
+      "kind": "document",
+      "sourceId": "pass2-boston-murphy-release-dec6",
+      "date": null,
+      "personIds": [
+        "erin-murphy",
+        "ed-flynn"
+      ],
+      "note": "One joint draft names Murphy and Flynn as proposers. The December 6 release header and filing claim conflict with the draft's December 9 filed footer and future agenda. The proposal date, completed filing and adoption are unresolved. The earlier adopted September resolution is a different item; this is not an action by Mayor Wu."
+    },
+    {
+      "id": "chan-chang-dec5-station-appearance",
+      "kind": "occurrence",
+      "sourceId": "pass2-chan-chang-novakhov-reported-dec7",
+      "date": "2026-12-05",
+      "personIds": [
+        "stephen-t-chan",
+        "lester-chang"
+      ],
+      "note": "One shared station appearance is reported, with one participant entry for Chan and one for Chang. It is not the Brooklyn Bridge march, a verified family meeting, a joint statement or two separate publications."
+    }
+  ]
 }

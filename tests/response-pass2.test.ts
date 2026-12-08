@@ -136,11 +136,18 @@ describe("partial additional response-search checkpoint", () => {
     const later = dataset.reviews.filter(
       (review) => review.checkedOn > dataset.meta.researchAsOf,
     );
-    expect(new Set(later.map((review) => review.personId))).toEqual(
-      new Set(batch.responsePersonIds),
+    const scopedBatches = dataset.meta.researchBatches!.filter(
+      (item) => item.responsePersonIds,
     );
-    expect(later).toHaveLength(3);
-    expect(latestSearch("tammy-duckworth", dataset.reviews)!.checkedOn).toBe(
+    expect(new Set(later.map((review) => review.personId))).toEqual(
+      new Set(scopedBatches.flatMap((item) => item.responsePersonIds!)),
+    );
+    expect(
+      later.every((review) =>
+        scopedBatches.some((item) => item.reviewIds?.includes(review.id)),
+      ),
+    ).toBe(true);
+    expect(latestSearch("andy-kim", dataset.reviews)!.checkedOn).toBe(
       "2026-12-07",
     );
     const noScope = {
@@ -148,7 +155,7 @@ describe("partial additional response-search checkpoint", () => {
       meta: {
         ...dataset.meta,
         researchBatches: dataset.meta.researchBatches!.filter(
-          (item) => item.id !== batch.id,
+          (item) => !item.responsePersonIds,
         ),
       },
     };
@@ -191,22 +198,20 @@ describe("partial additional response-search checkpoint", () => {
     );
   });
   it("adds three distinct speakers without changing profile membership, flags or other evidence", () => {
-    expect(summarize(before)).toMatchObject({
-      people: 50,
-      documented: 37,
-      events: 55,
-      researchIncomplete: 13,
-    });
+    const prior = summarize(before);
     expect(summarize(dataset)).toMatchObject({
-      people: 50,
-      documented: 40,
-      events: 58,
-      researchIncomplete: 10,
+      people: prior.people,
+      documented: prior.documented + 3,
+      events: prior.events + 3,
+      researchIncomplete: prior.researchIncomplete - 3,
     });
     const counts = statementCounts(dataset, emptyFilters);
-    expect(counts).toMatchObject({ NY: 30, CA: 3, HI: 1, NJ: 1, US: 1, WA: 1 });
+    const priorCounts = statementCounts(before, emptyFilters);
+    expect(counts.CA).toBe((priorCounts.CA ?? 0) + 2);
+    expect(counts.HI).toBe((priorCounts.HI ?? 0) + 1);
+    expect(counts.NY).toBe(priorCounts.NY);
     expect(Object.values(counts).reduce((sum, count) => sum + count, 0)).toBe(
-      37,
+      Object.values(priorCounts).reduce((sum, count) => sum + count, 0) + 3,
     );
     expect(
       statementCounts(
@@ -220,7 +225,7 @@ describe("partial additional response-search checkpoint", () => {
         emptyFilters,
       ),
     ).toEqual(counts);
-    expect(dataset.people).toHaveLength(68);
+    expect(dataset.people).toEqual(before.people);
     expect(dataset.people.filter(hasAsianTag)).toHaveLength(27);
     expect(
       dataset.people.find((person) => person.id === "chi-osse")!.showAsianTag,

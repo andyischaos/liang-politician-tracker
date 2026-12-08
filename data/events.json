@@ -370,5 +370,305 @@
       "reviewer": "Copilot-assisted visual reading of full original non-graphic statement",
       "humanReviewed": false
     }
+  },
+  {
+    "id": "clarke-dec5-x-statement",
+    "personId": "yvette-clarke",
+    "date": "2026-12-05",
+    "dateBasis": "source-date",
+    "dateNote": "December 5 is displayed on the actual official House homepage's embed linking this exact readable X post. Native timestamp and display timezone are not exposed; no exact first-response or rally-attendance claim.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "accountability"
+    ],
+    "title": "Expressed condolences and demanded justice",
+    "summary": "Clarke expressed grief for Liang's loved ones and Brooklyn's Chinese American community, condemned violence and hate, and called for justice, accountability and a policy response.",
+    "evidence": "primary",
+    "sourceIds": [
+      "pass2-clarke-x-dec5",
+      "pass2-clarke-homepage"
+    ],
+    "originalUrl": "https://x.com/RepYvetteClarke/status/2129310228638486658",
+    "review": {
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted actual X text and official homepage date/identity reading; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "novakhov-dec5-instagram-statement",
+    "personId": "michael-novakhov",
+    "date": "2026-12-05",
+    "dateBasis": "source-date",
+    "dateNote": "Actual original Instagram caption and post metadata display December 5. Exact time/display timezone unknown. Earlier A10124 is not a new post-incident filing.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "accountability"
+    ],
+    "title": "Offered condolences and requested a possible hate-crime investigation",
+    "summary": "Novakhov offered condolences, expressed solidarity with Asian American New Yorkers and requested an investigation into whether anti-Asian bias was involved. He cited his earlier youthful-offender-status bill; it predates the assault, and no new filing or passed law is established.",
+    "evidence": "primary",
+    "sourceIds": [
+      "pass2-novakhov-instagram-dec5",
+      "pass2-novakhov-prior-bill-a10124"
+    ],
+    "originalUrl": "https://www.instagram.com/michaelforny/p/Dgly3ayBWP8/",
+    "review": {
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted reading of original authenticated caption and actual bill history; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "vernikov-dec5-instagram-statement",
+    "personId": "inna-vernikov",
+    "date": "2026-12-05",
+    "dateBasis": "source-date",
+    "dateNote": "Actual original post metadata displays December 5; no exact timestamp or display timezone exposed. Later interview publication is not substituted for this native statement date.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "accountability"
+    ],
+    "title": "Mourned Liang and demanded criminal accountability",
+    "summary": "Vernikov mourned Liang, demanded criminal accountability and criticized New York's juvenile-justice policy. Her charging demands and policy views are not findings of guilt, motive or completed charges.",
+    "evidence": "primary",
+    "sourceIds": [
+      "pass2-vernikov-instagram-dec5"
+    ],
+    "originalUrl": "https://www.instagram.com/councilwoman_inna_vernikov/p/Dgl7JYXOzgY/",
+    "additionalEvidenceUrls": [
+      "https://www.foxnews.com/politics/dems-crime-double-standard-display-wake-chinese-migrant-murder-lawmakers-decry"
+    ],
+    "review": {
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted reading of actual authenticated original caption; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "fine-undated-case-interview",
+    "personId": "randy-fine",
+    "date": null,
+    "dateNote": "Actual December 7, 4:01 p.m. EST article specifically quotes Fine about Liang, but does not state when the interview occurred. Date unknown; publication time is not event time.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement"
+    ],
+    "title": "Commented on Liang's death and criminal-justice policy",
+    "summary": "Fox News quoted Fine discussing Liang's death and criticizing Democratic officials' approach to criminal justice. His political and policy assertions remain attributed commentary, not established findings or a documented government action.",
+    "evidence": "reported",
+    "sourceIds": [
+      "pass2-fox-case-interviews-dec7"
+    ],
+    "review": {
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted actual attributed-interview reading; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "fallon-undated-reported-x-commentary",
+    "personId": "pat-fallon",
+    "date": null,
+    "dateNote": "Actual article published December 7, 7:30 p.m. EST specifically attributes these remarks to Fallon on X without a native permalink or posting date. Date unknown, not the article date.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement"
+    ],
+    "title": "Criticized officials' handling of the case",
+    "summary": "Fox News quoted Fallon commenting on X about New York officials' response to Liang's death, invoking the Daniel Penny prosecution in his criticism of Letitia James and Alvin Bragg. The original post and event date were not verified.",
+    "evidence": "reported",
+    "sourceIds": [
+      "x-audit-aoc-fox-dec7"
+    ],
+    "review": {
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted re-reading of actual existing report for a newly attributed person; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "murphy-dec6-public-statement",
+    "personId": "erin-murphy",
+    "date": "2026-12-06",
+    "dateBasis": "source-date",
+    "dateNote": "Actual original Instagram post metadata and rendered political-site release both display December 6. Exact timestamp/display timezone unknown. Statement's filing claim conflicts with draft's future December 9 footer; no completed filing or adoption is asserted.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "accountability"
+    ],
+    "title": "Offered condolences and requested answers",
+    "summary": "Murphy offered condolences to Liang's family and Boston's Asian American community and requested accountability and an investigation into possible anti-Asian bias. She committed to work on language-access reporting and support. Her separately documented joint resolution remains a proposal, not an adopted action.",
+    "evidence": "primary",
+    "sourceIds": [
+      "pass2-boston-murphy-instagram-dec6",
+      "pass2-boston-murphy-release-dec6"
+    ],
+    "originalUrl": "https://www.instagram.com/erinforboston/p/Dgm152LC0E4/",
+    "additionalEvidenceUrls": [
+      "https://erinforboston.com/press-releases/f/councilor-erin-murphy-mourns-jacky-jie-cai-liang-and-stands-with"
+    ],
+    "review": {
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted actual native caption and full rendered release reading; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "flynn-dec5-reported-statement",
+    "personId": "ed-flynn",
+    "date": "2026-12-05",
+    "dateBasis": "source-date",
+    "dateNote": "Actual local report explicitly says Flynn issued the statement December 5. Article dateline/update is December 6; it is not substituted for the statement date. No native post permalink or exact event time.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "accountability"
+    ],
+    "title": "Expressed condolences and requested a hate-crime investigation",
+    "summary": "Local reporting dates Flynn's statement to December 5 and quotes condolences, solidarity with Liang's family and Chinese American constituents, and a request for an immediate hate-crime investigation. The request is not a finding of motive or a completed investigation.",
+    "evidence": "reported",
+    "sourceIds": [
+      "pass2-flynn-statement-reported-dec5"
+    ],
+    "review": {
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted reading of actual dated local report and direct quotations; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "murphy-undated-liang-resolution-proposal",
+    "personId": "erin-murphy",
+    "date": null,
+    "dateNote": "Named proposer in the actual published draft. December 6 release header/filing claim conflicts with December 9 filed footer and future agenda; proposal date and completed filing unknown, not passed.",
+    "kind": "commitment",
+    "publicStatement": false,
+    "actions": [
+      "policy"
+    ],
+    "title": "Co-proposed a resolution honoring Liang",
+    "summary": "The public draft names Murphy and Ed Flynn as proposers of a resolution honoring Liang, offering condolences and supporting opposition to anti-Asian hate and better reporting and language access. Its filing timing is unresolved and adoption is not verified.",
+    "evidence": "primary",
+    "sourceIds": [
+      "pass2-boston-murphy-release-dec6",
+      "pass2-boston-agenda-dec9"
+    ],
+    "originalUrl": "https://erinforboston.com/press-releases/f/councilor-erin-murphy-mourns-jacky-jie-cai-liang-and-stands-with",
+    "review": {
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted actual joint draft/agenda reading; maintainer review pending",
+      "humanReviewed": false
+    },
+    "sharedEvidenceId": "boston-liang-murphy-flynn-proposed-resolution"
+  },
+  {
+    "id": "flynn-undated-liang-resolution-proposal",
+    "personId": "ed-flynn",
+    "date": null,
+    "dateNote": "Named co-proposer in the same actual public draft as Murphy. Conflicting December 6 header and December 9 filed footer/future agenda leave proposal/filing date unknown. Not passed and not a Mayor Wu action.",
+    "kind": "commitment",
+    "publicStatement": false,
+    "actions": [
+      "policy"
+    ],
+    "title": "Co-proposed a resolution honoring Liang",
+    "summary": "The same public draft names Flynn alongside Murphy as a proposer of a resolution honoring Liang and supporting anti-hate, reporting and language-access commitments. Its filing timing is unresolved and adoption is not verified.",
+    "evidence": "primary",
+    "sourceIds": [
+      "pass2-boston-murphy-release-dec6",
+      "pass2-boston-agenda-dec9"
+    ],
+    "originalUrl": "https://erinforboston.com/press-releases/f/councilor-erin-murphy-mourns-jacky-jie-cai-liang-and-stands-with",
+    "review": {
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted actual joint draft author-line and official agenda reading; maintainer review pending",
+      "humanReviewed": false
+    },
+    "sharedEvidenceId": "boston-liang-murphy-flynn-proposed-resolution"
+  },
+  {
+    "id": "chan-dec5-station-condolence-appearance",
+    "personId": "stephen-t-chan",
+    "date": "2026-12-05",
+    "dateBasis": "new-york",
+    "dateNote": "Actual local article's caption explicitly dates Chan and Chang's station appearance December 5. Exact time unknown. This was not attendance at the Brooklyn Bridge march or a verified family meeting.",
+    "kind": "action",
+    "publicStatement": false,
+    "actions": [
+      "other"
+    ],
+    "title": "Expressed support at the station with Lester Chang",
+    "summary": "Local reporting and its dated photograph caption document Chan appearing with Lester Chang beside the Fort Hamilton Parkway station to express condolences and support. The appearance is distinct from the bridge march; no rally attendance, family meeting or new administrative program is asserted.",
+    "evidence": "reported",
+    "sourceIds": [
+      "pass2-chan-chang-novakhov-reported-dec7"
+    ],
+    "review": {
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted actual local report/caption reading; maintainer review pending",
+      "humanReviewed": false
+    },
+    "timeZone": "America/New_York",
+    "sharedEvidenceId": "chan-chang-dec5-station-appearance"
+  },
+  {
+    "id": "chang-dec5-station-condolence-appearance",
+    "personId": "lester-chang",
+    "date": "2026-12-05",
+    "dateBasis": "new-york",
+    "dateNote": "Actual same-source photograph caption explicitly dates the shared station appearance December 5. Exact time unknown. Not the bridge march and no family meeting verified.",
+    "kind": "action",
+    "publicStatement": false,
+    "actions": [
+      "other"
+    ],
+    "title": "Expressed support at the station with Steve Chan",
+    "summary": "The same dated local report documents Chang joining Steve Chan at the station where Liang was attacked to express condolences and support. This adds a distinct reported action to Chang's already recorded earlier statements without claiming bridge-march attendance, a family meeting or two separate publications.",
+    "evidence": "reported",
+    "sourceIds": [
+      "pass2-chan-chang-novakhov-reported-dec7"
+    ],
+    "review": {
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted actual same-source caption/body reading; maintainer review pending",
+      "humanReviewed": false
+    },
+    "timeZone": "America/New_York",
+    "sharedEvidenceId": "chan-chang-dec5-station-appearance"
+  },
+  {
+    "id": "chan-undated-jacky-bill-intent",
+    "personId": "stephen-t-chan",
+    "date": null,
+    "dateNote": "Actual December 7 report describes a plan to amend/rename legislation but supplies no native post date or evidence of completed amendment/filing. The existing bill's April 16 introduction is before the incident and is not this response date.",
+    "kind": "commitment",
+    "publicStatement": false,
+    "actions": [
+      "policy"
+    ],
+    "title": "Reportedly planned a Liang-related bill amendment",
+    "summary": "Local reporting says Chan planned to expand his earlier transit-crime bill to cover juvenile offending and rename it for Jacky. The actual S9938 history shows a pre-incident April referral and no verified completed Liang amendment or passage; this record is an undated reported commitment, not a new law.",
+    "evidence": "reported",
+    "sourceIds": [
+      "pass2-chan-chang-novakhov-reported-dec7",
+      "pass2-chan-preexisting-bill-s9938"
+    ],
+    "review": {
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted actual attributed-intent report and official bill-history reading; maintainer review pending",
+      "humanReviewed": false
+    }
   }
 ]

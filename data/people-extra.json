@@ -540,5 +540,197 @@
     ],
     "inclusion": "Prominent city mayor explicitly requested by the user; Boston's elected municipal executive, not a New York officeholder.",
     "website": "https://www.boston.gov/departments/mayors-office/michelle-wu"
+  },
+  {
+    "id": "yvette-clarke",
+    "name": "Yvette D. Clarke",
+    "aliases": [
+      "Yvette Clarke"
+    ],
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified",
+      "sourceIds": [],
+      "note": "Specific ancestry is not established in the reviewed sources."
+    },
+    "offices": [
+      {
+        "title": "U.S. Representative · NY-09",
+        "region": "NY",
+        "level": "federal",
+        "seniorRole": "congress",
+        "status": "current",
+        "asOf": "2026-12-08",
+        "sourceIds": [
+          "house-2026",
+          "pass2-clarke-bio"
+        ],
+        "note": "The current House XML and official biography confirm NY-09 representation."
+      }
+    ],
+    "inclusion": "Represents Brooklyn and made a documented statement about Liang's death.",
+    "website": "https://clarke.house.gov/"
+  },
+  {
+    "id": "michael-novakhov",
+    "name": "Michael Novakhov",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified",
+      "sourceIds": [],
+      "note": "Specific ancestry is not established in the reviewed sources."
+    },
+    "offices": [
+      {
+        "title": "New York State Assembly Member · District 45",
+        "region": "NY",
+        "level": "state",
+        "status": "current",
+        "asOf": "2026-12-08",
+        "sourceIds": [
+          "ny-assembly-directory-2026",
+          "pass2-novakhov-bio"
+        ],
+        "note": "The current Assembly directory and official biography confirm District 45 representation."
+      }
+    ],
+    "inclusion": "Represents southern Brooklyn and made a documented statement about Liang's death.",
+    "website": "https://nyassembly.gov/mem/Michael-Novakhov/"
+  },
+  {
+    "id": "inna-vernikov",
+    "name": "Inna Vernikov",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified",
+      "sourceIds": [],
+      "note": "Specific ancestry is not established in the reviewed sources."
+    },
+    "offices": [
+      {
+        "title": "New York City Council Member · District 48",
+        "region": "NY",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-08",
+        "sourceIds": [
+          "pass2-vernikov-bio"
+        ],
+        "note": "The current official Council biography confirms District 48 representation."
+      }
+    ],
+    "inclusion": "Represents southern Brooklyn and made a documented statement about Liang's death.",
+    "website": "https://council.nyc.gov/inna-vernikov/"
+  },
+  {
+    "id": "ed-flynn",
+    "name": "Ed Flynn",
+    "aliases": [
+      "Edward M. Flynn"
+    ],
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified",
+      "sourceIds": [],
+      "note": "Specific ancestry is not established in the reviewed sources."
+    },
+    "offices": [
+      {
+        "title": "Boston City Councilor · District 2",
+        "region": "MA",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-08",
+        "sourceIds": [
+          "pass2-flynn-bio"
+        ],
+        "note": "The current Boston.gov profile confirms District 2, including Chinatown; it does not establish a current council presidency."
+      }
+    ],
+    "inclusion": "Boston councilor with reported condolences and named participation in a joint Liang resolution proposal.",
+    "website": "https://www.boston.gov/departments/city-council/edward-m-flynn"
+  },
+  {
+    "id": "erin-murphy",
+    "name": "Erin J. Murphy",
+    "aliases": [
+      "Erin Murphy"
+    ],
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified",
+      "sourceIds": [],
+      "note": "Specific ancestry is not established in the reviewed sources."
+    },
+    "offices": [
+      {
+        "title": "Boston City Councilor · At-Large",
+        "region": "MA",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-08",
+        "sourceIds": [
+          "pass2-murphy-bio"
+        ],
+        "note": "The current Boston.gov biography confirms City Councilor At-Large."
+      }
+    ],
+    "inclusion": "Boston councilor with a documented public statement and a published joint Liang resolution proposal.",
+    "website": "https://www.boston.gov/departments/city-council/erin-j-murphy"
+  },
+  {
+    "id": "randy-fine",
+    "name": "Randy Fine",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified",
+      "sourceIds": [],
+      "note": "Specific ancestry is not established in the reviewed sources."
+    },
+    "offices": [
+      {
+        "title": "U.S. Representative · FL-06",
+        "region": "FL",
+        "level": "federal",
+        "seniorRole": "congress",
+        "status": "current",
+        "asOf": "2026-12-08",
+        "sourceIds": [
+          "house-2026",
+          "pass2-fine-bio"
+        ],
+        "start": "2025-04-02",
+        "note": "The current House XML and official biography confirm FL-06 representation; the XML records an April 2, 2025 oath."
+      }
+    ],
+    "inclusion": "U.S. Representative specifically quoted commenting on Liang's death and criminal-justice policy.",
+    "website": "https://fine.house.gov/"
+  },
+  {
+    "id": "pat-fallon",
+    "name": "Pat Fallon",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified",
+      "sourceIds": [],
+      "note": "Specific ancestry is not established in the reviewed sources."
+    },
+    "offices": [
+      {
+        "title": "U.S. Representative · TX-04",
+        "region": "TX",
+        "level": "federal",
+        "seniorRole": "congress",
+        "status": "current",
+        "asOf": "2026-12-08",
+        "sourceIds": [
+          "house-2026",
+          "pass2-fallon-bio"
+        ],
+        "note": "The current House XML confirms TX-04; the official biography states House service began in 2021."
+      }
+    ],
+    "inclusion": "U.S. Representative specifically quoted commenting on New York officials' response to Liang's death.",
+    "website": "https://fallon.house.gov/"
   }
 ]

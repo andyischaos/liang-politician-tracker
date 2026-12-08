@@ -556,7 +556,10 @@ test("final New York evidence keeps unknown dates, precise local times and incom
     page
       .getByTestId("state-map")
       .locator('path[aria-label^="Select New York"]'),
-  ).toHaveAttribute("aria-label", /30/);
+  ).toHaveAttribute(
+    "aria-label",
+    "Select New York, 33 politicians with a sourced public statement",
+  );
   expect(await page.locator(".politician-row h3").allTextContents()).toEqual(
     expect.arrayContaining([
       "Alexandria Ocasio-Cortez",

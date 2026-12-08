@@ -231,5 +231,184 @@
     "publishedOn": "2026-12-06",
     "accessedOn": "2026-12-08",
     "note": "The full original non-graphic statement image was visually read, including all three paragraphs and the official office mark. The current House homepage links the account; the original Instagram display says December 6. The caption was not exposed. No native X permalink, publication clock or display timezone is established. Copilot-assisted public-source reading; maintainer human review pending."
+  },
+  {
+    "id": "pass2-clarke-bio",
+    "title": "About Yvette",
+    "publisher": "Office of Representative Yvette D. Clarke",
+    "url": "https://clarke.house.gov/about/",
+    "type": "biography",
+    "accessedOn": "2026-12-08",
+    "note": "Official biography confirms current representation of New York's Ninth Congressional District."
+  },
+  {
+    "id": "pass2-clarke-homepage",
+    "title": "Congresswoman Yvette D. Clarke - official homepage and social feed",
+    "publisher": "Office of Representative Yvette D. Clarke",
+    "url": "https://clarke.house.gov/",
+    "type": "official",
+    "accessedOn": "2026-12-08",
+    "note": "The official homepage links the exact RepYvetteClarke post and displays December 5. Its matching Facebook text is the same statement, not an additional response."
+  },
+  {
+    "id": "pass2-clarke-x-dec5",
+    "title": "Yvette Clarke on Liang's death and accountability",
+    "publisher": "Representative Yvette D. Clarke",
+    "url": "https://x.com/RepYvetteClarke/status/2129310228638486658",
+    "type": "official",
+    "accessedOn": "2026-12-08",
+    "publishedOn": "2026-12-05",
+    "note": "Original statement text read; the official House homepage corroborates the account and December 5 display date. Exact publication time and display timezone are unknown."
+  },
+  {
+    "id": "pass2-novakhov-bio",
+    "title": "Michael Novakhov - Biography",
+    "publisher": "New York State Assembly",
+    "url": "https://nyassembly.gov/mem/Michael-Novakhov/bio/",
+    "type": "biography",
+    "accessedOn": "2026-12-08",
+    "note": "Official biography and current Assembly directory confirm Michael Novakhov represents District 45 in southern Brooklyn."
+  },
+  {
+    "id": "pass2-novakhov-instagram-dec5",
+    "title": "Michael Novakhov on Liang, condolences and a potential hate-crime investigation",
+    "publisher": "Assembly Member Michael Novakhov",
+    "url": "https://www.instagram.com/michaelforny/p/Dgly3ayBWP8/",
+    "type": "official",
+    "accessedOn": "2026-12-08",
+    "publishedOn": "2026-12-05",
+    "note": "Original December 5 caption read. The account is linked by the correct-person BallotReady record and crossmatched to his current Assembly office. A10124 is an earlier bill, not a new Liang filing."
+  },
+  {
+    "id": "pass2-novakhov-prior-bill-a10124",
+    "title": "Assembly Bill A10124 - 2025-2026 session",
+    "publisher": "New York State Legislature",
+    "url": "https://www.nysenate.gov/legislation/bills/2025/A10124",
+    "type": "official",
+    "accessedOn": "2026-12-08",
+    "note": "The official bill history names Novakhov as sponsor, with February 2, 2026 referral and May 5 consideration in Codes. This predates the assault and does not establish a newly filed or passed Liang law."
+  },
+  {
+    "id": "pass2-vernikov-bio",
+    "title": "Inna Vernikov - District 48 Biography",
+    "publisher": "New York City Council",
+    "url": "https://council.nyc.gov/inna-vernikov/",
+    "type": "biography",
+    "accessedOn": "2026-12-08",
+    "note": "The current official Council biography identifies Inna Vernikov as the District 48 representative."
+  },
+  {
+    "id": "pass2-vernikov-instagram-dec5",
+    "title": "Inna Vernikov on Liang and criminal accountability",
+    "publisher": "Council Member Inna Vernikov",
+    "url": "https://www.instagram.com/councilwoman_inna_vernikov/p/Dgl7JYXOzgY/",
+    "type": "official",
+    "accessedOn": "2026-12-08",
+    "publishedOn": "2026-12-05",
+    "note": "Original December 5 caption read; BallotReady links this account under her Council District 48 office. Charging demands and policy assertions are her views, not findings of motive, guilt or completed charges."
+  },
+  {
+    "id": "pass2-flynn-bio",
+    "title": "Edward M. Flynn - City Councilor, District 2",
+    "publisher": "City of Boston",
+    "url": "https://www.boston.gov/departments/city-council/edward-m-flynn",
+    "type": "biography",
+    "accessedOn": "2026-12-08",
+    "note": "The current official Boston profile identifies City Councilor, District 2, including Chinatown. Its historical presidency reference does not establish a current presidency."
+  },
+  {
+    "id": "pass2-murphy-bio",
+    "title": "Erin J. Murphy - City Councilor, At-Large",
+    "publisher": "City of Boston",
+    "url": "https://www.boston.gov/departments/city-council/erin-j-murphy",
+    "type": "biography",
+    "accessedOn": "2026-12-08",
+    "note": "The current official Boston profile confirms Erin J. Murphy is a City Councilor At-Large."
+  },
+  {
+    "id": "pass2-boston-murphy-release-dec6",
+    "title": "Councilor Erin Murphy Mourns Jacky Jie Cai Liang",
+    "publisher": "Erin for Boston / Councilor Erin J. Murphy",
+    "url": "https://erinforboston.com/press-releases/f/councilor-erin-murphy-mourns-jacky-jie-cai-liang-and-stands-with",
+    "type": "official",
+    "accessedOn": "2026-12-08",
+    "publishedOn": "2026-12-06",
+    "note": "The full rendered statement and joint draft were read. The December 6 header and filing claim conflict with a December 9 filed footer and future agenda. Completed filing and adoption are unresolved; the adopted September resolution is a different item."
+  },
+  {
+    "id": "pass2-boston-murphy-instagram-dec6",
+    "title": "Erin Murphy on Liang, accountability and the resolution proposal",
+    "publisher": "Councilor Erin J. Murphy",
+    "url": "https://www.instagram.com/erinforboston/p/Dgm152LC0E4/",
+    "type": "official",
+    "accessedOn": "2026-12-08",
+    "publishedOn": "2026-12-06",
+    "note": "Original December 6 caption read from the account linked by the Boston-specific BallotReady record. The release repeats this statement. Its filing claim remains unresolved against the draft footer and future agenda."
+  },
+  {
+    "id": "pass2-boston-agenda-dec9",
+    "title": "Boston City Council Meeting - December 9, 2026 agenda",
+    "publisher": "City of Boston / City Council",
+    "url": "https://www.boston.gov/public-notices/16553006",
+    "type": "official",
+    "accessedOn": "2026-12-08",
+    "note": "The official future December 9 agenda names Flynn's communication and the Murphy/Flynn Liang proposal. It does not establish completed filing, passage, floor remarks or participation by Mayor Wu."
+  },
+  {
+    "id": "pass2-flynn-statement-reported-dec5",
+    "title": "Boston councilor Flynn mourns slain New York chef and requests an investigation",
+    "publisher": "The Epoch Times / Jingye Liu, Boston local reporting",
+    "url": "https://www.epochtimes.com/gb/26/12/5/n14901811.htm",
+    "type": "reporting",
+    "accessedOn": "2026-12-08",
+    "publishedOn": "2026-12-06",
+    "note": "The actual Chinese-language local report explicitly dates and quotes Flynn's December 5 condolences and investigation request. Its December 6 dateline differs from the URL path. No original statement permalink or exact time was exposed."
+  },
+  {
+    "id": "pass2-fine-bio",
+    "title": "Randy Fine - Biography",
+    "publisher": "Office of Representative Randy Fine",
+    "url": "https://fine.house.gov/about/",
+    "type": "biography",
+    "accessedOn": "2026-12-08",
+    "note": "The official biography and current House XML confirm Fine is the FL-06 U.S. Representative. The XML records an April 2, 2025 oath."
+  },
+  {
+    "id": "pass2-fallon-bio",
+    "title": "Pat Fallon - Biography",
+    "publisher": "Office of Representative Pat Fallon",
+    "url": "https://fallon.house.gov/about/",
+    "type": "biography",
+    "accessedOn": "2026-12-08",
+    "note": "The official biography and current House XML confirm the TX-04 U.S. Representative; the biography states House service began in 2021."
+  },
+  {
+    "id": "pass2-fox-case-interviews-dec7",
+    "title": "Dems' crime double standard on display in wake of Chinese migrant murder, lawmakers decry",
+    "publisher": "Fox News / Pedro B. Rodriguez-Aparicio",
+    "url": "https://www.foxnews.com/politics/dems-crime-double-standard-display-wake-chinese-migrant-murder-lawmakers-decry",
+    "type": "reporting",
+    "accessedOn": "2026-12-08",
+    "publishedOn": "2026-12-07",
+    "note": "The actual article specifically quotes Fine's case commentary without an interview date. Political claims remain attributed views; article publication is not the event date."
+  },
+  {
+    "id": "pass2-chan-chang-novakhov-reported-dec7",
+    "title": "Why absent from the march? Republican legislators discuss legislative reform and accountability",
+    "publisher": "The Epoch Times / Rong Cai, New York local reporting",
+    "url": "https://www.epochtimes.com/b5/26/12/7/n14902363.htm",
+    "type": "reporting",
+    "accessedOn": "2026-12-08",
+    "publishedOn": "2026-12-07",
+    "note": "The actual local report and caption date Chan and Chang's shared station appearance December 5 and attribute Chan's undated bill-amendment intent. The appearance is not the bridge march or a verified family visit."
+  },
+  {
+    "id": "pass2-chan-preexisting-bill-s9938",
+    "title": "Senate Bill S9938 - 2025-2026 session",
+    "publisher": "New York State Senate",
+    "url": "https://www.nysenate.gov/legislation/bills/2025/S9938",
+    "type": "official",
+    "accessedOn": "2026-12-08",
+    "note": "The actual bill record names Chan as sponsor and records an April 16, 2026 referral to Codes. It does not verify a later Liang amendment, renaming, passage or signature."
   }
 ]

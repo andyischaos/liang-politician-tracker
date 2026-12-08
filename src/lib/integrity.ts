@@ -51,6 +51,7 @@ export function integrityErrors(data: Dataset): string[] {
   const responseSourceCutoffs = new Map<string, string>();
   const responseEventCutoffs = new Map<string, string>();
   const responseReviewCutoffs = new Map<string, string>();
+  const responseProfileCutoffs = new Map<string, string>();
   function extendCutoff(
     cutoffs: Map<string, string>,
     id: string,
@@ -74,6 +75,13 @@ export function integrityErrors(data: Dataset): string[] {
       for (const id of scope)
         if (!people.has(id))
           errors.push(`${batch.id}: unknown response-scope profile ${id}`);
+      for (const id of batch.profileIds) {
+        if (!scope.has(id))
+          errors.push(
+            `${batch.id}: office profile outside its checked scope ${id}`,
+          );
+        else extendCutoff(responseProfileCutoffs, id, batch.researchedOn);
+      }
       for (const id of [...batch.eventIds, ...batch.upgradedEventIds]) {
         const event = data.events.find((event) => event.id === id);
         if (!event || !scope.has(event.personId))
@@ -153,6 +161,26 @@ export function integrityErrors(data: Dataset): string[] {
         );
     }
   }
+  const sharedEvidence = new Map(
+    (data.meta.sharedEvidence ?? []).map((record) => [record.id, record]),
+  );
+  unique("shared evidence", data.meta.sharedEvidence ?? []);
+  for (const record of sharedEvidence.values()) {
+    refs(record.id, [record.sourceId]);
+    if (new Set(record.personIds).size !== record.personIds.length)
+      errors.push(`${record.id}: duplicate participant`);
+    for (const id of record.personIds) {
+      if (!people.has(id))
+        errors.push(`${record.id}: unknown participant ${id}`);
+      if (
+        data.events.filter(
+          (event) =>
+            event.personId === id && event.sharedEvidenceId === record.id,
+        ).length !== 1
+      )
+        errors.push(`${record.id}: expected one participation entry for ${id}`);
+    }
+  }
   for (const hold of data.meta.researchHolds ?? []) {
     refs(hold.id, hold.sourceIds);
     if (people.has(hold.id))
@@ -187,7 +215,7 @@ export function integrityErrors(data: Dataset): string[] {
       refs(person.id, office.sourceIds);
       if (!(office.region in regions))
         errors.push(`${person.id}: unknown office region ${office.region}`);
-      notFuture(person.id, office.asOf);
+      notFuture(person.id, office.asOf, responseProfileCutoffs.get(person.id));
       if (office.start && office.end && office.end < office.start)
         errors.push(`${person.id}: office ends before it starts`);
       if (
@@ -240,6 +268,17 @@ export function integrityErrors(data: Dataset): string[] {
       )
         errors.push(`${event.id}: invalid shared-statement attribution`);
     }
+    if (event.sharedEvidenceId) {
+      const record = sharedEvidence.get(event.sharedEvidenceId);
+      if (
+        !record ||
+        !record.personIds.includes(event.personId) ||
+        !event.sourceIds.includes(record.sourceId) ||
+        event.date !== record.date ||
+        event.sharedStatementId
+      )
+        errors.push(`${event.id}: invalid shared-evidence attribution`);
+    }
   }
   for (const review of data.reviews) {
     refs(review.id, review.sourceIds ?? []);
@@ -285,16 +324,16 @@ export function integrityErrors(data: Dataset): string[] {
     const reviewed = data.reviews.filter((review) =>
       audit.reviewIds.includes(review.id),
     );
+    const scope = new Set(audit.personIds);
     const auditPeople = new Set(reviewed.map((review) => review.personId));
     if (
-      new Set(audit.personIds).size !== people.size ||
-      auditPeople.size !== people.size ||
-      [...people].some(
-        (id) => !auditPeople.has(id) || !audit.personIds.includes(id),
-      )
+      scope.size !== audit.personIds.length ||
+      auditPeople.size !== scope.size ||
+      reviewed.length !== scope.size ||
+      [...scope].some((id) => !people.has(id) || !auditPeople.has(id))
     )
       errors.push(
-        `${audit.batchId}: audit must retain the full source-history roster, not just public membership`,
+        `${audit.batchId}: audit must retain exactly its recorded source-history scope`,
       );
     if (
       reviewed.length !== audit.reviewIds.length ||

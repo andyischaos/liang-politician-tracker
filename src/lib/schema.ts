@@ -98,6 +98,7 @@ export const eventSchema = z
     actions: responseActionListSchema.optional(),
     dateBasis: z.enum(["new-york", "source-date"]).optional(),
     sharedStatementId: id.optional(),
+    sharedEvidenceId: id.optional(),
     title: z.string().min(1),
     summary: z.string().min(1),
     evidence: z.enum(["primary", "reported", "community"]),
@@ -232,6 +233,10 @@ export const metaSchema = z
             researchedOn: isoDate,
             cutoff: z.iso.datetime({ offset: true }).optional(),
             packetSha256: z.string().regex(/^[a-f0-9]{64}$/),
+            projectionSha256: z
+              .string()
+              .regex(/^[a-f0-9]{64}$/)
+              .optional(),
             profileIds: z.array(id),
             eventIds: z.array(id),
             upgradedEventIds: z.array(id),
@@ -254,6 +259,20 @@ export const metaSchema = z
             sourceId: id,
             date: isoDate,
             signerPersonIds: z.array(id).min(1),
+            note: z.string().min(1),
+          })
+          .strict(),
+      )
+      .optional(),
+    sharedEvidence: z
+      .array(
+        z
+          .object({
+            id,
+            kind: z.enum(["document", "occurrence"]),
+            sourceId: id,
+            date: isoDate.nullable(),
+            personIds: z.array(id).min(2),
             note: z.string().min(1),
           })
           .strict(),

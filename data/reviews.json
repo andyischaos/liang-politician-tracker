@@ -348,5 +348,1213 @@
     "notes": "This resolves one previously no-record profile in an ongoing twelve-person pass. The source reading is dated separately from earlier checks and does not refresh other politicians' response reviews. Assisted review is not independent human or community approval.",
     "reviewer": "Copilot-assisted public-source reading; maintainer review pending",
     "humanReviewed": false
+  },
+  {
+    "id": "response-pass2-final-tammy-duckworth-2026-12-08",
+    "personId": "tammy-duckworth",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T08:06:14.361970Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Bounded additional response search of the listed official pages, finite public feeds, selected original social posts and actual case-name queries. The listed access and coverage limits prevent a negative-response conclusion; no complete cross-platform timeline was reviewed.",
+    "queries": [
+      "\"Tammy Duckworth\" (\"Jacky Liang\" OR \"Jie Cai\" OR \"梁杰财\" OR \"梁傑財\")",
+      "site:duckworth.senate.gov \"Liang\" \"2026\"",
+      "\"Tammy Duckworth\" \"Liang\" \"chef\"",
+      "site:instagram.com \"SenDuckworth\" \"Jacky Liang\"",
+      "\"Tammy Duckworth\" \"梁傑財\""
+    ],
+    "checkedUrls": [
+      "https://www.duckworth.senate.gov/",
+      "https://www.duckworth.senate.gov/news/press-releases",
+      "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=duckworth.senate.gov&limit=100",
+      "https://www.instagram.com/senduckworth/",
+      "https://www.instagram.com/senduckworth/p/Dgp0iOpIfR2/",
+      "https://www.facebook.com/SenDuckworth",
+      "https://www.youtube.com/@SenDuckworth/search?query=Liang"
+    ],
+    "visits": [
+      {
+        "url": "https://www.duckworth.senate.gov/",
+        "access": "Actual official homepage read; directly authenticates Instagram/Facebook/Bluesky/YouTube and press index."
+      },
+      {
+        "url": "https://www.duckworth.senate.gov/news/press-releases",
+        "access": "Actual current index read through December 4, December 2/1, November 25 and earlier. Reviewed titles/excerpts concern Medicare, military leave, FAA, Iran, ammunition and water; no Liang-specific entry verified."
+      },
+      {
+        "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=duckworth.senate.gov&limit=100",
+        "access": "Actual 100-item feed page text/embeds checked; observed record/action dates October 7 through December 7 23:38:42.714Z, no case-term match. Cursor present, but returned oldest action precedes incident, so no additional page needed for this bounded text check. Not complete platform/media coverage."
+      },
+      {
+        "url": "https://www.instagram.com/senduckworth/",
+        "access": "Actual public profile/readable post references inspected, including incident-period material. No full media/story timeline claim."
+      },
+      {
+        "url": "https://www.instagram.com/senduckworth/p/Dgp0iOpIfR2/",
+        "access": "Caption not exposed. Public statement image actually retrieved and viewed; visible text concerns Pearl Harbor commemoration, not Liang. Cropped image prevents full transcription; no case claim inferred from comments."
+      },
+      {
+        "url": "https://www.facebook.com/SenDuckworth",
+        "access": "Public request exposes raw profile metadata; incident-period posts not readable."
+      },
+      {
+        "url": "https://www.youtube.com/@SenDuckworth/search?query=Liang",
+        "access": "Public channel title only; no readable result list/transcript. Not a completed video search."
+      }
+    ],
+    "outcome": "research-incomplete",
+    "accessGaps": [
+      "No complete platform or cross-platform timeline was reviewed; finite feeds, selected posts and title-filter results are not exhaustive coverage.",
+      "Login/metadata-only responses and unavailable or stale archives leave coverage gaps; protected content was not pursued."
+    ],
+    "notes": "No qualifying response verified in the reviewed additional sources as of this pass cutoff; not a claim she never responded. No actual qualifying Duckworth statement resolved. Results included unrelated general case pages and even an Instagram direct-message URL; the latter was not opened. Search snippets and incorrect actor matches were not used as evidence. The recorded timestamp is this bounded batch's compilation cutoff, not an exact time for every individual visit. Earlier checks remain available separately.",
+    "reviewer": "Copilot-assisted public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "response-pass2-final-marilyn-strickland-2026-12-08",
+    "personId": "marilyn-strickland",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T08:06:14.361970Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Bounded additional response search of the listed official pages, finite public feeds, selected original social posts and actual case-name queries. The listed access and coverage limits prevent a negative-response conclusion; no complete cross-platform timeline was reviewed.",
+    "queries": [
+      "\"Marilyn Strickland\" (\"Jacky Liang\" OR \"Jie Cai\" OR \"梁杰财\" OR \"梁傑財\")",
+      "site:strickland.house.gov \"Liang\" \"2026\"",
+      "\"Marilyn Strickland\" \"Liang\" \"chef\"",
+      "\"Marilyn Strickland\" \"梁傑財\""
+    ],
+    "checkedUrls": [
+      "https://strickland.house.gov/",
+      "https://strickland.house.gov/category/press_release/",
+      "https://strickland.house.gov/category/newsletter/",
+      "https://strickland.house.gov/feed/",
+      "https://www.instagram.com/repstricklandwa/",
+      "https://www.instagram.com/repstricklandwa/p/DgisR_zJ7WF/",
+      "https://www.instagram.com/repstricklandwa/p/DgSkycbjKj6/",
+      "https://www.facebook.com/RepStricklandWA"
+    ],
+    "visits": [
+      {
+        "url": "https://strickland.house.gov/",
+        "access": "Actual official page and HTML navigation read; authenticates Instagram/Facebook/Threads/X and press/newsletter/RSS links."
+      },
+      {
+        "url": "https://strickland.house.gov/category/press_release/",
+        "access": "Actual current index read: latest entries December 2 and 1 followed by November 10 and older; no qualifying case entry verified among reviewed titles/excerpts."
+      },
+      {
+        "url": "https://strickland.house.gov/category/newsletter/",
+        "access": "Actual newsletter index read; latest shown October 30 and older, so no incident-period newsletter coverage is claimed."
+      },
+      {
+        "url": "https://strickland.house.gov/feed/",
+        "access": "Actual 10-item RSS text checked, dates October 30 through December 2; no case-term match."
+      },
+      {
+        "url": "https://www.instagram.com/repstricklandwa/",
+        "access": "Actual public profile and incident-period post links read; stories/reposts not exhaustively reviewed."
+      },
+      {
+        "url": "https://www.instagram.com/repstricklandwa/p/DgisR_zJ7WF/",
+        "access": "Actual December 4 caption is a Hanukkah greeting, unrelated to Liang."
+      },
+      {
+        "url": "https://www.instagram.com/repstricklandwa/p/DgSkycbjKj6/",
+        "access": "Actual November 28 caption concerns Small Business Saturday, not Liang."
+      },
+      {
+        "url": "https://www.facebook.com/RepStricklandWA",
+        "access": "Raw public profile metadata only; readable case-period timeline unavailable."
+      }
+    ],
+    "outcome": "research-incomplete",
+    "accessGaps": [
+      "No complete platform or cross-platform timeline was reviewed; finite feeds, selected posts and title-filter results are not exhaustive coverage.",
+      "Login/metadata-only responses and unavailable or stale archives leave coverage gaps; protected content was not pursued."
+    ],
+    "notes": "No qualifying response verified in these additional reviewed sources as of the cutoff; no silence claim. No qualifying individual response verified; unrelated culinary/business or general case results were not attributed to the congresswoman. The recorded timestamp is this bounded batch's compilation cutoff, not an exact time for every individual visit. Earlier checks remain available separately.",
+    "reviewer": "Copilot-assisted public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "response-pass2-final-dave-min-2026-12-08",
+    "personId": "dave-min",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T08:06:14.361970Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Bounded additional response search of the listed official pages, finite public feeds, selected original social posts and actual case-name queries. The listed access and coverage limits prevent a negative-response conclusion; no complete cross-platform timeline was reviewed.",
+    "queries": [
+      "\"Dave Min\" (\"Jacky Liang\" OR \"Jie Cai\" OR \"梁杰财\" OR \"梁傑財\")",
+      "site:min.house.gov \"Liang\"",
+      "\"Dave Min\" \"Liang\" \"chef\"",
+      "site:instagram.com \"repdavemin\" \"Jacky\""
+    ],
+    "checkedUrls": [
+      "https://min.house.gov/",
+      "https://min.house.gov/media/press-releases",
+      "https://www.instagram.com/repdavemin/",
+      "https://www.instagram.com/repdavemin/p/DgjNUwkR5lC/",
+      "https://www.instagram.com/repdavemin/p/Dgi0R-qtlNa/",
+      "https://www.instagram.com/repdavemin/p/DgdpZjjM_Y4/",
+      "https://www.facebook.com/thecongressmin"
+    ],
+    "visits": [
+      {
+        "url": "https://min.house.gov/",
+        "access": "Actual current official homepage read; directly authenticates Instagram/Facebook/X and press index."
+      },
+      {
+        "url": "https://min.house.gov/media/press-releases",
+        "access": "Actual current index read: December 1 followed by November 23 and older; no Liang-specific release verified among reviewed entries."
+      },
+      {
+        "url": "https://www.instagram.com/repdavemin/",
+        "access": "Actual public profile supplied selected incident-period original post URLs."
+      },
+      {
+        "url": "https://www.instagram.com/repdavemin/p/DgjNUwkR5lC/",
+        "access": "Actual December 4 caption concerns Hanukkah, not Liang."
+      },
+      {
+        "url": "https://www.instagram.com/repdavemin/p/Dgi0R-qtlNa/",
+        "access": "Actual December 4 caption concerns FAA/airport policy, not Liang."
+      },
+      {
+        "url": "https://www.instagram.com/repdavemin/p/DgdpZjjM_Y4/",
+        "access": "Actual December 2 caption concerns a local shooting, not Liang's subway assault. Generic violence language alone is not enough to attribute it to this case."
+      },
+      {
+        "url": "https://www.facebook.com/thecongressmin",
+        "access": "Raw public profile metadata only; no readable case-period timeline."
+      }
+    ],
+    "outcome": "research-incomplete",
+    "accessGaps": [
+      "No complete platform or cross-platform timeline was reviewed; finite feeds, selected posts and title-filter results are not exhaustive coverage.",
+      "Login/metadata-only responses and unavailable or stale archives leave coverage gaps; protected content was not pursued."
+    ],
+    "notes": "No qualifying response verified in these additional reviewed sources as of the cutoff; not a claim of no response elsewhere. No qualifying individual response verified. Unrelated Instagram saved/private paths returned by search were not opened; selected actual originals were unrelated. The recorded timestamp is this bounded batch's compilation cutoff, not an exact time for every individual visit. Earlier checks remain available separately.",
+    "reviewer": "Copilot-assisted public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "response-pass2-final-young-kim-2026-12-08",
+    "personId": "young-kim",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T08:06:14.361970Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Bounded additional response search of the listed official pages, finite public feeds, selected original social posts and actual case-name queries. The listed access and coverage limits prevent a negative-response conclusion; no complete cross-platform timeline was reviewed.",
+    "queries": [
+      "\"Young Kim\" (\"Jacky Liang\" OR \"Jie Cai\" OR \"梁杰财\" OR \"梁傑財\")",
+      "site:youngkim.house.gov \"Liang\"",
+      "\"Young Kim\" \"Liang\" \"chef\"",
+      "\"Young Kim\" \"梁杰财\""
+    ],
+    "checkedUrls": [
+      "https://youngkim.house.gov/",
+      "https://youngkim.house.gov/media/",
+      "https://www.instagram.com/repyoungkim/",
+      "https://www.instagram.com/repyoungkim/p/DfGPp99jbg5/",
+      "https://www.facebook.com/RepYoungKim",
+      "https://www.youtube.com/@RepYoungKim/search?query=Liang"
+    ],
+    "visits": [
+      {
+        "url": "https://youngkim.house.gov/",
+        "access": "Actual official homepage authenticates Instagram/Facebook/YouTube and media page."
+      },
+      {
+        "url": "https://youngkim.house.gov/media/",
+        "access": "Actual index read: latest displayed November 20, before the incident. Not complete incident-period press coverage."
+      },
+      {
+        "url": "https://www.instagram.com/repyoungkim/",
+        "access": "Actual public profile exposed a finite grid; latest identifiable original post checked was before the incident, not proof she stopped posting."
+      },
+      {
+        "url": "https://www.instagram.com/repyoungkim/p/DfGPp99jbg5/",
+        "access": "Actual October 29 autobiographical caption, unrelated to the case and outside the incident window."
+      },
+      {
+        "url": "https://www.facebook.com/RepYoungKim",
+        "access": "Raw public profile metadata only; no readable incident-period timeline."
+      },
+      {
+        "url": "https://www.youtube.com/@RepYoungKim/search?query=Liang",
+        "access": "Channel title only; no readable search results/transcripts."
+      }
+    ],
+    "outcome": "research-incomplete",
+    "accessGaps": [
+      "No complete platform or cross-platform timeline was reviewed; finite feeds, selected posts and title-filter results are not exhaustive coverage.",
+      "Login/metadata-only responses and unavailable or stale archives leave coverage gaps; protected content was not pursued."
+    ],
+    "notes": "No qualifying response verified in these reviewed sources; accessible current coverage is limited. No qualifying individual response resolved. Other Taiwan/Hong Kong foreign-policy releases were not mistaken for Liang responses. The recorded timestamp is this bounded batch's compilation cutoff, not an exact time for every individual visit. Earlier checks remain available separately.",
+    "reviewer": "Copilot-assisted public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "response-pass2-final-vince-fong-2026-12-08",
+    "personId": "vince-fong",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T08:06:14.361970Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Bounded additional response search of the listed official pages, finite public feeds, selected original social posts and actual case-name queries. The listed access and coverage limits prevent a negative-response conclusion; no complete cross-platform timeline was reviewed.",
+    "queries": [
+      "\"Vince Fong\" \"Jacky Liang\" statement",
+      "\"Vince Fong\" \"梁傑財\"",
+      "site:fong.house.gov \"Liang\" \"Jacky\""
+    ],
+    "checkedUrls": [
+      "https://fong.house.gov/",
+      "https://fong.house.gov/media/press-releases",
+      "https://www.instagram.com/repvincefong/",
+      "https://www.instagram.com/repvincefong/p/Dgp3SVZRwUK/",
+      "https://www.instagram.com/repvincefong/reel/DgqzNOcR4Fl/",
+      "https://www.instagram.com/repvincefong/p/DgoZqLaOHNL/",
+      "https://www.facebook.com/61561001941153/"
+    ],
+    "visits": [
+      {
+        "url": "https://fong.house.gov/",
+        "access": "Actual official homepage directly authenticates repvincefong Instagram and a numeric official Facebook link."
+      },
+      {
+        "url": "https://fong.house.gov/media/press-releases",
+        "access": "Actual current press index read: December 3 and 1 followed by November 18/13/12; no case-specific item among reviewed entries."
+      },
+      {
+        "url": "https://www.instagram.com/repvincefong/",
+        "access": "Actual public grid and original incident-period post links inspected."
+      },
+      {
+        "url": "https://www.instagram.com/repvincefong/p/Dgp3SVZRwUK/",
+        "access": "Actual December 7 caption concerns Pearl Harbor commemoration, not Liang."
+      },
+      {
+        "url": "https://www.instagram.com/repvincefong/reel/DgqzNOcR4Fl/",
+        "access": "Actual December 7 video caption concerns a KGET interview on costs/mandates, not Liang; no full audio-transcript claim."
+      },
+      {
+        "url": "https://www.instagram.com/repvincefong/p/DgoZqLaOHNL/",
+        "access": "Actual December 6 caption concerns a defense forum and Navy discussion, not Liang."
+      },
+      {
+        "url": "https://www.facebook.com/61561001941153/",
+        "access": "Actual official numeric link redirects to RepVinceFong public metadata; no readable incident-period timeline."
+      }
+    ],
+    "outcome": "research-incomplete",
+    "accessGaps": [
+      "No complete platform or cross-platform timeline was reviewed; finite feeds, selected posts and title-filter results are not exhaustive coverage.",
+      "Login/metadata-only responses and unavailable or stale archives leave coverage gaps; protected content was not pursued."
+    ],
+    "notes": "No qualifying response verified in these additional reviewed sources as of cutoff. No actual qualifying Fong case statement verified. Reporting/aggregator results that did not specifically attribute a response were not used. The recorded timestamp is this bounded batch's compilation cutoff, not an exact time for every individual visit. Earlier checks remain available separately.",
+    "reviewer": "Copilot-assisted public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "response-pass2-final-doris-matsui-2026-12-08",
+    "personId": "doris-matsui",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T08:06:14.361970Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Bounded additional response search of the listed official pages, finite public feeds, selected original social posts and actual case-name queries. The listed access and coverage limits prevent a negative-response conclusion; no complete cross-platform timeline was reviewed.",
+    "queries": [
+      "\"Doris Matsui\" \"Jacky Liang\" statement",
+      "\"Doris Matsui\" \"Liang\" \"chef\"",
+      "site:instagram.com \"repdorismatsui\" \"Liang\"",
+      "\"Doris Matsui\" \"梁杰财\"",
+      "site:matsui.house.gov \"Liang\" \"Jacky\""
+    ],
+    "checkedUrls": [
+      "https://matsui.house.gov/",
+      "https://matsui.house.gov/media/press-releases",
+      "https://www.instagram.com/repdorismatsui/",
+      "https://www.instagram.com/repdorismatsui/p/DgNcK7YIn84/",
+      "https://www.instagram.com/repdorismatsui/p/DgLY8YGIUf2/",
+      "https://www.facebook.com/doris.matsui"
+    ],
+    "visits": [
+      {
+        "url": "https://matsui.house.gov/",
+        "access": "Actual official current homepage authenticates Instagram/Facebook/X and press index."
+      },
+      {
+        "url": "https://matsui.house.gov/media/press-releases",
+        "access": "Actual press index read: December 4/3/1 and November 30 then November 16; no case-specific item among reviewed titles/excerpts."
+      },
+      {
+        "url": "https://www.instagram.com/repdorismatsui/",
+        "access": "Actual public profile and finite grid read; latest shown December 1 World AIDS Day post, with selected November 26/25 originals checked."
+      },
+      {
+        "url": "https://www.instagram.com/repdorismatsui/p/DgNcK7YIn84/",
+        "access": "Actual November 26 caption is a Thanksgiving greeting, unrelated."
+      },
+      {
+        "url": "https://www.instagram.com/repdorismatsui/p/DgLY8YGIUf2/",
+        "access": "Actual November 25 caption concerns broadband/FCC priorities, unrelated."
+      },
+      {
+        "url": "https://www.facebook.com/doris.matsui",
+        "access": "Raw public profile metadata only; no readable incident-period timeline."
+      }
+    ],
+    "outcome": "research-incomplete",
+    "accessGaps": [
+      "No complete platform or cross-platform timeline was reviewed; finite feeds, selected posts and title-filter results are not exhaustive coverage.",
+      "Login/metadata-only responses and unavailable or stale archives leave coverage gaps; protected content was not pursued."
+    ],
+    "notes": "No qualifying response verified in these additional reviewed public sources as of cutoff. No qualifying individual response verified. Unrelated immigration statements, staff contact pages and Instagram direct/account-center URLs returned by search were not opened or treated as evidence. The recorded timestamp is this bounded batch's compilation cutoff, not an exact time for every individual visit. Earlier checks remain available separately.",
+    "reviewer": "Copilot-assisted public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "response-pass2-final-bobby-scott-2026-12-08",
+    "personId": "bobby-scott",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T08:06:14.361970Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Bounded additional response search of the listed official pages, finite public feeds, selected original social posts and actual case-name queries. The listed access and coverage limits prevent a negative-response conclusion; no complete cross-platform timeline was reviewed.",
+    "queries": [
+      "\"Bobby Scott\" \"Jacky Liang\" statement",
+      "\"Bobby Scott\" \"Liang\" \"condolences\"",
+      "site:instagram.com \"repbobbyscott\" \"Liang\"",
+      "\"Bobby Scott\" \"梁杰财\"",
+      "site:bobbyscott.house.gov \"Liang\" \"Jacky\""
+    ],
+    "checkedUrls": [
+      "https://bobbyscott.house.gov/",
+      "https://bobbyscott.house.gov/media-center/press-releases",
+      "https://bobbyscott.house.gov/rss.xml",
+      "https://www.instagram.com/repbobbyscott/",
+      "https://www.instagram.com/repbobbyscott/p/DgizWojDTfv/",
+      "https://www.instagram.com/repbobbyscott/p/DggMmrFjM2I/",
+      "https://www.instagram.com/repbobbyscott/reel/DgqyzkshO8g/",
+      "https://www.facebook.com/RepBobbyScott/",
+      "https://www.youtube.com/user/RepBobbyScott/search?query=Liang"
+    ],
+    "visits": [
+      {
+        "url": "https://bobbyscott.house.gov/",
+        "access": "Actual official current homepage and social/RSS navigation read."
+      },
+      {
+        "url": "https://bobbyscott.house.gov/media-center/press-releases",
+        "access": "Actual press index read: December 1 then November 10/9 and older; no case-specific entry among reviewed excerpts."
+      },
+      {
+        "url": "https://bobbyscott.house.gov/rss.xml",
+        "access": "Actual 10-item RSS checked; latest returned December 2025, so it supplies no incident-period coverage. No case-term match."
+      },
+      {
+        "url": "https://www.instagram.com/repbobbyscott/",
+        "access": "Actual public profile and incident-period originals inspected."
+      },
+      {
+        "url": "https://www.instagram.com/repbobbyscott/p/DgizWojDTfv/",
+        "access": "Caption absent; actual statement image downloaded and visually read. It concerns job losses and wages, not Liang."
+      },
+      {
+        "url": "https://www.instagram.com/repbobbyscott/p/DggMmrFjM2I/",
+        "access": "Actual December 3 caption concerns school-voucher oversight, not Liang."
+      },
+      {
+        "url": "https://www.instagram.com/repbobbyscott/reel/DgqyzkshO8g/",
+        "access": "Actual December 7 caption concerns House committee and wages/cost priorities, not Liang; video audio not fully reviewed."
+      },
+      {
+        "url": "https://www.facebook.com/RepBobbyScott/",
+        "access": "Raw public profile metadata only; no readable incident-period timeline."
+      },
+      {
+        "url": "https://www.youtube.com/user/RepBobbyScott/search?query=Liang",
+        "access": "Channel title only; no readable result list or transcript."
+      }
+    ],
+    "outcome": "research-incomplete",
+    "accessGaps": [
+      "No complete platform or cross-platform timeline was reviewed; finite feeds, selected posts and title-filter results are not exhaustive coverage.",
+      "Login/metadata-only responses and unavailable or stale archives leave coverage gaps; protected content was not pursued."
+    ],
+    "notes": "No qualifying response verified in these reviewed additional sources; not a claim of silence. No qualifying individual response verified. Namesake obituaries, unrelated tagged accounts and a different Senator Jacky were excluded. The recorded timestamp is this bounded batch's compilation cutoff, not an exact time for every individual visit. Earlier checks remain available separately.",
+    "reviewer": "Copilot-assisted public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "response-pass2-final-gene-wu-2026-12-08",
+    "personId": "gene-wu",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T08:06:14.361970Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Bounded additional response search of the listed official pages, finite public feeds, selected original social posts and actual case-name queries. The listed access and coverage limits prevent a negative-response conclusion; no complete cross-platform timeline was reviewed.",
+    "queries": [
+      "\"Gene Wu\" \"Jacky Liang\" statement",
+      "\"Gene Wu\" \"梁傑財\"",
+      "site:house.texas.gov \"Gene Wu\" \"Jacky\""
+    ],
+    "checkedUrls": [
+      "https://house.texas.gov/members/137",
+      "https://house.texas.gov/members/2865",
+      "https://house.texas.gov/members/2865/press-releases",
+      "https://genefortexas.com/",
+      "https://www.ballotready.org/people/gene-wu",
+      "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=genefortexas.bsky.social&limit=100",
+      "https://www.instagram.com/genefortexas/",
+      "https://www.instagram.com/genefortexas/p/DgNvxylyG8S/",
+      "https://www.instagram.com/texasasiandems/p/DgfjFclIFs-/",
+      "https://www.facebook.com/votewu/"
+    ],
+    "visits": [
+      {
+        "url": "https://house.texas.gov/members/137",
+        "access": "Actual official current member page read; limited office/legislation navigation, no exposed case statement."
+      },
+      {
+        "url": "https://house.texas.gov/members/2865",
+        "access": "Actual internal numeric member route read; same office page."
+      },
+      {
+        "url": "https://house.texas.gov/members/2865/press-releases",
+        "access": "Guessed press route returned HTTP 404; not treated as an empty press archive."
+      },
+      {
+        "url": "https://genefortexas.com/",
+        "access": "Actual campaign-site request returned HTTP 402; restriction respected."
+      },
+      {
+        "url": "https://www.ballotready.org/people/gene-wu",
+        "access": "Actual correct-person verified-links page read, authenticating votewu Facebook and already-known Instagram/X."
+      },
+      {
+        "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=genefortexas.bsky.social&limit=100",
+        "access": "Actual 99-item feed text/embeds checked. Latest returned November 7 before incident; no case-name match and no incident-period completeness claim."
+      },
+      {
+        "url": "https://www.instagram.com/genefortexas/",
+        "access": "Actual public profile refreshed; selected Dec6/5 captions were already actually read in the prior named delta and are reused as prior, not fabricated new full reviews."
+      },
+      {
+        "url": "https://www.instagram.com/genefortexas/p/DgNvxylyG8S/",
+        "access": "Newly read actual November 26 caption is a Thanksgiving greeting."
+      },
+      {
+        "url": "https://www.instagram.com/texasasiandems/p/DgfjFclIFs-/",
+        "access": "Actual December 3 collaborative post exposed on his profile read; caption supports Gene Wu politically, not a Liang response. No case statement attributed from group membership."
+      },
+      {
+        "url": "https://www.facebook.com/votewu/",
+        "access": "Actual public request exposes profile metadata only; no readable incident-period timeline."
+      }
+    ],
+    "outcome": "research-incomplete",
+    "accessGaps": [
+      "No complete platform or cross-platform timeline was reviewed; finite feeds, selected posts and title-filter results are not exhaustive coverage.",
+      "Login/metadata-only responses and unavailable or stale archives leave coverage gaps; protected content was not pursued."
+    ],
+    "notes": "No qualifying response verified in these additional reviewed public sources as of cutoff. No qualifying Gene Wu response verified. Liang's relative Jimmy Wu and unrelated community members are not the legislator. The recorded timestamp is this bounded batch's compilation cutoff, not an exact time for every individual visit. Earlier checks remain available separately.",
+    "reviewer": "Copilot-assisted public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "response-pass2-final-michelle-wu-2026-12-08",
+    "personId": "michelle-wu",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T08:06:14.361970Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Bounded additional response search of the listed official pages, finite public feeds, selected original social posts and actual case-name queries. The listed access and coverage limits prevent a negative-response conclusion; no complete cross-platform timeline was reviewed.",
+    "queries": [
+      "\"Michelle Wu\" \"Jacky Liang\" statement",
+      "\"Michelle Wu\" \"梁傑財\"",
+      "site:boston.gov \"Michelle Wu\" \"Liang\""
+    ],
+    "checkedUrls": [
+      "https://www.boston.gov/departments/mayors-office/michelle-wu",
+      "https://www.boston.gov/departments/mayors-office",
+      "https://www.boston.gov/departments/mayors-office/news-and-updates",
+      "https://www.boston.gov/news?title=Liang&field_contact_target_id%5B%5D=446",
+      "https://www.boston.gov/news?title=Jacky&field_contact_target_id%5B%5D=446",
+      "https://www.boston.gov/rss/news",
+      "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=mayorwu.boston.gov&limit=100",
+      "https://www.instagram.com/mayorwu/",
+      "https://www.instagram.com/mayorwu/p/Dgbf0RQjaEA/",
+      "https://www.facebook.com/MayorWu/"
+    ],
+    "visits": [
+      {
+        "url": "https://www.boston.gov/departments/mayors-office/michelle-wu",
+        "access": "Actual official biography read only to authenticate current public Instagram/Bluesky/Facebook/YouTube; biography itself is not a response review."
+      },
+      {
+        "url": "https://www.boston.gov/departments/mayors-office",
+        "access": "Actual official mayoral news index/navigation read. Latest exposed departmental news predates incident; followed actual full-news filter and RSS link."
+      },
+      {
+        "url": "https://www.boston.gov/departments/mayors-office/news-and-updates",
+        "access": "Guessed news route returned HTTP 404; not interpreted as an empty archive."
+      },
+      {
+        "url": "https://www.boston.gov/news?title=Liang&field_contact_target_id%5B%5D=446",
+        "access": "Actual public title-filter result says No Posts Found. This is only this official title filter, not proof of no response."
+      },
+      {
+        "url": "https://www.boston.gov/news?title=Jacky&field_contact_target_id%5B%5D=446",
+        "access": "Actual second public title-filter result says No Posts Found; neither AI summary nor a case-insensitive absence inference was used."
+      },
+      {
+        "url": "https://www.boston.gov/rss/news",
+        "access": "Actual 10-item citywide RSS checked, dates November 30 through December 7; no case-term match. Finite feed only."
+      },
+      {
+        "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=mayorwu.boston.gov&limit=100",
+        "access": "Actual 100-item feed text/embeds checked; latest returned December 1, no case-name match. Not a full incident-period review."
+      },
+      {
+        "url": "https://www.instagram.com/mayorwu/",
+        "access": "Actual public profile refreshed. Prior actually read December 7 trolley and December 4 Hanukkah captions are reused as prior named-delta checks, not new reviews of unseen content."
+      },
+      {
+        "url": "https://www.instagram.com/mayorwu/p/Dgbf0RQjaEA/",
+        "access": "Newly read actual December 1 caption concerns Patrice Bergeron Day, not Liang."
+      },
+      {
+        "url": "https://www.facebook.com/MayorWu/",
+        "access": "Actual public request exposes profile metadata only, not a readable incident-period timeline."
+      }
+    ],
+    "outcome": "research-incomplete",
+    "accessGaps": [
+      "No complete platform or cross-platform timeline was reviewed; finite feeds, selected posts and title-filter results are not exhaustive coverage.",
+      "Login/metadata-only responses and unavailable or stale archives leave coverage gaps; protected content was not pursued."
+    ],
+    "notes": "No qualifying mayoral response verified in these additional reviewed sources as of cutoff. The Boston councilors' separate proposal is not hers. No qualifying individual mayoral response verified. Council agenda lead remains separate for Flynn/Murphy; relatives' remarks and other Wu namesakes were not attributed to the mayor. The recorded timestamp is this bounded batch's compilation cutoff, not an exact time for every individual visit. Earlier checks remain available separately.",
+    "reviewer": "Copilot-assisted public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "response-pass2-final-yvette-clarke-2026-12-08",
+    "personId": "yvette-clarke",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T08:06:14.361970Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Bounded case-specific source discovery and verification of the listed statements, reports and documents. Current office checks, readable individual items and unavailable timelines are distinguished. This is not exhaustive platform coverage or proof of the earliest response anywhere.",
+    "queries": [
+      "\"RepYvetteClarke\" \"Jacky\""
+    ],
+    "discovery": "Followed the listed authenticated original items or specifically attributed reporting; current government pages independently support office and jurisdiction.",
+    "checkedUrls": [
+      "https://clarke.house.gov/about/",
+      "https://clerk.house.gov/xml/lists/MemberData.xml",
+      "https://x.com/RepYvetteClarke",
+      "https://clarke.house.gov/",
+      "https://x.com/RepYvetteClarke/status/2129310228638486658"
+    ],
+    "visits": [
+      {
+        "url": "https://clarke.house.gov/about/",
+        "access": "Current office source read; this is separate from response-timeline coverage."
+      },
+      {
+        "url": "https://clerk.house.gov/xml/lists/MemberData.xml",
+        "access": "Current office source read; this is separate from response-timeline coverage."
+      },
+      {
+        "url": "https://x.com/RepYvetteClarke",
+        "access": "actual-specific-post-text-readable; full-timeline-not-reviewed"
+      },
+      {
+        "url": "https://clarke.house.gov/",
+        "access": "Established account link read and crossmatched to this politician's current office."
+      },
+      {
+        "url": "https://x.com/RepYvetteClarke/status/2129310228638486658",
+        "access": "Original statement text read; the official House homepage corroborates the account and December 5 display date. Exact publication time and display timezone are unknown."
+      }
+    ],
+    "sourceIds": [
+      "pass2-clarke-x-dec5",
+      "pass2-clarke-homepage"
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "No full social timeline or exhaustive cross-platform review was completed.",
+      "Exact publication times and some original reported-post permalinks remain unavailable; each entry preserves its actual date precision."
+    ],
+    "notes": "Returned the actual official homepage containing the case statement, plus an unrelated election article. Homepage and exact X original were read, not snippets alone. The recorded timestamp is this bounded batch's compilation cutoff, not the exact time of every source visit. Assisted source reading is not independent human approval.",
+    "reviewer": "Copilot-assisted public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "response-pass2-final-michael-novakhov-2026-12-08",
+    "personId": "michael-novakhov",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T08:06:14.361970Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Bounded case-specific source discovery and verification of the listed statements, reports and documents. Current office checks, readable individual items and unavailable timelines are distinguished. This is not exhaustive platform coverage or proof of the earliest response anywhere.",
+    "queries": [
+      "\"MichaelforNY\" \"Jacky\""
+    ],
+    "discovery": "Followed the listed authenticated original items or specifically attributed reporting; current government pages independently support office and jurisdiction.",
+    "checkedUrls": [
+      "https://nyassembly.gov/mem/Michael-Novakhov/bio/",
+      "https://nyassembly.gov/mem/",
+      "https://x.com/MichaelforNY",
+      "https://www.ballotready.org/people/michael-novakhov",
+      "https://www.instagram.com/michaelforny/",
+      "https://www.facebook.com/amnovakhov",
+      "https://www.instagram.com/michaelforny/p/Dgly3ayBWP8/",
+      "https://www.instagram.com/michaelforny/p/DgqKJrPBpMf/",
+      "https://www.instagram.com/michaelforny/p/DgpxZ9-RkFV/",
+      "https://www.instagram.com/michaelforny/p/DgiJ3FPB-o_/",
+      "https://www.epochtimes.com/b5/26/12/7/n14902363.htm",
+      "https://www.nysenate.gov/legislation/bills/2025/A10124"
+    ],
+    "visits": [
+      {
+        "url": "https://nyassembly.gov/mem/Michael-Novakhov/bio/",
+        "access": "Current office source read; this is separate from response-timeline coverage."
+      },
+      {
+        "url": "https://nyassembly.gov/mem/",
+        "access": "Current office source read; this is separate from response-timeline coverage."
+      },
+      {
+        "url": "https://x.com/MichaelforNY",
+        "access": "native-current-name-district-and-profile-links-visible; no-post-timeline-text-exposed"
+      },
+      {
+        "url": "https://www.ballotready.org/people/michael-novakhov",
+        "access": "Established account link read and crossmatched to this politician's current office."
+      },
+      {
+        "url": "https://www.instagram.com/michaelforny/",
+        "access": "native-grid-and-selected-actual-captions-readable; December-5-case-statement-verified"
+      },
+      {
+        "url": "https://www.facebook.com/amnovakhov",
+        "access": "public-profile-metadata-only; no-specific-post-date-or-text-verified"
+      },
+      {
+        "url": "https://www.instagram.com/michaelforny/p/Dgly3ayBWP8/",
+        "access": "Actual December 5 original case caption read and retained."
+      },
+      {
+        "url": "https://www.instagram.com/michaelforny/p/DgqKJrPBpMf/",
+        "access": "Actual caption concerns a police commanding-officer meeting; no Liang response verified."
+      },
+      {
+        "url": "https://www.instagram.com/michaelforny/p/DgpxZ9-RkFV/",
+        "access": "Actual caption concerns Pearl Harbor; not a case response."
+      },
+      {
+        "url": "https://www.instagram.com/michaelforny/p/DgiJ3FPB-o_/",
+        "access": "Actual December 4 caption is Hanukkah; not a case response."
+      },
+      {
+        "url": "https://www.epochtimes.com/b5/26/12/7/n14902363.htm",
+        "access": "Actual article attributes separate undated Facebook criticism of the march. No duplicate event proposed because the primary December 5 response is supported."
+      },
+      {
+        "url": "https://www.nysenate.gov/legislation/bills/2025/A10124",
+        "access": "Actual pre-incident bill history read; prevents false new-filing or passage claim."
+      }
+    ],
+    "sourceIds": [
+      "pass2-novakhov-instagram-dec5",
+      "pass2-novakhov-prior-bill-a10124"
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "No full social timeline or exhaustive cross-platform review was completed.",
+      "Exact publication times and some original reported-post permalinks remain unavailable; each entry preserves its actual date precision."
+    ],
+    "notes": "Returned generic case Wikipedia and an unrelated broad protest video, not an attributable post. Does not negate the actual primary Instagram statement. The recorded timestamp is this bounded batch's compilation cutoff, not the exact time of every source visit. Assisted source reading is not independent human approval.",
+    "reviewer": "Copilot-assisted public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "response-pass2-final-inna-vernikov-2026-12-08",
+    "personId": "inna-vernikov",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T08:06:14.361970Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Bounded case-specific source discovery and verification of the listed statements, reports and documents. Current office checks, readable individual items and unavailable timelines are distinguished. This is not exhaustive platform coverage or proof of the earliest response anywhere.",
+    "queries": [
+      "\"InnaVernikov\" \"Jacky\""
+    ],
+    "discovery": "Followed the listed authenticated original items or specifically attributed reporting; current government pages independently support office and jurisdiction.",
+    "checkedUrls": [
+      "https://council.nyc.gov/inna-vernikov/",
+      "https://x.com/InnaVernikov",
+      "https://www.ballotready.org/people/inna-vernikov",
+      "https://www.instagram.com/councilwoman_inna_vernikov/",
+      "https://www.instagram.com/councilwoman_inna_vernikov/p/Dgl7JYXOzgY/",
+      "https://www.instagram.com/councilwoman_inna_vernikov/p/DggbUqdF1fV/",
+      "https://www.foxnews.com/politics/dems-crime-double-standard-display-wake-chinese-migrant-murder-lawmakers-decry"
+    ],
+    "visits": [
+      {
+        "url": "https://council.nyc.gov/inna-vernikov/",
+        "access": "Current office source read; this is separate from response-timeline coverage."
+      },
+      {
+        "url": "https://x.com/InnaVernikov",
+        "access": "native-Council-District-48-profile-metadata-and-official-backlink-visible; timeline-not-exposed"
+      },
+      {
+        "url": "https://www.ballotready.org/people/inna-vernikov",
+        "access": "Established account link read and crossmatched to this politician's current office."
+      },
+      {
+        "url": "https://www.instagram.com/councilwoman_inna_vernikov/",
+        "access": "grid-and-selected-original-captions-readable"
+      },
+      {
+        "url": "https://www.instagram.com/councilwoman_inna_vernikov/p/Dgl7JYXOzgY/",
+        "access": "Actual December 5 original caption names Jacky, mourns him and demands accountability; retained."
+      },
+      {
+        "url": "https://www.instagram.com/councilwoman_inna_vernikov/p/DggbUqdF1fV/",
+        "access": "Actual December 3 caption concerns a separate antisemitism article, not Liang; excluded."
+      },
+      {
+        "url": "https://www.foxnews.com/politics/dems-crime-double-standard-display-wake-chinese-migrant-murder-lawmakers-decry",
+        "access": "Actual case-specific interview quotations read; undated political commentary. Native dated primary response is used rather than treating the article publication as her event time."
+      }
+    ],
+    "sourceIds": [
+      "pass2-vernikov-instagram-dec5"
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "No full social timeline or exhaustive cross-platform review was completed.",
+      "Exact publication times and some original reported-post permalinks remain unavailable; each entry preserves its actual date precision."
+    ],
+    "notes": "Returned general biographies rather than specific posts; not a no-response conclusion. The recorded timestamp is this bounded batch's compilation cutoff, not the exact time of every source visit. Assisted source reading is not independent human approval.",
+    "reviewer": "Copilot-assisted public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "response-pass2-final-ed-flynn-2026-12-08",
+    "personId": "ed-flynn",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T08:06:14.361970Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Bounded case-specific source discovery and verification of the listed statements, reports and documents. Current office checks, readable individual items and unavailable timelines are distinguished. This is not exhaustive platform coverage or proof of the earliest response anywhere.",
+    "queries": [
+      "\"EdforBoston\" \"Jacky\""
+    ],
+    "discovery": "Followed the listed authenticated original items or specifically attributed reporting; current government pages independently support office and jurisdiction.",
+    "checkedUrls": [
+      "https://www.boston.gov/departments/city-council/edward-m-flynn",
+      "https://x.com/EdforBoston",
+      "https://www.ballotready.org/people/edward-m-flynn",
+      "https://www.instagram.com/edforboston/",
+      "https://www.instagram.com/edforboston/p/DgpsCtQAJ5W/",
+      "https://www.instagram.com/edforboston/p/DgqxjK2mhdI/",
+      "https://www.instagram.com/edforboston/p/Dgqqtfjmi0j/",
+      "https://www.instagram.com/edforboston/p/Dgqjye0ABc5/",
+      "https://www.edforboston.com/",
+      "https://www.epochtimes.com/gb/26/12/5/n14901811.htm",
+      "https://www.epochtimes.com/gb/26/12/8/n14902971.htm",
+      "https://www.boston.gov/public-notices/16553006",
+      "https://erinforboston.com/press-releases/f/councilor-erin-murphy-mourns-jacky-jie-cai-liang-and-stands-with"
+    ],
+    "visits": [
+      {
+        "url": "https://www.boston.gov/departments/city-council/edward-m-flynn",
+        "access": "Current office source read; this is separate from response-timeline coverage."
+      },
+      {
+        "url": "https://x.com/EdforBoston",
+        "access": "native-Boston-councilor-profile-and-EdforBoston-website-visible; no-readable-post-timeline"
+      },
+      {
+        "url": "https://www.ballotready.org/people/edward-m-flynn",
+        "access": "Established account link read and crossmatched to this politician's current office."
+      },
+      {
+        "url": "https://www.instagram.com/edforboston/",
+        "access": "native-links-and-selected-original-captions-readable; no-case-original-permalink-located"
+      },
+      {
+        "url": "https://www.instagram.com/edforboston/p/DgpsCtQAJ5W/",
+        "access": "Actual caption concerns a Menorah event, not Liang."
+      },
+      {
+        "url": "https://www.instagram.com/edforboston/p/DgqxjK2mhdI/",
+        "access": "Actual caption concerns a Polish community Christmas party, not Liang."
+      },
+      {
+        "url": "https://www.instagram.com/edforboston/p/Dgqqtfjmi0j/",
+        "access": "Actual caption discusses a Wong Family Association visit and anti-Asian violence generally, but does not name/link Liang; not counted as a case-specific new event."
+      },
+      {
+        "url": "https://www.instagram.com/edforboston/p/Dgqjye0ABc5/",
+        "access": "Actual caption concerns a local Christmas tree lighting, not Liang."
+      },
+      {
+        "url": "https://www.edforboston.com/",
+        "access": "Actual political website read; exposed older newsletters, not a current specific statement."
+      },
+      {
+        "url": "https://www.epochtimes.com/gb/26/12/5/n14901811.htm",
+        "access": "Actual local report specifically dates and quotes December 5 condolences/investigation request; retained as reported."
+      },
+      {
+        "url": "https://www.epochtimes.com/gb/26/12/8/n14902971.htm",
+        "access": "Actual local report names Flynn and Murphy and explicitly dates its interview December 6. Used as lead/corroboration only, not another duplicate response; page update timezone unresolved."
+      },
+      {
+        "url": "https://www.boston.gov/public-notices/16553006",
+        "access": "Actual official future December 9 agenda names Flynn communication and a Murphy/Flynn proposal, not passage."
+      },
+      {
+        "url": "https://erinforboston.com/press-releases/f/councilor-erin-murphy-mourns-jacky-jie-cai-liang-and-stands-with",
+        "access": "Actual full rendered underlying draft explicitly names Flynn as co-proposer; chronology conflict retained."
+      }
+    ],
+    "sourceIds": [
+      "pass2-flynn-statement-reported-dec5",
+      "pass2-boston-murphy-release-dec6",
+      "pass2-boston-agenda-dec9"
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "No full social timeline or exhaustive cross-platform review was completed.",
+      "Exact publication times and some original reported-post permalinks remain unavailable; each entry preserves its actual date precision."
+    ],
+    "notes": "Returned a future December 12 community-vigil event and an unrelated namesake-client article. Neither is proof Flynn attended an event or evidence of no response. The recorded timestamp is this bounded batch's compilation cutoff, not the exact time of every source visit. Assisted source reading is not independent human approval.",
+    "reviewer": "Copilot-assisted public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "response-pass2-final-erin-murphy-2026-12-08",
+    "personId": "erin-murphy",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T08:06:14.361970Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Bounded case-specific source discovery and verification of the listed statements, reports and documents. Current office checks, readable individual items and unavailable timelines are distinguished. This is not exhaustive platform coverage or proof of the earliest response anywhere.",
+    "queries": [
+      "\"erinforboston\" \"Jacky\""
+    ],
+    "discovery": "Followed the listed authenticated original items or specifically attributed reporting; current government pages independently support office and jurisdiction.",
+    "checkedUrls": [
+      "https://www.boston.gov/departments/city-council/erin-j-murphy",
+      "https://x.com/erinforboston",
+      "https://www.ballotready.org/people/erin-j-murphy",
+      "https://www.instagram.com/erinforboston/",
+      "https://erinforboston.com/",
+      "https://www.instagram.com/erinforboston/p/Dgm152LC0E4/",
+      "https://www.instagram.com/erinforboston/p/Dgn7t6ACkDN/",
+      "https://www.instagram.com/erinforboston/p/DgkLJxZCbqv/",
+      "https://www.boston.gov/public-notices/16553006",
+      "https://webapi.legistar.com/v1/boston/matters?%24filter=substringof%28%27Liang%27%2CMatterTitle%29&%24top=20",
+      "https://boston.legistar.com/Legislation.aspx",
+      "https://erinforboston.com/press-releases/f/councilor-erin-murphy-mourns-jacky-jie-cai-liang-and-stands-with"
+    ],
+    "visits": [
+      {
+        "url": "https://www.boston.gov/departments/city-council/erin-j-murphy",
+        "access": "Current office source read; this is separate from response-timeline coverage."
+      },
+      {
+        "url": "https://x.com/erinforboston",
+        "access": "native-Boston-at-large-profile-and-correct-website-visible; no-post-timeline-text-exposed"
+      },
+      {
+        "url": "https://www.ballotready.org/people/erin-j-murphy",
+        "access": "Established account link read and crossmatched to this politician's current office."
+      },
+      {
+        "url": "https://www.instagram.com/erinforboston/",
+        "access": "actual-original-December-6-case-caption-readable"
+      },
+      {
+        "url": "https://erinforboston.com/",
+        "access": "actual-release-and-draft-readable-in-ordinary-rendered-browser; static-HTTP-omitted-the-body"
+      },
+      {
+        "url": "https://www.instagram.com/erinforboston/p/Dgm152LC0E4/",
+        "access": "Actual December 6 original case caption read; same authored statement as release, counted once."
+      },
+      {
+        "url": "https://www.instagram.com/erinforboston/p/Dgn7t6ACkDN/",
+        "access": "Actual caption concerns a Blackstone Pool hearing, not Liang."
+      },
+      {
+        "url": "https://www.instagram.com/erinforboston/p/DgkLJxZCbqv/",
+        "access": "No authored case caption exposed; visible comments concerned unrelated fiscal issues. Media text not verified, so not used as response or definitive unrelated-media finding."
+      },
+      {
+        "url": "https://www.boston.gov/public-notices/16553006",
+        "access": "Actual December 9 future meeting agenda independently names both resolution proposers."
+      },
+      {
+        "url": "https://webapi.legistar.com/v1/boston/matters?%24filter=substringof%28%27Liang%27%2CMatterTitle%29&%24top=20",
+        "access": "Ordinary public query returned HTTP 403; not bypassed."
+      },
+      {
+        "url": "https://boston.legistar.com/Legislation.aspx",
+        "access": "Public page returned HTTP 403; no filing/adoption verified."
+      },
+      {
+        "url": "https://erinforboston.com/press-releases/f/councilor-erin-murphy-mourns-jacky-jie-cai-liang-and-stands-with",
+        "access": "The full rendered statement and joint draft were read. The December 6 header and filing claim conflict with a December 9 filed footer and future agenda. Completed filing and adoption are unresolved; the adopted September resolution is a different item."
+      }
+    ],
+    "sourceIds": [
+      "pass2-boston-murphy-instagram-dec6",
+      "pass2-boston-murphy-release-dec6",
+      "pass2-boston-agenda-dec9"
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "No full social timeline or exhaustive cross-platform review was completed.",
+      "Exact publication times and some original reported-post permalinks remain unavailable; each entry preserves its actual date precision."
+    ],
+    "notes": "Returned the correct original release and political homepage. Search snippet omitted the actual release body; full rendered primary release was read independently. The recorded timestamp is this bounded batch's compilation cutoff, not the exact time of every source visit. Assisted source reading is not independent human approval.",
+    "reviewer": "Copilot-assisted public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "response-pass2-final-randy-fine-2026-12-08",
+    "personId": "randy-fine",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T08:06:14.361970Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Bounded case-specific source discovery and verification of the listed statements, reports and documents. Current office checks, readable individual items and unavailable timelines are distinguished. This is not exhaustive platform coverage or proof of the earliest response anywhere.",
+    "queries": [
+      "\"RepFine\" \"Jacky\""
+    ],
+    "discovery": "Followed the listed authenticated original items or specifically attributed reporting; current government pages independently support office and jurisdiction.",
+    "checkedUrls": [
+      "https://fine.house.gov/about/",
+      "https://clerk.house.gov/xml/lists/MemberData.xml",
+      "https://x.com/RepFine",
+      "https://www.ballotready.org/people/randy-fine",
+      "https://fine.house.gov/",
+      "https://x.com/VoteRandyFine",
+      "https://www.instagram.com/repfine/",
+      "https://www.instagram.com/repfine/reel/DgrDnAoxqIg/",
+      "https://www.instagram.com/repfine/reel/DgrCMtSxp3a/",
+      "https://www.instagram.com/repfine/p/DgqgHXtjGW1/",
+      "https://www.foxnews.com/politics/dems-crime-double-standard-display-wake-chinese-migrant-murder-lawmakers-decry"
+    ],
+    "visits": [
+      {
+        "url": "https://fine.house.gov/about/",
+        "access": "Current office source read; this is separate from response-timeline coverage."
+      },
+      {
+        "url": "https://clerk.house.gov/xml/lists/MemberData.xml",
+        "access": "Current office source read; this is separate from response-timeline coverage."
+      },
+      {
+        "url": "https://x.com/RepFine",
+        "access": "native-FL06-profile-and-official-House-backlink-visible; no-post-timeline-text-exposed"
+      },
+      {
+        "url": "https://www.ballotready.org/people/randy-fine",
+        "access": "Established account link read and crossmatched to this politician's current office."
+      },
+      {
+        "url": "https://fine.house.gov/",
+        "access": "Established account link read and crossmatched to this politician's current office."
+      },
+      {
+        "url": "https://x.com/VoteRandyFine",
+        "access": "established-political-link-authenticated; this-pass-native-timeline-access-not-attempted"
+      },
+      {
+        "url": "https://www.instagram.com/repfine/",
+        "access": "native-profile-and-selected-original-captions-readable"
+      },
+      {
+        "url": "https://www.instagram.com/repfine/reel/DgrDnAoxqIg/",
+        "access": "Actual caption concerns NBC/FCC antisemitic-ad dispute; not a Liang statement. Full video audio not reviewed."
+      },
+      {
+        "url": "https://www.instagram.com/repfine/reel/DgrCMtSxp3a/",
+        "access": "Actual caption concerns the same separate NBC dispute; not a Liang statement. Full video audio not reviewed."
+      },
+      {
+        "url": "https://www.instagram.com/repfine/p/DgqgHXtjGW1/",
+        "access": "Actual December 7 caption concerns NBC/Comcast letter, not Liang."
+      },
+      {
+        "url": "https://www.foxnews.com/politics/dems-crime-double-standard-display-wake-chinese-migrant-murder-lawmakers-decry",
+        "access": "Actual article specifically quotes Fine discussing Liang; no interview event date. Retained as undated reported commentary, not native primary or verified condolences."
+      }
+    ],
+    "sourceIds": [
+      "pass2-fox-case-interviews-dec7"
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "No full social timeline or exhaustive cross-platform review was completed.",
+      "Exact publication times and some original reported-post permalinks remain unavailable; each entry preserves its actual date precision."
+    ],
+    "notes": "Returned unrelated February 2026 Jacky Rosen commentary. Not a case result, not a no-response conclusion. The recorded timestamp is this bounded batch's compilation cutoff, not the exact time of every source visit. Assisted source reading is not independent human approval.",
+    "reviewer": "Copilot-assisted public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "response-pass2-final-pat-fallon-2026-12-08",
+    "personId": "pat-fallon",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T08:06:14.361970Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Bounded case-specific source discovery and verification of the listed statements, reports and documents. Current office checks, readable individual items and unavailable timelines are distinguished. This is not exhaustive platform coverage or proof of the earliest response anywhere.",
+    "queries": [
+      "\"RepPatFallon\" \"Jacky\""
+    ],
+    "discovery": "Followed the listed authenticated original items or specifically attributed reporting; current government pages independently support office and jurisdiction.",
+    "checkedUrls": [
+      "https://fallon.house.gov/about/",
+      "https://clerk.house.gov/xml/lists/MemberData.xml",
+      "https://x.com/RepPatFallon",
+      "https://fallon.house.gov/",
+      "https://www.instagram.com/RepPatFallon/",
+      "https://www.ballotready.org/people/pat-fallon",
+      "https://www.instagram.com/reppatfallon/p/DgkxDKpDMhD/",
+      "https://www.instagram.com/reppatfallon/p/DgqIYN3l2aH/",
+      "https://www.foxnews.com/politics/aoc-finally-responds-nyc-chefs-murder-12-days-after-attack-following-daniel-penny-callout"
+    ],
+    "visits": [
+      {
+        "url": "https://fallon.house.gov/about/",
+        "access": "Current office source read; this is separate from response-timeline coverage."
+      },
+      {
+        "url": "https://clerk.house.gov/xml/lists/MemberData.xml",
+        "access": "Current office source read; this is separate from response-timeline coverage."
+      },
+      {
+        "url": "https://x.com/RepPatFallon",
+        "access": "native-TX04-profile-and-official-House-backlink-visible; no-post-timeline-text-exposed"
+      },
+      {
+        "url": "https://fallon.house.gov/",
+        "access": "Established account link read and crossmatched to this politician's current office."
+      },
+      {
+        "url": "https://www.instagram.com/RepPatFallon/",
+        "access": "native-profile-and-selected-original-captions-readable"
+      },
+      {
+        "url": "https://www.ballotready.org/people/pat-fallon",
+        "access": "Established account link read and crossmatched to this politician's current office."
+      },
+      {
+        "url": "https://www.instagram.com/reppatfallon/p/DgkxDKpDMhD/",
+        "access": "Actual December 5 caption concerns football, not Liang."
+      },
+      {
+        "url": "https://www.instagram.com/reppatfallon/p/DgqIYN3l2aH/",
+        "access": "Actual December 7 caption concerns Pearl Harbor, not Liang."
+      },
+      {
+        "url": "https://www.foxnews.com/politics/aoc-finally-responds-nyc-chefs-murder-12-days-after-attack-following-daniel-penny-callout",
+        "access": "Actual already-canonical article re-read; specifically quotes Fallon on X in Liang case context. No native date/permalink or original-vs-quote-post distinction exposed."
+      }
+    ],
+    "sourceIds": [
+      "x-audit-aoc-fox-dec7"
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "No full social timeline or exhaustive cross-platform review was completed.",
+      "Exact publication times and some original reported-post permalinks remain unavailable; each entry preserves its actual date precision."
+    ],
+    "notes": "Returned a general biography and unrelated assassination-attempt discussion. Not a native case post or absence evidence. The recorded timestamp is this bounded batch's compilation cutoff, not the exact time of every source visit. Assisted source reading is not independent human approval.",
+    "reviewer": "Copilot-assisted public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "response-pass2-final-stephen-t-chan-2026-12-08",
+    "personId": "stephen-t-chan",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T08:06:14.361970Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Bounded case-specific source discovery and verification of the listed statements, reports and documents. Current office checks, readable individual items and unavailable timelines are distinguished. This is not exhaustive platform coverage or proof of the earliest response anywhere.",
+    "queries": [],
+    "discovery": "Followed the named actual local report and, where applicable, the earlier official bill history; existing profiles and earlier responses remain unchanged.",
+    "checkedUrls": [
+      "https://www.epochtimes.com/b5/26/12/7/n14902363.htm",
+      "https://www.nysenate.gov/legislation/bills/2025/S9938"
+    ],
+    "visits": [
+      {
+        "url": "https://www.epochtimes.com/b5/26/12/7/n14902363.htm",
+        "access": "Actual attributed report or official bill history read for this bounded followup."
+      },
+      {
+        "url": "https://www.nysenate.gov/legislation/bills/2025/S9938",
+        "access": "Actual attributed report or official bill history read for this bounded followup."
+      }
+    ],
+    "sourceIds": [
+      "pass2-chan-chang-novakhov-reported-dec7",
+      "pass2-chan-preexisting-bill-s9938"
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "No full social timeline or exhaustive cross-platform review was completed.",
+      "Exact publication times and some original reported-post permalinks remain unavailable; each entry preserves its actual date precision."
+    ],
+    "notes": " The recorded timestamp is this bounded batch's compilation cutoff, not the exact time of every source visit. Assisted source reading is not independent human approval.",
+    "reviewer": "Copilot-assisted public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "response-pass2-final-lester-chang-2026-12-08",
+    "personId": "lester-chang",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T08:06:14.361970Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Bounded case-specific source discovery and verification of the listed statements, reports and documents. Current office checks, readable individual items and unavailable timelines are distinguished. This is not exhaustive platform coverage or proof of the earliest response anywhere.",
+    "queries": [],
+    "discovery": "Followed the named actual local report and, where applicable, the earlier official bill history; existing profiles and earlier responses remain unchanged.",
+    "checkedUrls": [
+      "https://www.epochtimes.com/b5/26/12/7/n14902363.htm"
+    ],
+    "visits": [
+      {
+        "url": "https://www.epochtimes.com/b5/26/12/7/n14902363.htm",
+        "access": "Actual attributed report or official bill history read for this bounded followup."
+      }
+    ],
+    "sourceIds": [
+      "pass2-chan-chang-novakhov-reported-dec7"
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "No full social timeline or exhaustive cross-platform review was completed.",
+      "Exact publication times and some original reported-post permalinks remain unavailable; each entry preserves its actual date precision."
+    ],
+    "notes": " The recorded timestamp is this bounded batch's compilation cutoff, not the exact time of every source visit. Assisted source reading is not independent human approval.",
+    "reviewer": "Copilot-assisted public-source reading; maintainer review pending",
+    "humanReviewed": false
   }
 ]
