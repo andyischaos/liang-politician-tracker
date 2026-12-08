@@ -1,0 +1,108 @@
+name: Add a missing politician
+description: Propose a sourced profile. Missing response research will not be labeled silence.
+title: "[Profile] "
+labels: ["profile", "pending-review"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        A missing politician is a gap in our coverage, not evidence that they have been silent.
+        Submit only public political officeholders or candidates—not private people, celebrities or relatives.
+        This form is public and needs maintainer review before publication.
+  - type: input
+    id: politician
+    attributes:
+      label: Politician
+    validations:
+      required: true
+  - type: input
+    id: office
+    attributes:
+      label: Office or campaign title
+      placeholder: New York State Senator, District 16
+    validations:
+      required: true
+  - type: input
+    id: region
+    attributes:
+      label: State or jurisdiction
+      description: Represented state or territory, or National office. Do not use birthplace.
+      placeholder: NY
+    validations:
+      required: true
+  - type: dropdown
+    id: level
+    attributes:
+      label: Office level
+      options: ["Local", "State", "Federal / national"]
+    validations:
+      required: true
+  - type: dropdown
+    id: office_status
+    attributes:
+      label: Office status
+      options:
+        [
+          "Not yet verified",
+          "In office",
+          "Former office",
+          "Campaigning",
+          "Past campaign",
+          "Elected, not yet seated",
+        ]
+    validations:
+      required: true
+  - type: input
+    id: campaign_year
+    attributes:
+      label: Campaign election year, if applicable
+      description: Required only for an active or past campaign.
+      placeholder: "2026"
+  - type: input
+    id: profile_date
+    attributes:
+      label: Profile information accurate as of
+      placeholder: YYYY-MM-DD
+    validations:
+      required: true
+  - type: input
+    id: profile_source
+    attributes:
+      label: Profile and office source URL
+      description: Public HTTPS link, preferably an official biography, roster or election source.
+    validations:
+      required: true
+  - type: dropdown
+    id: identity
+    attributes:
+      label: Documented ancestry
+      description: Choose not yet verified if there is no explicit biographical evidence.
+      options:
+        [
+          "Not yet verified",
+          "Asian descent",
+          "Native Hawaiian / Pacific Islander",
+          "Asian and NH/PI descent",
+          "Non-Asian descent, explicitly documented",
+        ]
+    validations:
+      required: true
+  - type: textarea
+    id: ancestry
+    attributes:
+      label: Ancestry description and source
+      description: Include a reliable biography or self-identification. Otherwise this will remain not yet verified; never infer ancestry from a name or photo.
+  - type: textarea
+    id: relevance
+    attributes:
+      label: Reason for inclusion
+      description: Explain their public office, relevant jurisdiction, leadership role or documented response. Ancestry does not create a different obligation.
+    validations:
+      required: true
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: Public submission
+      options:
+        - label: I understand this profile submission is public and makes no claim that the person has or has not responded.
+          required: true

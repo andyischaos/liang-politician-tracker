@@ -1,0 +1,247 @@
+[
+  {
+    "id": "aauc-2025",
+    "title": "Elected Officials 2025 — public factual registry",
+    "publisher": "Asian American Unity Coalition (AAUC), data attributed to APAICS",
+    "url": "https://services3.arcgis.com/vpaFIe2Mdip1PF5E/arcgis/rest/services/Elected_Officials_2025/FeatureServer/0",
+    "type": "registry",
+    "accessedOn": "2026-12-07",
+    "publishedOn": "2025-05-29",
+    "note": "The service's dataLastEditDate is May 29, 2025, not a verification date for every office. Only factual name/office/jurisdiction/heritage fields are reused with attribution, not contact details, biographies or imagery. An explicit Ethnicity field supports heritage; missing values and membership alone do not. Present status remains unverified unless separately refreshed. The service and item metadata provide no explicit reuse license; no license to the original compilation is claimed."
+  },
+  {
+    "id": "aauc-attribution",
+    "title": "AANHPI Elected Officials Dashboard — acknowledgements",
+    "publisher": "AAUC",
+    "url": "https://aapi-community-hub-aauc.hub.arcgis.com/pages/8768261f43a14c319a93b5599b361fb4",
+    "type": "registry",
+    "accessedOn": "2026-12-07",
+    "note": "The public dashboard explicitly credits APAICS for its underlying elected-official data. NH/PI and Asian identities are not interchangeable."
+  },
+  {
+    "id": "house-2026",
+    "title": "119th Congress current member data — December 3, 2026 publication",
+    "publisher": "Clerk of the U.S. House of Representatives",
+    "url": "https://clerk.house.gov/xml/lists/MemberData.xml",
+    "type": "official",
+    "accessedOn": "2026-12-07",
+    "publishedOn": "2026-12-03",
+    "note": "Names, state/district and current House membership checked against the official XML; does not establish ancestry. Corrects Derek Tran's district to CA-45 from the baseline registry's CA-48."
+  },
+  {
+    "id": "senate-2026",
+    "title": "Current United States senators",
+    "publisher": "U.S. Senate",
+    "url": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+    "type": "official",
+    "accessedOn": "2026-12-07",
+    "note": "Current senator and represented-state fields checked in official XML; not a birthplace-based state assignment or ancestry source."
+  },
+  {
+    "id": "ca-caucus-2026",
+    "title": "California API Legislative Caucus members",
+    "publisher": "California Legislature",
+    "url": "https://aapilegcaucus.legislature.ca.gov/members",
+    "type": "official",
+    "accessedOn": "2026-12-07",
+    "note": "Current titles and districts of the eleven listed legislators were read. Caucus membership alone is not used as ancestry evidence."
+  },
+  {
+    "id": "kim-bio",
+    "title": "About Me — Senator Andy Kim",
+    "publisher": "Office of Senator Andy Kim",
+    "url": "https://www.kim.senate.gov/about/",
+    "type": "official",
+    "accessedOn": "2026-12-07",
+    "note": "Explicitly identifies Kim as the son of Korean immigrants, a U.S. senator for New Jersey, and a former House member (2019–2024)."
+  },
+  {
+    "id": "mamdani-bio",
+    "title": "Zohran Mamdani — biography",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/biography/Zohran-Mamdani",
+    "type": "biography",
+    "accessedOn": "2026-12-07",
+    "note": "Documents the New York City mayoralty beginning January 1, 2026, previous Assembly service, and Indian parentage. Uganda birth is not treated as ancestry. Replaces the baseline's misleading combined Black/Indian classification with explicitly documented Indian descent."
+  },
+  {
+    "id": "trump-office",
+    "title": "Donald J. Trump — President",
+    "publisher": "The White House",
+    "url": "https://www.whitehouse.gov/administration/donald-j-trump/",
+    "type": "official",
+    "accessedOn": "2026-12-07",
+    "note": "Documents current national office. The presidency is associated with National office, not New York or Florida by residence or birthplace."
+  },
+  {
+    "id": "trump-heritage",
+    "title": "The Trump Family's Immigrant Story",
+    "publisher": "HISTORY, Natasha Frost",
+    "url": "https://www.history.com/articles/donald-trump-father-mother-ancestry",
+    "type": "biography",
+    "accessedOn": "2026-12-07",
+    "note": "Describes German paternal and Scottish maternal ancestry. This supports the non-Asian label; other people are not labeled non-Asian merely because Asian descent has not been researched."
+  },
+  {
+    "id": "vance-office",
+    "title": "JD Vance — Vice President",
+    "publisher": "The White House",
+    "url": "https://www.whitehouse.gov/administration/jd-vance/",
+    "type": "official",
+    "accessedOn": "2026-12-07",
+    "note": "Current vice presidency is a national office; birthplace and a spouse's ancestry do not establish the officeholder's ancestry."
+  },
+  {
+    "id": "hochul-office",
+    "title": "Official website of Governor Kathy Hochul",
+    "publisher": "New York State",
+    "url": "https://www.governor.ny.gov/",
+    "type": "official",
+    "accessedOn": "2026-12-07",
+    "note": "Names Kathy Hochul as current governor. Inclusion is for New York jurisdiction; no incident-response conclusion is drawn from this office source."
+  },
+  {
+    "id": "menin-office",
+    "title": "Speaker Julie Menin — District 5",
+    "publisher": "New York City Council",
+    "url": "https://council.nyc.gov/julie-menin/",
+    "type": "official",
+    "accessedOn": "2026-12-07",
+    "note": "Documents current City Council speakership, elected January 7, 2026, and District 5."
+  },
+  {
+    "id": "zhuang-office",
+    "title": "Susan Zhuang — District 43",
+    "publisher": "New York City Council",
+    "url": "https://council.nyc.gov/district-43/",
+    "type": "official",
+    "accessedOn": "2026-12-07",
+    "note": "Confirms current District 43 representation. Explicit Asian-American self-identification is separately documented in the Gothamist rally report."
+  },
+  {
+    "id": "gonzalez-office",
+    "title": "Brooklyn District Attorney Eric Gonzalez",
+    "publisher": "Kings County District Attorney",
+    "url": "https://www.brooklynda.org/eric-gonzalez/",
+    "type": "official",
+    "accessedOn": "2026-12-07",
+    "note": "Confirms current elected Brooklyn district attorney and re-election in 2025. Latino identity alone does not establish an absence of Asian ancestry."
+  },
+  {
+    "id": "harris-history",
+    "title": "HARRIS, Kamala Devi — congressional biography",
+    "publisher": "U.S. House Office of the Historian",
+    "url": "https://history.house.gov/People/Detail/15032442523",
+    "type": "official",
+    "accessedOn": "2026-12-07",
+    "note": "Explicitly documents Indian and Jamaican parentage, Senate service for California (January 3, 2017–January 18, 2021), vice presidency (January 20, 2021–January 20, 2025), and the concluded 2024 presidential campaign. Former refers to the listed office, not a claim that no other role is held."
+  },
+  {
+    "id": "haley-bio",
+    "title": "Nikki Haley — biography and 2024 presidential run",
+    "publisher": "Encyclopaedia Britannica",
+    "url": "https://www.britannica.com/biography/Nikki-Haley",
+    "type": "biography",
+    "accessedOn": "2026-12-07",
+    "note": "Explicitly documents Indian immigrant parents, South Carolina governorship (2011–2017), UN ambassadorship (2017–2018), and withdrawal from the presidential race in March 2024. The past campaign is not represented as active in 2026."
+  },
+  {
+    "id": "murphy-history",
+    "title": "MURPHY, Stephanie — congressional biography",
+    "publisher": "U.S. House Office of the Historian",
+    "url": "https://history.house.gov/People/Detail/15032440939",
+    "type": "official",
+    "accessedOn": "2026-12-07",
+    "note": "Documents Florida House service (January 3, 2017–January 3, 2023) and no reelection candidacy in 2022. Birth in Vietnam alone is not used as ancestry proof; ancestry remains unverified in this record."
+  },
+  {
+    "id": "apaics-election-2026",
+    "title": "Historic 2026 Midterm Elections Bring Record Number of AA & NH/PI Candidates",
+    "publisher": "APAICS",
+    "url": "https://www.apaics.org/post/historic-2026-midterm-elections-bring-record-number-of-aa-nh-pi-candidates",
+    "type": "registry",
+    "accessedOn": "2026-12-07",
+    "publishedOn": "2026-12-03",
+    "note": "Reports Fiona Ma's election as California lieutenant governor and Yee Leng Xiong's election as Wisconsin treasurer, explicitly describing Asian-American and Hmong-American identity respectively. These incoming roles are not labeled already in office. Also reports reelections for Aruna Miller, Rob Bonta and William Tong."
+  },
+  {
+    "id": "abc-dec2",
+    "title": "Chef on life support after allegedly being beaten by teens, 12-year-old in NYC",
+    "publisher": "ABC News, CeFaan Kim and colleagues",
+    "url": "https://abcnews.com/US/chef-life-support-after-allegedly-beaten-teen-12/story?id=138604240",
+    "type": "reporting",
+    "accessedOn": "2026-12-07",
+    "publishedOn": "2026-12-02",
+    "note": "Full article read. Quotes a mayoral statement released Wednesday, December 2. This earlier response is included so later condolence posts are not mislabeled as the first response."
+  },
+  {
+    "id": "ap-dec5",
+    "title": "Chinese immigrant chef dies after NYC subway attack",
+    "publisher": "Associated Press via PBS NewsHour",
+    "url": "https://www.pbs.org/newshour/nation/chinese-immigrant-chef-dies-after-nyc-subway-attack-12-year-old-among-charged",
+    "type": "reporting",
+    "accessedOn": "2026-12-07",
+    "publishedOn": "2026-12-05",
+    "note": "Full article read. Reports December 4 statements by Gonzalez, Schumer's office's visa work, and Mamdani's family meeting. Article publication is December 5; these reported events occurred Friday, December 4. No source text or graphic material is reproduced."
+  },
+  {
+    "id": "wrap-dec5",
+    "title": "Daniel Dae Kim, Zohran Mamdani and Lawmakers Mourn Jacky Liang After Fatal NYC Subway Attack",
+    "publisher": "TheWrap, Brian Galindo",
+    "url": "https://www.thewrap.com/media-platforms/politics/daniel-dae-kim-zohran-mamdani-hakeem-jeffries-jacky-liang-death-reactions/",
+    "type": "reporting",
+    "accessedOn": "2026-12-07",
+    "publishedOn": "2026-12-05",
+    "note": "Full article and embedded post dates read. Original social posts were not independently accessible; response records are attributed reporting, not direct-post verification. The displayed post dates do not establish an exact time or local calendar date. Daniel Dae Kim is a non-politician and is intentionally not tracked."
+  },
+  {
+    "id": "williams-statement",
+    "title": "NYC Public Advocate's Statement on the Death of Jie Cai Liang",
+    "publisher": "Office of NYC Public Advocate Jumaane D. Williams",
+    "url": "https://advocate.nyc.gov/press/nyc-public-advocates-statement-on-the-death-of-jie-cai-liang",
+    "type": "official",
+    "accessedOn": "2026-12-07",
+    "publishedOn": "2026-12-04",
+    "note": "Primary statement read directly. Dated December 4; no precise time supplied."
+  },
+  {
+    "id": "gothamist-rally",
+    "title": "Thousands rally on Saturday for victim of Brooklyn subway attack",
+    "publisher": "Gothamist / WNYC, Carol Chen",
+    "url": "https://gothamist.com/news/thousands-rally-on-saturday-for-victim-of-brooklyn-subway-attack",
+    "type": "reporting",
+    "accessedOn": "2026-12-07",
+    "publishedOn": "2026-12-05",
+    "note": "Full article read. Reports Susan Zhuang and Julie Menin's rally attendance, includes Zhuang's Asian-American self-identification, and reports Schumer's visa assistance as ongoing. Attendance alone is not evidence of a particular speech."
+  },
+  {
+    "id": "abc-rally",
+    "title": "Brooklyn march against subway violence follows death of Jacky Jie Cai Liang",
+    "publisher": "WABC / ABC7 New York",
+    "url": "https://abc7ny.com/post/brooklyn-march-subway-violence-follows-death-jacky-jie-cai-liang/20121248/",
+    "type": "reporting",
+    "accessedOn": "2026-12-07",
+    "publishedOn": "2026-12-05",
+    "note": "Full article read. Confirms mayoral family meeting occurred Friday, December 4, with a photograph attributed to the family's attorney. Does not establish legal motive."
+  },
+  {
+    "id": "hill-visas",
+    "title": "Trump grants visas to family of Liang Jie Cai at Mamdani's request",
+    "publisher": "The Hill, Finya Swai",
+    "url": "https://thehill.com/homenews/administration/6263424-trump-grants-visas-slain-chef-family/",
+    "type": "reporting",
+    "accessedOn": "2026-12-07",
+    "publishedOn": "2026-12-07",
+    "note": "Full article read, including the mayor's account of a Sunday, December 6 phone call and the family's confirmation that they were informed. Visa authorization is reported through these accounts, not independently checked consular records or proof of travel."
+  },
+  {
+    "id": "independent-offer",
+    "title": "Trump 'ready' to deploy troops to NYC after chef's death",
+    "publisher": "The Independent, Rhian Lubin",
+    "url": "https://www.the-independent.com/news/world/americas/us-politics/trump-national-guard-nyc-subway-attack-b3098162.html",
+    "type": "reporting",
+    "accessedOn": "2026-12-07",
+    "publishedOn": "2026-12-07",
+    "note": "Full article read. Attributes a federal assistance offer to a Sunday-night Truth Social post. An offer is not an actual deployment. No incident motive or guilt is inferred."
+  }
+]

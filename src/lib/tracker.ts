@@ -1,0 +1,147 @@
+import type { Dataset, Person, ResponseEvent, SearchReview } from "./schema";
+
+export type ResponseStatus =
+  "documented" | "no-response-found" | "not-researched";
+export type Filters = {
+  query: string;
+  region: string;
+  level: string;
+  officeStatus: string;
+  identity: string;
+  response: string;
+};
+export const emptyFilters: Filters = {
+  query: "",
+  region: "",
+  level: "",
+  officeStatus: "",
+  identity: "",
+  response: "",
+};
+export const identityLabels: Record<Person["identity"]["category"], string> = {
+  asian: "Asian descent",
+  nhpi: "Native Hawaiian / Pacific Islander",
+  "asian-nhpi": "Asian & NH/PI descent",
+  "non-asian": "Non-Asian descent",
+  unverified: "Descent not yet verified",
+};
+export const officeLabels = {
+  current: "In office",
+  former: "Former office",
+  candidate: "Campaigning",
+  "past-candidate": "Past campaign",
+  elected: "Elected, not yet seated",
+  unverified: "Office needs update",
+} as const;
+export const statusLabels: Record<ResponseStatus, string> = {
+  documented: "Documented response",
+  "no-response-found": "No public response found",
+  "not-researched": "Not yet researched",
+};
+export function eventsFor(personId: string, events: ResponseEvent[]) {
+  return events
+    .filter((event) => event.personId === personId)
+    .sort((a, b) => a.date.localeCompare(b.date) || a.id.localeCompare(b.id));
+}
+export function latestSearch(personId: string, reviews: SearchReview[]) {
+  return reviews
+    .filter((review) => review.personId === personId)
+    .sort((a, b) => b.checkedOn.localeCompare(a.checkedOn))[0];
+}
+export function responseStatus(
+  personId: string,
+  data: Pick<Dataset, "events" | "reviews">,
+): ResponseStatus {
+  if (data.events.some((event) => event.personId === personId))
+    return "documented";
+  if (latestSearch(personId, data.reviews)?.outcome === "no-response-found")
+    return "no-response-found";
+  return "not-researched";
+}
+const normalize = (value: string) =>
+  value
+    .normalize("NFKD")
+    .replace(/\p{Diacritic}/gu, "")
+    .toLowerCase();
+export function filterPeople(
+  people: Person[],
+  filters: Filters,
+  data: Pick<Dataset, "events" | "reviews">,
+) {
+  const query = normalize(filters.query.trim());
+  return people.filter((person) => {
+    const text = normalize(
+      [
+        person.name,
+        ...(person.aliases ?? []),
+        person.identity.heritage,
+        ...person.offices.map((office) => office.title),
+      ].join(" "),
+    );
+    const officeMatch = person.offices.some(
+      (office) =>
+        (!filters.region || office.region === filters.region) &&
+        (!filters.level || office.level === filters.level) &&
+        (!filters.officeStatus ||
+          office.status === filters.officeStatus ||
+          (filters.officeStatus === "candidate" &&
+            office.status === "past-candidate")),
+    );
+    const identityMatch =
+      !filters.identity ||
+      person.identity.category === filters.identity ||
+      (filters.identity === "asian" &&
+        person.identity.category === "asian-nhpi") ||
+      (filters.identity === "nhpi" &&
+        person.identity.category === "asian-nhpi");
+    return (
+      (!query || text.includes(query)) &&
+      officeMatch &&
+      identityMatch &&
+      (!filters.response ||
+        responseStatus(person.id, data) === filters.response)
+    );
+  });
+}
+export function summarize(data: Dataset) {
+  return {
+    people: data.people.length,
+    documented: data.people.filter(
+      (person) => responseStatus(person.id, data) === "documented",
+    ).length,
+    unresearched: data.people.filter(
+      (person) => responseStatus(person.id, data) === "not-researched",
+    ).length,
+    regions: new Set(
+      data.people
+        .flatMap((person) => person.offices.map((office) => office.region))
+        .filter((region) => region !== "US"),
+    ).size,
+    refreshed: data.people.filter((person) =>
+      person.offices.some((office) => office.status === "current"),
+    ).length,
+    events: data.events.length,
+  };
+}
+export function contributionUrl(
+  kind: "response" | "correction" | "politician",
+  person?: Pick<Person, "id" | "name">,
+) {
+  const url = new URL(
+    "https://github.com/andyischaos/liang-politician-tracker/issues/new",
+  );
+  url.searchParams.set("template", `${kind}.yml`);
+  if (person) {
+    url.searchParams.set("title", `[${kind}] ${person.name}`);
+    url.searchParams.set("politician", `${person.name} (${person.id})`);
+  }
+  return url.href;
+}
+export function formatDate(date: string) {
+  return new Intl.DateTimeFormat("en-US", {
+    month: "short",
+    day: "numeric",
+    year: "numeric",
+    timeZone: "UTC",
+  }).format(new Date(`${date}T12:00:00Z`));
+}

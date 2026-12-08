@@ -1,0 +1,205 @@
+[
+  {
+    "id": "zohran-kwame-mamdani",
+    "name": "Zohran Mamdani",
+    "aliases": ["Zohran Kwame Mamdani"],
+    "identity": { "category": "asian", "heritage": "Indian descent", "sourceIds": ["mamdani-bio"], "note": "Britannica documents Indian parentage. Birth in Uganda is not treated as an ancestry classification." },
+    "offices": [
+      { "title": "Mayor of New York City", "region": "NY", "level": "local", "status": "current", "asOf": "2026-12-07", "sourceIds": ["mamdani-bio", "ap-dec5"], "start": "2026-01-01", "note": "Current mayoralty, not the former Assembly title in older rosters." }
+    ],
+    "inclusion": "Mayor with jurisdiction over the city where the attack occurred; documented public response.",
+    "website": "https://www.nyc.gov/office-of-the-mayor/"
+  },
+  {
+    "id": "andy-kim",
+    "name": "Andy Kim",
+    "identity": { "category": "asian", "heritage": "Korean descent", "sourceIds": ["kim-bio"], "note": "Self-described son of Korean immigrants in the official Senate biography." },
+    "offices": [
+      { "title": "U.S. Senator · New Jersey", "region": "NJ", "level": "federal", "status": "current", "asOf": "2026-12-07", "sourceIds": ["senate-2026", "kim-bio"], "note": "New Jersey association is the represented state, not birthplace." }
+    ],
+    "inclusion": "Asian-American federal official with a documented response and a neighboring-state constituency.",
+    "website": "https://www.kim.senate.gov/"
+  },
+  {
+    "id": "hakeem-jeffries",
+    "name": "Hakeem Jeffries",
+    "identity": { "category": "unverified", "heritage": "Not yet verified by this project", "sourceIds": [], "note": "No ancestry conclusion is drawn from name, appearance or a different racial identity." },
+    "offices": [
+      { "title": "U.S. Representative · NY-08; House Democratic Leader", "region": "NY", "level": "federal", "status": "current", "asOf": "2026-12-07", "sourceIds": ["house-2026", "wrap-dec5"], "note": "District confirmed in official House XML; leadership identified in the December 5 report." }
+    ],
+    "inclusion": "New York representative and national legislative leader; documented response and reported family assistance.",
+    "website": "https://jeffries.house.gov/"
+  },
+  {
+    "id": "ritchie-torres",
+    "name": "Ritchie Torres",
+    "identity": { "category": "unverified", "heritage": "Not yet verified by this project", "sourceIds": [], "note": "Unknown does not mean non-Asian. Inclusion is jurisdictional, not an ancestry claim." },
+    "offices": [
+      { "title": "U.S. Representative · NY-15", "region": "NY", "level": "federal", "status": "current", "asOf": "2026-12-07", "sourceIds": ["house-2026"], "note": "Current represented district confirmed against House XML." }
+    ],
+    "inclusion": "New York City federal representative with a documented public response.",
+    "website": "https://ritchietorres.house.gov/"
+  },
+  {
+    "id": "jumaane-williams",
+    "name": "Jumaane D. Williams",
+    "identity": { "category": "unverified", "heritage": "Not yet verified by this project", "sourceIds": [], "note": "This starter record does not make an ancestry claim." },
+    "offices": [
+      { "title": "New York City Public Advocate", "region": "NY", "level": "local", "status": "current", "asOf": "2026-12-04", "sourceIds": ["williams-statement"], "note": "The official December 4 statement identifies the current issuing office." }
+    ],
+    "inclusion": "Citywide elected advocate with a directly accessible primary statement.",
+    "website": "https://advocate.nyc.gov/"
+  },
+  {
+    "id": "eric-gonzalez",
+    "name": "Eric Gonzalez",
+    "identity": { "category": "unverified", "heritage": "Not yet verified by this project", "sourceIds": [], "note": "An official description as Latino is not treated as proof of the absence of Asian ancestry." },
+    "offices": [
+      { "title": "Brooklyn District Attorney", "region": "NY", "level": "local", "status": "current", "asOf": "2026-12-07", "sourceIds": ["gonzalez-office"], "note": "Official biography confirms election and reelection in 2025." }
+    ],
+    "inclusion": "Elected prosecutor with jurisdiction over the case; documented statements and announced actions.",
+    "website": "https://www.brooklynda.org/"
+  },
+  {
+    "id": "chuck-schumer",
+    "name": "Chuck Schumer",
+    "aliases": ["Charles E. Schumer"],
+    "identity": { "category": "unverified", "heritage": "Not yet verified by this project", "sourceIds": [], "note": "No ancestry label is inferred from a name or faith." },
+    "offices": [
+      { "title": "U.S. Senator · New York; Senate Democratic Leader", "region": "NY", "level": "federal", "status": "current", "asOf": "2026-12-07", "sourceIds": ["senate-2026"], "note": "Represented state and leadership position appear in official Senate XML." }
+    ],
+    "inclusion": "New York senator and national legislative leader; reported family visa assistance.",
+    "website": "https://www.schumer.senate.gov/"
+  },
+  {
+    "id": "susan-zhuang",
+    "name": "Susan Zhuang",
+    "identity": { "category": "asian", "heritage": "Chinese descent; self-identifies as Asian American", "sourceIds": ["gothamist-rally", "aauc-2025"], "note": "The rally report quotes explicit Asian-American self-identification; the registry explicitly records Chinese heritage." },
+    "offices": [
+      { "title": "NYC Council Member · District 43", "region": "NY", "level": "local", "status": "current", "asOf": "2026-12-07", "sourceIds": ["zhuang-office"], "note": "Current District 43 representation confirmed on the Council's official site." }
+    ],
+    "inclusion": "Council member representing Liang's home district, as reported by Gothamist, with documented rally participation.",
+    "website": "https://council.nyc.gov/district-43/"
+  },
+  {
+    "id": "julie-menin",
+    "name": "Julie Menin",
+    "identity": { "category": "unverified", "heritage": "Not yet verified by this project", "sourceIds": [], "note": "Ancestry has not been researched for this starter record." },
+    "offices": [
+      { "title": "Speaker, New York City Council · District 5", "region": "NY", "level": "local", "status": "current", "asOf": "2026-12-07", "sourceIds": ["menin-office"], "note": "Official Council page dates election as speaker to January 7, 2026." }
+    ],
+    "inclusion": "City legislative leader with documented memorial-rally attendance.",
+    "website": "https://council.nyc.gov/julie-menin/"
+  },
+  {
+    "id": "donald-trump",
+    "name": "Donald Trump",
+    "identity": { "category": "non-asian", "heritage": "German paternal and Scottish maternal ancestry", "sourceIds": ["trump-heritage"], "note": "Classification is supported by an explicit account of both parental lineages, not a default for missing data." },
+    "offices": [
+      { "title": "President of the United States", "region": "US", "level": "federal", "status": "current", "asOf": "2026-12-07", "sourceIds": ["trump-office"], "note": "National office, not assigned to a state by residence or birthplace." }
+    ],
+    "inclusion": "National executive leadership with reported visa authorization and a public offer of federal assistance.",
+    "website": "https://www.whitehouse.gov/"
+  },
+  {
+    "id": "grace-meng",
+    "name": "Grace Meng",
+    "identity": { "category": "asian", "heritage": "Taiwanese descent", "sourceIds": ["aauc-2025"], "note": "Explicit Ethnicity field in the attributed registry; not inferred from caucus membership." },
+    "offices": [
+      { "title": "U.S. Representative · NY-06", "region": "NY", "level": "federal", "status": "current", "asOf": "2026-12-07", "sourceIds": ["house-2026"], "note": "Current district confirmed against House XML. This office check is not a response search." }
+    ],
+    "inclusion": "Asian-American federal representative from New York; a starting point for contributor research.",
+    "website": "https://meng.house.gov/"
+  },
+  {
+    "id": "tammy-duckworth",
+    "name": "Tammy Duckworth",
+    "identity": { "category": "asian", "heritage": "Thai descent", "sourceIds": ["aauc-2025"], "note": "Explicit heritage field in the attributed registry." },
+    "offices": [
+      { "title": "U.S. Senator · Illinois", "region": "IL", "level": "federal", "status": "current", "asOf": "2026-12-07", "sourceIds": ["senate-2026"], "note": "Current represented state confirmed in official Senate XML." }
+    ],
+    "inclusion": "Asian-American federal official included as a contributor-research starting point, not an assertion about a response.",
+    "website": "https://www.duckworth.senate.gov/"
+  },
+  {
+    "id": "mazie-hirono",
+    "name": "Mazie Hirono",
+    "identity": { "category": "asian", "heritage": "Japanese descent", "sourceIds": ["aauc-2025"], "note": "Explicit heritage field in the registry. Representing Hawaii does not imply Native Hawaiian ancestry." },
+    "offices": [
+      { "title": "U.S. Senator · Hawaii", "region": "HI", "level": "federal", "status": "current", "asOf": "2026-12-07", "sourceIds": ["senate-2026"], "note": "Hawaii is the represented state; not a birthplace assignment." }
+    ],
+    "inclusion": "Asian-American federal official included as a contributor-research starting point.",
+    "website": "https://www.hirono.senate.gov/"
+  },
+  {
+    "id": "judy-chu",
+    "name": "Judy Chu",
+    "identity": { "category": "asian", "heritage": "Chinese descent", "sourceIds": ["aauc-2025"], "note": "Explicit heritage field in the attributed registry, separate from an office or caucus role." },
+    "offices": [
+      { "title": "U.S. Representative · CA-28", "region": "CA", "level": "federal", "status": "current", "asOf": "2026-12-07", "sourceIds": ["house-2026"], "note": "Current represented district confirmed in official House XML." }
+    ],
+    "inclusion": "Asian-American federal official included as a contributor-research starting point.",
+    "website": "https://chu.house.gov/"
+  },
+  {
+    "id": "marilyn-strickland",
+    "name": "Marilyn Strickland",
+    "identity": { "category": "asian", "heritage": "Korean and Black heritage", "sourceIds": ["aauc-2025"], "note": "The registry explicitly documents mixed Korean and Black heritage; identities are not mutually exclusive." },
+    "offices": [
+      { "title": "U.S. Representative · WA-10", "region": "WA", "level": "federal", "status": "current", "asOf": "2026-12-07", "sourceIds": ["house-2026"], "note": "Current represented district confirmed in official House XML." }
+    ],
+    "inclusion": "Asian-American federal official included as a contributor-research starting point.",
+    "website": "https://strickland.house.gov/"
+  },
+  {
+    "id": "aisha-wahab",
+    "name": "Aisha Wahab",
+    "identity": { "category": "unverified", "heritage": "Not yet verified by this project", "sourceIds": [], "note": "The office source is a caucus roster. Membership alone is intentionally not accepted as ancestry proof." },
+    "offices": [
+      { "title": "California State Senator · District 10", "region": "CA", "level": "state", "status": "current", "asOf": "2026-12-07", "sourceIds": ["ca-caucus-2026"], "note": "Title and district read on the Legislature's current members page." }
+    ],
+    "inclusion": "State-level starting record from an official public roster; identity and response research remain open.",
+    "website": "https://sd10.senate.ca.gov/"
+  },
+  {
+    "id": "kamala-harris",
+    "name": "Kamala Harris",
+    "identity": { "category": "asian", "heritage": "Indian and Jamaican parentage; South Asian and Black heritage", "sourceIds": ["harris-history"], "note": "Explicitly documented in the official extended biography." },
+    "offices": [
+      { "title": "Vice President of the United States · 2021–2025", "region": "US", "level": "federal", "status": "former", "asOf": "2026-12-07", "sourceIds": ["harris-history"], "start": "2021-01-20", "end": "2025-01-20", "note": "Former refers to this office; a national role is not mapped to California by birthplace." },
+      { "title": "U.S. Senator · California · 2017–2021", "region": "CA", "level": "federal", "status": "former", "asOf": "2026-12-07", "sourceIds": ["harris-history"], "start": "2017-01-03", "end": "2021-01-18", "note": "California association comes from represented Senate office." },
+      { "title": "Candidate for President · 2024 campaign (concluded)", "region": "US", "level": "federal", "status": "past-candidate", "asOf": "2026-12-07", "campaignYear": 2024, "note": "Historical candidacy only, not a claim of active campaigning in 2026.", "sourceIds": ["harris-history"] }
+    ],
+    "inclusion": "Prominent former national Asian-American officeholder; historical roles are dated explicitly."
+  },
+  {
+    "id": "nikki-haley",
+    "name": "Nikki Haley",
+    "identity": { "category": "asian", "heritage": "Indian descent", "sourceIds": ["haley-bio"], "note": "Britannica explicitly documents Indian immigrant parents." },
+    "offices": [
+      { "title": "Governor of South Carolina · 2011–2017", "region": "SC", "level": "state", "status": "former", "asOf": "2026-12-07", "sourceIds": ["haley-bio"], "note": "Former office and years documented in the biography; not an assertion about every present-day role." },
+      { "title": "Candidate for President · 2024 campaign (ended March 2024)", "region": "US", "level": "federal", "status": "past-candidate", "asOf": "2026-12-07", "campaignYear": 2024, "sourceIds": ["haley-bio"], "note": "The biography records withdrawal in March 2024. The campaign is not active." }
+    ],
+    "inclusion": "Prominent former Asian-American state and national politician; a dated past campaign, not an active one."
+  },
+  {
+    "id": "kathy-hochul",
+    "name": "Kathy Hochul",
+    "identity": { "category": "unverified", "heritage": "Not yet verified by this project", "sourceIds": [], "note": "Selected for New York jurisdiction; no ancestry inference." },
+    "offices": [
+      { "title": "Governor of New York", "region": "NY", "level": "state", "status": "current", "asOf": "2026-12-07", "sourceIds": ["hochul-office"], "note": "Current governor identified on New York State's official website." }
+    ],
+    "inclusion": "State executive with jurisdiction over New York; response research has not yet been completed.",
+    "website": "https://www.governor.ny.gov/"
+  },
+  {
+    "id": "jd-vance",
+    "name": "JD Vance",
+    "identity": { "category": "unverified", "heritage": "Not yet verified by this project", "sourceIds": [], "note": "Birthplace, spouse and appearance are not ancestry evidence." },
+    "offices": [
+      { "title": "Vice President of the United States", "region": "US", "level": "federal", "status": "current", "asOf": "2026-12-07", "sourceIds": ["vance-office"], "note": "National role. This record is not assigned to Ohio by birthplace or residence." }
+    ],
+    "inclusion": "Prominent national executive included on a transparent leadership basis; no response search completed.",
+    "website": "https://www.whitehouse.gov/"
+  }
+]

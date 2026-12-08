@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "researchAsOf": "2026-12-07",
+  "incidentDate": "2026-11-25",
+  "deathDate": "2026-12-04",
+  "reviewNote": "Initial source reading and structured extraction were assisted by Copilot on December 7, 2026. A maintainer's human review is pending. Source-backed does not mean independently verified or exhaustive.",
+  "rosterNote": "This is an intentionally small starter roster, not a census of Asian-American politicians or a list of everyone expected to respond. Expansion and verification are left to human contributors. Selected ancestry fields come from the explicit Ethnicity field of the AAUC 2025 registry, attributed by AAUC to APAICS; that field is not evidence of present office. Office and jurisdiction checks have separate, newer sources. Membership, name, appearance, birthplace and a spouse's ancestry are not ancestry evidence. National offices are not assigned to a state by birthplace. Former status refers to a particular listed role; historical campaigns are not active campaigns."
+}
