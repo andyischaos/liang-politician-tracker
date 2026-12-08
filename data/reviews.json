@@ -184,5 +184,169 @@
     "notes": "No qualifying response was verified in the specific reviewed public sources as of the cutoff. This is not a claim of silence. No qualifying Michelle Wu response verified. The official Boston case search produced an actual City Council agenda, reviewed and excluded from attribution to Mayor Wu. Only 100 returned public feed items were checked; pagination remained available. The observed authored-record dates (2026-06-22T17:48:02.375Z to 2026-12-01T19:24:31.625Z) do not establish exhaustive posting or repost-publication coverage. The excluded Boston agenda concerns a future December 9 meeting and named Councilors Flynn/Murphy, not a Mayor Wu response or a measure shown to have passed.",
     "reviewer": "Copilot-assisted public-source research; maintainer review pending",
     "humanReviewed": false
+  },
+  {
+    "id": "response-pass2-mazie-hirono-2026-12-08",
+    "personId": "mazie-hirono",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T07:43:41.918712Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Partial additional public-source response search for this politician through the recorded cutoff. Official website account links, the listed additional channels and this specific original Instagram publication were checked. No full platform timeline, exhaustive cross-platform review or definitive first-response conclusion is claimed.",
+    "queries": [],
+    "discovery": "The official-linked public Instagram profile led to the original statement publication; no unrecorded search query is invented.",
+    "checkedUrls": [
+      "https://www.hirono.senate.gov/",
+      "https://www.hirono.senate.gov/news/press-releases",
+      "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=hirono.senate.gov&limit=100",
+      "https://www.instagram.com/maziehirono/",
+      "https://www.facebook.com/senatorhirono",
+      "https://www.instagram.com/maziehirono/p/DgqN9-4mnRV/"
+    ],
+    "visits": [
+      {
+        "url": "https://www.hirono.senate.gov/",
+        "access": "Actually read official website and HTML social links."
+      },
+      {
+        "url": "https://www.hirono.senate.gov/news/press-releases",
+        "access": "Actual current index read: latest shown December 4, then December 2/1/November 25; no case-specific release among the reviewed entries."
+      },
+      {
+        "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=hirono.senate.gov&limit=100",
+        "access": "100 actual feed items and text/embeds reviewed; no case-term match; latest returned post December 4. Not a complete cross-platform absence test."
+      },
+      {
+        "url": "https://www.instagram.com/maziehirono/",
+        "access": "Actual public profile supplied the newly verified original December 7 statement."
+      },
+      {
+        "url": "https://www.facebook.com/senatorhirono",
+        "access": "Public request exposes raw profile/login metadata, not a readable incident-period timeline."
+      },
+      {
+        "url": "https://www.instagram.com/maziehirono/p/DgqN9-4mnRV/",
+        "access": "Actual original Instagram caption read with the displayed calendar date and visible CAPAC co-publication attribution. Exact time/display timezone not exposed."
+      }
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "pass2-hirono-instagram-dec7"
+    ],
+    "accessGaps": [
+      "Instagram supplied a calendar display date only; exact time and display timezone remain unresolved.",
+      "Only the listed sources and specific original publication were checked; no complete platform timeline is claimed."
+    ],
+    "notes": "This resolves one previously no-record profile in an ongoing twelve-person pass. The source reading is dated separately from earlier checks and does not refresh other politicians' response reviews. Assisted review is not independent human or community approval.",
+    "reviewer": "Copilot-assisted public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "response-pass2-mark-takano-2026-12-08",
+    "personId": "mark-takano",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T07:43:41.918712Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Partial additional public-source response search for this politician through the recorded cutoff. Official website account links, the listed additional channels and this specific original Instagram publication were checked. No full platform timeline, exhaustive cross-platform review or definitive first-response conclusion is claimed.",
+    "queries": [],
+    "discovery": "The official-linked public Instagram profile led to the original statement publication; no unrecorded search query is invented.",
+    "checkedUrls": [
+      "https://takano.house.gov/",
+      "https://takano.house.gov/newsroom/press-releases",
+      "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=repmarktakano.bsky.social&limit=100",
+      "https://www.instagram.com/repmarktakano/",
+      "https://www.facebook.com/RepMarkTakano",
+      "https://www.instagram.com/repmarktakano/p/DgqIc4AB3DD/"
+    ],
+    "visits": [
+      {
+        "url": "https://takano.house.gov/",
+        "access": "Actual official HTML links authenticated Instagram, Bluesky, Facebook, YouTube and press index."
+      },
+      {
+        "url": "https://takano.house.gov/newsroom/press-releases",
+        "access": "Actual index read; latest shown October 29 and older, so no complete incident-window press coverage is claimed."
+      },
+      {
+        "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=repmarktakano.bsky.social&limit=100",
+        "access": "99 actual feed items and text/embeds checked; latest returned August 19, before incident. Not incident-period timeline coverage."
+      },
+      {
+        "url": "https://www.instagram.com/repmarktakano/",
+        "access": "Actual public profile supplied the new December 7 original caption."
+      },
+      {
+        "url": "https://www.facebook.com/RepMarkTakano",
+        "access": "Public request exposes raw profile metadata, not a readable incident-period timeline."
+      },
+      {
+        "url": "https://www.instagram.com/repmarktakano/p/DgqIc4AB3DD/",
+        "access": "Actual original Instagram caption read with the displayed calendar date and visible CAPAC co-publication attribution. Exact time/display timezone not exposed."
+      }
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "pass2-takano-instagram-dec7"
+    ],
+    "accessGaps": [
+      "Instagram supplied a calendar display date only; exact time and display timezone remain unresolved.",
+      "Only the listed sources and specific original publication were checked; no complete platform timeline is claimed."
+    ],
+    "notes": "This resolves one previously no-record profile in an ongoing twelve-person pass. The source reading is dated separately from earlier checks and does not refresh other politicians' response reviews. Assisted review is not independent human or community approval.",
+    "reviewer": "Copilot-assisted public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "response-pass2-derek-tran-2026-12-08",
+    "personId": "derek-tran",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-08T07:43:41.918712Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Partial additional public-source response search for this politician through the recorded cutoff. Official website account links, the listed additional channels and this specific original Instagram publication were checked. No full platform timeline, exhaustive cross-platform review or definitive first-response conclusion is claimed.",
+    "queries": [],
+    "discovery": "The official-linked public Instagram profile led to the original statement publication; no unrecorded search query is invented.",
+    "checkedUrls": [
+      "https://tran.house.gov/",
+      "https://tran.house.gov/media/press-releases",
+      "https://www.instagram.com/repderektran/",
+      "https://www.facebook.com/CongressmanTran",
+      "https://www.instagram.com/repderektran/p/DgoP71iBItQ/"
+    ],
+    "visits": [
+      {
+        "url": "https://tran.house.gov/",
+        "access": "Actual current official homepage directly authenticates Instagram/Facebook."
+      },
+      {
+        "url": "https://tran.house.gov/media/press-releases",
+        "access": "Actual index read: December 3 and 1 followed by November 24 and older; no case-specific release among those entries."
+      },
+      {
+        "url": "https://www.instagram.com/repderektran/",
+        "access": "Actual profile led to December 6 statement; actual full non-graphic original media visually verified."
+      },
+      {
+        "url": "https://www.facebook.com/CongressmanTran",
+        "access": "Raw public profile metadata exposed; no readable incident-period timeline."
+      },
+      {
+        "url": "https://www.instagram.com/repderektran/p/DgoP71iBItQ/",
+        "access": "Actual Instagram publication/date metadata read; all three paragraphs of the full retained original statement image were visually read. Caption, exact time, display timezone and native X permalink were not exposed."
+      }
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "pass2-tran-instagram-dec6"
+    ],
+    "accessGaps": [
+      "Instagram supplied a calendar display date only; exact time and display timezone remain unresolved.",
+      "Only the listed sources and specific original publication were checked; no complete platform timeline is claimed.",
+      "The Instagram caption and native X posting date/permalink were not exposed; the full statement image supports the attributed content, not an invented X timestamp."
+    ],
+    "notes": "This resolves one previously no-record profile in an ongoing twelve-person pass. The source reading is dated separately from earlier checks and does not refresh other politicians' response reviews. Assisted review is not independent human or community approval.",
+    "reviewer": "Copilot-assisted public-source reading; maintainer review pending",
+    "humanReviewed": false
   }
 ]

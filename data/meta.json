@@ -468,6 +468,36 @@
       ],
       "updatedProfileIds": ["aisha-wahab"],
       "note": "Completed finite 68-person/83-established-account-link public-X audit, not full timeline coverage. Adds one dated AOC statement and one specifically attributed undated Jayapal statement using existing date-unknown support; no publication timestamp is substituted. Five primary-source upgrade groups cover seven existing entries; one further existing Trump entry gains attributed supporting evidence, not direct Trump confirmation. Current Wahab House office/oath corrected with former California Senate service retained, without changing ancestry. Canonical URLs were reconciled against the actual public overlay; Ted Lieu's one admitted quote-post is neither copied, reopened nor overwritten. All prior non-X responses and source history remain. Every account-index query returned empty, including independently readable known posts; no silence claims or human/community approvals are created. The original source/audit roster remains 68 even when four NY profiles are temporarily omitted from the public directory."
+    },
+    {
+      "id": "response-pass2-2026-12-08-1",
+      "stage": "partial-checkpoint",
+      "researchedOn": "2026-12-08",
+      "cutoff": "2026-12-08T07:43:41.918712Z",
+      "packetSha256": "1f1afaa77669cfbae4324ac745810a96f4d8679d67c5e22b0dc62a58855a5e6f",
+      "profileIds": [],
+      "eventIds": [
+        "hirono-dec7-instagram-statement",
+        "takano-dec7-instagram-statement",
+        "tran-dec6-instagram-statement"
+      ],
+      "upgradedEventIds": [],
+      "sourceIds": [
+        "pass2-hirono-instagram-dec7",
+        "pass2-takano-instagram-dec7",
+        "pass2-tran-instagram-dec6"
+      ],
+      "reviewIds": [
+        "response-pass2-mazie-hirono-2026-12-08",
+        "response-pass2-mark-takano-2026-12-08",
+        "response-pass2-derek-tran-2026-12-08"
+      ],
+      "responsePersonIds": [
+        "mazie-hirono",
+        "mark-takano",
+        "derek-tran"
+      ],
+      "note": "First partial checkpoint of the additional response-search pass: three existing politicians now have verified original statements. Only these three resolved profiles' new response checks are integrated here; the broader twelve-person pass and bounded expansion continue. No full platform timelines, new profiles, ancestry/display changes, exact publication instants or definitive first responses are claimed. Hirono and Takano co-publish separate authored statements with CAPAC, not one shared caucus response. Tran's full statement image was visually read; no cropped preview, caption guess, native X date, CDN hotlink, completed investigation or enacted appropriation is adopted. Human review remains pending."
     }
   ],
   "sharedStatements": [

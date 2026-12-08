@@ -237,6 +237,7 @@ export const metaSchema = z
             upgradedEventIds: z.array(id),
             sourceIds: z.array(id),
             reviewIds: z.array(id).optional(),
+            responsePersonIds: z.array(id).min(1).optional(),
             updatedProfileIds: z.array(id).optional(),
             heldProfileIds: z.array(id).optional(),
             heldEventIds: z.array(id).optional(),

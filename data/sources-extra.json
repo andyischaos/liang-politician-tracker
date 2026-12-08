@@ -201,5 +201,35 @@
     "accessedOn": "2026-12-08",
     "title": "Phil Wong - bilingual Council interview",
     "note": "The interview prints Phil Wong alongside the Chinese name used in the January report and identifies District 30. Used for correct-person crossmatching, not to infer ancestry or a new current-office date. Copilot-assisted source reading; maintainer human review pending."
+  },
+  {
+    "id": "pass2-hirono-instagram-dec7",
+    "title": "Mazie Hirono on Liang's death, investigation and community safety",
+    "publisher": "Senator Mazie Hirono, with Congressional Asian Pacific American Caucus collaboration",
+    "url": "https://www.instagram.com/maziehirono/p/DgqN9-4mnRV/",
+    "type": "official",
+    "publishedOn": "2026-12-07",
+    "accessedOn": "2026-12-08",
+    "note": "The original caption was read; the current official Senate homepage directly links the account. Its December 7 Instagram display has no exposed exact time or display timezone. The visible CAPAC collaboration is this separate authored statement, not a response by every caucus member. Copilot-assisted public-source reading; maintainer human review pending."
+  },
+  {
+    "id": "pass2-takano-instagram-dec7",
+    "title": "Mark Takano on Liang, justice and violence prevention",
+    "publisher": "Representative Mark Takano, with Congressional Asian Pacific American Caucus collaboration",
+    "url": "https://www.instagram.com/repmarktakano/p/DgqIc4AB3DD/",
+    "type": "official",
+    "publishedOn": "2026-12-07",
+    "accessedOn": "2026-12-08",
+    "note": "The original caption was read; the current official House homepage directly links the account. Its December 7 Instagram display has no exposed exact time or display timezone. Its CAPAC collaboration is separate from Hirono's statement. Calls for investment do not establish an appropriation, filed bill or rally attendance. Copilot-assisted public-source reading; maintainer human review pending."
+  },
+  {
+    "id": "pass2-tran-instagram-dec6",
+    "title": "Derek Tran condemns Liang's killing and calls for justice",
+    "publisher": "Office of Representative Derek Tran",
+    "url": "https://www.instagram.com/repderektran/p/DgoP71iBItQ/",
+    "type": "official",
+    "publishedOn": "2026-12-06",
+    "accessedOn": "2026-12-08",
+    "note": "The full original non-graphic statement image was visually read, including all three paragraphs and the official office mark. The current House homepage links the account; the original Instagram display says December 6. The caption was not exposed. No native X permalink, publication clock or display timezone is established. Copilot-assisted public-source reading; maintainer human review pending."
   }
 ]

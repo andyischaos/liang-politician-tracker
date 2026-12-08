@@ -307,7 +307,8 @@ describe("map and GitHub fallback", () => {
     expect(counts.NY).toBe(30);
     expect(counts.NJ).toBe(1);
     expect(counts.US).toBe(1);
-    expect(counts.CA).toBe(1);
+    expect(counts.CA).toBe(3);
+    expect(counts.HI).toBe(1);
     expect(
       statementCounts(dataset, { ...emptyFilters, query: "Mamdani" }).NY,
     ).toBe(1);

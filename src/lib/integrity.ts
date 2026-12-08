@@ -48,9 +48,70 @@ export function integrityErrors(data: Dataset): string[] {
           .at(-1)!,
       );
   }
+  const responseSourceCutoffs = new Map<string, string>();
+  const responseEventCutoffs = new Map<string, string>();
+  const responseReviewCutoffs = new Map<string, string>();
+  function extendCutoff(
+    cutoffs: Map<string, string>,
+    id: string,
+    date: string,
+  ) {
+    cutoffs.set(
+      id,
+      [cutoffs.get(id) ?? data.meta.researchAsOf, date].sort().at(-1)!,
+    );
+  }
   unique("research batch", data.meta.researchBatches ?? []);
   for (const batch of data.meta.researchBatches ?? []) {
-    notFuture(batch.id, batch.researchedOn);
+    if (batch.responsePersonIds) {
+      if (!batch.cutoff || batch.researchedOn > batch.cutoff.slice(0, 10))
+        errors.push(
+          `${batch.id}: response checks need a matching explicit cutoff`,
+        );
+      const scope = new Set(batch.responsePersonIds);
+      if (scope.size !== batch.responsePersonIds.length)
+        errors.push(`${batch.id}: duplicate response-scope profile`);
+      for (const id of scope)
+        if (!people.has(id))
+          errors.push(`${batch.id}: unknown response-scope profile ${id}`);
+      for (const id of [...batch.eventIds, ...batch.upgradedEventIds]) {
+        const event = data.events.find((event) => event.id === id);
+        if (!event || !scope.has(event.personId))
+          errors.push(
+            `${batch.id}: response entry outside its checked scope ${id}`,
+          );
+        else extendCutoff(responseEventCutoffs, id, batch.researchedOn);
+      }
+      for (const id of batch.reviewIds ?? []) {
+        const review = data.reviews.find((review) => review.id === id);
+        if (!review || !scope.has(review.personId))
+          errors.push(
+            `${batch.id}: response review outside its checked scope ${id}`,
+          );
+        else {
+          extendCutoff(responseReviewCutoffs, id, batch.researchedOn);
+          if (
+            batch.cutoff &&
+            review.checkedAt &&
+            Date.parse(review.checkedAt) > Date.parse(batch.cutoff)
+          )
+            errors.push(`${batch.id}: review time exceeds its response cutoff`);
+        }
+      }
+      for (const id of scope)
+        if (
+          !(batch.reviewIds ?? []).some((reviewId) =>
+            data.reviews.some(
+              (review) => review.id === reviewId && review.personId === id,
+            ),
+          )
+        )
+          errors.push(
+            `${batch.id}: checked response profile needs a review ${id}`,
+          );
+      for (const id of batch.sourceIds)
+        extendCutoff(responseSourceCutoffs, id, batch.researchedOn);
+    } else notFuture(batch.id, batch.researchedOn);
     refs(batch.id, batch.sourceIds);
     for (const id of batch.profileIds)
       if (!people.has(id))
@@ -104,7 +165,12 @@ export function integrityErrors(data: Dataset): string[] {
     notFuture(
       source.id,
       source.accessedOn,
-      biographySourceCutoffs.get(source.id),
+      [
+        biographySourceCutoffs.get(source.id) ?? data.meta.researchAsOf,
+        responseSourceCutoffs.get(source.id) ?? data.meta.researchAsOf,
+      ]
+        .sort()
+        .at(-1),
     );
     if (source.publishedOn && source.publishedOn > source.accessedOn)
       errors.push(`${source.id}: source read before publication`);
@@ -145,8 +211,13 @@ export function integrityErrors(data: Dataset): string[] {
     if (!people.has(event.personId))
       errors.push(`${event.id}: unknown politician ${event.personId}`);
     refs(event.id, event.sourceIds);
-    if (event.date) notFuture(event.id, event.date);
-    notFuture(event.id, event.review.checkedOn);
+    if (event.date)
+      notFuture(event.id, event.date, responseEventCutoffs.get(event.id));
+    notFuture(
+      event.id,
+      event.review.checkedOn,
+      responseEventCutoffs.get(event.id),
+    );
     if (event.date && event.date < data.meta.incidentDate)
       errors.push(`${event.id}: response predates the incident`);
     if (event.date && event.review.checkedOn < event.date)
@@ -174,7 +245,11 @@ export function integrityErrors(data: Dataset): string[] {
     refs(review.id, review.sourceIds ?? []);
     if (!people.has(review.personId))
       errors.push(`${review.id}: unknown politician`);
-    notFuture(review.id, review.checkedOn);
+    notFuture(
+      review.id,
+      review.checkedOn,
+      responseReviewCutoffs.get(review.id),
+    );
     if (
       review.searchedFrom < data.meta.incidentDate ||
       review.searchedFrom > review.searchedThrough ||

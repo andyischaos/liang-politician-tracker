@@ -310,5 +310,65 @@
       "reviewer": "Copilot-assisted initial source reading",
       "humanReviewed": false
     }
+  },
+  {
+    "id": "hirono-dec7-instagram-statement",
+    "personId": "mazie-hirono",
+    "date": "2026-12-07",
+    "dateBasis": "source-date",
+    "dateNote": "Original Instagram publication displays December 7, 2026. Exact publication time and platform display timezone were not exposed; no New York midnight or native X timestamp is invented. A visible CAPAC collaboration co-publishes this politician's own separate statement; it is not one joint caucus document or evidence that every member responded.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": ["statement", "accountability"],
+    "title": "Expressed sorrow and requested a thorough investigation",
+    "summary": "Hirono expressed sorrow over Liang's killing and concern for AANHPI communities, called for a thorough investigation including whether racial bias was involved, and urged stronger community safety and hate-crime tracking. These are public requests and commentary, not proof she opened or completed an investigation or that bias was established.",
+    "evidence": "primary",
+    "sourceIds": ["pass2-hirono-instagram-dec7"],
+    "originalUrl": "https://www.instagram.com/maziehirono/p/DgqN9-4mnRV/",
+    "review": {
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted original caption reading",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "takano-dec7-instagram-statement",
+    "personId": "mark-takano",
+    "date": "2026-12-07",
+    "dateBasis": "source-date",
+    "dateNote": "Original Instagram post/profile displays December 7, 2026. Exact publication time/display timezone not exposed. The screenshot's native X posting instant is not established by this Instagram publication. A visible CAPAC collaboration co-publishes this politician's own separate statement; it is not one joint caucus document or evidence that every member responded.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": ["statement", "accountability"],
+    "title": "Called for justice and violence-prevention investments",
+    "summary": "Takano condemned Liang's killing, commended people who marched against violence and demanded accountability, and called for renewed investment in hate-crime prevention, public safety and violence intervention. The statement does not itself document a new appropriation, filed bill or rally attendance by Takano.",
+    "evidence": "primary",
+    "sourceIds": ["pass2-takano-instagram-dec7"],
+    "originalUrl": "https://www.instagram.com/repmarktakano/p/DgqIc4AB3DD/",
+    "review": {
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted original caption reading",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "tran-dec6-instagram-statement",
+    "personId": "derek-tran",
+    "date": "2026-12-06",
+    "dateBasis": "source-date",
+    "dateNote": "Original Instagram profile and actual post metadata display December 6, 2026. The full original statement image was visually read. No exact time, display timezone, native X posting date or definitive earliest-response claim.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": ["statement", "accountability"],
+    "title": "Condemned the killing and expressed condolences",
+    "summary": "Tran condemned Liang's killing, said violence against immigrants and AANHPI communities was unacceptable, called for justice for Liang's family and community, and expressed condolences. No completed administrative action or established hate-crime motive is inferred.",
+    "evidence": "primary",
+    "sourceIds": ["pass2-tran-instagram-dec6"],
+    "originalUrl": "https://www.instagram.com/repderektran/p/DgoP71iBItQ/",
+    "review": {
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted visual reading of full original non-graphic statement",
+      "humanReviewed": false
+    }
   }
 ]

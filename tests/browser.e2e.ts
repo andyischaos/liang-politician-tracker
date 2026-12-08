@@ -335,8 +335,10 @@ for (const width of [360, 390]) {
     await page
       .getByRole("button", { name: "Responded only", exact: true })
       .click();
-    await expect(page.locator(".politician-row")).toHaveCount(1);
-    await expect(page.locator(".politician-row")).toContainText("Judy Chu");
+    await expect(page.locator(".politician-row")).toHaveCount(3);
+    expect(
+      await page.locator(".politician-row h3 > span").allTextContents(),
+    ).toEqual(["Derek Tran", "Judy Chu", "Mark Takano"]);
     if (process.env.ARTIFACT_DIR && width === 390) {
       await page.goto("http://127.0.0.1:4173/liang-politician-tracker/");
       await page.screenshot({

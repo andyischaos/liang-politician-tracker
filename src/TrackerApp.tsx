@@ -504,7 +504,7 @@ export default function TrackerApp() {
           <span>
             {loadError
               ? `Community updates unavailable: ${loadError} Showing the source starter.`
-              : `Source starter checked ${formatDate(starterData.meta.researchAsOf)} · Admission is not independent fact-checking.`}
+              : `Initial source checks ${formatDate(starterData.meta.researchAsOf)} · Admission is not independent fact-checking.`}
           </span>
           <a href="#contribute">
             Help fill a gap <ArrowDown size={12} />
