@@ -132,6 +132,7 @@ describe("directory filtering", () => {
     expect(matches.map((person) => person.id).sort()).toEqual([
       "julie-won",
       "linda-lee",
+      "sandra-ung",
       "susan-zhuang",
     ]);
   });

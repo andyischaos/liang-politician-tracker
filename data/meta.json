@@ -1,5 +1,29 @@
 {
   "schemaVersion": 1,
+  "biographyBatches": [
+    {
+      "id": "respondent-biography-2026-12-08-1",
+      "stage": "partial-checkpoint",
+      "checkedOn": "2026-12-08",
+      "cutoff": "2026-12-08T06:47:31.494359Z",
+      "packetSha256": "dd36755a6ba6202dafc673a33924ef3811904a4fcaeb5180073b36459bfa9c70",
+      "profileIds": ["stephen-t-chan", "sandra-ung", "john-liu"],
+      "sourceIds": [
+        "heritage-steve-chan-inauguration-2025",
+        "heritage-sandra-ung-asiasociety-2024",
+        "aauc-2025",
+        "nyc-sandra-ung-bio-2026",
+        "ny-senate-aapi-election-2026"
+      ],
+      "updatedMarkerIds": ["sandra-ung", "john-liu"],
+      "evidenceUrls": [
+        "https://services3.arcgis.com/vpaFIe2Mdip1PF5E/arcgis/rest/services/Elected_Officials_2025/FeatureServer/0/query?where=Name+IN+%28%27John+Liu%27%2C%27Sandra+Ung%27%29&outFields=Name%2CState%2CEthnicity%2COffice%2CDistrict_Area&returnGeometry=false&f=json"
+      ],
+      "reviewer": "Copilot-assisted public-source biography review; maintainer review pending",
+      "humanReviewed": false,
+      "note": "Partial biographical checkpoint for three existing respondents. Identity facts and two individual display flags are updated; current offices, response entries, dates and the earlier response-search cutoff are unchanged. Existing registry attribution, age and current-office sources are retained."
+    }
+  ],
   "researchAsOf": "2026-12-07",
   "incidentDate": "2026-11-25",
   "deathDate": "2026-12-04",
@@ -236,14 +260,8 @@
         "ny-review-grace-meng-2026-12-07",
         "ny-review-judy-chu-2026-12-07"
       ],
-      "updatedProfileIds": [
-        "john-liu",
-        "nicole-malliotakis"
-      ],
-      "heldProfileIds": [
-        "joyce-xiaoqiong-xie",
-        "chris-mccreight"
-      ],
+      "updatedProfileIds": ["john-liu", "nicole-malliotakis"],
+      "heldProfileIds": ["joyce-xiaoqiong-xie", "chris-mccreight"],
       "heldEventIds": [
         "joyce-xie-dec5-rally-organizing",
         "mccreight-dec5-march"
@@ -256,10 +274,7 @@
       "researchedOn": "2026-12-07",
       "cutoff": "2026-12-08T04:12:11.919883Z",
       "packetSha256": "b8808c15616c1cf7fcb90cf1cc0a17b64bbbfab26349391275bbd55b7f57662a",
-      "profileIds": [
-        "gene-wu",
-        "michelle-wu"
-      ],
+      "profileIds": ["gene-wu", "michelle-wu"],
       "eventIds": [],
       "upgradedEventIds": [],
       "sourceIds": [
@@ -381,9 +396,7 @@
         "x-review-vince-fong-2026-12-07",
         "x-review-young-kim-2026-12-07"
       ],
-      "updatedProfileIds": [
-        "aisha-wahab"
-      ],
+      "updatedProfileIds": ["aisha-wahab"],
       "note": "Completed finite 68-person/83-established-account-link public-X audit, not full timeline coverage. Adds one dated AOC statement and one specifically attributed undated Jayapal statement using existing date-unknown support; no publication timestamp is substituted. Five primary-source upgrade groups cover seven existing entries; one further existing Trump entry gains attributed supporting evidence, not direct Trump confirmation. Current Wahab House office/oath corrected with former California Senate service retained, without changing ancestry. Canonical URLs were reconciled against the actual public overlay; Ted Lieu's one admitted quote-post is neither copied, reopened nor overwritten. All prior non-X responses and source history remain. Every account-index query returned empty, including independently readable known posts; no silence claims or human/community approvals are created. The original source/audit roster remains 68 even when four NY profiles are temporarily omitted from the public directory."
     }
   ],
@@ -411,25 +424,16 @@
       "name": "Joyce Xiaoqiong Xie",
       "reportedOffice": "New York State Assembly member-elect",
       "reason": "World Journal names her as a member-elect and march co-organizer. The official NYC election-results page exposed empty contest tables, so an official result and district were not independently read. Do not publish as an incumbent or treat the district lead as verified from that article.",
-      "sourceIds": [
-        "worldjournal-rally-dec6"
-      ],
-      "eventIds": [
-        "joyce-xie-dec5-rally-organizing"
-      ]
+      "sourceIds": ["worldjournal-rally-dec6"],
+      "eventIds": ["joyce-xie-dec5-rally-organizing"]
     },
     {
       "id": "chris-mccreight",
       "name": "Chris McCreight",
       "reportedOffice": "New York State Assembly member-elect - District 46",
       "reason": "Nexstar/PIX11 explicitly identifies member-elect for District 46 and links his original post. A current official election certification was not independently read. Keep separate from incumbent Alec Brook-Krasny until the new term.",
-      "sourceIds": [
-        "nexstar-accountability-dec5",
-        "mccreight-x-march-dec5"
-      ],
-      "eventIds": [
-        "mccreight-dec5-march"
-      ]
+      "sourceIds": ["nexstar-accountability-dec5", "mccreight-x-march-dec5"],
+      "eventIds": ["mccreight-dec5-march"]
     }
   ],
   "xAudit": {

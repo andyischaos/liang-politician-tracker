@@ -203,6 +203,26 @@ export const metaSchema = z
     deathDate: isoDate,
     reviewNote: z.string().min(1),
     rosterNote: z.string().min(1),
+    biographyBatches: z
+      .array(
+        z
+          .object({
+            id,
+            stage: z.enum(["partial-checkpoint", "completed-bounded-review"]),
+            checkedOn: isoDate,
+            cutoff: z.iso.datetime({ offset: true }),
+            packetSha256: z.string().regex(/^[a-f0-9]{64}$/),
+            profileIds: z.array(id),
+            sourceIds: z.array(id),
+            updatedMarkerIds: z.array(id),
+            evidenceUrls: z.array(z.url().startsWith("https://")),
+            reviewer: z.string().min(1),
+            humanReviewed: z.boolean(),
+            note: z.string().min(1),
+          })
+          .strict(),
+      )
+      .optional(),
     researchBatches: z
       .array(
         z

@@ -7,10 +7,12 @@
       "Stephen Chan"
     ],
     "identity": {
-      "category": "unverified",
-      "heritage": "Not yet verified by this project",
-      "sourceIds": [],
-      "note": "The official biography documents Hong Kong birth, which is not sufficient by itself to classify ancestry."
+      "category": "asian",
+      "heritage": "Asian American; particular ancestry not established by this source",
+      "sourceIds": [
+        "heritage-steve-chan-inauguration-2025"
+      ],
+      "note": "Chan explicitly self-identifies as Asian American in his January 25, 2025 official Senate inauguration release. The source does not establish a particular ancestry."
     },
     "offices": [
       {
@@ -30,17 +32,19 @@
   },
   {
     "id": "john-liu",
+    "showAsianTag": true,
     "name": "John C. Liu",
     "aliases": [
       "John Liu"
     ],
     "identity": {
       "category": "asian",
-      "heritage": "Asian American; specific ancestry not newly verified in this checkpoint",
+      "heritage": "Asian American; Taiwanese heritage",
       "sourceIds": [
-        "ny-senate-aapi-election-2026"
+        "ny-senate-aapi-election-2026",
+        "aauc-2025"
       ],
-      "note": "The official Senate release explicitly identifies Asian-American senators, rather than merely listing caucus members. No NH/PI identity is inferred."
+      "note": "The official Senate release supports Asian-American identification. The matched individual AAUC registry row explicitly records Taiwanese heritage; this is attributed biographical evidence, not newly verified self-identification."
     },
     "offices": [
       {
@@ -484,12 +488,16 @@
   },
   {
     "id": "sandra-ung",
+    "showAsianTag": true,
     "name": "Sandra Ung",
     "identity": {
-      "category": "unverified",
-      "heritage": "Not verified to the requested ancestry standard",
-      "sourceIds": [],
-      "note": "The official biography describes escape from Cambodia and immigration; those facts and caucus/signatory membership are not treated as ancestry proof."
+      "category": "asian",
+      "heritage": "Chinese descent; Cambodian family migration background",
+      "sourceIds": [
+        "heritage-sandra-ung-asiasociety-2024",
+        "aauc-2025"
+      ],
+      "note": "Asia Society identifies Ung as Asian American and explicitly describes Chinese parents. The individual AAUC registry row independently records Chinese heritage; her Cambodian family background is retained."
     },
     "offices": [
       {

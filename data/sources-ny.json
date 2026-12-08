@@ -581,5 +581,25 @@
     "accessedOn": "2026-12-07",
     "publishedOn": "2026-12-05",
     "note": "Actual AP report retrieved via ABC. Explicitly identifies Susan Zhuang as organizer and reports her requests for investigation, accountability, patrols and language services. Search metadata showed a conflicting hour; the retrieved page's display is preserved without inventing timezone. Precision: minute-timezone-not-explicit."
+  },
+  {
+    "id": "heritage-steve-chan-inauguration-2025",
+    "title": "Inauguration of New York State Senator Stephen T. Chan",
+    "publisher": "New York State Senate / Senator Stephen T. Chan",
+    "url": "https://www.nysenate.gov/newsroom/press-releases/2025/stephen-t-chan/inauguration-new-york-state-senator-stephen-t-chan",
+    "type": "official",
+    "publishedOn": "2025-01-25",
+    "accessedOn": "2026-12-08",
+    "note": "Official inauguration release quotes Chan's explicit Asian-American self-identification. Biographical evidence only, not a Liang response or a source for particular ancestry. Copilot-assisted source reading; maintainer human review pending."
+  },
+  {
+    "id": "heritage-sandra-ung-asiasociety-2024",
+    "title": "Sandra Ung on Making History as an Asian American Council Member in New York City",
+    "publisher": "Asia Society",
+    "url": "https://asiasociety.org/magazine/video/sandra-ung-making-history-asian-american-council-member-new-york-city",
+    "type": "biography",
+    "publishedOn": "2024-04-12",
+    "accessedOn": "2026-12-08",
+    "note": "Biographical article explicitly identifies Chinese parents, Cambodian birth and Asian-American identity. No Liang response or current-office timing is taken from this 2024 article. Copilot-assisted source reading; maintainer human review pending."
   }
 ]

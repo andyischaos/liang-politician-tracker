@@ -11,7 +11,10 @@ import {
   emptyFilters,
   eventsFor,
   responseStatus,
+  filterPeople,
+  hasAsianTag,
 } from "../src/lib/tracker";
+import { integrityErrors } from "../src/lib/integrity";
 
 describe("partial New York evidence checkpoint", () => {
   it("integrates stable identifiers without duplicating profiles, sources or the upgraded December 4 entries", () => {
@@ -65,7 +68,7 @@ describe("partial New York evidence checkpoint", () => {
     const person = dataset.people.find(
       (person) => person.id === "stephen-t-chan",
     )!;
-    expect(person.identity.category).toBe("unverified");
+    expect(person.identity.category).toBe("asian");
     expect(person.offices[0].title).toContain("District 17");
     expect(person.offices[0].status).toBe("current");
     expect(
@@ -307,6 +310,107 @@ describe("completed bounded New York evidence batch", () => {
         "not a Mayor Wu response or a measure shown to have passed",
       );
       expect(mayorReview.accessGaps!.join(" ")).toContain("protected");
+    });
+
+    describe("first respondent biography checkpoint", () => {
+      it("adds the two individual markers and sourced heritage while retaining the existing response records", () => {
+        const batch = dataset.meta.biographyBatches!.find(
+          (batch) => batch.id === "respondent-biography-2026-12-08-1",
+        )!;
+        expect(batch.stage).toBe("partial-checkpoint");
+        expect(batch.humanReviewed).toBe(false);
+        for (const id of batch.profileIds)
+          expect(
+            dataset.people.filter((person) => person.id === id),
+          ).toHaveLength(1);
+        for (const id of batch.sourceIds)
+          expect(
+            dataset.sources.filter((source) => source.id === id),
+          ).toHaveLength(1);
+        const ung = dataset.people.find(
+          (person) => person.id === "sandra-ung",
+        )!;
+        const liu = dataset.people.find((person) => person.id === "john-liu")!;
+        expect(ung.identity).toMatchObject({
+          category: "asian",
+          heritage: "Chinese descent; Cambodian family migration background",
+        });
+        expect(ung.identity.sourceIds).toEqual([
+          "heritage-sandra-ung-asiasociety-2024",
+          "aauc-2025",
+        ]);
+        expect(liu.identity.heritage).toBe(
+          "Asian American; Taiwanese heritage",
+        );
+        expect(liu.identity.sourceIds).toContain("aauc-2025");
+        expect(hasAsianTag(ung)).toBe(true);
+        expect(hasAsianTag(liu)).toBe(true);
+        expect(
+          filterPeople(
+            dataset.people,
+            { ...emptyFilters, identity: "asian" },
+            dataset,
+          ),
+        ).toHaveLength(24);
+        expect(dataset.events).toHaveLength(55);
+        expect(summarize(dataset).people).toBe(50);
+        expect(statementCounts(dataset, emptyFilters).NY).toBe(30);
+      });
+      it("records Chan's explicit self-identification without adding a release as a Liang response or particular ancestry", () => {
+        const person = dataset.people.find(
+          (person) => person.id === "stephen-t-chan",
+        )!;
+        expect(person.identity).toMatchObject({
+          category: "asian",
+          heritage:
+            "Asian American; particular ancestry not established by this source",
+        });
+        expect(person.identity.sourceIds).toEqual([
+          "heritage-steve-chan-inauguration-2025",
+        ]);
+        expect(hasAsianTag(person)).toBe(false);
+        expect(responseStatus(person.id, dataset)).toBe("documented");
+        expect(
+          earliestDocumentedResponse(person.id, dataset.events)!.date,
+        ).toBe("2026-12-03");
+        expect(
+          dataset.events.some((event) =>
+            event.sourceIds.includes("heritage-steve-chan-inauguration-2025"),
+          ),
+        ).toBe(false);
+      });
+      it("dates the later biography checks separately without refreshing the older registry or response cutoff", () => {
+        expect(integrityErrors(dataset)).toEqual([]);
+        expect(dataset.meta.researchAsOf).toBe("2026-12-07");
+        expect(
+          dataset.sources.find((source) => source.id === "aauc-2025")!
+            .accessedOn,
+        ).toBe("2026-12-07");
+        expect(
+          dataset.sources.find(
+            (source) => source.id === "heritage-steve-chan-inauguration-2025",
+          )!,
+        ).toMatchObject({
+          publishedOn: "2025-01-25",
+          accessedOn: "2026-12-08",
+        });
+        expect(
+          integrityErrors({
+            ...dataset,
+            meta: { ...dataset.meta, biographyBatches: undefined },
+          }),
+        ).toContain(
+          "heritage-steve-chan-inauguration-2025: date exceeds the explicit research cutoff",
+        );
+        expect(
+          integrityErrors({
+            ...dataset,
+            events: [{ ...dataset.events[0], date: "2026-12-08" }],
+          }),
+        ).toContain(
+          `${dataset.events[0].id}: date exceeds the explicit research cutoff`,
+        );
+      });
     });
   });
   it("does not promote incoming officeholders or ongoing visa help to completed incumbency or outcomes", () => {

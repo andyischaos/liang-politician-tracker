@@ -16,6 +16,8 @@ We prefer primary statements and official records, with reliable reporting when 
 
 Event dates are separate from article publication dates and social-post display dates. A day-only entry does not imply midnight. Precise submitted times require a known timezone; impossible or ambiguous daylight-saving times need clarification. “Earliest documented here” does not establish a person's first response.
 
+Later biographical source checks are dated separately in `data/meta.json`; they do not refresh the earlier response-search cutoff or change a statement's date.
+
 The card's days-before/after reference is **December 4, 2026**, the day Liang died. December 4 is “same day,” December 5 is one day after, and December 2 is two days before—not a negative delay. Exact timestamps are converted to `America/New_York` before applying day boundaries. Blue dates are on/before December 4, yellow dates December 5–6, and red dates December 7 onward; the date, elapsed-day text and window label accompany the color. Black means no response record, not a proven lifelong nonresponse.
 
 Where only a source calendar day is established and the display timezone is unverified, the card explicitly says “Source date · time / timezone unverified.” The date-only comparison uses that reported day provisionally; it does not invent a New York timestamp. Missing dates in private submissions are left unresolved until moderator verification, never filled with the submission or build date.

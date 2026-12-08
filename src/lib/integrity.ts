@@ -20,9 +20,33 @@ export function integrityErrors(data: Dataset): string[] {
     for (const id of ids)
       if (!sources.has(id)) errors.push(`${owner}: unknown source ${id}`);
   }
-  function notFuture(owner: string, date: string) {
-    if (date > data.meta.researchAsOf)
+  function notFuture(
+    owner: string,
+    date: string,
+    cutoff = data.meta.researchAsOf,
+  ) {
+    if (date > cutoff)
       errors.push(`${owner}: date exceeds the explicit research cutoff`);
+  }
+  const biographySourceCutoffs = new Map<string, string>();
+  unique("biography batch", data.meta.biographyBatches ?? []);
+  for (const batch of data.meta.biographyBatches ?? []) {
+    refs(batch.id, batch.sourceIds);
+    if (batch.checkedOn > batch.cutoff.slice(0, 10))
+      errors.push(`${batch.id}: biography check exceeds its cutoff`);
+    for (const id of [...batch.profileIds, ...batch.updatedMarkerIds])
+      if (!people.has(id))
+        errors.push(`${batch.id}: unknown biography profile ${id}`);
+    for (const id of batch.sourceIds)
+      biographySourceCutoffs.set(
+        id,
+        [
+          biographySourceCutoffs.get(id) ?? data.meta.researchAsOf,
+          batch.checkedOn,
+        ]
+          .sort()
+          .at(-1)!,
+      );
   }
   unique("research batch", data.meta.researchBatches ?? []);
   for (const batch of data.meta.researchBatches ?? []) {
@@ -77,7 +101,11 @@ export function integrityErrors(data: Dataset): string[] {
         errors.push(`${hold.id}: held candidate has an active response entry`);
   }
   for (const source of data.sources) {
-    notFuture(source.id, source.accessedOn);
+    notFuture(
+      source.id,
+      source.accessedOn,
+      biographySourceCutoffs.get(source.id),
+    );
     if (source.publishedOn && source.publishedOn > source.accessedOn)
       errors.push(`${source.id}: source read before publication`);
   }
