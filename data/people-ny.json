@@ -1,6 +1,7 @@
 [
   {
     "id": "stephen-t-chan",
+    "showAsianTag": true,
     "name": "Steve Chan",
     "aliases": [
       "Stephen T. Chan",
@@ -660,6 +661,7 @@
   },
   {
     "id": "larry-he",
+    "showAsianTag": true,
     "name": "Larry He",
     "identity": {
       "category": "asian",

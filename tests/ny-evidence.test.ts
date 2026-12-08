@@ -368,7 +368,7 @@ describe("completed bounded New York evidence batch", () => {
         expect(person.identity.sourceIds).toEqual([
           "heritage-steve-chan-inauguration-2025",
         ]);
-        expect(hasAsianTag(person)).toBe(false);
+        expect(hasAsianTag(person)).toBe(true);
         expect(responseStatus(person.id, dataset)).toBe("documented");
         expect(
           earliestDocumentedResponse(person.id, dataset.events)!.date,
@@ -415,6 +415,7 @@ describe("completed bounded New York evidence batch", () => {
   });
   it("does not promote incoming officeholders or ongoing visa help to completed incumbency or outcomes", () => {
     const incoming = dataset.people.find((person) => person.id === "larry-he")!;
+    expect(hasAsianTag(incoming)).toBe(true);
     expect(incoming.offices[0]).toMatchObject({
       status: "elected",
       start: "2027-01-01",
@@ -474,7 +475,7 @@ describe("final bounded respondent biography review", () => {
         { ...emptyFilters, identity: "asian" },
         dataset,
       ),
-    ).toHaveLength(26);
+    ).toHaveLength(28);
     expect(summarize(dataset)).toMatchObject({
       people: 50,
       documented: 37,
@@ -507,7 +508,7 @@ describe("final bounded respondent biography review", () => {
       hasAsianTag(
         dataset.people.find((person) => person.id === "stephen-t-chan")!,
       ),
-    ).toBe(false);
+    ).toBe(true);
     for (const id of ["john-liu", "sandra-ung"])
       expect(
         hasAsianTag(dataset.people.find((person) => person.id === id)!),
