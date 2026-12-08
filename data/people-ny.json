@@ -548,10 +548,14 @@
     "id": "phil-wong",
     "name": "Phil Wong",
     "identity": {
-      "category": "unverified",
-      "heritage": "Not verified",
-      "sourceIds": [],
-      "note": "Name, campaign associations and the AAPI statement heading are not treated as standalone ancestry verification."
+      "category": "asian",
+      "heritage": "Chinese heritage",
+      "sourceIds": [
+        "heritage-phil-wong-singtao-2026",
+        "heritage-phil-wong-official-bio",
+        "heritage-phil-wong-interview-2025"
+      ],
+      "note": "Sing Tao USA explicitly identifies Wong as Chinese in its January 2026 report. The official District 30 biography and bilingual interview crossmatch the same council member. This is attributed biographical reporting."
     },
     "offices": [
       {
@@ -568,7 +572,8 @@
       }
     ],
     "inclusion": "Queens Council representative who signed the joint statement and documented marching for Liang.",
-    "website": "https://council.nyc.gov/phil-wong/"
+    "website": "https://council.nyc.gov/phil-wong/",
+    "showAsianTag": true
   },
   {
     "id": "simcha-felder",
@@ -600,10 +605,14 @@
     "id": "chi-osse",
     "name": "Chi Ossé",
     "identity": {
-      "category": "unverified",
-      "heritage": "Not verified in this pass",
-      "sourceIds": [],
-      "note": "Neither the collective statement's AAPI heading nor another racial identity is used to infer or exclude Asian ancestry."
+      "category": "asian",
+      "heritage": "Mixed Chinese and Black heritage; Haitian-American paternal background",
+      "sourceIds": [
+        "heritage-chi-osse-queerty-2026",
+        "heritage-chi-osse-family-link-gma-2023",
+        "heritage-chi-osse-maternal-corroboration-2021"
+      ],
+      "note": "Published biographical reporting describes a Haitian-American father and a Chinese and Black mother. ABC/GMA identifies his mother, and a Thrillist interview corroborates Chinese family heritage. These are attributed biographical accounts."
     },
     "offices": [
       {
@@ -620,7 +629,8 @@
       }
     ],
     "inclusion": "Brooklyn elected official whose printed name and signature appear on the original joint statement.",
-    "website": "https://council.nyc.gov/chi-osse/"
+    "website": "https://council.nyc.gov/chi-osse/",
+    "showAsianTag": true
   },
   {
     "id": "antonio-reynoso",

@@ -18,6 +18,43 @@ const samples = [...marked]
   .sort((a, b) => b.name.length - a.name.length || a.id.localeCompare(b.id))
   .slice(0, 3);
 
+for (const width of [390, 1280]) {
+  test(`newly cited respondent markers retain their source facts at ${width}px`, async ({
+    page,
+  }) => {
+    await page.setViewportSize({ width, height: 900 });
+    await page.goto("./");
+    await page.getByRole("button", { name: "Asian only", exact: true }).click();
+    await expect(page.locator("#list-title span")).toHaveText(
+      String(marked.length),
+    );
+    for (const { name, components } of [
+      {
+        name: "Chi Ossé",
+        components: ["Chinese", "Black", "Haitian-American"],
+      },
+      { name: "Phil Wong", components: ["Chinese heritage"] },
+    ]) {
+      await page.getByLabel("Search politicians or offices").fill(name);
+      const card = page.locator(".politician-row");
+      await expect(card).toHaveCount(1);
+      await expect(card.locator("h3 .asian-marker")).toHaveText("Asian");
+      await expect(card.locator(".response-badge")).toHaveText("Responded");
+      await page.getByRole("link", { name, exact: true }).click();
+      for (const text of components)
+        await expect(
+          page.getByRole("dialog").locator(".profile-facts"),
+        ).toContainText(text);
+      expect(
+        await page.evaluate(
+          () => document.documentElement.scrollWidth <= innerWidth,
+        ),
+      ).toBe(true);
+      await page.keyboard.press("Escape");
+    }
+  });
+}
+
 for (const width of [360, 390, 1280]) {
   test(`name markers stay inline and agree with the filter at ${width}px`, async ({
     page,

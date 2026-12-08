@@ -106,5 +106,100 @@
     "type": "registry",
     "accessedOn": "2026-12-07",
     "note": "Actual relevant-person HTML read; explicitly links both MayorWu and wutrain on X. Their current public metadata says inactive; wutrain additionally exposes a protected-account notice. Historical link identity is not a claim of current public posting."
+  },
+  {
+    "id": "heritage-chi-osse-queerty-2026",
+    "publisher": "Queerty / Hannah Green",
+    "url": "https://www.queerty.com/chi-osse-fights-for-the-human-rights-of-queer-people-by-putting-his-body-on-the-line-20260522/",
+    "type": "biography",
+    "publishedOn": "2026-05-22",
+    "accessedOn": "2026-12-08",
+    "title": "Chi Ossé - published biographical profile",
+    "note": "The published article explicitly describes a Haitian-American father and a Chinese and Black mother. This is attributed biographical reporting; the linked podcast audio/transcript was not reviewed. Copilot-assisted source reading; maintainer human review pending."
+  },
+  {
+    "id": "heritage-chi-osse-family-link-gma-2023",
+    "publisher": "ABC News / Good Morning America, Kelly McCarthy; published by 6abc",
+    "url": "https://6abc.com/post/keith-lee-good-morning-america-tiktok-gma/12738708/",
+    "type": "reporting",
+    "publishedOn": "2023-01-26",
+    "accessedOn": "2026-12-08",
+    "title": "ABC/GMA interview report identifying Chi Osse's mother",
+    "note": "The interview report explicitly identifies Akim Vann as Chi Osse's mother and quotes him. Used only to corroborate the named family connection. Copilot-assisted source reading; maintainer human review pending."
+  },
+  {
+    "id": "heritage-chi-osse-maternal-corroboration-2021",
+    "publisher": "Thrillist / Kristen Adaway",
+    "url": "https://www.thrillist.com/eat/nation/akim-vann-profile",
+    "type": "biography",
+    "publishedOn": "2021-05-26",
+    "accessedOn": "2026-12-08",
+    "title": "Akim Vann - interview-based family heritage profile",
+    "note": "The interview explicitly identifies Vann's mother as Chinese. The separate ABC/GMA report establishes her relationship to Chi Osse; this corroborates the Chinese component in the direct published biographical report. Copilot-assisted source reading; maintainer human review pending."
+  },
+  {
+    "id": "heritage-phil-wong-singtao-2026",
+    "publisher": "Sing Tao Daily / Sing Tao USA, Zhou Jingran",
+    "url": "https://www.singtaousa.com/2026/01/08/news/usa/chinese-councilmembers-breakthrough/",
+    "type": "reporting",
+    "publishedOn": "2026-01-08",
+    "accessedOn": "2026-12-08",
+    "title": "Phil Wong named among Chinese New York City Council members",
+    "note": "Explicit named Chinese identification in Sing Tao USA biographical reporting. The current Council biography and bilingual interview corroborate the subject's identity; unrelated historical totals are not adopted. Copilot-assisted source reading; maintainer human review pending."
+  },
+  {
+    "id": "heritage-phil-wong-official-bio",
+    "publisher": "New York City Council",
+    "url": "https://council.nyc.gov/phil-wong/",
+    "type": "biography",
+    "accessedOn": "2026-12-08",
+    "title": "Phil Wong - District 30 Biography",
+    "note": "Current official biography crossmatches the named District 30 council member. This source is used for correct-person identification, separately from the reported heritage evidence. Copilot-assisted source reading; maintainer human review pending."
+  },
+  {
+    "id": "heritage-meng-house-bio",
+    "publisher": "Office of Representative Grace Meng",
+    "url": "https://meng.house.gov/about-0",
+    "type": "biography",
+    "accessedOn": "2026-12-08",
+    "title": "Grace Meng - official House biography",
+    "note": "The official biography explicitly identifies Meng as Asian American. Specific Taiwanese heritage remains separately attributed to the existing registry; no exclusivity or new office claim is imported. Copilot-assisted source reading; maintainer human review pending."
+  },
+  {
+    "id": "heritage-judy-chu-house-bio",
+    "publisher": "Office of Representative Judy Chu",
+    "url": "https://chu.house.gov/about/biography",
+    "type": "biography",
+    "accessedOn": "2026-12-08",
+    "title": "Judy Chu - official House biography",
+    "note": "The official biography explicitly identifies Chu as Chinese American, corroborating the existing registry-supported heritage. No unrelated committee or historical-exclusivity claim is imported. Copilot-assisted source reading; maintainer human review pending."
+  },
+  {
+    "id": "heritage-ted-lieu-house-bio",
+    "publisher": "Office of Representative Ted Lieu",
+    "url": "https://lieu.house.gov/about/full-biography",
+    "type": "biography",
+    "accessedOn": "2026-12-08",
+    "title": "Ted Lieu - official House biography",
+    "note": "The official biography explicitly identifies Lieu as Asian American. The existing Taiwanese registry attribution remains separate; no response or review of an admitted submission is changed. Copilot-assisted source reading; maintainer human review pending."
+  },
+  {
+    "id": "heritage-pramila-jayapal-house-bio",
+    "publisher": "Office of Representative Pramila Jayapal",
+    "url": "https://jayapal.house.gov/about-me/",
+    "type": "biography",
+    "accessedOn": "2026-12-08",
+    "title": "Pramila Jayapal - official House biography",
+    "note": "The official biography explicitly identifies Jayapal as South Asian American, corroborating the existing documented identity. Specific Indian heritage remains separately attributed to the existing registry. Copilot-assisted source reading; maintainer human review pending."
+  },
+  {
+    "id": "heritage-phil-wong-interview-2025",
+    "publisher": "Sing Tao Daily / Sing Tao USA",
+    "url": "https://www.singtaousa.com/2025/12/22/news/usa/phil-wong-sworn-council/",
+    "type": "reporting",
+    "publishedOn": "2025-12-22",
+    "accessedOn": "2026-12-08",
+    "title": "Phil Wong - bilingual Council interview",
+    "note": "The interview prints Phil Wong alongside the Chinese name used in the January report and identifies District 30. Used for correct-person crossmatching, not to infer ancestry or a new current-office date. Copilot-assisted source reading; maintainer human review pending."
   }
 ]

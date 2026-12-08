@@ -133,6 +133,32 @@ describe("private proposal and admitted-public data boundaries", () => {
       result.sources.find((source) => event.sourceIds.includes(source.id))!
         .note,
     ).toContain(published.records[0].reviewNote);
+    const sameFacts = {
+      ...published,
+      records: [
+        {
+          ...published.records[0],
+          profile: {
+            ...published.records[0].profile,
+            identityCategory: original.identity.category,
+            heritage: original.identity.heritage,
+            identitySourceUrl: dataset.sources.find(
+              (source) => source.id === original.identity.sourceIds[0],
+            )!.url,
+          },
+        },
+      ],
+    };
+    const corroborated = withPublishedData(baseline, sameFacts);
+    expect(
+      corroborated.people.find((person) => person.id === original.id)!.identity,
+    ).toEqual(original.identity);
+    expect(
+      corroborated.sources.filter(
+        (source) =>
+          source.url === sameFacts.records[0].profile.identitySourceUrl,
+      ),
+    ).toHaveLength(1);
     for (const flag of [true, false, undefined]) {
       const base = {
         ...baseline,

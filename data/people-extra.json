@@ -148,7 +148,7 @@
     "identity": {
       "category": "asian",
       "heritage": "Taiwanese descent",
-      "sourceIds": ["aauc-2025"],
+      "sourceIds": ["aauc-2025", "heritage-ted-lieu-house-bio"],
       "note": "Explicit Taiwanese heritage field in the attributed registry."
     },
     "offices": [
@@ -264,7 +264,7 @@
     "identity": {
       "category": "asian",
       "heritage": "Indian descent",
-      "sourceIds": ["aauc-2025"],
+      "sourceIds": ["aauc-2025", "heritage-pramila-jayapal-house-bio"],
       "note": "Explicit Indian heritage field in the attributed registry."
     },
     "offices": [

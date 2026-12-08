@@ -130,8 +130,10 @@ describe("directory filtering", () => {
       dataset,
     );
     expect(matches.map((person) => person.id).sort()).toEqual([
+      "chi-osse",
       "julie-won",
       "linda-lee",
+      "phil-wong",
       "sandra-ung",
       "susan-zhuang",
     ]);

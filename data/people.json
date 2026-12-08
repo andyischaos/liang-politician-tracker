@@ -107,7 +107,7 @@
     "id": "grace-meng",
     "showAsianTag": true,
     "name": "Grace Meng",
-    "identity": { "category": "asian", "heritage": "Taiwanese descent", "sourceIds": ["aauc-2025"], "note": "Explicit Ethnicity field in the attributed registry; not inferred from caucus membership." },
+    "identity": { "category": "asian", "heritage": "Taiwanese descent", "sourceIds": ["aauc-2025", "heritage-meng-house-bio"], "note": "Explicit Ethnicity field in the attributed registry; not inferred from caucus membership." },
     "offices": [
       { "title": "U.S. Representative · NY-06", "seniorRole": "congress", "region": "NY", "level": "federal", "status": "current", "asOf": "2026-12-07", "sourceIds": ["house-2026"], "note": "Current district confirmed against House XML. This office check is not a response search." }
     ],
@@ -140,7 +140,7 @@
     "id": "judy-chu",
     "showAsianTag": true,
     "name": "Judy Chu",
-    "identity": { "category": "asian", "heritage": "Chinese descent", "sourceIds": ["aauc-2025"], "note": "Explicit heritage field in the attributed registry, separate from an office or caucus role." },
+    "identity": { "category": "asian", "heritage": "Chinese descent", "sourceIds": ["aauc-2025", "heritage-judy-chu-house-bio"], "note": "Explicit heritage field in the attributed registry, separate from an office or caucus role." },
     "offices": [
       { "title": "U.S. Representative · CA-28", "region": "CA", "level": "federal", "status": "current", "asOf": "2026-12-07", "sourceIds": ["house-2026"], "note": "Current represented district confirmed in official House XML." }
     ],

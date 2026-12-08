@@ -30,14 +30,29 @@ export function withPublishedData(
       title: `Office evidence for ${record.profile.name}`,
       url: record.profile.sourceUrl,
     });
-    if (record.profile.identitySourceUrl)
+    const original = people.get(record.politicianId);
+    const sameIdentity =
+      original?.identity.category === record.profile.identityCategory &&
+      original?.identity.heritage === record.profile.heritage;
+    const inheritedIdentitySources =
+      sameIdentity && original ? original.identity.sourceIds : [];
+    const admittedIdentitySource = record.profile.identitySourceUrl
+      ? (inheritedIdentitySources.find(
+          (id) =>
+            sources.find((source) => source.id === id)?.url ===
+            record.profile.identitySourceUrl,
+        ) ?? identitySource)
+      : undefined;
+    if (
+      record.profile.identitySourceUrl &&
+      admittedIdentitySource === identitySource
+    )
       sources.push({
         ...sourceBase,
         id: identitySource,
         title: `Ancestry evidence for ${record.profile.name}`,
         url: record.profile.identitySourceUrl,
       });
-    const original = people.get(record.politicianId);
     const sameOffice = original?.offices.find(
       (office) =>
         office.title === record.profile.office &&
@@ -70,10 +85,16 @@ export function withPublishedData(
               category: record.profile.identityCategory,
               heritage:
                 record.profile.heritage || "Not yet verified by this project",
-              sourceIds: record.profile.identitySourceUrl
-                ? [identitySource]
-                : [],
-              note: "Submitted biographical evidence admitted by a moderator; identity is never inferred from appearance or name.",
+              sourceIds: [
+                ...new Set([
+                  ...inheritedIdentitySources,
+                  ...(admittedIdentitySource ? [admittedIdentitySource] : []),
+                ]),
+              ],
+              note:
+                sameIdentity && original
+                  ? original.identity.note
+                  : "Submitted biographical evidence admitted by a moderator; identity is never inferred from appearance or name.",
             },
       offices: [
         office,

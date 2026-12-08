@@ -350,8 +350,8 @@ describe("completed bounded New York evidence batch", () => {
             dataset.people,
             { ...emptyFilters, identity: "asian" },
             dataset,
-          ),
-        ).toHaveLength(24);
+          ).map((person) => person.id),
+        ).toEqual(expect.arrayContaining(batch.updatedMarkerIds));
         expect(dataset.events).toHaveLength(55);
         expect(summarize(dataset).people).toBe(50);
         expect(statementCounts(dataset, emptyFilters).NY).toBe(30);
@@ -442,5 +442,100 @@ describe("completed bounded New York evidence batch", () => {
     expect(help.date).toBe("2026-12-01");
     expect(help.occurredAt).toBeUndefined();
     expect(help.actions).toEqual(["family-assistance"]);
+  });
+});
+
+describe("final bounded respondent biography review", () => {
+  it("adds the two remaining markers while retaining all supported mixed heritage and existing responses", () => {
+    const osse = dataset.people.find((person) => person.id === "chi-osse")!;
+    const wong = dataset.people.find((person) => person.id === "phil-wong")!;
+    expect(osse.identity.category).toBe("asian");
+    for (const component of ["Chinese", "Black", "Haitian-American"])
+      expect(osse.identity.heritage).toContain(component);
+    expect(osse.identity.sourceIds).toEqual([
+      "heritage-chi-osse-queerty-2026",
+      "heritage-chi-osse-family-link-gma-2023",
+      "heritage-chi-osse-maternal-corroboration-2021",
+    ]);
+    expect(wong.identity).toMatchObject({
+      category: "asian",
+      heritage: "Chinese heritage",
+    });
+    expect(wong.identity.sourceIds).toContain(
+      "heritage-phil-wong-singtao-2026",
+    );
+    expect(hasAsianTag(osse)).toBe(true);
+    expect(hasAsianTag(wong)).toBe(true);
+    expect(responseStatus(osse.id, dataset)).toBe("documented");
+    expect(responseStatus(wong.id, dataset)).toBe("documented");
+    expect(
+      filterPeople(
+        dataset.people,
+        { ...emptyFilters, identity: "asian" },
+        dataset,
+      ),
+    ).toHaveLength(26);
+    expect(summarize(dataset)).toMatchObject({
+      people: 50,
+      documented: 37,
+      events: 55,
+    });
+    expect(statementCounts(dataset, emptyFilters).NY).toBe(30);
+  });
+  it("records completion of the finite review without duplicating the earlier checkpoint or claiming human approval", () => {
+    const batch = dataset.meta.biographyBatches!.find(
+      (batch) => batch.id === "respondent-biography-2026-12-08-final",
+    )!;
+    expect(batch.stage).toBe("completed-bounded-review");
+    expect(batch.profileIds).toHaveLength(38);
+    expect(new Set(batch.profileIds).size).toBe(38);
+    expect(batch.humanReviewed).toBe(false);
+    expect(batch.cutoff).toBe("2026-12-08T07:00:57Z");
+    expect(batch.sourceIds).toHaveLength(10);
+    for (const id of batch.sourceIds)
+      expect(dataset.sources.filter((source) => source.id === id)).toHaveLength(
+        1,
+      );
+    expect(new Set(dataset.sources.map((source) => source.url)).size).toBe(
+      dataset.sources.length,
+    );
+    expect(
+      dataset.people.find((person) => person.id === "stephen-t-chan")!.identity
+        .heritage,
+    ).toContain("particular ancestry not established");
+    expect(
+      hasAsianTag(
+        dataset.people.find((person) => person.id === "stephen-t-chan")!,
+      ),
+    ).toBe(false);
+    for (const id of ["john-liu", "sandra-ung"])
+      expect(
+        hasAsianTag(dataset.people.find((person) => person.id === id)!),
+      ).toBe(true);
+    expect(dataset.meta.researchAsOf).toBe("2026-12-07");
+    expect(
+      dataset.sources.find(
+        (source) => source.id === "heritage-chi-osse-queerty-2026",
+      )!.note,
+    ).toContain("podcast audio/transcript was not reviewed");
+  });
+  it("adds primary corroboration to existing identity evidence without replacing specific registry facts", () => {
+    for (const [id, sourceId] of [
+      ["grace-meng", "heritage-meng-house-bio"],
+      ["judy-chu", "heritage-judy-chu-house-bio"],
+      ["pramila-jayapal", "heritage-pramila-jayapal-house-bio"],
+      ["ted-lieu", "heritage-ted-lieu-house-bio"],
+    ]) {
+      const person = dataset.people.find((person) => person.id === id)!;
+      expect(person.identity.sourceIds).toContain(sourceId);
+      expect(person.identity.sourceIds).toContain("aauc-2025");
+    }
+    expect(dataset.events.some((event) => event.personId === "ted-lieu")).toBe(
+      false,
+    );
+    expect(
+      dataset.sources.find((source) => source.id === "aauc-2025")!.accessedOn,
+    ).toBe("2026-12-07");
+    expect(integrityErrors(dataset)).toEqual([]);
   });
 });
