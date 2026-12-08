@@ -120,10 +120,10 @@ describe("partial New York evidence checkpoint", () => {
       32,
     );
     const totals = summarize(dataset);
-    expect(totals.people).toBe(66);
+    expect(totals.people).toBe(68);
     expect(totals.documented).toBe(35);
     expect(totals.unresearched).toBe(25);
-    expect(totals.researchIncomplete).toBe(6);
+    expect(totals.researchIncomplete).toBe(8);
     expect(totals.events).toBe(53);
   });
 });
@@ -230,8 +230,14 @@ describe("completed bounded New York evidence batch", () => {
     ).toBe(1);
   });
   it("records actual limited search attempts without turning them into negative-response findings", () => {
-    expect(dataset.reviews).toHaveLength(35);
-    const incomplete = dataset.reviews.filter(
+    const batch = dataset.meta.researchBatches!.find(
+      (batch) => batch.id === "ny-final-2026-12-07",
+    )!;
+    const reviews = dataset.reviews.filter((review) =>
+      batch.reviewIds!.includes(review.id),
+    );
+    expect(reviews).toHaveLength(35);
+    const incomplete = reviews.filter(
       (review) => review.outcome === "research-incomplete",
     );
     expect(incomplete).toHaveLength(6);
@@ -251,6 +257,57 @@ describe("completed bounded New York evidence batch", () => {
         "research incomplete",
       );
     }
+  });
+
+  describe("explicitly requested Gene Wu and Michelle Wu additions", () => {
+    it("adds each sourced Asian current-office profile once without reusing the old registry as incumbency evidence", () => {
+      const batch = dataset.meta.researchBatches!.find(
+        (batch) => batch.id === "wu-profile-correction-2026-12-07",
+      )!;
+      expect(batch.eventIds).toEqual([]);
+      for (const id of ["gene-wu", "michelle-wu"]) {
+        const profiles = dataset.people.filter((person) => person.id === id);
+        expect(profiles).toHaveLength(1);
+        expect(profiles[0].identity.category).toBe("asian");
+        expect(profiles[0].offices[0].status).toBe("current");
+        expect(profiles[0].offices[0].sourceIds).not.toContain("aauc-2025");
+        expect(profiles[0].offices[0].start).toBeUndefined();
+        expect(dataset.events.filter((event) => event.personId === id)).toEqual(
+          [],
+        );
+        expect(responseStatus(id, dataset)).toBe("research-incomplete");
+        const review = dataset.reviews.find(
+          (review) => review.personId === id,
+        )!;
+        expect(review.outcome).toBe("research-incomplete");
+        expect(review.checkedAt).toBe("2026-12-08T04:12:11.919883Z");
+        expect(review.humanReviewed).toBe(false);
+        expect(
+          review.visits!.some((visit) =>
+            visit.url.startsWith("https://x.com/"),
+          ),
+        ).toBe(true);
+        expect(review.notes).toContain("do not establish exhaustive");
+      }
+      expect(
+        dataset.people.find((person) => person.id === "gene-wu")!.offices[0]
+          .region,
+      ).toBe("TX");
+      expect(
+        dataset.people.find((person) => person.id === "michelle-wu")!.offices[0]
+          .region,
+      ).toBe("MA");
+      expect(
+        dataset.sources.filter((source) => source.id === "aauc-2025"),
+      ).toHaveLength(1);
+      const mayorReview = dataset.reviews.find(
+        (review) => review.personId === "michelle-wu",
+      )!;
+      expect(mayorReview.notes).toContain(
+        "not a Mayor Wu response or a measure shown to have passed",
+      );
+      expect(mayorReview.accessGaps!.join(" ")).toContain("protected");
+    });
   });
   it("does not promote incoming officeholders or ongoing visa help to completed incumbency or outcomes", () => {
     const incoming = dataset.people.find((person) => person.id === "larry-he")!;

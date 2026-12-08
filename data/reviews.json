@@ -1,1 +1,188 @@
-[]
+[
+  {
+    "id": "wu-review-gene-wu-2026-12-07",
+    "personId": "gene-wu",
+    "checkedOn": "2026-12-07",
+    "checkedAt": "2026-12-08T04:12:11.919883Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-07",
+    "scope": "Bounded public-source search targeting the incident-to-cutoff window: established X-account access checks, indexed English/Chinese case-name queries, government sources, one returned public Bluesky feed page and selected Instagram captions. X timelines were not exposed; no complete timeline, protected-content review or definitive negative-response finding is claimed.",
+    "queries": [
+      "site:x.com/GeneforTexas (\"Jacky Liang\" OR \"Jackie Liang\" OR \"Jie Cai\" OR \"Liang Jie Cai\" OR \"梁杰财\" OR \"梁傑財\") after:2026-11-24",
+      "\"Gene Wu\" \"Jacky Liang\"",
+      "\"GeneforTexas\" \"Liang\"",
+      "\"梁傑財\" \"吳元之\"",
+      "site:house.texas.gov \"Wu\" \"Liang\" \"2026\""
+    ],
+    "checkedUrls": [
+      "https://services3.arcgis.com/vpaFIe2Mdip1PF5E/arcgis/rest/services/Elected_Officials_2025/FeatureServer/0",
+      "https://house.texas.gov/members/137",
+      "https://house.texas.gov/members/2865/biography",
+      "https://services3.arcgis.com/vpaFIe2Mdip1PF5E/arcgis/rest/services/Elected_Officials_2025/FeatureServer/0/query?where=Name+IN+%28%27Gene+Wu%27%2C%27Michelle+Wu%27%29&outFields=Name%2CState%2CEthnicity%2COffice%2CDistrict_Area%2CWebsite&returnGeometry=false&f=json",
+      "https://x.com/GeneforTexas",
+      "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=genefortexas.bsky.social&limit=100",
+      "https://www.instagram.com/genefortexas/",
+      "https://www.instagram.com/genefortexas/p/DgobP0GO5N5/",
+      "https://www.instagram.com/genefortexas/p/DgoGrHmCPub/",
+      "https://www.instagram.com/genefortexas/p/DgklKoFxILQ/",
+      "https://www.instagram.com/texashousedems/p/DgkzMTREbBj/",
+      "https://genefortexas.com/"
+    ],
+    "visits": [
+      {
+        "url": "https://services3.arcgis.com/vpaFIe2Mdip1PF5E/arcgis/rest/services/Elected_Officials_2025/FeatureServer/0",
+        "access": "Office or explicit ancestry source read for profile verification; this is not a completed response-timeline search."
+      },
+      {
+        "url": "https://house.texas.gov/members/137",
+        "access": "Office or explicit ancestry source read for profile verification; this is not a completed response-timeline search."
+      },
+      {
+        "url": "https://house.texas.gov/members/2865/biography",
+        "access": "Office or explicit ancestry source read for profile verification; this is not a completed response-timeline search."
+      },
+      {
+        "url": "https://services3.arcgis.com/vpaFIe2Mdip1PF5E/arcgis/rest/services/Elected_Officials_2025/FeatureServer/0/query?where=Name+IN+%28%27Gene+Wu%27%2C%27Michelle+Wu%27%29&outFields=Name%2CState%2CEthnicity%2COffice%2CDistrict_Area%2CWebsite&returnGeometry=false&f=json",
+        "access": "Exact two-name public registry query read. Its explicit Chinese/Taiwanese heritage rows are used for ancestry only; current office comes from government sources."
+      },
+      {
+        "url": "https://x.com/GeneforTexas",
+        "access": "metadata-login-only. No incident-period timeline was exposed; no full timeline coverage is claimed."
+      },
+      {
+        "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=genefortexas.bsky.social&limit=100",
+        "access": "Read actual public API feed; checked returned authored post text and embedded text for case-name variants. No case-name match in the returned material. One public feed page, not an exhaustive timeline. These are observed post record dates, not a verified repost-publication interval; no incident-period coverage completeness is claimed."
+      },
+      {
+        "url": "https://www.instagram.com/genefortexas/",
+        "access": "Read public profile and selected original captions, not an exhaustive media/story review. No qualifying Liang response verified in the selected captions."
+      },
+      {
+        "url": "https://www.instagram.com/genefortexas/p/DgobP0GO5N5/",
+        "access": "Selected public caption read and excluded as unrelated to Liang; platform display 2026-12-06, exact time/display timezone not established. No response by this politician is inferred."
+      },
+      {
+        "url": "https://www.instagram.com/genefortexas/p/DgoGrHmCPub/",
+        "access": "Selected public caption read and excluded as unrelated to Liang; platform display 2026-12-06, exact time/display timezone not established. No response by this politician is inferred."
+      },
+      {
+        "url": "https://www.instagram.com/genefortexas/p/DgklKoFxILQ/",
+        "access": "Selected public caption read and excluded as unrelated to Liang; platform display 2026-12-05, exact time/display timezone not established. No response by this politician is inferred."
+      },
+      {
+        "url": "https://www.instagram.com/texashousedems/p/DgkzMTREbBj/",
+        "access": "Selected public caption read and excluded as unrelated to Liang; platform display 2026-12-05, exact time/display timezone not established. No response by this politician is inferred."
+      },
+      {
+        "url": "https://genefortexas.com/",
+        "access": "Research attempt returned HTTP 402; no access restriction was bypassed."
+      }
+    ],
+    "outcome": "research-incomplete",
+    "accessGaps": [
+      "X timeline not exposed; pinned, quoted and reshared timeline material could not be systematically reviewed.",
+      "Campaign homepage https://genefortexas.com/ returned HTTP 402; no access restriction was bypassed.",
+      "Bluesky feed page and selected Instagram captions are not complete cross-platform coverage."
+    ],
+    "sourceIds": [
+      "aauc-2025",
+      "tx-gene-wu-member-current",
+      "tx-gene-wu-bio-current",
+      "gene-wu-established-social-links"
+    ],
+    "notes": "No qualifying response was verified in the specific reviewed public sources as of the cutoff. This is not a claim of silence. No qualifying Gene Wu response verified. The official-site query returned member/biography pages rather than a case-specific release; some broad Wu results concerned Liang's relative Jimmy Wu and were not attributed to the legislator. Only 99 returned public feed items were checked; pagination remained available. The observed authored-record dates (2025-02-08T12:36:10.724Z to 2026-11-07T21:01:40.540Z) do not establish exhaustive posting or repost-publication coverage.",
+    "reviewer": "Copilot-assisted public-source research; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "wu-review-michelle-wu-2026-12-07",
+    "personId": "michelle-wu",
+    "checkedOn": "2026-12-07",
+    "checkedAt": "2026-12-08T04:12:11.919883Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-07",
+    "scope": "Bounded public-source search targeting the incident-to-cutoff window: established X-account access checks, indexed English/Chinese case-name queries, government sources, one returned public Bluesky feed page and selected Instagram captions. X timelines were not exposed; no complete timeline, protected-content review or definitive negative-response finding is claimed.",
+    "queries": [
+      "site:x.com/MayorWu (\"Jacky Liang\" OR \"Jackie Liang\" OR \"Jie Cai\" OR \"Liang Jie Cai\" OR \"梁杰财\" OR \"梁傑財\") after:2026-11-24",
+      "site:x.com/wutrain (\"Jacky Liang\" OR \"Jackie Liang\" OR \"Jie Cai\" OR \"Liang Jie Cai\" OR \"梁杰财\" OR \"梁傑財\") after:2026-11-24",
+      "\"Michelle Wu\" \"Jacky Liang\"",
+      "\"MayorWu\" \"Liang\"",
+      "\"梁傑財\" \"吳弭\"",
+      "site:boston.gov (\"Jacky Liang\" OR \"Jie Cai Liang\" OR \"梁杰财\" OR \"梁傑財\")"
+    ],
+    "checkedUrls": [
+      "https://www.boston.gov/news/day-recognize-womens-leadership-boston",
+      "https://services3.arcgis.com/vpaFIe2Mdip1PF5E/arcgis/rest/services/Elected_Officials_2025/FeatureServer/0",
+      "https://www.boston.gov/departments/mayors-office/michelle-wu",
+      "https://services3.arcgis.com/vpaFIe2Mdip1PF5E/arcgis/rest/services/Elected_Officials_2025/FeatureServer/0/query?where=Name+IN+%28%27Gene+Wu%27%2C%27Michelle+Wu%27%29&outFields=Name%2CState%2CEthnicity%2COffice%2CDistrict_Area%2CWebsite&returnGeometry=false&f=json",
+      "https://x.com/MayorWu",
+      "https://x.com/wutrain",
+      "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=mayorwu.boston.gov&limit=100",
+      "https://www.instagram.com/mayorwu/",
+      "https://www.instagram.com/mayorwu/p/Dgp_ChUEeil/",
+      "https://www.instagram.com/mayorwu/p/Dgi7O0iMmIO/",
+      "https://www.boston.gov/public-notices/16553006"
+    ],
+    "visits": [
+      {
+        "url": "https://www.boston.gov/news/day-recognize-womens-leadership-boston",
+        "access": "Office or explicit ancestry source read for profile verification; this is not a completed response-timeline search."
+      },
+      {
+        "url": "https://services3.arcgis.com/vpaFIe2Mdip1PF5E/arcgis/rest/services/Elected_Officials_2025/FeatureServer/0",
+        "access": "Office or explicit ancestry source read for profile verification; this is not a completed response-timeline search."
+      },
+      {
+        "url": "https://www.boston.gov/departments/mayors-office/michelle-wu",
+        "access": "Office or explicit ancestry source read for profile verification; this is not a completed response-timeline search."
+      },
+      {
+        "url": "https://services3.arcgis.com/vpaFIe2Mdip1PF5E/arcgis/rest/services/Elected_Officials_2025/FeatureServer/0/query?where=Name+IN+%28%27Gene+Wu%27%2C%27Michelle+Wu%27%29&outFields=Name%2CState%2CEthnicity%2COffice%2CDistrict_Area%2CWebsite&returnGeometry=false&f=json",
+        "access": "Exact two-name public registry query read. Its explicit Chinese/Taiwanese heritage rows are used for ancestry only; current office comes from government sources."
+      },
+      {
+        "url": "https://x.com/MayorWu",
+        "access": "inactive-notice-and-metadata-only. No incident-period timeline was exposed; no full timeline coverage is claimed."
+      },
+      {
+        "url": "https://x.com/wutrain",
+        "access": "protected-account-notice; public metadata also says inactive. No incident-period timeline was exposed; no full timeline coverage is claimed. Protected content was not read and the check stopped at the access notice."
+      },
+      {
+        "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.getAuthorFeed?actor=mayorwu.boston.gov&limit=100",
+        "access": "Read actual public API feed linked by the official Boston biography; checked returned authored post text and embedded text for case-name variants. No case-name match in returned material. One returned page, not an exhaustive timeline. Observed post record dates are not a verified repost-publication interval and do not establish full incident-period coverage."
+      },
+      {
+        "url": "https://www.instagram.com/mayorwu/",
+        "access": "Read public profile and selected original captions; did not treat commenters' demands or assertions as statements by Wu. No qualifying Liang response verified in selected captions."
+      },
+      {
+        "url": "https://www.instagram.com/mayorwu/p/Dgp_ChUEeil/",
+        "access": "Selected public caption read and excluded as unrelated to Liang; platform display 2026-12-07, exact time/display timezone not established. No response by this politician is inferred."
+      },
+      {
+        "url": "https://www.instagram.com/mayorwu/p/Dgi7O0iMmIO/",
+        "access": "Selected public caption read and excluded as unrelated to Liang; platform display 2026-12-04, exact time/display timezone not established. No response by this politician is inferred."
+      },
+      {
+        "url": "https://www.boston.gov/public-notices/16553006",
+        "access": "Actual agenda read and excluded: These are named councilors' items, not a statement or action by Michelle Wu. The meeting is scheduled after the cutoff, and the agenda does not establish that the resolution passed. The page displays an older January 13 posting date despite the December 9 agenda. No exact case-item publication date or passage date is inferred."
+      }
+    ],
+    "outcome": "research-incomplete",
+    "accessGaps": [
+      "MayorWu exposes an inactive-account notice, not an incident-period timeline.",
+      "wutrain is protected; no protected content was pursued.",
+      "Bluesky returned material and selected Instagram captions are not complete cross-platform coverage."
+    ],
+    "sourceIds": [
+      "ma-michelle-wu-asian-identity-2026",
+      "aauc-2025",
+      "ma-michelle-wu-office-current",
+      "michelle-wu-established-social-links"
+    ],
+    "notes": "No qualifying response was verified in the specific reviewed public sources as of the cutoff. This is not a claim of silence. No qualifying Michelle Wu response verified. The official Boston case search produced an actual City Council agenda, reviewed and excluded from attribution to Mayor Wu. Only 100 returned public feed items were checked; pagination remained available. The observed authored-record dates (2026-06-22T17:48:02.375Z to 2026-12-01T19:24:31.625Z) do not establish exhaustive posting or repost-publication coverage. The excluded Boston agenda concerns a future December 9 meeting and named Councilors Flynn/Murphy, not a Mayor Wu response or a measure shown to have passed.",
+    "reviewer": "Copilot-assisted public-source research; maintainer review pending",
+    "humanReviewed": false
+  }
+]

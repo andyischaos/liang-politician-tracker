@@ -5,7 +5,7 @@
     "aliases": ["Zohran Kwame Mamdani"],
     "identity": { "category": "asian", "heritage": "Indian descent", "sourceIds": ["mamdani-bio"], "note": "Britannica documents Indian parentage. Birth in Uganda is not treated as an ancestry classification." },
     "offices": [
-      { "title": "Mayor of New York City", "region": "NY", "level": "local", "status": "current", "asOf": "2026-12-07", "sourceIds": ["mamdani-bio", "ap-dec5"], "start": "2026-01-01", "note": "Current mayoralty, not the former Assembly title in older rosters." }
+      { "title": "Mayor of New York City", "seniorRole": "nyc-citywide", "region": "NY", "level": "local", "status": "current", "asOf": "2026-12-07", "sourceIds": ["mamdani-bio", "ap-dec5"], "start": "2026-01-01", "note": "Current mayoralty, not the former Assembly title in older rosters." }
     ],
     "inclusion": "Mayor with jurisdiction over the city where the attack occurred; documented public response.",
     "website": "https://www.nyc.gov/office-of-the-mayor/"
@@ -25,7 +25,7 @@
     "name": "Hakeem Jeffries",
     "identity": { "category": "unverified", "heritage": "Not yet verified by this project", "sourceIds": [], "note": "No ancestry conclusion is drawn from name, appearance or a different racial identity." },
     "offices": [
-      { "title": "U.S. Representative · NY-08; House Democratic Leader", "region": "NY", "level": "federal", "status": "current", "asOf": "2026-12-07", "sourceIds": ["house-2026", "wrap-dec5"], "note": "District confirmed in official House XML; leadership identified in the December 5 report." }
+      { "title": "U.S. Representative · NY-08; House Democratic Leader", "seniorRole": "congress", "region": "NY", "level": "federal", "status": "current", "asOf": "2026-12-07", "sourceIds": ["house-2026", "wrap-dec5"], "note": "District confirmed in official House XML; leadership identified in the December 5 report." }
     ],
     "inclusion": "New York representative and national legislative leader; documented response and reported family assistance.",
     "website": "https://jeffries.house.gov/"
@@ -35,7 +35,7 @@
     "name": "Ritchie Torres",
     "identity": { "category": "unverified", "heritage": "Not yet verified by this project", "sourceIds": [], "note": "Unknown does not mean non-Asian. Inclusion is jurisdictional, not an ancestry claim." },
     "offices": [
-      { "title": "U.S. Representative · NY-15", "region": "NY", "level": "federal", "status": "current", "asOf": "2026-12-07", "sourceIds": ["house-2026"], "note": "Current represented district confirmed against House XML." }
+      { "title": "U.S. Representative · NY-15", "seniorRole": "congress", "region": "NY", "level": "federal", "status": "current", "asOf": "2026-12-07", "sourceIds": ["house-2026"], "note": "Current represented district confirmed against House XML." }
     ],
     "inclusion": "New York City federal representative with a documented public response.",
     "website": "https://ritchietorres.house.gov/"
@@ -45,7 +45,7 @@
     "name": "Jumaane D. Williams",
     "identity": { "category": "unverified", "heritage": "Not yet verified by this project", "sourceIds": [], "note": "This starter record does not make an ancestry claim." },
     "offices": [
-      { "title": "New York City Public Advocate", "region": "NY", "level": "local", "status": "current", "asOf": "2026-12-04", "sourceIds": ["williams-statement"], "note": "The official December 4 statement identifies the current issuing office." }
+      { "title": "New York City Public Advocate", "seniorRole": "nyc-citywide", "region": "NY", "level": "local", "status": "current", "asOf": "2026-12-04", "sourceIds": ["williams-statement"], "note": "The official December 4 statement identifies the current issuing office." }
     ],
     "inclusion": "Citywide elected advocate with a directly accessible primary statement.",
     "website": "https://advocate.nyc.gov/"
@@ -66,7 +66,7 @@
     "aliases": ["Charles E. Schumer"],
     "identity": { "category": "unverified", "heritage": "Not yet verified by this project", "sourceIds": [], "note": "No ancestry label is inferred from a name or faith." },
     "offices": [
-      { "title": "U.S. Senator · New York; Senate Democratic Leader", "region": "NY", "level": "federal", "status": "current", "asOf": "2026-12-07", "sourceIds": ["senate-2026"], "note": "Represented state and leadership position appear in official Senate XML." }
+      { "title": "U.S. Senator · New York; Senate Democratic Leader", "seniorRole": "congress", "region": "NY", "level": "federal", "status": "current", "asOf": "2026-12-07", "sourceIds": ["senate-2026"], "note": "Represented state and leadership position appear in official Senate XML." }
     ],
     "inclusion": "New York senator and national legislative leader; reported family visa assistance.",
     "website": "https://www.schumer.senate.gov/"
@@ -86,7 +86,7 @@
     "name": "Julie Menin",
     "identity": { "category": "unverified", "heritage": "Not yet verified by this project", "sourceIds": [], "note": "Ancestry has not been researched for this starter record." },
     "offices": [
-      { "title": "Speaker, New York City Council · District 5", "region": "NY", "level": "local", "status": "current", "asOf": "2026-12-07", "sourceIds": ["menin-office"], "note": "Official Council page dates election as speaker to January 7, 2026." }
+      { "title": "Speaker, New York City Council · District 5", "seniorRole": "legislative-leader", "region": "NY", "level": "local", "status": "current", "asOf": "2026-12-07", "sourceIds": ["menin-office"], "note": "Official Council page dates election as speaker to January 7, 2026." }
     ],
     "inclusion": "City legislative leader with documented memorial-rally attendance.",
     "website": "https://council.nyc.gov/julie-menin/"
@@ -106,7 +106,7 @@
     "name": "Grace Meng",
     "identity": { "category": "asian", "heritage": "Taiwanese descent", "sourceIds": ["aauc-2025"], "note": "Explicit Ethnicity field in the attributed registry; not inferred from caucus membership." },
     "offices": [
-      { "title": "U.S. Representative · NY-06", "region": "NY", "level": "federal", "status": "current", "asOf": "2026-12-07", "sourceIds": ["house-2026"], "note": "Current district confirmed against House XML. This office check is not a response search." }
+      { "title": "U.S. Representative · NY-06", "seniorRole": "congress", "region": "NY", "level": "federal", "status": "current", "asOf": "2026-12-07", "sourceIds": ["house-2026"], "note": "Current district confirmed against House XML. This office check is not a response search." }
     ],
     "inclusion": "Asian-American federal representative from New York; a starting point for contributor research.",
     "website": "https://meng.house.gov/"
@@ -187,7 +187,7 @@
     "name": "Kathy Hochul",
     "identity": { "category": "unverified", "heritage": "Not yet verified by this project", "sourceIds": [], "note": "Selected for New York jurisdiction; no ancestry inference." },
     "offices": [
-      { "title": "Governor of New York", "region": "NY", "level": "state", "status": "current", "asOf": "2026-12-07", "sourceIds": ["hochul-office"], "note": "Current governor identified on New York State's official website." }
+      { "title": "Governor of New York", "seniorRole": "statewide", "region": "NY", "level": "state", "status": "current", "asOf": "2026-12-07", "sourceIds": ["hochul-office"], "note": "Current governor identified on New York State's official website." }
     ],
     "inclusion": "State executive with jurisdiction over New York; response research has not yet been completed.",
     "website": "https://www.governor.ny.gov/"

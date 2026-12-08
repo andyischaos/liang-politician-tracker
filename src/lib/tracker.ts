@@ -70,6 +70,24 @@ const normalize = (value: string) =>
     .normalize("NFKD")
     .replace(/\p{Diacritic}/gu, "")
     .toLowerCase();
+export function isInPublicDirectory(
+  person: Person,
+  data: Pick<Dataset, "events">,
+) {
+  const newYork = person.offices.some((office) => office.region === "NY");
+  if (!newYork || person.identity.category !== "non-asian") return true;
+  return (
+    data.events.some(
+      (event) => event.personId === person.id && event.sourceIds.length > 0,
+    ) ||
+    person.offices.some(
+      (office) =>
+        office.region === "NY" &&
+        office.status === "current" &&
+        office.seniorRole !== undefined,
+    )
+  );
+}
 export function filterPeople(
   people: Person[],
   filters: Filters,
@@ -78,6 +96,7 @@ export function filterPeople(
   const query = normalize(filters.query.trim());
   return people
     .filter((person) => {
+      if (!isInPublicDirectory(person, data)) return false;
       const text = normalize(
         [
           person.name,
@@ -121,26 +140,30 @@ export function filterPeople(
     });
 }
 export function summarize(data: Dataset) {
+  const people = data.people.filter((person) =>
+    isInPublicDirectory(person, data),
+  );
+  const publicIds = new Set(people.map((person) => person.id));
   return {
-    people: data.people.length,
-    documented: data.people.filter(
+    people: people.length,
+    documented: people.filter(
       (person) => responseStatus(person.id, data) === "documented",
     ).length,
-    unresearched: data.people.filter(
+    unresearched: people.filter(
       (person) => responseStatus(person.id, data) === "not-researched",
     ).length,
-    researchIncomplete: data.people.filter(
+    researchIncomplete: people.filter(
       (person) => responseStatus(person.id, data) === "research-incomplete",
     ).length,
     regions: new Set(
-      data.people
+      people
         .flatMap((person) => person.offices.map((office) => office.region))
         .filter((region) => region !== "US"),
     ).size,
-    refreshed: data.people.filter((person) =>
+    refreshed: people.filter((person) =>
       person.offices.some((office) => office.status === "current"),
     ).length,
-    events: data.events.length,
+    events: data.events.filter((event) => publicIds.has(event.personId)).length,
   };
 }
 export function statementCounts(

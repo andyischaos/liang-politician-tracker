@@ -603,6 +603,15 @@ export default function TrackerApp() {
               jurisdiction, leadership or a documented response. Inclusion is
               not evidence of wrongdoing or a different obligation.
             </p>
+            <p>
+              For New York, documented non-Asian politicians appear in the
+              directory when they have a sourced response/action or a verified
+              current senior role: Congress, statewide/NYC citywide office,
+              borough president or legislative leadership. Ordinary legislators
+              are not automatically leadership. Unverified ancestry is not
+              treated as non-Asian; omissions are scope decisions, not findings
+              of silence. Underlying source history is preserved.
+            </p>
             <h3>Direct forms, nonpublic review.</h3>
             <p>
               Forms stay folded until you choose one. No GitHub sign-in is

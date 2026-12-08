@@ -38,11 +38,19 @@ export function withPublishedData(
         url: record.profile.identitySourceUrl,
       });
     const original = people.get(record.politicianId);
+    const sameOffice = original?.offices.find(
+      (office) =>
+        office.title === record.profile.office &&
+        office.region === record.profile.region &&
+        office.level === record.profile.level &&
+        office.status === record.profile.officeStatus,
+    );
     const office = {
       title: record.profile.office,
       region: record.profile.region,
       level: record.profile.level,
       status: record.profile.officeStatus,
+      seniorRole: sameOffice?.seniorRole,
       asOf: record.profile.asOf,
       campaignYear: record.profile.campaignYear,
       sourceIds: [officeSource],

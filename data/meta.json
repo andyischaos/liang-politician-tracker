@@ -3,7 +3,7 @@
   "researchAsOf": "2026-12-07",
   "incidentDate": "2026-11-25",
   "deathDate": "2026-12-04",
-  "reviewNote": "Source reading and structured extraction were assisted by Copilot. The bounded New York review finished December 7, 2026 at 22:16:47 America/New_York; remaining additions were checked during integration. A maintainer's human review remains pending. This is a bounded evidence batch, not community approval, a census or proof of the earliest response anywhere.",
+  "reviewNote": "Source reading and structured extraction were assisted by Copilot. The bounded New York review finished December 7, 2026 at 22:16:47 America/New_York; remaining additions were checked during integration. A maintainer's human review remains pending. This is a bounded evidence batch, not community approval, a census or proof of the earliest response anywhere. The separately researched Gene Wu and Michelle Wu additions use current government office sources and explicit heritage evidence; their bounded response searches remain incomplete, not findings of silence.",
   "rosterNote": "This is a non-exhaustive source-reading roster, not a census of Asian-American politicians or a list of everyone expected to respond. Research and verification are continuing. Selected ancestry fields come from the explicit Ethnicity field of the AAUC 2025 registry, attributed by AAUC to APAICS; that field is not evidence of present office. Office and jurisdiction checks have separate, newer sources. Membership, name, appearance, birthplace and a spouse's ancestry are not ancestry evidence. National offices are not assigned to a state by birthplace. Former status refers to a particular listed role; historical campaigns and incoming terms are not current incumbencies.",
   "researchBatches": [
     {
@@ -249,6 +249,33 @@
         "mccreight-dec5-march"
       ],
       "note": "Supersedes the earlier checkpoint without duplicating its five profiles or twelve entries. The original 41-profile/16-entry baseline is not the final integration baseline. New integration relative to the live checkpoint: twenty supported profiles, twenty-three dated participation/action entries, two documented undated statements and thirty-five active-person source-review logs. Two reported elected successors and their two events/reviews remain held. Six searches are explicitly incomplete, not silence findings. One joint document has eight verified signers, not eight separate publications. Exact Bluesky UTC times are converted to New York; publication dates never fill unknown statement dates."
+    },
+    {
+      "id": "wu-profile-correction-2026-12-07",
+      "stage": "completed-bounded-review",
+      "researchedOn": "2026-12-07",
+      "cutoff": "2026-12-08T04:12:11.919883Z",
+      "packetSha256": "b8808c15616c1cf7fcb90cf1cc0a17b64bbbfab26349391275bbd55b7f57662a",
+      "profileIds": [
+        "gene-wu",
+        "michelle-wu"
+      ],
+      "eventIds": [],
+      "upgradedEventIds": [],
+      "sourceIds": [
+        "tx-gene-wu-member-current",
+        "tx-gene-wu-bio-current",
+        "ma-michelle-wu-office-current",
+        "ma-michelle-wu-asian-identity-2026",
+        "gene-wu-established-social-links",
+        "michelle-wu-established-social-links",
+        "aauc-2025"
+      ],
+      "reviewIds": [
+        "wu-review-gene-wu-2026-12-07",
+        "wu-review-michelle-wu-2026-12-07"
+      ],
+      "note": "Two explicitly requested missing profiles, six new sources and the existing AAUC heritage-registry source; government incumbency and explicit heritage evidence were re-read during integration. No verified response events are supplied. Three established X-account links were attempted, but no complete X timeline was exposed and protected content was not pursued. Both reviews remain incomplete, not silence findings. The future Boston agenda is not attributed to Mayor Wu. These two source-backed IDs extend the retained finite national X-audit roster union to 68; source-history profiles are not deleted by the NY directory rule. The packet's older public-overlay observation predates the separate Ted Lieu admission, which is not imported, reopened or replaced by this batch. Assisted review is not human/community approval."
     }
   ],
   "sharedStatements": [

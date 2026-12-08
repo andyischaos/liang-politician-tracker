@@ -8,6 +8,8 @@ The desktop overview puts Liang's portrait, the project's purpose, a zoomable US
 
 The directory keeps search and two visible independent toggles: **Asian only** and **Responded only**. Relevant New York officeholders come first, then everyone else; each group is alphabetical by displayed name. Click anywhere on a card for the full sourced profile. The smaller background badge is subordinate to response status; unverified ancestry never defaults to non-Asian.
 
+In New York, documented non-Asian politicians remain in the public directory if they have a sourced response/action or an explicitly sourced **current** senior role (Congress, statewide/NYC citywide office, borough president or legislative leadership). Unknown ancestry stays visible rather than being guessed; non-NY coverage is unchanged. Source/history records are retained, and public totals, search and map membership use the same inclusion rule.
+
 ## Contribute without coding
 
 Choose **Submit a data point** or **Report a specific error** to unfold its form; both start closed and can be closed again. No GitHub account or email address is needed. A datapoint can add a missing politician, supply a new response, or propose a correction.
@@ -22,11 +24,13 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md) for the short maintainer review process 
 
 ## What the starting data means
 
-The source-backed roster contains 66 politicians associated with eleven states plus national roles, 53 sourced entries for 35 politicians, six incomplete response searches, and 25 politicians whose responses are not yet researched. It is not an exhaustive roster, a ranking or a list of people proved silent.
+The source-backed starter roster contains 68 politicians associated with thirteen states plus national roles, 53 sourced entries for 35 politicians, eight incomplete response searches, and 25 politicians whose responses are not yet researched. Live totals also include separately admitted community records. This is not an exhaustive roster, a ranking or a list of people proved silent.
 
 The completed bounded New York batch was researched through **December 7, 2026, 10:16:47 PM New York time**. Relative to the earlier checkpoint, it adds 20 profiles, 23 dated entries, two documented statements with unknown dates, and 35 actual source-review logs. The earlier five profiles/twelve entries are not imported twice. Two reported incoming officeholders remain held pending independent election-status verification. Stable identifiers, source-packet hashes and holds are retained; human review is still pending.
 
 Eight Council signers are attributed to one shared recovery statement, not eight separate publications. Its original December 3 display and later December 4 reporting conflict remain explicit. James's precise Bluesky timestamps use New York dates; article publication dates never fill an unknown response date. Menin's December 4 statement predates her rally attendance; Chan's inspected December 3 edited text is not backdated to November 26. John Liu's current District 16 is now independently sourced.
+
+Gene Wu (Texas House District 137) and Michelle Wu (Mayor of Boston) were added after a separate bounded source review. Current government pages support office, and explicit registry/government identity evidence supports the Asian labels. Both response searches remain incomplete: metadata-only/inactive/protected X access and selected public fallback checks do not prove silence. A future Boston Council agenda is not attributed to Mayor Wu.
 
 The state map goes from gray to yellow according to the number of **distinct politicians with a sourced public statement** in the current search/filter view. Each person counts once per represented jurisdiction, not once per post. An entry about an action or commitment counts only when the cited evidence explicitly includes public remarks; attendance alone does not count. Zero is not evidence of silence.
 

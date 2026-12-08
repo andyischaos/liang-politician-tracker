@@ -71,6 +71,7 @@
     "offices": [
       {
         "title": "New York City Comptroller",
+        "seniorRole": "nyc-citywide",
         "region": "NY",
         "level": "local",
         "status": "current",
@@ -122,6 +123,7 @@
     "offices": [
       {
         "title": "U.S. Representative · NY-11",
+        "seniorRole": "congress",
         "region": "NY",
         "level": "federal",
         "status": "current",
@@ -151,6 +153,7 @@
     "offices": [
       {
         "title": "Attorney General of New York",
+        "seniorRole": "statewide",
         "region": "NY",
         "level": "state",
         "status": "current",
@@ -179,6 +182,7 @@
     "offices": [
       {
         "title": "New York State Comptroller",
+        "seniorRole": "statewide",
         "region": "NY",
         "level": "state",
         "status": "current",
@@ -207,6 +211,7 @@
     "offices": [
       {
         "title": "Speaker, New York State Assembly; Assembly Member · District 83",
+        "seniorRole": "legislative-leader",
         "region": "NY",
         "level": "state",
         "status": "current",
@@ -618,6 +623,7 @@
     "offices": [
       {
         "title": "Brooklyn Borough President",
+        "seniorRole": "borough-president",
         "region": "NY",
         "level": "local",
         "status": "current",

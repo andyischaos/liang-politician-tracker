@@ -49,6 +49,19 @@ describe("private proposal and admitted-public data boundaries", () => {
   });
   it("preserves existing profile facts and records authenticated admission without inventing human source review", () => {
     const original = dataset.people.find((person) => person.id === "ted-lieu")!;
+    const baseline = {
+      ...dataset,
+      people: dataset.people.map((person) =>
+        person.id === original.id
+          ? {
+              ...person,
+              offices: [
+                { ...person.offices[0], seniorRole: "congress" as const },
+              ],
+            }
+          : person,
+      ),
+    };
     const published = publicDataSchema.parse({
       records: [
         {
@@ -90,7 +103,7 @@ describe("private proposal and admitted-public data boundaries", () => {
       ],
       suppressedStarterIds: [],
     });
-    const result = withPublishedData(dataset, published);
+    const result = withPublishedData(baseline, published);
     expect(result.people).toHaveLength(dataset.people.length);
     expect(
       result.people.find((person) => person.id === original.id)!.website,
@@ -98,6 +111,10 @@ describe("private proposal and admitted-public data boundaries", () => {
     expect(
       result.people.find((person) => person.id === original.id)!.identity,
     ).toEqual(original.identity);
+    expect(
+      result.people.find((person) => person.id === original.id)!.offices[0]
+        .seniorRole,
+    ).toBe("congress");
     expect(result.events).toHaveLength(dataset.events.length + 1);
     const event = result.events.find(
       (event) => event.communityId === published.records[0].id,

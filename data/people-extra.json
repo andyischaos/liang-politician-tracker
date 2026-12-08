@@ -448,6 +448,7 @@
     "offices": [
       {
         "title": "U.S. Senator · New York",
+        "seniorRole": "congress",
         "region": "NY",
         "level": "federal",
         "status": "current",
@@ -471,6 +472,7 @@
     "offices": [
       {
         "title": "U.S. Representative · NY-14",
+        "seniorRole": "congress",
         "region": "NY",
         "level": "federal",
         "status": "current",
@@ -480,5 +482,51 @@
       }
     ],
     "inclusion": "Prominent New York City federal elected official, included for jurisdiction and public leadership; response research is not complete."
+  },
+  {
+    "id": "gene-wu",
+    "name": "Gene Wu",
+    "identity": {
+      "category": "asian",
+      "heritage": "Chinese descent",
+      "sourceIds": ["aauc-2025"],
+      "note": "The explicit individual registry row names Gene Wu, Texas, District 137 and Ethnicity=Chinese. This is registry biographical evidence, not an inference from name, appearance, Guangzhou birth or caucus membership, and not a claim of newly verified self-identification."
+    },
+    "offices": [
+      {
+        "title": "Texas State Representative · District 137",
+        "region": "TX",
+        "level": "state",
+        "status": "current",
+        "asOf": "2026-12-07",
+        "sourceIds": ["tx-gene-wu-member-current", "tx-gene-wu-bio-current"],
+        "note": "The current Texas House member page identifies Rep. Wu, Gene - District 137 and Harris County (part). No future term or unverified leadership/committee chronology is substituted for current office."
+      }
+    ],
+    "inclusion": "Prominent Texas state legislator explicitly requested by the user; inclusion is not a claim that only Asian politicians are expected to respond.",
+    "website": "https://house.texas.gov/members/137"
+  },
+  {
+    "id": "michelle-wu",
+    "name": "Michelle Wu",
+    "identity": {
+      "category": "asian",
+      "heritage": "Asian American; Taiwanese descent",
+      "sourceIds": ["ma-michelle-wu-asian-identity-2026", "aauc-2025"],
+      "note": "The March 2026 official Boston City Council article explicitly calls her Boston's first Asian American mayor. The named individual registry row explicitly records Ethnicity=Taiwanese. No inference from surname, photograph or language, and no NHPI classification."
+    },
+    "offices": [
+      {
+        "title": "Mayor of Boston",
+        "region": "MA",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-07",
+        "sourceIds": ["ma-michelle-wu-office-current"],
+        "note": "The current official Boston biography identifies Michelle Wu as Mayor. Its historical elected-year field is not treated as an exact current-term start date."
+      }
+    ],
+    "inclusion": "Prominent city mayor explicitly requested by the user; Boston's elected municipal executive, not a New York officeholder.",
+    "website": "https://www.boston.gov/departments/mayors-office/michelle-wu"
   }
 ]

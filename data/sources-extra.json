@@ -52,5 +52,59 @@
     "type": "official",
     "accessedOn": "2026-12-07",
     "note": "Official current biography read. Confirms District 25 representation, Indian-American identity and parents who immigrated from South India."
+  },
+  {
+    "id": "tx-gene-wu-member-current",
+    "title": "Rep. Wu, Gene - District 137",
+    "publisher": "Texas House of Representatives",
+    "url": "https://house.texas.gov/members/137",
+    "type": "official",
+    "accessedOn": "2026-12-07",
+    "note": "Actual government page read. Confirms name, current House seat, district and represented county. No contact details are reused."
+  },
+  {
+    "id": "tx-gene-wu-bio-current",
+    "title": "State Representative Gene Wu - Biography",
+    "publisher": "Texas House of Representatives",
+    "url": "https://house.texas.gov/members/2865/biography",
+    "type": "biography",
+    "accessedOn": "2026-12-07",
+    "note": "Actual official biography read. Explicitly identifies Gene Wu serving District 137. Does not itself supply an explicit ancestry statement."
+  },
+  {
+    "id": "ma-michelle-wu-office-current",
+    "title": "Michelle Wu - Mayor",
+    "publisher": "City of Boston",
+    "url": "https://www.boston.gov/departments/mayors-office/michelle-wu",
+    "type": "biography",
+    "accessedOn": "2026-12-07",
+    "note": "Actual current office biography read. Directly links mayorwu.boston.gov on Bluesky and mayorwu on Instagram. It does not currently link the two X accounts; their established links are independently sourced below."
+  },
+  {
+    "id": "ma-michelle-wu-asian-identity-2026",
+    "title": "A Day to Recognize Women's Leadership in Boston",
+    "publisher": "Boston City Council",
+    "url": "https://www.boston.gov/news/day-recognize-womens-leadership-boston",
+    "type": "official",
+    "accessedOn": "2026-12-07",
+    "note": "Actual official article read. Short identity excerpt: first Asian American mayor. The page labels March 9, 2026 as last updated; no exact original publication time is asserted. The page labels 2026-03-09 as its last-update date, not an independently established original publication timestamp."
+  },
+  {
+    "id": "gene-wu-established-social-links",
+    "title": "Gene Wu - public voter-guide profile",
+    "publisher": "BallotReady",
+    "url": "https://www.ballotready.org/people/gene-wu",
+    "type": "registry",
+    "accessedOn": "2026-12-07",
+    "note": "Actual relevant-person HTML read; explicitly links GeneforTexas on X and genefortexas on Instagram. Office identity independently crosschecked on the Texas House website."
+  },
+  {
+    "id": "michelle-wu-established-social-links",
+    "title": "Michelle Wu - public voter-guide profile",
+    "publisher": "BallotReady",
+    "url": "https://www.ballotready.org/people/michelle-wu",
+    "type": "registry",
+    "accessedOn": "2026-12-07",
+    "note": "Actual relevant-person HTML read; explicitly links both MayorWu and wutrain on X. Their current public metadata says inactive; wutrain additionally exposes a protected-account notice. Historical link identity is not a claim of current public posting."
   }
 ]

@@ -43,6 +43,15 @@ export const officeSchema = z
       "elected",
       "unverified",
     ]),
+    seniorRole: z
+      .enum([
+        "congress",
+        "statewide",
+        "nyc-citywide",
+        "borough-president",
+        "legislative-leader",
+      ])
+      .optional(),
     asOf: isoDate,
     sourceIds,
     note: z.string().min(1),

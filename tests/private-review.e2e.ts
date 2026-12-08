@@ -45,6 +45,32 @@ function submission(personId = `local-test-${crypto.randomUUID()}`) {
     },
   };
 }
+test("the two added Wu profiles accept existing-politician proposals without publishing unreviewed claims", async () => {
+  for (const [politicianId, name, position] of [
+    ["gene-wu", "Gene Wu", "Texas State Representative · District 137"],
+    ["michelle-wu", "Michelle Wu", "Mayor of Boston"],
+  ]) {
+    const id = crypto.randomUUID();
+    const result = await post("/v1/submissions", {
+      version: 2,
+      id,
+      kind: "datapoint",
+      website: "",
+      data: {
+        politicianId,
+        name,
+        position,
+        actions: ["statement"],
+        profileOnly: false,
+        when: "Date unknown; isolated local test only",
+        evidenceUrl: "https://example.org/isolated-private-intake",
+      },
+    });
+    expect(result.status).toBe(201);
+    expect((await result.json()).state).toBe("pending");
+    expect(await (await fetch(`${API}/v1/public`)).text()).not.toContain(id);
+  }
+});
 async function post(
   path: string,
   value: unknown,

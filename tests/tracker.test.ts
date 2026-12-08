@@ -1,7 +1,14 @@
 import { describe, expect, it } from "vitest";
 import { dataset } from "../src/lib/dataset";
 import { integrityErrors } from "../src/lib/integrity";
-import { eventSchema, isoDate, searchReviewSchema } from "../src/lib/schema";
+import {
+  eventSchema,
+  isoDate,
+  personSchema,
+  searchReviewSchema,
+  type Office,
+  type Person,
+} from "../src/lib/schema";
 import {
   contributionUrl,
   emptyFilters,
@@ -11,6 +18,7 @@ import {
   summarize,
   statementCounts,
   statementColor,
+  isInPublicDirectory,
 } from "../src/lib/tracker";
 import states from "../src/assets/us-states.json";
 import { fipsToRegion } from "../src/lib/regions";
@@ -174,6 +182,111 @@ describe("directory filtering", () => {
         dataset,
       )[0]?.id,
     ).toBe("zohran-kwame-mamdani");
+  });
+});
+describe("New York public-directory scope", () => {
+  const member = (
+    id: string,
+    category: Person["identity"]["category"],
+    region = "NY",
+    office: Partial<Office> = {},
+  ) =>
+    personSchema.parse({
+      ...dataset.people[0],
+      id,
+      name: `Scope fixture ${id}`,
+      identity: {
+        ...dataset.people.find((person) => person.id === "donald-trump")!
+          .identity,
+        category,
+      },
+      offices: [
+        {
+          ...dataset.people[0].offices[0],
+          title: "Test-only local office",
+          region,
+          seniorRole: undefined,
+          ...office,
+        },
+      ],
+    });
+  it("keeps responding lower-level non-Asian NY officials, but omits their unresponding counterparts without deleting history", () => {
+    const lower = member("scope-lower", "non-asian");
+    const empty = { ...dataset, people: [lower], events: [], reviews: [] };
+    expect(isInPublicDirectory(lower, empty)).toBe(false);
+    expect(filterPeople(empty.people, emptyFilters, empty)).toEqual([]);
+    expect(summarize(empty).people).toBe(0);
+    expect(empty.people).toEqual([lower]);
+    const action = {
+      ...dataset.events[0],
+      personId: lower.id,
+      kind: "action" as const,
+      publicStatement: false,
+    };
+    const responding = { ...empty, events: [action] };
+    expect(
+      filterPeople(
+        responding.people,
+        { ...emptyFilters, response: "documented" },
+        responding,
+      ),
+    ).toEqual([lower]);
+    expect(summarize(responding)).toMatchObject({
+      people: 1,
+      documented: 1,
+      events: 1,
+    });
+    expect(statementCounts(responding, emptyFilters).NY ?? 0).toBe(0);
+    expect(
+      isInPublicDirectory(lower, { events: [{ ...action, sourceIds: [] }] }),
+    ).toBe(false);
+  });
+  it("uses explicit current senior-role metadata, not ordinary Senate/committee titles or incoming/former positions", () => {
+    const senior = member("scope-senior", "non-asian", "NY", {
+      seniorRole: "legislative-leader",
+    });
+    expect(isInPublicDirectory(senior, { events: [] })).toBe(true);
+    for (const status of ["former", "elected"] as const) {
+      expect(
+        isInPublicDirectory(
+          { ...senior, offices: [{ ...senior.offices[0], status }] },
+          { events: [] },
+        ),
+      ).toBe(false);
+    }
+    const chair = member("scope-committee", "non-asian", "NY", {
+      title: "Test State Senator; Committee Chair",
+      level: "state",
+    });
+    expect(isInPublicDirectory(chair, { events: [] })).toBe(false);
+  });
+  it("keeps Asian NY profiles, unverified identities and non-NY coverage unchanged while counting only the public membership", () => {
+    const people = [
+      member("scope-hidden", "non-asian"),
+      member("scope-asian", "asian"),
+      member("scope-unknown", "unverified"),
+      member("scope-texas", "non-asian", "TX"),
+    ];
+    const data = { ...dataset, people, events: [], reviews: [] };
+    const result = filterPeople(people, emptyFilters, data);
+    expect(result.map((person) => person.id).sort()).toEqual([
+      "scope-asian",
+      "scope-texas",
+      "scope-unknown",
+    ]);
+    expect(summarize(data)).toMatchObject({
+      people: 3,
+      unresearched: 3,
+      regions: 2,
+    });
+    expect(
+      filterPeople(people, { ...emptyFilters, query: "scope-hidden" }, data),
+    ).toEqual([]);
+    expect(
+      filterPeople(people, { ...emptyFilters, identity: "asian" }, data).map(
+        (person) => person.id,
+      ),
+    ).toEqual(["scope-asian"]);
   });
 });
 describe("map and GitHub fallback", () => {

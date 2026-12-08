@@ -431,6 +431,39 @@ test("the two visible toggles combine independently, and whole cards open profil
   await expect(page.locator(".filter-grid")).toHaveCount(0);
 });
 
+test("the two requested Wu profiles are visible as Asian with explicitly incomplete research, not fabricated responses", async ({
+  page,
+}) => {
+  await page.goto("./");
+  const search = page.getByLabel("Search politicians or offices");
+  await page.getByRole("button", { name: "Asian only", exact: true }).click();
+  for (const { name, office } of [
+    { name: "Gene Wu", office: "Texas State Representative · District 137" },
+    { name: "Michelle Wu", office: "Mayor of Boston" },
+  ]) {
+    await search.fill(name);
+    const card = page.locator(".politician-row");
+    await expect(card).toHaveCount(1);
+    await expect(card.locator(".descent-tag")).toHaveText("Asian");
+    await expect(card.locator(".person-office")).toHaveText(office);
+    await expect(card.locator(".response-badge")).toHaveText(
+      "No response recorded",
+    );
+    await expect(card.locator(".card-response-timing")).toHaveText(
+      "Research incomplete",
+    );
+    await expect(card.locator("time")).toHaveCount(0);
+    await page.getByRole("link", { name, exact: true }).click();
+    await expect(
+      page.getByRole("dialog").locator(".timeline-entry"),
+    ).toHaveCount(0);
+    await expect(page.getByRole("dialog")).toContainText(
+      "This is not a finding of silence",
+    );
+    await page.keyboard.press("Escape");
+  }
+});
+
 for (const width of [390, 1280]) {
   for (const reducedMotion of ["no-preference", "reduce"] as const) {
     test(`the five-question form fits at ${width}px with motion preference ${reducedMotion}`, async ({
@@ -473,6 +506,7 @@ for (const width of [390, 1280]) {
         expect(bounds!.x).toBeGreaterThanOrEqual(parent.left - 1);
         expect(bounds!.x + bounds!.width).toBeLessThanOrEqual(parent.right + 1);
       }
+
       if (process.env.ARTIFACT_DIR && reducedMotion === "no-preference") {
         await page.locator("#contribute").screenshot({
           path: path.join(
