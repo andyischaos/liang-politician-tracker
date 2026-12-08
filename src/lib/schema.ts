@@ -141,6 +141,27 @@ export const searchReviewSchema = z
     ]),
     sourceIds: z.array(id).optional(),
     checkedAt: z.iso.datetime({ offset: true }).optional(),
+    xAudit: z
+      .object({
+        outcome: z.enum([
+          "accessible-posts",
+          "timeline-blocked",
+          "no-authenticated-account-located",
+        ]),
+        fullTimelineReviewed: z.literal(false),
+        accounts: z.array(
+          z
+            .object({
+              handle: z.string().min(1),
+              url: z.url().startsWith("https://"),
+              query: z.string().min(3),
+              indexOutcome: z.string().min(1),
+            })
+            .strict(),
+        ),
+      })
+      .strict()
+      .optional(),
     discovery: z.string().optional(),
     visits: z
       .array(
@@ -229,6 +250,27 @@ export const metaSchema = z
           })
           .strict(),
       )
+      .optional(),
+    xAudit: z
+      .object({
+        batchId: id,
+        personIds: z.array(id),
+        reviewIds: z.array(id),
+        accounts: z.number().int().nonnegative(),
+        accessiblePeople: z.number().int().nonnegative(),
+        blockedPeople: z.number().int().nonnegative(),
+        noAccountPeople: z.number().int().nonnegative(),
+        unattemptedPeople: z.literal(0),
+        fullTimelineReviews: z.literal(0),
+        indexedQueries: z.number().int().nonnegative(),
+        emptyIndexedQueries: z.number().int().nonnegative(),
+        supplementalQueries: z.number().int().nonnegative(),
+        controlChecks: z.array(
+          z.object({ query: z.string(), outcome: z.string() }).strict(),
+        ),
+        note: z.string().min(1),
+      })
+      .strict()
       .optional(),
   })
   .strict();

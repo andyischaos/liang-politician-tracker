@@ -62,6 +62,14 @@ describe("five-question visitor intake and moderator-only enrichment", () => {
     expect(draft.time).toBe("");
     expect(draft.dateBasis).toBe("source-date");
   });
+  it("retains omitted existing NY profiles for moderator enrichment", () => {
+    const draft = initialApprovalDraft(item("alec-brook-krasny"), dataset);
+    expect(draft.region).toBe("NY");
+    expect(draft.level).toBe("state");
+    expect(draft.asOf).toBe("2026-12-07");
+    expect(draft.sourceUrl).toContain("nyassembly.gov");
+    expect(draft.identityCategory).toBe("unverified");
+  });
   it("keeps an unknown submitted date unpublishable until a moderator verifies it", () => {
     const request = item("andy-kim");
     if (

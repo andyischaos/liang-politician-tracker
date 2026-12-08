@@ -161,6 +161,66 @@ export function integrityErrors(data: Dataset): string[] {
         `${review.id}: a found response needs a published evidence record`,
       );
     }
+    if (review.xAudit) {
+      if (review.outcome !== "research-incomplete")
+        errors.push(
+          `${review.id}: partial X access must not imply a completed response search`,
+        );
+      for (const account of review.xAudit.accounts) {
+        if (
+          !review.checkedUrls.includes(account.url) ||
+          !review.queries.includes(account.query)
+        )
+          errors.push(
+            `${review.id}: missing actual account URL or indexed query`,
+          );
+      }
+    }
+  }
+  if (data.meta.xAudit) {
+    const audit = data.meta.xAudit;
+    const reviewed = data.reviews.filter((review) =>
+      audit.reviewIds.includes(review.id),
+    );
+    const auditPeople = new Set(reviewed.map((review) => review.personId));
+    if (
+      new Set(audit.personIds).size !== people.size ||
+      auditPeople.size !== people.size ||
+      [...people].some(
+        (id) => !auditPeople.has(id) || !audit.personIds.includes(id),
+      )
+    )
+      errors.push(
+        `${audit.batchId}: audit must retain the full source-history roster, not just public membership`,
+      );
+    if (
+      reviewed.length !== audit.reviewIds.length ||
+      reviewed.some((review) => !review.xAudit)
+    )
+      errors.push(`${audit.batchId}: missing finite-roster audit logs`);
+    const accounts = reviewed.flatMap(
+      (review) => review.xAudit?.accounts ?? [],
+    );
+    if (
+      accounts.length !== audit.accounts ||
+      accounts.length !== audit.indexedQueries ||
+      accounts.filter(
+        (account) => account.indexOutcome === "no indexed results returned",
+      ).length !== audit.emptyIndexedQueries
+    )
+      errors.push(
+        `${audit.batchId}: account/query coverage counts do not match actual logs`,
+      );
+    const count = (outcome: string) =>
+      reviewed.filter((review) => review.xAudit?.outcome === outcome).length;
+    if (
+      count("accessible-posts") !== audit.accessiblePeople ||
+      count("timeline-blocked") !== audit.blockedPeople ||
+      count("no-authenticated-account-located") !== audit.noAccountPeople
+    )
+      errors.push(
+        `${audit.batchId}: access outcome counts do not match actual logs`,
+      );
   }
   return errors;
 }

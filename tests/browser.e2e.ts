@@ -2,19 +2,28 @@ import { expect, test, devices } from "@playwright/test";
 import AxeBuilder from "@axe-core/playwright";
 import { mkdir } from "node:fs/promises";
 import { readFileSync } from "node:fs";
+import { eventSchema, personSchema } from "../src/lib/schema";
+import { isInPublicDirectory } from "../src/lib/tracker";
 import path from "node:path";
-const starterCount = [
-  "people.json",
-  "people-extra.json",
-  "people-ny.json",
-].reduce(
-  (total, file) =>
-    total +
-    JSON.parse(
-      readFileSync(new URL(`../data/${file}`, import.meta.url), "utf8"),
-    ).length,
-  0,
+const readData = (file: string): unknown =>
+  JSON.parse(readFileSync(new URL(`../data/${file}`, import.meta.url), "utf8"));
+const starterPeople = personSchema.array().parse(
+  ["people.json", "people-extra.json", "people-ny.json"].flatMap((file) => {
+    const rows = readData(file);
+    if (!Array.isArray(rows)) throw new Error(`Expected an array in ${file}`);
+    return rows;
+  }),
 );
+const starterEvents = eventSchema.array().parse(
+  ["events.json", "events-ny.json", "events-x.json"].flatMap((file) => {
+    const rows = readData(file);
+    if (!Array.isArray(rows)) throw new Error(`Expected an array in ${file}`);
+    return rows;
+  }),
+);
+const starterCount = starterPeople.filter((person) =>
+  isInPublicDirectory(person, { events: starterEvents }),
+).length;
 for (const viewport of [
   { width: 1280, height: 720 },
   { width: 1440, height: 900 },
@@ -295,7 +304,7 @@ test("politician cards show supported short identities, structured actions and f
   await expect(card.locator(".response-badge")).toHaveText(
     "No response recorded",
   );
-  await expect(card).toContainText("Not yet researched");
+  await expect(card).toContainText("Research incomplete");
   await expect(card.locator("time")).toHaveCount(0);
   expect(
     await card
@@ -373,10 +382,10 @@ test("final New York evidence keeps unknown dates, precise local times and incom
     page
       .getByTestId("state-map")
       .locator('path[aria-label^="Select New York"]'),
-  ).toHaveAttribute("aria-label", /29/);
+  ).toHaveAttribute("aria-label", /30/);
   expect(await page.locator(".politician-row h3").allTextContents()).toEqual(
     expect.arrayContaining([
-      "Alec Brook-Krasny",
+      "Alexandria Ocasio-Cortez",
       "Andrew Gounardes",
       "Antonio Reynoso",
     ]),
@@ -395,9 +404,9 @@ test("the two visible toggles combine independently, and whole cards open profil
   expect(
     (await page.locator(".politician-row h3").allTextContents()).slice(0, 3),
   ).toEqual([
-    "Alec Brook-Krasny",
     "Alexandria Ocasio-Cortez",
     "Andrew Gounardes",
+    "Antonio Reynoso",
   ]);
   const search = page.getByLabel("Search politicians or offices");
   const asian = page.getByRole("button", { name: "Asian only", exact: true });

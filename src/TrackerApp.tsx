@@ -596,6 +596,19 @@ export default function TrackerApp() {
               identity is distinct from Asian descent.
             </p>
             <p>{starterData.meta.reviewNote}</p>
+            {starterData.meta.xAudit && (
+              <p>
+                The bounded X audit logged{" "}
+                {starterData.meta.xAudit.personIds.length} retained
+                source-history profiles and {starterData.meta.xAudit.accounts}{" "}
+                source-backed account links, including profiles outside the
+                current public list. It completed{" "}
+                {starterData.meta.xAudit.fullTimelineReviews} full timeline
+                reviews. Specific readable posts are retained, but blocked
+                timelines and empty indexed searches are not evidence of
+                silence.
+              </p>
+            )}
             <p>
               {totals.people} profiles and {totals.events} sourced entries are
               currently displayed. This is intentionally a small start, not
@@ -604,13 +617,16 @@ export default function TrackerApp() {
               not evidence of wrongdoing or a different obligation.
             </p>
             <p>
-              For New York, documented non-Asian politicians appear in the
-              directory when they have a sourced response/action or a verified
-              current senior role: Congress, statewide/NYC citywide office,
-              borough president or legislative leadership. Ordinary legislators
-              are not automatically leadership. Unverified ancestry is not
-              treated as non-Asian; omissions are scope decisions, not findings
-              of silence. Underlying source history is preserved.
+              New York profiles appear when Asian heritage is sourced, a
+              response/action is documented, or a current senior role is
+              verified: Congress, statewide/NYC citywide office, borough
+              president or legislative leadership. Ordinary legislators are not
+              automatically leadership. Unverified ancestry is not relabeled
+              non-Asian; lower-level profiles without a recorded response are
+              temporarily omitted until supporting heritage or response evidence
+              is added. This is a scope decision, not a finding of silence.
+              Source history, direct submissions and moderator access are
+              preserved. Non-New York coverage is unchanged.
             </p>
             <h3>Direct forms, nonpublic review.</h3>
             <p>

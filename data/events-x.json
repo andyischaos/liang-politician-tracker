@@ -1,0 +1,51 @@
+[
+  {
+    "id": "aoc-dec7-statement-x",
+    "personId": "alexandria-ocasio-cortez",
+    "date": "2026-12-07",
+    "dateNote": "Fox News explicitly places the statement on Monday afternoon in its December 7 article, published 7:30 pm EST. The original X text was read, but its exact timestamp was not exposed. Article publication is not substituted for statement time. Authored text was readable, but no quote/reshare wrapper was exposed; its format is left unclassified. Three days after the December 4 death is not the attack-based headline's twelve-day interval.",
+    "kind": "statement",
+    "actions": [
+      "statement"
+    ],
+    "publicStatement": true,
+    "title": "Expressed condolences and solidarity with Asian-American communities",
+    "summary": "Ocasio-Cortez expressed horror at Liang's killing, offered prayers for his family and loved ones, and expressed solidarity with Asian-American communities and opposition to hate. The post does not itself document an investigation, administrative action or a finding about the attack's motive.",
+    "evidence": "primary",
+    "sourceIds": [
+      "x-audit-aoc-x-dec7",
+      "x-audit-aoc-fox-dec7",
+      "x-audit-aoc-yahoo-dec7"
+    ],
+    "review": {
+      "checkedOn": "2026-12-07",
+      "reviewer": "Copilot-assisted finite-roster X audit; original/reporting evidence read; maintainer human review pending",
+      "humanReviewed": false
+    },
+    "dateBasis": "new-york",
+    "originalUrl": "https://x.com/RepAOC/status/2130050665267556750"
+  },
+  {
+    "id": "jayapal-liang-statement-reported-undated",
+    "personId": "pramila-jayapal",
+    "date": null,
+    "dateNote": "The actual article says she wrote on X days after Liang's death but does not supply the specific post URL or date. Neither December 7 nor the article's publication time is assigned to her statement. Official X profile was metadata-only. Exact-handle case search, full-name case search, exact-handle Liang search, official-site Liang search and a distinctive-quote search did not resolve the post. Raw Fox HTML contained no X/Twitter status permalink. Several search results instead concerned an unrelated November Diwali incident and were excluded.",
+    "kind": "statement",
+    "actions": [
+      "statement",
+      "accountability"
+    ],
+    "publicStatement": true,
+    "title": "Reported call for justice and accountability",
+    "summary": "Fox News quotes Jayapal describing Liang's death as senseless violence, noting uncertainty about motive, and urging justice and accountability for his family and loved ones.",
+    "evidence": "reported",
+    "sourceIds": [
+      "x-audit-aoc-fox-dec7"
+    ],
+    "review": {
+      "checkedOn": "2026-12-07",
+      "reviewer": "Copilot-assisted finite-roster X audit; original/reporting evidence read; maintainer human review pending",
+      "humanReviewed": false
+    }
+  }
+]

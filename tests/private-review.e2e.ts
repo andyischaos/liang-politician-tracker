@@ -45,10 +45,15 @@ function submission(personId = `local-test-${crypto.randomUUID()}`) {
     },
   };
 }
-test("the two added Wu profiles accept existing-politician proposals without publishing unreviewed claims", async () => {
+test("the full source roster accepts existing-politician proposals, including omitted NY profiles, without publishing unreviewed claims", async () => {
   for (const [politicianId, name, position] of [
     ["gene-wu", "Gene Wu", "Texas State Representative · District 137"],
     ["michelle-wu", "Michelle Wu", "Mayor of Boston"],
+    [
+      "alec-brook-krasny",
+      "Alec Brook-Krasny",
+      "New York State Assembly Member · District 46",
+    ],
   ]) {
     const id = crypto.randomUUID();
     const result = await post("/v1/submissions", {

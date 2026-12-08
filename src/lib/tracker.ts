@@ -51,7 +51,13 @@ export function eventsFor(personId: string, events: ResponseEvent[]) {
 export function latestSearch(personId: string, reviews: SearchReview[]) {
   return reviews
     .filter((review) => review.personId === personId)
-    .sort((a, b) => b.checkedOn.localeCompare(a.checkedOn))[0];
+    .sort(
+      (a, b) =>
+        b.checkedOn.localeCompare(a.checkedOn) ||
+        Date.parse(b.checkedAt ?? `${b.checkedOn}T00:00:00Z`) -
+          Date.parse(a.checkedAt ?? `${a.checkedOn}T00:00:00Z`) ||
+        b.id.localeCompare(a.id),
+    )[0];
 }
 export function responseStatus(
   personId: string,
@@ -75,7 +81,12 @@ export function isInPublicDirectory(
   data: Pick<Dataset, "events">,
 ) {
   const newYork = person.offices.some((office) => office.region === "NY");
-  if (!newYork || person.identity.category !== "non-asian") return true;
+  if (
+    !newYork ||
+    person.identity.category === "asian" ||
+    person.identity.category === "asian-nhpi"
+  )
+    return true;
   return (
     data.events.some(
       (event) => event.personId === person.id && event.sourceIds.length > 0,

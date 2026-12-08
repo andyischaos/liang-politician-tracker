@@ -373,6 +373,18 @@ export function ProfileDialog({
               : "These are bounded source checks, not proof of the earliest response anywhere."}
           </p>
           <p>{search.scope}</p>
+          {search.xAudit && (
+            <p className="small-note">
+              {search.xAudit.accounts.length} source-backed X account{" "}
+              {search.xAudit.accounts.length === 1 ? "link" : "links"} checked.{" "}
+              {search.xAudit.outcome === "accessible-posts"
+                ? "Specific relevant posts were readable; this is not full timeline coverage."
+                : search.xAudit.outcome === "no-authenticated-account-located"
+                  ? "No authenticated individual account was located in the reviewed sources; no replacement handle was guessed."
+                  : "No complete incident-period timeline was exposed."}{" "}
+              No finding of silence is made.
+            </p>
+          )}
           <p className="small-note">
             Checked {formatDate(search.checkedOn)} for{" "}
             {formatDate(search.searchedFrom)}–

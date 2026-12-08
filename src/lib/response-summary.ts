@@ -1,6 +1,7 @@
 import { responseActions } from "../../shared/response-actions";
 import type { ResponseAction } from "../../shared/response-actions";
 import type { Dataset, Person, ResponseEvent } from "./schema";
+import { latestSearch } from "./tracker";
 
 const newYork = "America/New_York";
 const dateInNewYork = new Intl.DateTimeFormat("en-CA", {
@@ -165,9 +166,7 @@ export function responseCardStatus(
       earliest,
       dateUnknown: !earliest,
     };
-  const latest = data.reviews
-    .filter((review) => review.personId === personId)
-    .sort((a, b) => b.checkedOn.localeCompare(a.checkedOn))[0];
+  const latest = latestSearch(personId, data.reviews);
   const searched = latest?.outcome === "no-response-found" ? latest : undefined;
   return {
     responded: false as const,

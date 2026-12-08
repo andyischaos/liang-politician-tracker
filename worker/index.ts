@@ -10,11 +10,12 @@ import {
 import { regions } from "../src/lib/regions";
 import initialEvents from "../data/events.json";
 import newYorkEvents from "../data/events-ny.json";
+import xEvents from "../data/events-x.json";
 import starterPeople from "../data/people.json";
 import morePeople from "../data/people-extra.json";
 import newYorkPeople from "../data/people-ny.json";
 
-const starterEvents = [...initialEvents, ...newYorkEvents];
+const starterEvents = [...initialEvents, ...newYorkEvents, ...xEvents];
 const allStarterPeople = [...starterPeople, ...morePeople, ...newYorkPeople];
 
 export interface Env {

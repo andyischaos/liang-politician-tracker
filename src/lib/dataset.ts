@@ -4,10 +4,13 @@ import newYorkPeople from "../../data/people-ny.json";
 import rawSources from "../../data/sources.json";
 import moreSources from "../../data/sources-extra.json";
 import newYorkSources from "../../data/sources-ny.json";
+import xSources from "../../data/sources-x.json";
 import rawEvents from "../../data/events.json";
 import newYorkEvents from "../../data/events-ny.json";
+import xEvents from "../../data/events-x.json";
 import rawReviews from "../../data/reviews.json";
 import newYorkReviews from "../../data/reviews-ny.json";
+import xReviews from "../../data/reviews-x.json";
 import rawMeta from "../../data/meta.json";
 import {
   eventSchema,
@@ -24,8 +27,12 @@ export const dataset: Dataset = {
     .parse([...rawPeople, ...morePeople, ...newYorkPeople]),
   sources: sourceSchema
     .array()
-    .parse([...rawSources, ...moreSources, ...newYorkSources]),
-  events: eventSchema.array().parse([...rawEvents, ...newYorkEvents]),
-  reviews: searchReviewSchema.array().parse([...rawReviews, ...newYorkReviews]),
+    .parse([...rawSources, ...moreSources, ...newYorkSources, ...xSources]),
+  events: eventSchema
+    .array()
+    .parse([...rawEvents, ...newYorkEvents, ...xEvents]),
+  reviews: searchReviewSchema
+    .array()
+    .parse([...rawReviews, ...newYorkReviews, ...xReviews]),
   meta: metaSchema.parse(rawMeta),
 };

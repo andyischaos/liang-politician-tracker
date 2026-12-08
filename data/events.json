@@ -23,17 +23,18 @@
     "dateBasis": "new-york",
     "personId": "zohran-kwame-mamdani",
     "date": "2026-12-04",
-    "dateNote": "AP and WABC place the family meeting on Friday, December 4. This is the event date, not the articles' December 5 publication date.",
+    "dateNote": "AP and WABC place the family meeting on Friday, December 4. This is the event date, not the articles' December 5 publication date. Finite-roster source upgrade: Previously reported post/family visit now supported by actually retrieved original mayoral text. Native timestamp not exposed; retain existing local-date provenance and do not invent an exact time.",
     "kind": "action",
     "title": "Met with Liang's family",
     "summary": "AP reported that Mamdani spoke with Liang's loved ones and offered condolences. WABC separately reported a private family meeting and a photograph supplied by the family's attorney.",
-    "evidence": "reported",
-    "sourceIds": ["ap-dec5", "abc-rally"],
+    "evidence": "primary",
+    "sourceIds": ["ap-dec5", "abc-rally", "x-audit-mamdani-visit-original"],
     "review": {
       "checkedOn": "2026-12-07",
-      "reviewer": "Copilot-assisted initial source reading",
+      "reviewer": "Copilot-assisted finite-roster X audit; original/reporting evidence read; maintainer human review pending",
       "humanReviewed": false
-    }
+    },
+    "originalUrl": "https://x.com/NYCMayor/status/2129078068656456059"
   },
   {
     "id": "mamdani-dec4-condolences",
@@ -41,16 +42,16 @@
     "dateBasis": "new-york",
     "personId": "zohran-kwame-mamdani",
     "date": "2026-12-04",
-    "dateNote": "AP attributes this statement to Friday, December 4. TheWrap's embed displays December 5; its display timezone was not established. No exact time is claimed.",
+    "dateNote": "AP attributes this statement to Friday, December 4. TheWrap's embed displays December 5; its display timezone was not established. No exact time is claimed. Finite-roster source upgrade: Previously reported post/family visit now supported by actually retrieved original mayoral text. Native timestamp not exposed; retain existing local-date provenance and do not invent an exact time.",
     "kind": "statement",
     "title": "Expressed condolences and addressed late-night workers' safety",
     "summary": "AP reported a mayoral statement recognizing the grief of Liang's family, Asian-American and Chinese-American communities, and service workers, and emphasizing safe journeys home.",
-    "evidence": "reported",
-    "sourceIds": ["ap-dec5", "wrap-dec5"],
+    "evidence": "primary",
+    "sourceIds": ["ap-dec5", "wrap-dec5", "x-audit-mamdani-visit-original"],
     "originalUrl": "https://x.com/NYCMayor/status/2129078068656456059",
     "review": {
       "checkedOn": "2026-12-07",
-      "reviewer": "Copilot-assisted initial source reading",
+      "reviewer": "Copilot-assisted finite-roster X audit; original/reporting evidence read; maintainer human review pending",
       "humanReviewed": false
     }
   },
@@ -60,16 +61,16 @@
     "dateBasis": "source-date",
     "personId": "andy-kim",
     "date": "2026-12-04",
-    "dateNote": "December 4 is the post date displayed by TheWrap's embed. The local timezone and exact time were not independently established.",
+    "dateNote": "December 4 is the post date displayed by TheWrap's embed. The local timezone and exact time were not independently established. Finite-roster source upgrade: Actually retrieved original text supports the already-known condolences and call for widespread condemnation, not only a newspaper embed. Native timestamp not exposed; retain the existing date precision and do not equate media publication time with posting time.",
     "kind": "statement",
     "title": "Condemned the killing and recognized community grief",
     "summary": "TheWrap reported that Senator Kim expressed grief for Liang and his family and called for widespread condemnation, recognizing the impact on Asian-American communities in New York, New Jersey and nationwide.",
-    "evidence": "reported",
-    "sourceIds": ["wrap-dec5"],
+    "evidence": "primary",
+    "sourceIds": ["wrap-dec5", "x-audit-andy-kim-original"],
     "originalUrl": "https://x.com/SenatorAndyKim/status/2128991014891450671",
     "review": {
       "checkedOn": "2026-12-07",
-      "reviewer": "Copilot-assisted initial source reading",
+      "reviewer": "Copilot-assisted finite-roster X audit; original/reporting evidence read; maintainer human review pending",
       "humanReviewed": false
     }
   },
@@ -79,16 +80,16 @@
     "dateBasis": "source-date",
     "personId": "hakeem-jeffries",
     "date": "2026-12-05",
-    "dateNote": "December 5 is the post date displayed by TheWrap's embed; it is not an independently established New York local date or exact time.",
+    "dateNote": "December 5 is the post date displayed by TheWrap's embed; it is not an independently established New York local date or exact time. Finite-roster source upgrade: Actually retrieved original text supports the already-known statement, ongoing visa assistance and request to investigate a possible hate crime. Date/time not independently resolved by the native extraction; this evidence upgrade does not automatically correct or validate the site's displayed local posting date.",
     "kind": "statement",
     "title": "Offered condolences and called for a possible hate-crime investigation",
     "summary": "TheWrap reported that Jeffries expressed sympathy for Liang's family and called for investigation of a possible hate crime. This records his request, not a finding about the attack's motive.",
-    "evidence": "reported",
-    "sourceIds": ["wrap-dec5"],
+    "evidence": "primary",
+    "sourceIds": ["wrap-dec5", "x-audit-jeffries-original"],
     "originalUrl": "https://x.com/RepJeffries/status/2129014631012114730",
     "review": {
       "checkedOn": "2026-12-07",
-      "reviewer": "Copilot-assisted initial source reading",
+      "reviewer": "Copilot-assisted finite-roster X audit; original/reporting evidence read; maintainer human review pending",
       "humanReviewed": false
     }
   },
@@ -98,16 +99,16 @@
     "dateBasis": "source-date",
     "personId": "hakeem-jeffries",
     "date": "2026-12-05",
-    "dateNote": "Displayed post date in TheWrap; the start of the office's assistance is not established by this source.",
+    "dateNote": "Displayed post date in TheWrap; the start of the office's assistance is not established by this source. Finite-roster source upgrade: Actually retrieved original text supports the already-known statement, ongoing visa assistance and request to investigate a possible hate crime. Date/time not independently resolved by the native extraction; this evidence upgrade does not automatically correct or validate the site's displayed local posting date.",
     "kind": "action",
     "title": "Reported ongoing visa assistance for the family",
     "summary": "TheWrap quoted Jeffries saying his office was helping Liang's relatives secure visas. This is reported ongoing casework, not evidence that visas had already been issued at that point.",
-    "evidence": "reported",
-    "sourceIds": ["wrap-dec5"],
+    "evidence": "primary",
+    "sourceIds": ["wrap-dec5", "x-audit-jeffries-original"],
     "originalUrl": "https://x.com/RepJeffries/status/2129014631012114730",
     "review": {
       "checkedOn": "2026-12-07",
-      "reviewer": "Copilot-assisted initial source reading",
+      "reviewer": "Copilot-assisted finite-roster X audit; original/reporting evidence read; maintainer human review pending",
       "humanReviewed": false
     }
   },
@@ -117,16 +118,16 @@
     "dateBasis": "source-date",
     "personId": "ritchie-torres",
     "date": "2026-12-05",
-    "dateNote": "December 5 is the post date displayed by TheWrap's embed. Exact time and display timezone not independently checked.",
+    "dateNote": "December 5 is the post date displayed by TheWrap's embed. Exact time and display timezone not independently checked. Finite-roster source upgrade: Actually retrieved original condolences/accountability text, not only a newspaper embed. Exact native timestamp not exposed; retain date precision.",
     "kind": "statement",
     "title": "Mourned Liang and called for accountability",
     "summary": "TheWrap reported that Torres mourned Liang as a husband, father and immigrant, and called for accountability for the attack.",
-    "evidence": "reported",
-    "sourceIds": ["wrap-dec5"],
+    "evidence": "primary",
+    "sourceIds": ["wrap-dec5", "x-audit-torres-original"],
     "originalUrl": "https://x.com/RitchieTorres/status/2129222738979991568",
     "review": {
       "checkedOn": "2026-12-07",
-      "reviewer": "Copilot-assisted initial source reading",
+      "reviewer": "Copilot-assisted finite-roster X audit; original/reporting evidence read; maintainer human review pending",
       "humanReviewed": false
     }
   },
@@ -251,16 +252,20 @@
     "dateBasis": "new-york",
     "personId": "zohran-kwame-mamdani",
     "date": "2026-12-06",
-    "dateNote": "The Hill's December 7 article places the phone call and mayor's account on Sunday, December 6.",
+    "dateNote": "The Hill's December 7 article places the phone call and mayor's account on Sunday, December 6. Finite-roster source upgrade: Actually retrieved the mayor's own account of requesting family visas and the President granting the requests. Both actions already exist in the public dataset. Retain the reported Sunday-night December 6 New York event date; a December 7 platform/news-embed date is not a resolved local event date. No proof of completed consular issuance or travel is supplied.",
     "kind": "action",
     "title": "Reported requesting visas in a call with the president",
-    "summary": "The Hill reported Mamdani's account that he requested visas for Liang's family in a phone call with President Trump and that the request was granted. The family confirmed being informed of the decision; consular issuance and travel were not independently checked.",
-    "evidence": "reported",
-    "sourceIds": ["hill-visas"],
+    "summary": "In his own public post, Mamdani reported requesting family visas during a call with President Trump and said the requests were granted. The Hill and Mother Jones place the call/account on Sunday night, December 6. This is direct evidence of the mayor's account, not independent consular confirmation, visa issuance or completed family travel.",
+    "evidence": "primary",
+    "sourceIds": [
+      "hill-visas",
+      "x-audit-mamdani-visas-original",
+      "x-audit-mojo-visas-dec7"
+    ],
     "originalUrl": "https://x.com/NYCMayor/status/2129774219688812555",
     "review": {
       "checkedOn": "2026-12-07",
-      "reviewer": "Copilot-assisted initial source reading",
+      "reviewer": "Copilot-assisted finite-roster X audit; original/reporting evidence read; maintainer human review pending",
       "humanReviewed": false
     }
   },
@@ -270,15 +275,19 @@
     "dateBasis": "new-york",
     "personId": "donald-trump",
     "date": "2026-12-06",
-    "dateNote": "The Hill reports the mayor's Sunday, December 6 account and the family's acknowledgment, published December 7.",
+    "dateNote": "The Hill reports the mayor's Sunday, December 6 account and the family's acknowledgment, published December 7. Finite-roster source upgrade: An additional actually read participant account supports the already-known reported presidential visa authorization. This is the mayor speaking about Trump, not a direct Trump confirmation. Retain attribution and existing Sunday-night date provenance; do not promote authorization into verified consular issuance or arrival.",
     "kind": "action",
     "title": "Visa authorization reported by the mayor and family",
-    "summary": "According to The Hill, Mamdani said Trump granted his request for visas for Liang's relatives, and the family acknowledged being informed. This is attributed reporting about authorization, not independent consular confirmation or proof of arrival.",
+    "summary": "Mamdani's own post says Trump granted his request for family visas; The Hill and Mother Jones report the mayor's account, and the family acknowledged being informed. This remains attributed evidence about authorization, not direct confirmation from Trump, independent consular issuance or proof of arrival.",
     "evidence": "reported",
-    "sourceIds": ["hill-visas"],
+    "sourceIds": [
+      "hill-visas",
+      "x-audit-mamdani-visas-original",
+      "x-audit-mojo-visas-dec7"
+    ],
     "review": {
       "checkedOn": "2026-12-07",
-      "reviewer": "Copilot-assisted initial source reading",
+      "reviewer": "Copilot-assisted finite-roster X audit; original/reporting evidence read; maintainer human review pending",
       "humanReviewed": false
     }
   },

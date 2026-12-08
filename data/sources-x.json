@@ -1,0 +1,102 @@
+[
+  {
+    "id": "x-audit-aoc-x-dec7",
+    "title": "Rep. Alexandria Ocasio-Cortez on Liang's death",
+    "publisher": "Office of Representative Alexandria Ocasio-Cortez",
+    "url": "https://x.com/RepAOC/status/2130050665267556750",
+    "accessedOn": "2026-12-07",
+    "type": "official",
+    "note": "Actual original authored statement text read. Exact native timestamp not exposed; Monday afternoon date independently attributed by reporting."
+  },
+  {
+    "id": "x-audit-aoc-fox-dec7",
+    "title": "AOC finally responds to NYC chef's murder 12 days after attack following Daniel Penny callout",
+    "publisher": "Fox News / Stepheny Price",
+    "url": "https://www.foxnews.com/politics/aoc-finally-responds-nyc-chefs-murder-12-days-after-attack-following-daniel-penny-callout",
+    "accessedOn": "2026-12-07",
+    "publishedOn": "2026-12-07",
+    "type": "reporting",
+    "note": "Actual article read. Quotes AOC and says her office directed the reporter to the statement; places it Monday afternoon. Separately quotes Jayapal without a post date or permalink. Headline/timing criticism and claims of causation or sincerity are not adopted. Article publication metadata: 2026-12-07T19:30-05:00 (America/New_York, minute precision), not the politician's event timestamp."
+  },
+  {
+    "id": "x-audit-aoc-yahoo-dec7",
+    "title": "AOC publicly acknowledges murder of Jie Cai Jacky Liang",
+    "publisher": "New York Post / David Propper, syndicated by Yahoo News",
+    "url": "https://www.yahoo.com/news/us/articles/aoc-publicly-acknowledges-murder-jie-001422923.html",
+    "accessedOn": "2026-12-07",
+    "type": "reporting",
+    "note": "Actual article read; explicitly links RepAOC/status/2130050665267556750 and quotes the statement. Updated date is not an event timestamp. Only the politician's response is used; inflammatory framing, graphic descriptions and minors' names are not reproduced. Article last-update metadata: 2026-12-08T00:14Z (UTC, minute precision), not a response time."
+  },
+  {
+    "id": "x-audit-mamdani-visit-original",
+    "title": "Mayor Mamdani on meeting Liang's family",
+    "publisher": "Office of the Mayor of New York City",
+    "url": "https://x.com/NYCMayor/status/2129078068656456059",
+    "accessedOn": "2026-12-07",
+    "type": "official",
+    "note": "Actual original authored text read. Supports already-known family visit and condolences; preserves independently sourced New York event date rather than inventing a native timestamp."
+  },
+  {
+    "id": "x-audit-jeffries-original",
+    "title": "Hakeem Jeffries on Liang's death and family assistance",
+    "publisher": "Office of Representative Hakeem Jeffries",
+    "url": "https://x.com/RepJeffries/status/2129014631012114730",
+    "accessedOn": "2026-12-07",
+    "type": "official",
+    "note": "Actual original text and official public oEmbed read. Supports condolences, ongoing visa assistance and investigation request, not completed consular issuance. oEmbed displays December 5 without an exact instant or resolved timezone."
+  },
+  {
+    "id": "x-audit-torres-original",
+    "title": "Ritchie Torres on Liang's death",
+    "publisher": "Ritchie Torres",
+    "url": "https://x.com/RitchieTorres/status/2129222738979991568",
+    "accessedOn": "2026-12-07",
+    "type": "official",
+    "note": "Actual original authored text and official public oEmbed read. oEmbed displays December 5; no exact native timestamp adopted."
+  },
+  {
+    "id": "x-audit-andy-kim-original",
+    "title": "Senator Andy Kim on Liang's death",
+    "publisher": "Office of Senator Andy Kim",
+    "url": "https://x.com/SenatorAndyKim/status/2128991014891450671",
+    "accessedOn": "2026-12-07",
+    "type": "official",
+    "note": "Actual original authored text read. Condolences, widespread condemnation and community grief; not a new event or exact timestamp."
+  },
+  {
+    "id": "x-audit-mamdani-visas-original",
+    "title": "Mayor Mamdani reports a visa request granted after a call with President Trump",
+    "publisher": "Office of the Mayor of New York City",
+    "url": "https://x.com/NYCMayor/status/2129774219688812555",
+    "accessedOn": "2026-12-07",
+    "type": "official",
+    "note": "Actual original text read: mayor says he requested family visas and the President granted the requests. Supports the mayor's already-recorded action directly, and Trump's authorization as attributed to the mayor; no independent consular issuance or arrival is verified. Reporting places the call Sunday night, December 6; the embedded platform date December 7 is not substituted for the New York event date."
+  },
+  {
+    "id": "x-audit-mojo-visas-dec7",
+    "title": "Jacky Liang's Family Granted Visas by Trump",
+    "publisher": "Mother Jones / Alex Nguyen",
+    "url": "https://www.motherjones.com/politics/2026/12/jacky-liangs-family-granted-visas-by-trump/",
+    "accessedOn": "2026-12-07",
+    "type": "reporting",
+    "note": "Actual article read; attributes the mayor's announcement to Sunday night and links the original NYCMayor post, plus the already-known Trump Truth Social offer. Relative page publication clock was not converted into an invented exact publication time."
+  },
+  {
+    "id": "aisha-wahab-current-house-profile",
+    "title": "Aisha Wahab - Member Profile",
+    "publisher": "Clerk of the US House of Representatives",
+    "url": "https://clerk.house.gov/members/W000832",
+    "accessedOn": "2026-12-07",
+    "type": "official",
+    "note": "Actual official member page read: 119th Congress, second session; California 14th; Oath of Office: Sep. 02, 2026."
+  },
+  {
+    "id": "aisha-wahab-x-bio-current",
+    "title": "Aisha Wahab - established political account biography",
+    "publisher": "Aisha Wahab",
+    "url": "https://x.com/aishabbwahab",
+    "accessedOn": "2026-12-07",
+    "type": "biography",
+    "note": "Actual public bio explicitly describes a US Congressmember and former CA state senator. Current federal office independently verified with the Clerk; no ancestry-category change is proposed from caucus membership."
+  }
+]

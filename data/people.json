@@ -156,10 +156,11 @@
     "name": "Aisha Wahab",
     "identity": { "category": "unverified", "heritage": "Not yet verified by this project", "sourceIds": [], "note": "The office source is a caucus roster. Membership alone is intentionally not accepted as ancestry proof." },
     "offices": [
-      { "title": "California State Senator · District 10", "region": "CA", "level": "state", "status": "current", "asOf": "2026-12-07", "sourceIds": ["ca-caucus-2026"], "note": "Title and district read on the Legislature's current members page." }
+      { "title": "U.S. Representative · CA-14", "region": "CA", "level": "federal", "status": "current", "asOf": "2026-12-07", "start": "2026-09-02", "sourceIds": ["house-2026", "aisha-wahab-current-house-profile"], "note": "Official Clerk profile: 119th Congress, CA14, oath September 2, 2026. Already seated before the incident, not merely a member-elect awaiting January 2027." },
+      { "title": "California State Senator · District 10", "region": "CA", "level": "state", "status": "former", "asOf": "2026-12-07", "sourceIds": ["ca-caucus-2026", "aisha-wahab-x-bio-current"], "note": "Preserve the historical district, but do not retain the old caucus-roster entry as proof of current incumbency. Her established political biography explicitly says former CA state senator. Exact resignation/end date not established." }
     ],
-    "inclusion": "State-level starting record from an official public roster; identity and response research remain open.",
-    "website": "https://sd10.senate.ca.gov/"
+    "inclusion": "Current federal representative with former California Senate service retained separately; ancestry remains unverified by this project and response coverage remains incomplete.",
+    "website": "https://clerk.house.gov/members/W000832"
   },
   {
     "id": "kamala-harris",

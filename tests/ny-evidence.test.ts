@@ -114,17 +114,17 @@ describe("partial New York evidence checkpoint", () => {
       ).toBe(0);
     }
     const counts = statementCounts(dataset, emptyFilters);
-    expect(counts.NY).toBe(29);
+    expect(counts.NY).toBe(30);
     expect(counts.CA).toBe(1);
     expect(Object.values(counts).reduce((sum, count) => sum + count, 0)).toBe(
-      32,
+      34,
     );
     const totals = summarize(dataset);
-    expect(totals.people).toBe(68);
-    expect(totals.documented).toBe(35);
-    expect(totals.unresearched).toBe(25);
-    expect(totals.researchIncomplete).toBe(8);
-    expect(totals.events).toBe(53);
+    expect(totals.people).toBe(64);
+    expect(totals.documented).toBe(37);
+    expect(totals.unresearched).toBe(0);
+    expect(totals.researchIncomplete).toBe(27);
+    expect(totals.events).toBe(55);
   });
 });
 
