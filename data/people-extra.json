@@ -1043,5 +1043,34 @@
       }
     ],
     "inclusion": "California attorney general with an original statement about Liang's death."
+  },
+  {
+    "id": "adriano-espaillat",
+    "name": "Adriano Espaillat",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Dominican American",
+      "sourceIds": [
+        "congress-dec8-espaillat-official-bio"
+      ],
+      "note": "The official biography explicitly describes Espaillat as Dominican American; this does not establish an exclusive ancestry classification."
+    },
+    "offices": [
+      {
+        "title": "U.S. Representative · NY-13",
+        "region": "NY",
+        "level": "federal",
+        "status": "current",
+        "seniorRole": "congress",
+        "asOf": "2026-12-08",
+        "sourceIds": [
+          "house-2026",
+          "congress-dec8-espaillat-official-bio"
+        ],
+        "note": "Fresh current House XML confirms NY-13, bioguide E000297; the official biography independently identifies the same district. Current House representation is separate from future leadership titles."
+      }
+    ],
+    "inclusion": "Current federal representative documented by the official event-specific release as joining the House tribute to Liang and co-issuing a public joint statement.",
+    "website": "https://espaillat.house.gov/"
   }
 ]

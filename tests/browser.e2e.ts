@@ -479,7 +479,7 @@ test("politician cards show optional name markers, structured actions and fixed 
   expect(
     await card.locator("time").evaluate((time) => getComputedStyle(time).color),
   ).toBe("rgb(119, 83, 0)");
-  await search.fill("Tammy Duckworth");
+  await search.fill("Marilyn Strickland");
   await expect(card.locator(".response-badge")).toHaveText(
     "No response recorded",
   );
@@ -563,7 +563,7 @@ test("final New York evidence keeps unknown dates, precise local times and incom
       .locator('path[aria-label^="Select New York"]'),
   ).toHaveAttribute(
     "aria-label",
-    "Select New York, 36 politicians with a sourced public statement",
+    "Select New York, 38 politicians with a sourced public statement",
   );
   expect(await page.locator(".politician-row h3").allTextContents()).toEqual(
     expect.arrayContaining([
@@ -586,9 +586,9 @@ test("the two visible toggles combine independently, and whole cards open profil
   expect(
     (await page.locator(".politician-row h3").allTextContents()).slice(0, 3),
   ).toEqual([
+    "Adriano Espaillat",
     "Alexandria Ocasio-Cortez",
     "Andrew Gounardes",
-    "Antonio Reynoso",
   ]);
   const search = page.getByLabel("Search politicians or offices");
   const asian = page.getByRole("button", { name: "Asian only", exact: true });
@@ -596,7 +596,7 @@ test("the two visible toggles combine independently, and whole cards open profil
     name: "Responded only",
     exact: true,
   });
-  await search.fill("Tammy Duckworth");
+  await search.fill("Marilyn Strickland");
   await asian.click();
   await expect(page.locator(".politician-row")).toHaveCount(1);
   await responded.click();

@@ -92,12 +92,15 @@ for (const width of [390, 1280]) {
     );
     await page.getByRole("link", { name: "Grace Meng", exact: true }).click();
     const dialog = page.getByRole("dialog");
-    await expect(dialog.locator(".timeline-entry")).toHaveCount(4);
+    await expect(dialog.locator(".timeline-entry")).toHaveCount(7);
     await expect(dialog.locator(".timeline-entry time")).toHaveText([
       "Dec 1, 2026 · 12:43 PM EST",
       "Dec 4, 2026 · 7:31 PM EST",
       "Dec 5, 2026",
       "Dec 6, 2026 · 2:39 PM EST",
+      "Dec 8, 2026 · 8:57 PM EST",
+      "Dec 8, 2026",
+      "Dec 8, 2026",
     ]);
     await expect(dialog.locator(".event-timing-note").nth(1)).toContainText(
       "Same day as Liang’s death",
@@ -166,7 +169,7 @@ for (const width of [390, 1280]) {
         query: "Hakeem Jeffries",
         delay: "3 days before Liang’s death",
         date: "Dec 1, 2026",
-        entries: 3,
+        entries: 4,
       },
       {
         query: "Jumaane",

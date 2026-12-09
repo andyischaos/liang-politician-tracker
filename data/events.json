@@ -1897,5 +1897,283 @@
       "reviewer": "Copilot-assisted actual full original/native date and account verification; maintainer review pending",
       "humanReviewed": false
     }
+  },
+  {
+    "id": "grace-meng-dec8-house-moment-of-silence",
+    "personId": "grace-meng",
+    "date": "2026-12-08",
+    "dateBasis": "new-york",
+    "dateNote": "The December 8 official release says the tribute took place that day. The Clerk independently logs the one shared floor action at 7:14:41 PM EST, action H8D000, unique ID 48156. That is not this member's exact arrival or speaking time; the individual participation record therefore has a date, not an invented instant.",
+    "kind": "action",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "accountability",
+      "policy",
+      "official-action"
+    ],
+    "title": "Led the House tribute and delivered remarks",
+    "summary": "Meng led the House moment of silence honoring Liang. The official as-delivered transcript records her call for accountability and investment in public safety and youth-violence prevention. This is a completed commemorative proceeding, not passage of legislation or an investigative finding.",
+    "evidence": "primary",
+    "sourceIds": [
+      "congress-dec8-capac-tribute-release",
+      "congress-dec8-clerk-floor-log"
+    ],
+    "originalUrl": "https://capac.house.gov/press-release/chair-meng-leads-moment-silence-honoring-life-jacky-liang",
+    "additionalEvidenceUrls": [
+      "https://clerk.house.gov/floor/20261208.xml"
+    ],
+    "review": {
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted official event/transcript/current-office verification; maintainer review pending",
+      "humanReviewed": false
+    },
+    "sharedEvidenceId": "house-dec8-liang-moment-of-silence"
+  },
+  {
+    "id": "hakeem-jeffries-dec8-house-moment-of-silence",
+    "personId": "hakeem-jeffries",
+    "date": "2026-12-08",
+    "dateBasis": "new-york",
+    "dateNote": "The December 8 official release says the tribute took place that day. The Clerk independently logs the one shared floor action at 7:14:41 PM EST, action H8D000, unique ID 48156. That is not this member's exact arrival or speaking time; the individual participation record therefore has a date, not an invented instant.",
+    "kind": "action",
+    "publicStatement": false,
+    "actions": [
+      "official-action"
+    ],
+    "title": "Joined the House moment of silence for Liang",
+    "summary": "The official event-specific caucus release expressly names Hakeem Jeffries among those who joined Meng at the House moment of silence honoring Liang. This records participation, not individually delivered floor remarks, a social-media post or a policy vote.",
+    "evidence": "primary",
+    "sourceIds": [
+      "congress-dec8-capac-tribute-release",
+      "congress-dec8-clerk-floor-log"
+    ],
+    "originalUrl": "https://capac.house.gov/press-release/chair-meng-leads-moment-silence-honoring-life-jacky-liang",
+    "additionalEvidenceUrls": [
+      "https://clerk.house.gov/floor/20261208.xml"
+    ],
+    "review": {
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted official event/transcript/current-office verification; maintainer review pending",
+      "humanReviewed": false
+    },
+    "sharedEvidenceId": "house-dec8-liang-moment-of-silence"
+  },
+  {
+    "id": "yvette-clarke-dec8-house-moment-of-silence",
+    "personId": "yvette-clarke",
+    "date": "2026-12-08",
+    "dateBasis": "new-york",
+    "dateNote": "The December 8 official release says the tribute took place that day. The Clerk independently logs the one shared floor action at 7:14:41 PM EST, action H8D000, unique ID 48156. That is not this member's exact arrival or speaking time; the individual participation record therefore has a date, not an invented instant.",
+    "kind": "action",
+    "publicStatement": false,
+    "actions": [
+      "official-action"
+    ],
+    "title": "Joined the House moment of silence for Liang",
+    "summary": "The official event-specific caucus release expressly names Yvette D. Clarke among those who joined Meng at the House moment of silence honoring Liang. This records participation, not individually delivered floor remarks, a social-media post or a policy vote.",
+    "evidence": "primary",
+    "sourceIds": [
+      "congress-dec8-capac-tribute-release",
+      "congress-dec8-clerk-floor-log"
+    ],
+    "originalUrl": "https://capac.house.gov/press-release/chair-meng-leads-moment-silence-honoring-life-jacky-liang",
+    "additionalEvidenceUrls": [
+      "https://clerk.house.gov/floor/20261208.xml"
+    ],
+    "review": {
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted official event/transcript/current-office verification; maintainer review pending",
+      "humanReviewed": false
+    },
+    "sharedEvidenceId": "house-dec8-liang-moment-of-silence"
+  },
+  {
+    "id": "adriano-espaillat-dec8-house-moment-of-silence",
+    "personId": "adriano-espaillat",
+    "date": "2026-12-08",
+    "dateBasis": "new-york",
+    "dateNote": "The December 8 official release says the tribute took place that day. The Clerk independently logs the one shared floor action at 7:14:41 PM EST, action H8D000, unique ID 48156. That is not this member's exact arrival or speaking time; the individual participation record therefore has a date, not an invented instant.",
+    "kind": "action",
+    "publicStatement": false,
+    "actions": [
+      "official-action"
+    ],
+    "title": "Joined the House moment of silence for Liang",
+    "summary": "The official event-specific caucus release expressly names Adriano Espaillat among those who joined Meng at the House moment of silence honoring Liang. This records participation, not individually delivered floor remarks, a social-media post or a policy vote.",
+    "evidence": "primary",
+    "sourceIds": [
+      "congress-dec8-capac-tribute-release",
+      "congress-dec8-clerk-floor-log"
+    ],
+    "originalUrl": "https://capac.house.gov/press-release/chair-meng-leads-moment-silence-honoring-life-jacky-liang",
+    "additionalEvidenceUrls": [
+      "https://clerk.house.gov/floor/20261208.xml"
+    ],
+    "review": {
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted official event/transcript/current-office verification; maintainer review pending",
+      "humanReviewed": false
+    },
+    "sharedEvidenceId": "house-dec8-liang-moment-of-silence"
+  },
+  {
+    "id": "grace-meng-dec8-tri-caucus-joint-statement",
+    "personId": "grace-meng",
+    "date": "2026-12-08",
+    "dateBasis": "source-date",
+    "dateNote": "The December 8 official release explicitly attributes one joint written statement to Meng, Clarke and Espaillat. Its metadata gives a 9:59:11 PM EST publication clock for the release, not the statement's drafting, separate oral delivery or the earlier floor occurrence. The statement is retained at date-only precision.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "accountability",
+      "policy"
+    ],
+    "sharedStatementId": "tri-caucus-dec8-liang-joint-statement",
+    "title": "Co-issued a joint statement seeking justice and prevention",
+    "summary": "As one of the three named congressional caucus chairs, co-issued a joint statement expressing grief, standing with the Asian American community, seeking a full investigation and accountability, and advocating hate-crime prevention, youth-violence intervention and safer public transit. The statement rejects division between communities. These are public requests and policy positions, not completed investigations or enacted measures; co-authorship is not proof of a separate oral speech.",
+    "evidence": "primary",
+    "sourceIds": [
+      "congress-dec8-capac-tribute-release"
+    ],
+    "originalUrl": "https://capac.house.gov/press-release/chair-meng-leads-moment-silence-honoring-life-jacky-liang",
+    "review": {
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted official event/transcript/current-office verification; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "yvette-clarke-dec8-tri-caucus-joint-statement",
+    "personId": "yvette-clarke",
+    "date": "2026-12-08",
+    "dateBasis": "source-date",
+    "dateNote": "The December 8 official release explicitly attributes one joint written statement to Meng, Clarke and Espaillat. Its metadata gives a 9:59:11 PM EST publication clock for the release, not the statement's drafting, separate oral delivery or the earlier floor occurrence. The statement is retained at date-only precision.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "accountability",
+      "policy"
+    ],
+    "sharedStatementId": "tri-caucus-dec8-liang-joint-statement",
+    "title": "Co-issued a joint statement seeking justice and prevention",
+    "summary": "As one of the three named congressional caucus chairs, co-issued a joint statement expressing grief, standing with the Asian American community, seeking a full investigation and accountability, and advocating hate-crime prevention, youth-violence intervention and safer public transit. The statement rejects division between communities. These are public requests and policy positions, not completed investigations or enacted measures; co-authorship is not proof of a separate oral speech.",
+    "evidence": "primary",
+    "sourceIds": [
+      "congress-dec8-capac-tribute-release"
+    ],
+    "originalUrl": "https://capac.house.gov/press-release/chair-meng-leads-moment-silence-honoring-life-jacky-liang",
+    "review": {
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted official event/transcript/current-office verification; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "adriano-espaillat-dec8-tri-caucus-joint-statement",
+    "personId": "adriano-espaillat",
+    "date": "2026-12-08",
+    "dateBasis": "source-date",
+    "dateNote": "The December 8 official release explicitly attributes one joint written statement to Meng, Clarke and Espaillat. Its metadata gives a 9:59:11 PM EST publication clock for the release, not the statement's drafting, separate oral delivery or the earlier floor occurrence. The statement is retained at date-only precision.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "accountability",
+      "policy"
+    ],
+    "sharedStatementId": "tri-caucus-dec8-liang-joint-statement",
+    "title": "Co-issued a joint statement seeking justice and prevention",
+    "summary": "As one of the three named congressional caucus chairs, co-issued a joint statement expressing grief, standing with the Asian American community, seeking a full investigation and accountability, and advocating hate-crime prevention, youth-violence intervention and safer public transit. The statement rejects division between communities. These are public requests and policy positions, not completed investigations or enacted measures; co-authorship is not proof of a separate oral speech.",
+    "evidence": "primary",
+    "sourceIds": [
+      "congress-dec8-capac-tribute-release"
+    ],
+    "originalUrl": "https://capac.house.gov/press-release/chair-meng-leads-moment-silence-honoring-life-jacky-liang",
+    "review": {
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted official event/transcript/current-office verification; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "duckworth-undated-liang-condolences",
+    "personId": "tammy-duckworth",
+    "date": null,
+    "dateBasis": "source-date",
+    "dateNote": "The complete message attributed to Tammy Duckworth @SenDuckworth is visible in image 3 of CAPAC's official archive. The image has no original source clock or permalink. December 6 dates the archive's publication, not this underlying statement; its original date, time and permalink remain unknown.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement"
+    ],
+    "title": "Condolences preserved in the official caucus archive",
+    "summary": "An official caucus statement-image collection attributes to Duckworth a message expressing heartbreak over Liang's death and sympathy for his loved ones, the Asian American community and others affected. This is a documented attributed statement, not proof she attended the December8Houseevent; the underlying original publication date remains unresolved.",
+    "evidence": "reported",
+    "sourceIds": [
+      "congress-dec6-capac-attributed-statement-gallery"
+    ],
+    "review": {
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted complete attributed official-archive image and current-office verification; original/date unresolved; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "gillibrand-undated-liang-prayers",
+    "personId": "kirsten-gillibrand",
+    "date": null,
+    "dateBasis": "source-date",
+    "dateNote": "The complete message attributed to Sen. Kirsten Gillibrand @gillibrandny is visible in image 6 of CAPAC's official archive. The image has no original source clock or permalink. December 6 dates the archive, not her underlying statement. No separate search-index date or unread aggregate snippet is used.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement"
+    ],
+    "title": "Prayers and safety message preserved in the caucus archive",
+    "summary": "An official caucus statement-image collection attributes to Gillibrand a message offering prayers for Liang's family and the Bensonhurst Chinese community, and affirming that all New Yorkers deserve safety. This restores an already-retained profile through documented response evidence; it does not establish attendance at the House tribute or a precise original statement date.",
+    "evidence": "reported",
+    "sourceIds": [
+      "congress-dec6-capac-attributed-statement-gallery"
+    ],
+    "review": {
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted complete attributed official-archive image and current-office verification; original/date unresolved; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "grace-meng-dec8-federal-response-post",
+    "personId": "grace-meng",
+    "date": "2026-12-08",
+    "dateBasis": "new-york",
+    "occurredAt": "2026-12-09T01:57:35.809Z",
+    "timeZone": "America/New_York",
+    "dateNote": "The exact native creation instant dates this authored publication to December 8 at 8:57:35.809 PM New York. The matching Instagram caption is one crosspost bundle, with no established exact Instagram clock. This is a separate written followup, not another floor occurrence, verified new oral delivery or a legal finding.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "accountability",
+      "policy"
+    ],
+    "title": "Renewed a call for a federal response and prevention funding",
+    "summary": "In a new authored caption, Meng called for a federal response to Liang's killing and said she was working to fund law enforcement, violence prevention and intervention, hate-crime prevention and safer public transit. The statement records a policy/funding position, not enacted appropriations or a completed federal investigation. Matching Bluesky and Instagram captions are one event.",
+    "evidence": "primary",
+    "sourceIds": [
+      "congress-dec8-meng-federal-response-original",
+      "congress-dec8-meng-federal-response-instagram"
+    ],
+    "originalUrl": "https://bsky.app/profile/meng.house.gov/post/3n47b6ankbs2t",
+    "additionalEvidenceUrls": [
+      "https://www.instagram.com/repgracemeng/reel/DgtbsHku4Ml/"
+    ],
+    "review": {
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted full authored caption/native clock and matching crosspost verification; maintainer review pending",
+      "humanReviewed": false
+    }
   }
 ]

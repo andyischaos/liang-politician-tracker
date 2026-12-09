@@ -68,7 +68,7 @@ describe("sourced starter data", () => {
     expect(
       totals.documented + totals.unresearched + totals.researchIncomplete,
     ).toBe(filterPeople(dataset.people, emptyFilters, dataset).length);
-    expect(responseStatus("tammy-duckworth", dataset)).toBe(
+    expect(responseStatus("marilyn-strickland", dataset)).toBe(
       "research-incomplete",
     );
     expect(responseStatus("andy-kim", dataset)).toBe("documented");
@@ -321,7 +321,7 @@ describe("individual display flags and public membership", () => {
 describe("map and GitHub fallback", () => {
   it("counts distinct politicians with sourced statements, not posts, actions or all profiles", () => {
     const counts = statementCounts(dataset, emptyFilters);
-    expect(counts.NY).toBe(36);
+    expect(counts.NY).toBe(38);
     expect(counts.NJ).toBe(1);
     expect(counts.US).toBe(1);
     expect(counts.CA).toBe(7);

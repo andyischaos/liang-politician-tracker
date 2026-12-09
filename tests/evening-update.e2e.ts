@@ -241,4 +241,161 @@ for (const width of [390, 1280]) {
       await page.keyboard.press("Escape");
     }
   });
+
+  test(`congressional checkpoint distinguishes participation, oral remarks and joint writing at ${width}px`, async ({
+    page,
+  }) => {
+    await page.setViewportSize({ width, height: 900 });
+    await page.route("http://127.0.0.1:8787/v1/public", (route) =>
+      route.fulfill({ json: { records: [], suppressedStarterIds: [] } }),
+    );
+    await page.goto("./#person=adriano-espaillat");
+    const dialog = page.getByRole("dialog");
+    await expect(dialog.locator("#profile-name")).toHaveText(
+      "Adriano Espaillat",
+    );
+    await expect(dialog.locator(".profile-top")).toContainText(
+      "U.S. Representative · NY-13",
+    );
+    await expect(dialog.locator("#profile-name .asian-marker")).toHaveCount(0);
+    const entries = dialog.locator(".timeline-entry");
+    await expect(entries).toHaveCount(2);
+    await expect(entries.locator("time")).toHaveText([
+      "Dec 8, 2026",
+      "Dec 8, 2026",
+    ]);
+    for (const time of await entries.locator("time").all())
+      await expect(time).toHaveAttribute("datetime", "2026-12-08");
+    const participation = entries.filter({
+      has: page.getByRole("heading", {
+        name: "Joined the House moment of silence for Liang",
+        exact: true,
+      }),
+    });
+    await expect(participation.locator(".statement-note")).toHaveCount(0);
+    await expect(participation).toContainText("7:14:41 PM EST");
+    await expect(participation).toContainText(
+      "not an exhaustive attendee roll",
+    );
+    const written = entries.filter({
+      has: page.getByRole("heading", {
+        name: "Co-issued a joint statement seeking justice and prevention",
+        exact: true,
+      }),
+    });
+    await expect(written.locator(".statement-note")).toHaveCount(1);
+    await expect(written).toContainText("One joint written statement");
+    await expect(written).toContainText("not three independent publications");
+    await page.keyboard.press("Escape");
+    const search = page.getByLabel("Search politicians or offices");
+    const card = page.locator(".politician-row");
+    await search.fill("Adriano Espaillat");
+    await expect(card).toHaveCount(1);
+    await expect(card.locator(".response-badge")).toHaveText("Responded");
+    await expect(card.locator("time")).toHaveText("4 days after Liang’s death");
+    await expect(
+      page
+        .getByTestId("state-map")
+        .locator('path[aria-label^="Select New York,"]'),
+    ).toHaveAttribute("data-statement-count", "1");
+    await search.fill("Grace Meng");
+    await expect(card.locator("time")).toHaveText(
+      "3 days before Liang’s death",
+    );
+    await card.locator("a.politician-card").click();
+    await expect(entries).toHaveCount(7);
+    const oral = entries.filter({
+      has: page.getByRole("heading", {
+        name: "Led the House tribute and delivered remarks",
+        exact: true,
+      }),
+    });
+    await expect(oral.locator(".statement-note")).toHaveCount(1);
+    await expect(oral).toContainText("as-delivered transcript");
+    await expect(oral.locator("time")).toHaveAttribute(
+      "datetime",
+      "2026-12-08",
+    );
+    expect(
+      await page.evaluate(
+        () => document.documentElement.scrollWidth <= innerWidth,
+      ),
+    ).toBe(true);
+  });
+
+  test(`archive addendum restores sourced responses without invented statement dates at ${width}px`, async ({
+    page,
+  }) => {
+    await page.setViewportSize({ width, height: 900 });
+    await page.route("http://127.0.0.1:8787/v1/public", (route) =>
+      route.fulfill({ json: { records: [], suppressedStarterIds: [] } }),
+    );
+    await page.goto("./");
+    const search = page.getByLabel("Search politicians or offices");
+    const card = page.locator(".politician-row");
+    const dialog = page.getByRole("dialog");
+    for (const person of [
+      { name: "Tammy Duckworth", marked: true, state: "Illinois" },
+      { name: "Kirsten Gillibrand", marked: false, state: "New York" },
+    ]) {
+      await search.fill(person.name);
+      await expect(card).toHaveCount(1);
+      await expect(card.locator(".response-badge")).toHaveText("Responded");
+      await expect(card.locator(".asian-marker")).toHaveCount(
+        person.marked ? 1 : 0,
+      );
+      await expect(card.locator(".timing-unknown")).toContainText(
+        "Date unknown",
+      );
+      await expect(card.locator("time")).toHaveCount(0);
+      await expect(
+        page
+          .getByTestId("state-map")
+          .locator(`path[aria-label^="Select ${person.state},"]`),
+      ).toHaveAttribute("data-statement-count", "1");
+      await card.locator("a.politician-card").click();
+      const entries = dialog.locator(".timeline-entry");
+      await expect(entries).toHaveCount(1);
+      await expect(entries.locator(".event-date")).toHaveText("Date unknown");
+      await expect(entries.locator("time")).toHaveCount(0);
+      await expect(
+        entries.locator(
+          'a[href="https://bsky.app/profile/capac.house.gov/post/3n3zw5j74jc2r"]',
+        ),
+      ).toHaveCount(1);
+      await entries.getByText("Evidence & date notes", { exact: true }).click();
+      await expect(entries).toContainText("Attributed news reporting");
+      await expect(entries).toContainText("December 6 dates the archive");
+      await page.keyboard.press("Escape");
+    }
+    await search.fill("Grace Meng");
+    await expect(card.locator("time")).toHaveText(
+      "3 days before Liang’s death",
+    );
+    await card.locator("a.politician-card").click();
+    await expect(dialog.locator(".timeline-entry")).toHaveCount(7);
+    const caption = dialog.locator(".timeline-entry").filter({
+      has: page.getByRole("heading", {
+        name: "Renewed a call for a federal response and prevention funding",
+        exact: true,
+      }),
+    });
+    await expect(caption).toHaveCount(1);
+    await expect(caption.locator("time")).toHaveText(
+      "Dec 8, 2026 · 8:57 PM EST",
+    );
+    await expect(caption.locator("time")).toHaveAttribute(
+      "datetime",
+      "2026-12-09T01:57:35.809Z",
+    );
+    await expect(caption).toContainText("not enacted appropriations");
+    await expect(
+      caption.locator('a[href*="DgtbsHku4Ml"]').first(),
+    ).toBeVisible();
+    expect(
+      await page.evaluate(
+        () => document.documentElement.scrollWidth <= innerWidth,
+      ),
+    ).toBe(true);
+  });
 }

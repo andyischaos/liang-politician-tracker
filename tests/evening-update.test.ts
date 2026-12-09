@@ -318,9 +318,16 @@ describe("partial evening response checkpoint", () => {
         expect(review.humanReviewed).toBe(false);
       }
       expect(second.responsePersonIds).not.toContain("tammy-duckworth");
-      expect(latestSearch("tammy-duckworth", dataset.reviews)!.id).toBe(
-        "public-update-final-tammy-duckworth-2026-12-08",
-      );
+      expect(
+        latestSearch(
+          "tammy-duckworth",
+          dataset.reviews.filter(
+            (review) =>
+              !review.checkedAt ||
+              Date.parse(review.checkedAt) <= Date.parse(second.cutoff!),
+          ),
+        )!.id,
+      ).toBe("public-update-final-tammy-duckworth-2026-12-08");
       expect(dataset.people.filter(hasAsianTag)).toHaveLength(28);
       expect(
         dataset.people.find((person) => person.id === "chi-osse")!.showAsianTag,
@@ -372,7 +379,12 @@ describe("partial evening response checkpoint", () => {
         for (const id of national.responsePersonIds!) {
           expect(responseCardStatus(id, dataset).responded).toBe(true);
           expect(responseCardStatus(id, previous).responded).toBe(false);
-          const review = latestSearch(id, dataset.reviews)!;
+          const review = latestSearch(
+            id,
+            dataset.reviews.filter((review) =>
+              national.reviewIds!.includes(review.id),
+            ),
+          )!;
           expect(national.reviewIds).toContain(review.id);
           expect(review.checkedAt).toBe(national.cutoff);
           expect(review.humanReviewed).toBe(false);
@@ -550,6 +562,190 @@ describe("partial evening response checkpoint", () => {
         }
       });
     });
+
+    describe("early congressional-event checkpoint", () => {
+      const congress = dataset.meta.researchBatches!.find(
+        (item) => item.id === "congress-event-2026-12-08-checkpoint-1",
+      )!;
+      const addedIds = new Set(congress.eventIds);
+      const entries = dataset.events.filter((event) => addedIds.has(event.id));
+      const before = {
+        ...dataset,
+        people: dataset.people.filter(
+          (person) => !congress.profileIds.includes(person.id),
+        ),
+        events: dataset.events.filter((event) => !addedIds.has(event.id)),
+        reviews: dataset.reviews.filter(
+          (review) => !congress.reviewIds!.includes(review.id),
+        ),
+      };
+      const occurrence = dataset.meta.sharedEvidence!.find(
+        (item) => item.id === "house-dec8-liang-moment-of-silence",
+      )!;
+      const joint = dataset.meta.sharedStatements!.find(
+        (item) => item.id === "tri-caucus-dec8-liang-joint-statement",
+      )!;
+
+      it("maps four named participants to one completed floor occurrence with only Meng's oral remarks and no invented member clock", () => {
+        expect(integrityErrors(dataset)).toEqual([]);
+        const participants = entries.filter(
+          (event) => event.sharedEvidenceId === occurrence.id,
+        );
+        expect(new Set(participants.map((event) => event.personId))).toEqual(
+          new Set(occurrence.personIds),
+        );
+        expect(participants).toHaveLength(4);
+        expect(
+          participants.filter(hasPublicRemarks).map((event) => event.personId),
+        ).toEqual(["grace-meng"]);
+        for (const event of participants) {
+          expect(event.kind).toBe("action");
+          expect(event.sourceIds).toContain(occurrence.sourceId);
+          expect(event.sharedStatementId).toBeUndefined();
+          expect(event.occurredAt).toBeUndefined();
+          expect(event.date).toBe("2026-12-08");
+          expect(responseTiming(event, dataset.meta.deathDate)).toMatchObject({
+            timeText: null,
+            calendarDays: 4,
+            precision: "Date only · time not recorded",
+          });
+        }
+        expect(occurrence.note).toContain("7:14:41 PM EST");
+        expect(occurrence.note).toContain("not an exhaustive attendee roll");
+        expect(occurrence.note).toContain("Event video was not reviewed");
+        expect(
+          participants.find((event) => event.personId === "grace-meng")!
+            .summary,
+        ).toContain("not passage of legislation");
+      });
+
+      it("keeps the separate joint written statement as one document with three public coauthors, not extra oral speeches", () => {
+        const coauthors = entries.filter(
+          (event) => event.sharedStatementId === joint.id,
+        );
+        expect(coauthors).toHaveLength(3);
+        expect(new Set(coauthors.map((event) => event.personId))).toEqual(
+          new Set(["grace-meng", "yvette-clarke", "adriano-espaillat"]),
+        );
+        for (const event of coauthors) {
+          expect(hasPublicRemarks(event)).toBe(true);
+          expect(event.sharedEvidenceId).toBeUndefined();
+          expect(event.sourceIds).toContain(joint.sourceId);
+          expect(event.occurredAt).toBeUndefined();
+          expect(event.summary).toContain("not completed investigations");
+          expect(event.dateNote).toContain("not the statement's drafting");
+        }
+        expect(
+          dataset.meta.sharedEvidence!.some((item) => item.id === joint.id),
+        ).toBe(false);
+        const participationOnly = {
+          ...dataset,
+          events: dataset.events.filter(
+            (event) => event.sharedStatementId !== joint.id,
+          ),
+        };
+        expect(responseStatus("adriano-espaillat", participationOnly)).toBe(
+          "documented",
+        );
+        expect(statementCounts(dataset, emptyFilters).NY).toBe(
+          statementCounts(participationOnly, emptyFilters).NY + 1,
+        );
+        expect(
+          statementCounts(
+            { ...dataset, events: [...dataset.events, ...entries] },
+            emptyFilters,
+          ),
+        ).toEqual(statementCounts(dataset, emptyFilters));
+      });
+
+      it("adds only Espaillat to the public roster and preserves the three existing earliest dates, all followups and flags", () => {
+        const person = dataset.people.find(
+          (person) => person.id === "adriano-espaillat",
+        )!;
+        expect(congress.profileIds).toEqual([person.id]);
+        expect(person.offices[0]).toMatchObject({
+          title: "U.S. Representative · NY-13",
+          status: "current",
+          region: "NY",
+        });
+        expect(person.identity).toMatchObject({
+          category: "unverified",
+          heritage: "Dominican American",
+        });
+        expect(person.showAsianTag).toBeUndefined();
+        expect(dataset.people.filter(hasAsianTag)).toEqual(
+          before.people.filter(hasAsianTag),
+        );
+        const prior = summarize(before);
+        expect(summarize(dataset)).toMatchObject({
+          people: prior.people + 1,
+          documented: prior.documented + 1,
+          events: prior.events + 7,
+          researchIncomplete: prior.researchIncomplete,
+        });
+        expect(statementCounts(dataset, emptyFilters).NY).toBe(
+          statementCounts(before, emptyFilters).NY + 1,
+        );
+        for (const [id, date, added] of [
+          ["grace-meng", "2026-12-01", 2],
+          ["hakeem-jeffries", "2026-12-01", 1],
+          ["yvette-clarke", "2026-12-05", 2],
+        ] as const) {
+          expect(earliestDocumentedResponse(id, dataset.events)).toEqual(
+            earliestDocumentedResponse(id, before.events),
+          );
+          expect(earliestDocumentedResponse(id, dataset.events)!.date).toBe(
+            date,
+          );
+          expect(eventsFor(id, dataset.events)).toHaveLength(
+            eventsFor(id, before.events).length + added,
+          );
+        }
+        expect(
+          dataset.people.find((person) => person.id === "hakeem-jeffries")!
+            .offices[0].title,
+        ).not.toMatch(/Speaker/);
+      });
+
+      it("limits the partial positive checks to the named subset without refreshing other searches or claiming human approval", () => {
+        expect(congress.stage).toBe("partial-checkpoint");
+        expect(congress.responsePersonIds).toEqual(occurrence.personIds);
+        expect(congress.reviewIds).toHaveLength(4);
+        expect(entries).toHaveLength(7);
+        for (const event of entries) {
+          expect(
+            dataset.events.filter((item) => item.id === event.id),
+          ).toHaveLength(1);
+          expect(event.review.humanReviewed).toBe(false);
+        }
+        for (const id of congress.responsePersonIds!) {
+          const review = latestSearch(
+            id,
+            dataset.reviews.filter((review) =>
+              congress.reviewIds!.includes(review.id),
+            ),
+          )!;
+          expect(congress.reviewIds).toContain(review.id);
+          expect(review.checkedAt).toBe(congress.cutoff);
+          expect(review.outcome).toBe("response-found");
+          expect(review.humanReviewed).toBe(false);
+          expect(review.scope).toContain("not a full room roll");
+          expect(review.accessGaps!.length).toBeGreaterThan(0);
+        }
+        for (const id of [
+          "tammy-duckworth",
+          "michelle-wu",
+          "marilyn-strickland",
+        ])
+          expect(latestSearch(id, dataset.reviews)).toEqual(
+            latestSearch(id, before.reviews),
+          );
+        expect(dataset.meta.xAudit!.personIds).toHaveLength(68);
+        expect(
+          dataset.events.some((event) => event.personId === "ted-lieu"),
+        ).toBe(false);
+      });
+    });
   });
 
   it("keeps the Monday hosting occurrence and distinct Tuesday authored quote-post without inventing a second meeting or clock", () => {
@@ -662,7 +858,7 @@ describe("partial evening response checkpoint", () => {
       expect(review.humanReviewed).toBe(false);
       expect(review.accessGaps!.length).toBeGreaterThan(0);
     }
-    for (const id of ["tammy-duckworth", "michelle-wu", "marilyn-strickland"])
+    for (const id of ["michelle-wu", "marilyn-strickland"])
       expect(latestSearch(id, dataset.reviews)).toEqual(
         latestSearch(id, before.reviews),
       );
@@ -707,5 +903,174 @@ describe("partial evening response checkpoint", () => {
       expect(
         hasAsianTag(dataset.people.find((person) => person.id === id)!),
       ).toBe(true);
+  });
+});
+
+describe("attributed senator statements and Meng's authored followup", () => {
+  const addendum = dataset.meta.researchBatches!.find(
+    (item) => item.id === "congress-event-2026-12-08-checkpoint-2",
+  )!;
+  const ids = new Set(addendum.eventIds);
+  const before = {
+    ...dataset,
+    events: dataset.events.filter((event) => !ids.has(event.id)),
+    reviews: dataset.reviews.filter(
+      (review) => !addendum.reviewIds!.includes(review.id),
+    ),
+  };
+  const event = (id: string) =>
+    dataset.events.find((event) => event.id === id)!;
+
+  it("restores Gillibrand's existing profile and transitions Duckworth without adding people or changing individual markers", () => {
+    expect(integrityErrors(dataset)).toEqual([]);
+    expect(addendum.profileIds).toEqual([]);
+    expect(
+      dataset.people.filter((person) => person.id === "kirsten-gillibrand"),
+    ).toHaveLength(1);
+    const gillibrand = dataset.people.find(
+      (person) => person.id === "kirsten-gillibrand",
+    )!;
+    expect(gillibrand.showAsianTag).toBeUndefined();
+    expect(gillibrand.offices[0]).toMatchObject({
+      title: "U.S. Senator · New York",
+      status: "current",
+      asOf: "2026-12-07",
+    });
+    expect(
+      filterPeople(
+        before.people,
+        { ...emptyFilters, query: "Kirsten Gillibrand" },
+        before,
+      ),
+    ).toEqual([]);
+    expect(
+      filterPeople(
+        dataset.people,
+        { ...emptyFilters, query: "Kirsten Gillibrand" },
+        dataset,
+      ),
+    ).toEqual([gillibrand]);
+    expect(responseCardStatus("tammy-duckworth", before).responded).toBe(false);
+    expect(responseCardStatus("tammy-duckworth", dataset)).toMatchObject({
+      responded: true,
+      dateUnknown: true,
+      earliest: undefined,
+    });
+    const prior = summarize(before);
+    expect(summarize(dataset)).toMatchObject({
+      people: prior.people + 1,
+      documented: prior.documented + 2,
+      events: prior.events + 3,
+      researchIncomplete: prior.researchIncomplete - 1,
+    });
+    expect(dataset.people.filter(hasAsianTag)).toEqual(
+      before.people.filter(hasAsianTag),
+    );
+    const both = { ...emptyFilters, identity: "asian", response: "documented" };
+    expect(filterPeople(dataset.people, both, dataset)).toHaveLength(
+      filterPeople(before.people, both, before).length + 1,
+    );
+  });
+
+  it("keeps the two separately attributed archive messages reported and undated without copying the archive clock or claiming attendance", () => {
+    const archiveId = "congress-dec6-capac-attributed-statement-gallery";
+    const archive = dataset.sources.find((source) => source.id === archiveId)!;
+    expect(archive.publishedOn).toBe("2026-12-06");
+    const messages = dataset.events.filter((event) =>
+      event.sourceIds.includes(archiveId),
+    );
+    expect(messages.map((event) => event.id)).toEqual([
+      "duckworth-undated-liang-condolences",
+      "gillibrand-undated-liang-prayers",
+    ]);
+    for (const message of messages) {
+      expect(message.evidence).toBe("reported");
+      expect(message.date).toBeNull();
+      expect(message.occurredAt).toBeUndefined();
+      expect(message.originalUrl).toBeUndefined();
+      expect(message.sharedStatementId).toBeUndefined();
+      expect(message.sharedEvidenceId).toBeUndefined();
+      expect(message.publicStatement).toBe(true);
+      expect(message.actions).toEqual(["statement"]);
+      expect(responseTiming(message, dataset.meta.deathDate)).toMatchObject({
+        dateText: "Date unknown",
+        timeText: null,
+        calendarDays: null,
+        band: "unknown",
+      });
+    }
+    expect(statementCounts(dataset, emptyFilters).IL).toBe(
+      (statementCounts(before, emptyFilters).IL ?? 0) + 1,
+    );
+    expect(statementCounts(dataset, emptyFilters).NY).toBe(
+      statementCounts(before, emptyFilters).NY + 1,
+    );
+    const house = dataset.meta.sharedEvidence!.find(
+      (item) => item.id === "house-dec8-liang-moment-of-silence",
+    )!;
+    expect(house.personIds).not.toContain("tammy-duckworth");
+    expect(house.personIds).not.toContain("kirsten-gillibrand");
+  });
+
+  it("keeps Meng's exact native-time authored caption and Instagram copy as one followup without replacing any earlier response", () => {
+    const caption = event("grace-meng-dec8-federal-response-post");
+    expect(caption).toMatchObject({
+      date: "2026-12-08",
+      kind: "statement",
+      evidence: "primary",
+      occurredAt: "2026-12-09T01:57:35.809Z",
+      timeZone: "America/New_York",
+      actions: ["statement", "accountability", "policy"],
+    });
+    expect(caption.sourceIds).toHaveLength(2);
+    expect(caption.additionalEvidenceUrls).toEqual([
+      "https://www.instagram.com/repgracemeng/reel/DgtbsHku4Ml/",
+    ]);
+    expect(caption.sharedEvidenceId).toBeUndefined();
+    expect(caption.summary).toContain("not enacted appropriations");
+    expect(responseTiming(caption, dataset.meta.deathDate)).toMatchObject({
+      date: "2026-12-08",
+      timeText: "8:57 PM EST",
+      calendarDays: 4,
+    });
+    expect(eventsFor("grace-meng", dataset.events)).toHaveLength(
+      eventsFor("grace-meng", before.events).length + 1,
+    );
+    expect(earliestDocumentedResponse("grace-meng", dataset.events)).toEqual(
+      earliestDocumentedResponse("grace-meng", before.events),
+    );
+    for (const prior of before.events.filter(
+      (event) => event.personId === "grace-meng",
+    ))
+      expect(event(prior.id)).toEqual(prior);
+  });
+
+  it("adds only three positive reviews while retaining the earlier incomplete Duckworth review and other unresolved searches", () => {
+    expect(addendum.stage).toBe("partial-checkpoint");
+    expect(addendum.responsePersonIds).toEqual([
+      "tammy-duckworth",
+      "kirsten-gillibrand",
+      "grace-meng",
+    ]);
+    expect(addendum.reviewIds).toHaveLength(3);
+    for (const id of addendum.responsePersonIds!) {
+      const review = latestSearch(id, dataset.reviews)!;
+      expect(addendum.reviewIds).toContain(review.id);
+      expect(review.checkedAt).toBe(addendum.cutoff);
+      expect(review.outcome).toBe("response-found");
+      expect(review.humanReviewed).toBe(false);
+    }
+    expect(
+      dataset.reviews.find(
+        (review) =>
+          review.id === "public-update-final-tammy-duckworth-2026-12-08",
+      )!.outcome,
+    ).toBe("research-incomplete");
+    for (const id of ["michelle-wu", "marilyn-strickland"])
+      expect(latestSearch(id, dataset.reviews)).toEqual(
+        latestSearch(id, before.reviews),
+      );
+    for (const id of addendum.eventIds)
+      expect(dataset.events.filter((event) => event.id === id)).toHaveLength(1);
   });
 });

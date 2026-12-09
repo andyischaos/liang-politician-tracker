@@ -5573,5 +5573,348 @@
     "notes": "The recorded timestamp is this six-person source checkpoint's compilation cutoff, not an exact time for every individual visit. Check dates use the New York calendar and do not replace event dates. National inventory rows are discovery coverage context, not reviewed people or evidence of silence. Earlier source reviews, canonical profiles and the single admitted Ted Lieu overlay are preserved. Assisted source reading is not independent human approval and did not access the private inbox.",
     "reviewer": "Copilot-assisted actual national original-source review; maintainer review pending",
     "humanReviewed": false
+  },
+  {
+    "id": "congress-checkpoint-1-grace-meng-2026-12-08",
+    "personId": "grace-meng",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-09T03:44:14.525Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Partial congressional-event checkpoint: complete official event release, as-delivered Meng transcript, original Clerk floor action and fresh current-office XML. Only the four expressly named participants and three written coauthors are mapped. This is not a full room roll, platform-history review, full-roster refresh or completed national review.",
+    "queries": [],
+    "discovery": "Followed the supplied exact official CAPAC release and Clerk floor XML, reading the entire release and transcript rather than inferring attendance or speech from caucus membership, nearby votes, social tags or unidentified faces.",
+    "checkedUrls": [
+      "https://capac.house.gov/press-release/chair-meng-leads-moment-silence-honoring-life-jacky-liang",
+      "https://clerk.house.gov/floor/20261208.xml",
+      "https://clerk.house.gov/xml/lists/MemberData.xml"
+    ],
+    "visits": [
+      {
+        "url": "https://capac.house.gov/press-release/chair-meng-leads-moment-silence-honoring-life-jacky-liang",
+        "access": "The complete December 8 official release and entire section labeled Meng's remarks as delivered were read. It expressly names Meng, Jeffries, Clarke and Espaillat as participants, and separately attributes one joint written statement to Meng, Clarke and Espaillat. Native metadata's 9:59:11 PM EST publication and 10:00:38 PM modification are release clocks, not floor-occurrence, individual arrival or speaking times. Generic caucus, delegation and bipartisan descriptions are not a complete named attendee list. No event video was reviewed."
+      },
+      {
+        "url": "https://clerk.house.gov/floor/20261208.xml",
+        "access": "The actual December 8 House floor XML was read. Action H8D000, unique ID 48156, records a moment of silence for Jacky Jie Cai Liang at 7:14:41 PM; the document specifies EST. This is the Clerk's shared action-log clock, not a measured speech start, per-member arrival or attendee roll. Nearby votes and resolutions are not evidence of an individual's participation or passage of a Liang-related law."
+      },
+      {
+        "url": "https://clerk.house.gov/xml/lists/MemberData.xml",
+        "access": "Fresh current House XML was read and independently confirms this member's district and current membership. This check is recorded here without redating the shared source's earlier historical access date."
+      }
+    ],
+    "sourceIds": [
+      "congress-dec8-capac-tribute-release",
+      "congress-dec8-clerk-floor-log",
+      "house-2026"
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "The event video and captions were not reviewed. Only Meng's as-delivered oral remarks and the three expressly attributed written coauthors establish speech in this checkpoint.",
+      "The Clerk's action-log instant is shared-event evidence, not an exact time for each member's arrival or remarks. The release's publication metadata is a separate clock.",
+      "Generic caucus, New York delegation and bipartisan participation descriptions do not establish additional individuals or a complete attendee list."
+    ],
+    "notes": "The timestamp is this four-person checkpoint's actual compilation cutoff, not an invented instant for every source visit or event. Existing earlier responses, all profile facts/markers and other people's review dates remain intact. Coauthors are recorded through one joint document; participation through one occurrence. Requests are not completed investigations or enacted legislation. No event-footage, Congressional Record, full timeline or human-approval claim is made. No private-inbox access, credential retry or moderation action occurred.",
+    "reviewer": "Copilot-assisted official event/transcript/current-office verification; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "congress-checkpoint-1-hakeem-jeffries-2026-12-08",
+    "personId": "hakeem-jeffries",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-09T03:44:14.525Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Partial congressional-event checkpoint: complete official event release, as-delivered Meng transcript, original Clerk floor action and fresh current-office XML. Only the four expressly named participants and three written coauthors are mapped. This is not a full room roll, platform-history review, full-roster refresh or completed national review.",
+    "queries": [],
+    "discovery": "Followed the supplied exact official CAPAC release and Clerk floor XML, reading the entire release and transcript rather than inferring attendance or speech from caucus membership, nearby votes, social tags or unidentified faces.",
+    "checkedUrls": [
+      "https://capac.house.gov/press-release/chair-meng-leads-moment-silence-honoring-life-jacky-liang",
+      "https://clerk.house.gov/floor/20261208.xml",
+      "https://clerk.house.gov/xml/lists/MemberData.xml"
+    ],
+    "visits": [
+      {
+        "url": "https://capac.house.gov/press-release/chair-meng-leads-moment-silence-honoring-life-jacky-liang",
+        "access": "The complete December 8 official release and entire section labeled Meng's remarks as delivered were read. It expressly names Meng, Jeffries, Clarke and Espaillat as participants, and separately attributes one joint written statement to Meng, Clarke and Espaillat. Native metadata's 9:59:11 PM EST publication and 10:00:38 PM modification are release clocks, not floor-occurrence, individual arrival or speaking times. Generic caucus, delegation and bipartisan descriptions are not a complete named attendee list. No event video was reviewed."
+      },
+      {
+        "url": "https://clerk.house.gov/floor/20261208.xml",
+        "access": "The actual December 8 House floor XML was read. Action H8D000, unique ID 48156, records a moment of silence for Jacky Jie Cai Liang at 7:14:41 PM; the document specifies EST. This is the Clerk's shared action-log clock, not a measured speech start, per-member arrival or attendee roll. Nearby votes and resolutions are not evidence of an individual's participation or passage of a Liang-related law."
+      },
+      {
+        "url": "https://clerk.house.gov/xml/lists/MemberData.xml",
+        "access": "Fresh current House XML was read and independently confirms this member's district and current membership. This check is recorded here without redating the shared source's earlier historical access date."
+      }
+    ],
+    "sourceIds": [
+      "congress-dec8-capac-tribute-release",
+      "congress-dec8-clerk-floor-log",
+      "house-2026"
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "The event video and captions were not reviewed. Only Meng's as-delivered oral remarks and the three expressly attributed written coauthors establish speech in this checkpoint.",
+      "The Clerk's action-log instant is shared-event evidence, not an exact time for each member's arrival or remarks. The release's publication metadata is a separate clock.",
+      "Generic caucus, New York delegation and bipartisan participation descriptions do not establish additional individuals or a complete attendee list."
+    ],
+    "notes": "The timestamp is this four-person checkpoint's actual compilation cutoff, not an invented instant for every source visit or event. Existing earlier responses, all profile facts/markers and other people's review dates remain intact. Coauthors are recorded through one joint document; participation through one occurrence. Requests are not completed investigations or enacted legislation. No event-footage, Congressional Record, full timeline or human-approval claim is made. No private-inbox access, credential retry or moderation action occurred.",
+    "reviewer": "Copilot-assisted official event/transcript/current-office verification; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "congress-checkpoint-1-yvette-clarke-2026-12-08",
+    "personId": "yvette-clarke",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-09T03:44:14.525Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Partial congressional-event checkpoint: complete official event release, as-delivered Meng transcript, original Clerk floor action and fresh current-office XML. Only the four expressly named participants and three written coauthors are mapped. This is not a full room roll, platform-history review, full-roster refresh or completed national review.",
+    "queries": [],
+    "discovery": "Followed the supplied exact official CAPAC release and Clerk floor XML, reading the entire release and transcript rather than inferring attendance or speech from caucus membership, nearby votes, social tags or unidentified faces.",
+    "checkedUrls": [
+      "https://capac.house.gov/press-release/chair-meng-leads-moment-silence-honoring-life-jacky-liang",
+      "https://clerk.house.gov/floor/20261208.xml",
+      "https://clerk.house.gov/xml/lists/MemberData.xml"
+    ],
+    "visits": [
+      {
+        "url": "https://capac.house.gov/press-release/chair-meng-leads-moment-silence-honoring-life-jacky-liang",
+        "access": "The complete December 8 official release and entire section labeled Meng's remarks as delivered were read. It expressly names Meng, Jeffries, Clarke and Espaillat as participants, and separately attributes one joint written statement to Meng, Clarke and Espaillat. Native metadata's 9:59:11 PM EST publication and 10:00:38 PM modification are release clocks, not floor-occurrence, individual arrival or speaking times. Generic caucus, delegation and bipartisan descriptions are not a complete named attendee list. No event video was reviewed."
+      },
+      {
+        "url": "https://clerk.house.gov/floor/20261208.xml",
+        "access": "The actual December 8 House floor XML was read. Action H8D000, unique ID 48156, records a moment of silence for Jacky Jie Cai Liang at 7:14:41 PM; the document specifies EST. This is the Clerk's shared action-log clock, not a measured speech start, per-member arrival or attendee roll. Nearby votes and resolutions are not evidence of an individual's participation or passage of a Liang-related law."
+      },
+      {
+        "url": "https://clerk.house.gov/xml/lists/MemberData.xml",
+        "access": "Fresh current House XML was read and independently confirms this member's district and current membership. This check is recorded here without redating the shared source's earlier historical access date."
+      }
+    ],
+    "sourceIds": [
+      "congress-dec8-capac-tribute-release",
+      "congress-dec8-clerk-floor-log",
+      "house-2026"
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "The event video and captions were not reviewed. Only Meng's as-delivered oral remarks and the three expressly attributed written coauthors establish speech in this checkpoint.",
+      "The Clerk's action-log instant is shared-event evidence, not an exact time for each member's arrival or remarks. The release's publication metadata is a separate clock.",
+      "Generic caucus, New York delegation and bipartisan participation descriptions do not establish additional individuals or a complete attendee list."
+    ],
+    "notes": "The timestamp is this four-person checkpoint's actual compilation cutoff, not an invented instant for every source visit or event. Existing earlier responses, all profile facts/markers and other people's review dates remain intact. Coauthors are recorded through one joint document; participation through one occurrence. Requests are not completed investigations or enacted legislation. No event-footage, Congressional Record, full timeline or human-approval claim is made. No private-inbox access, credential retry or moderation action occurred.",
+    "reviewer": "Copilot-assisted official event/transcript/current-office verification; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "congress-checkpoint-1-adriano-espaillat-2026-12-08",
+    "personId": "adriano-espaillat",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-09T03:44:14.525Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Partial congressional-event checkpoint: complete official event release, as-delivered Meng transcript, original Clerk floor action and fresh current-office XML. Only the four expressly named participants and three written coauthors are mapped. This is not a full room roll, platform-history review, full-roster refresh or completed national review.",
+    "queries": [],
+    "discovery": "Followed the supplied exact official CAPAC release and Clerk floor XML, reading the entire release and transcript rather than inferring attendance or speech from caucus membership, nearby votes, social tags or unidentified faces.",
+    "checkedUrls": [
+      "https://capac.house.gov/press-release/chair-meng-leads-moment-silence-honoring-life-jacky-liang",
+      "https://clerk.house.gov/floor/20261208.xml",
+      "https://clerk.house.gov/xml/lists/MemberData.xml",
+      "https://espaillat.house.gov/about"
+    ],
+    "visits": [
+      {
+        "url": "https://capac.house.gov/press-release/chair-meng-leads-moment-silence-honoring-life-jacky-liang",
+        "access": "The complete December 8 official release and entire section labeled Meng's remarks as delivered were read. It expressly names Meng, Jeffries, Clarke and Espaillat as participants, and separately attributes one joint written statement to Meng, Clarke and Espaillat. Native metadata's 9:59:11 PM EST publication and 10:00:38 PM modification are release clocks, not floor-occurrence, individual arrival or speaking times. Generic caucus, delegation and bipartisan descriptions are not a complete named attendee list. No event video was reviewed."
+      },
+      {
+        "url": "https://clerk.house.gov/floor/20261208.xml",
+        "access": "The actual December 8 House floor XML was read. Action H8D000, unique ID 48156, records a moment of silence for Jacky Jie Cai Liang at 7:14:41 PM; the document specifies EST. This is the Clerk's shared action-log clock, not a measured speech start, per-member arrival or attendee roll. Nearby votes and resolutions are not evidence of an individual's participation or passage of a Liang-related law."
+      },
+      {
+        "url": "https://clerk.house.gov/xml/lists/MemberData.xml",
+        "access": "Fresh current House XML was read and independently confirms this member's district and current membership. This check is recorded here without redating the shared source's earlier historical access date."
+      },
+      {
+        "url": "https://espaillat.house.gov/about",
+        "access": "The actual official biography identifies New York's Thirteenth District and explicitly describes Espaillat as Dominican American. Fresh current House XML independently confirms NY-13, bioguide E000297. Older legislative references are not used to date current law or office. The literal biographical wording does not establish an exclusive ancestry category or optional marker."
+      }
+    ],
+    "sourceIds": [
+      "congress-dec8-capac-tribute-release",
+      "congress-dec8-clerk-floor-log",
+      "house-2026",
+      "congress-dec8-espaillat-official-bio"
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "The event video and captions were not reviewed. Only Meng's as-delivered oral remarks and the three expressly attributed written coauthors establish speech in this checkpoint.",
+      "The Clerk's action-log instant is shared-event evidence, not an exact time for each member's arrival or remarks. The release's publication metadata is a separate clock.",
+      "Generic caucus, New York delegation and bipartisan participation descriptions do not establish additional individuals or a complete attendee list."
+    ],
+    "notes": "The timestamp is this four-person checkpoint's actual compilation cutoff, not an invented instant for every source visit or event. Existing earlier responses, all profile facts/markers and other people's review dates remain intact. Coauthors are recorded through one joint document; participation through one occurrence. Requests are not completed investigations or enacted legislation. No event-footage, Congressional Record, full timeline or human-approval claim is made. No private-inbox access, credential retry or moderation action occurred.",
+    "reviewer": "Copilot-assisted official event/transcript/current-office verification; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "congress-checkpoint-2-tammy-duckworth-2026-12-08",
+    "personId": "tammy-duckworth",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-09T03:57:10.985Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Partial three-person positive-evidence addendum: complete selected official-archive statement images, exact native records, matching authored caption and current government office/account sources. This is not a full room roll, complete social timeline, national census or full-roster response refresh.",
+    "queries": [],
+    "discovery": "Read the complete explicitly attributed statement image in the authenticated official caucus gallery, and verify its original media mapping, current office and exact account label. The underlying native post was not recovered.",
+    "checkedUrls": [
+      "https://bsky.app/profile/capac.house.gov/post/3n3zw5j74jc2r",
+      "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+      "https://www.duckworth.senate.gov/",
+      "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:sptahbknkjd3oxwnylhaqpkh/bafkreidw5krcy4m6ff6y6fufuqgfgjh3o7z353raeqklzhuicvdpyzmsyu",
+      "https://capac.house.gov/",
+      "https://capac.house.gov/.well-known/atproto-did"
+    ],
+    "visits": [
+      {
+        "url": "https://bsky.app/profile/capac.house.gov/post/3n3zw5j74jc2r",
+        "access": "The actual official-domain native archive has seven images and was published December 6 at 22:57:01.373 UTC. Complete 1080x1350 images 3 and 6 were visually read; their bytes match the actual native full-size media. They explicitly attribute distinct messages to Tammy Duckworth @SenDuckworth and Sen. Kirsten Gillibrand @gillibrandny, matching current Senate-linked accounts. Neither image supplies an original post clock or permalink. The archive's publication is not either underlying statement's date; both remain reported, undated statements, not joint authorship or House-event attendance. No extra act is created from the other five images. The current official CAPAC homepage embeds this handle, and its HTTPS well-known DID matches the native author; no nonexistent homepage anchor or DNS TXT record is claimed."
+      },
+      {
+        "url": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+        "access": "The current official roster was actually read for this member; earlier shared source access metadata and established profile facts remain unchanged."
+      },
+      {
+        "url": "https://www.duckworth.senate.gov/",
+        "access": "The current official homepage was read; its exact account links match the attributed statement author or authored followup."
+      },
+      {
+        "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:sptahbknkjd3oxwnylhaqpkh/bafkreidw5krcy4m6ff6y6fufuqgfgjh3o7z353raeqklzhuicvdpyzmsyu",
+        "access": "Complete image 3 was visually read and independently refetched byte-identical; SHA-256 589b00dbe22333f2a0f12ad02e492f1f37ea7ae46cd354a9d700616c39d6d3f9. Explicit written author attribution, not portrait recognition, supplies identity. Original date/permalink are absent."
+      },
+      {
+        "url": "https://capac.house.gov/",
+        "access": "The current official homepage embeds username=\"capac.house.gov\"; this authenticates the native archive account without assuming a direct anchor."
+      },
+      {
+        "url": "https://capac.house.gov/.well-known/atproto-did",
+        "access": "The ordinary public HTTPS response was read and matches native did:plc:sptahbknkjd3oxwnylhaqpkh. No DNS TXT record was present, so that failed route is not claimed as authentication."
+      }
+    ],
+    "sourceIds": [
+      "congress-dec6-capac-attributed-statement-gallery",
+      "senate-2026"
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "The original individual post, permalink and date are unresolved. The archive's December 6 publication is not assigned to the underlying statement.",
+      "An attributed archive message is reported evidence, not directly read native-original proof, shared authorship or attendance at the December 8 House tribute."
+    ],
+    "notes": "This timestamp is the addendum's actual compilation cutoff, not a per-visit or event clock. Only these three positive checks are added. Existing profile IDs/facts, ancestry and markers are unchanged; Gillibrand re-enters the public directory automatically through sourced-response eligibility. The other missing-response searches remain incomplete. Researcher video sampling and unsuccessful original-recovery leads are not full media review or verified original dates. Human review remains pending; no private access, credential retry or moderation action occurred.",
+    "reviewer": "Copilot-assisted actual statement-image/caption/current-office reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "congress-checkpoint-2-kirsten-gillibrand-2026-12-08",
+    "personId": "kirsten-gillibrand",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-09T03:57:10.985Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Partial three-person positive-evidence addendum: complete selected official-archive statement images, exact native records, matching authored caption and current government office/account sources. This is not a full room roll, complete social timeline, national census or full-roster response refresh.",
+    "queries": [],
+    "discovery": "Read the complete explicitly attributed statement image in the authenticated official caucus gallery, and verify its original media mapping, current office and exact account label. The underlying native post was not recovered.",
+    "checkedUrls": [
+      "https://bsky.app/profile/capac.house.gov/post/3n3zw5j74jc2r",
+      "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+      "https://www.gillibrand.senate.gov/",
+      "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:sptahbknkjd3oxwnylhaqpkh/bafkreif4pavo4apmcyei6py52d5iimhofzsdcpmobgfwq3il2awbowm7wi",
+      "https://capac.house.gov/",
+      "https://capac.house.gov/.well-known/atproto-did"
+    ],
+    "visits": [
+      {
+        "url": "https://bsky.app/profile/capac.house.gov/post/3n3zw5j74jc2r",
+        "access": "The actual official-domain native archive has seven images and was published December 6 at 22:57:01.373 UTC. Complete 1080x1350 images 3 and 6 were visually read; their bytes match the actual native full-size media. They explicitly attribute distinct messages to Tammy Duckworth @SenDuckworth and Sen. Kirsten Gillibrand @gillibrandny, matching current Senate-linked accounts. Neither image supplies an original post clock or permalink. The archive's publication is not either underlying statement's date; both remain reported, undated statements, not joint authorship or House-event attendance. No extra act is created from the other five images. The current official CAPAC homepage embeds this handle, and its HTTPS well-known DID matches the native author; no nonexistent homepage anchor or DNS TXT record is claimed."
+      },
+      {
+        "url": "https://www.senate.gov/general/contact_information/senators_cfm.xml",
+        "access": "The current official roster was actually read for this member; earlier shared source access metadata and established profile facts remain unchanged."
+      },
+      {
+        "url": "https://www.gillibrand.senate.gov/",
+        "access": "The current official homepage was read; its exact account links match the attributed statement author or authored followup."
+      },
+      {
+        "url": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:sptahbknkjd3oxwnylhaqpkh/bafkreif4pavo4apmcyei6py52d5iimhofzsdcpmobgfwq3il2awbowm7wi",
+        "access": "Complete image 6 was visually read and independently refetched byte-identical; SHA-256 ed25996b62d0fb25c7c92543b45dbf5adda229fbafa729b1905ff8966ba4c339. Explicit written author attribution, not portrait recognition, supplies identity. Original date/permalink are absent."
+      },
+      {
+        "url": "https://capac.house.gov/",
+        "access": "The current official homepage embeds username=\"capac.house.gov\"; this authenticates the native archive account without assuming a direct anchor."
+      },
+      {
+        "url": "https://capac.house.gov/.well-known/atproto-did",
+        "access": "The ordinary public HTTPS response was read and matches native did:plc:sptahbknkjd3oxwnylhaqpkh. No DNS TXT record was present, so that failed route is not claimed as authentication."
+      }
+    ],
+    "sourceIds": [
+      "congress-dec6-capac-attributed-statement-gallery",
+      "senate-2026"
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "The original individual post, permalink and date are unresolved. The archive's December 6 publication is not assigned to the underlying statement.",
+      "An attributed archive message is reported evidence, not directly read native-original proof, shared authorship or attendance at the December 8 House tribute."
+    ],
+    "notes": "This timestamp is the addendum's actual compilation cutoff, not a per-visit or event clock. Only these three positive checks are added. Existing profile IDs/facts, ancestry and markers are unchanged; Gillibrand re-enters the public directory automatically through sourced-response eligibility. The other missing-response searches remain incomplete. Researcher video sampling and unsuccessful original-recovery leads are not full media review or verified original dates. Human review remains pending; no private access, credential retry or moderation action occurred.",
+    "reviewer": "Copilot-assisted actual statement-image/caption/current-office reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "congress-checkpoint-2-grace-meng-2026-12-08",
+    "personId": "grace-meng",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-09T03:57:10.985Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Partial three-person positive-evidence addendum: complete selected official-archive statement images, exact native records, matching authored caption and current government office/account sources. This is not a full room roll, complete social timeline, national census or full-roster response refresh.",
+    "queries": [],
+    "discovery": "Read the exact House-linked native original and matching full Instagram caption as one distinct authored followup. Unreviewed video words and performance dates are not inferred.",
+    "checkedUrls": [
+      "https://bsky.app/profile/meng.house.gov/post/3n47b6ankbs2t",
+      "https://www.instagram.com/repgracemeng/reel/DgtbsHku4Ml/",
+      "https://clerk.house.gov/xml/lists/MemberData.xml",
+      "https://meng.house.gov/"
+    ],
+    "visits": [
+      {
+        "url": "https://bsky.app/profile/meng.house.gov/post/3n47b6ankbs2t",
+        "access": "The complete authored caption was read from the exact account linked by Meng's official House homepage. Native creation at 2026-12-09T01:57:35.809Z is December 8, 8:57:35.809 PM New York. Its federal-response and safety/prevention-funding positions are a distinct written publication, not enacted appropriations, an opened investigation or the delivery time of unreviewed video remarks. Rhetorical language is not adopted as a legal finding."
+      },
+      {
+        "url": "https://www.instagram.com/repgracemeng/reel/DgtbsHku4Ml/",
+        "access": "The complete authored caption was read from Meng's House-linked repgracemeng account and matches the native Bluesky text. It is bundled as one cross-channel followup, not another event or delivered speech. The Instagram copy's exact instant and attached video/audio were not established or reviewed."
+      },
+      {
+        "url": "https://clerk.house.gov/xml/lists/MemberData.xml",
+        "access": "The current official roster was actually read for this member; earlier shared source access metadata and established profile facts remain unchanged."
+      },
+      {
+        "url": "https://meng.house.gov/",
+        "access": "The current official homepage was read; its exact account links match the attributed statement author or authored followup."
+      }
+    ],
+    "sourceIds": [
+      "congress-dec8-meng-federal-response-original",
+      "congress-dec8-meng-federal-response-instagram",
+      "house-2026"
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "The Instagram copy's exact instant and attached video/audio were not independently reviewed or established; the native record dates the authored caption only."
+    ],
+    "notes": "This timestamp is the addendum's actual compilation cutoff, not a per-visit or event clock. Only these three positive checks are added. Existing profile IDs/facts, ancestry and markers are unchanged; Gillibrand re-enters the public directory automatically through sourced-response eligibility. The other missing-response searches remain incomplete. Researcher video sampling and unsuccessful original-recovery leads are not full media review or verified original dates. Human review remains pending; no private access, credential retry or moderation action occurred.",
+    "reviewer": "Copilot-assisted actual statement-image/caption/current-office reading; maintainer review pending",
+    "humanReviewed": false
   }
 ]

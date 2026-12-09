@@ -1075,6 +1075,78 @@
         "rob-bonta"
       ],
       "note": "Coherent partial national checkpoint reconciled to bec83246. Supporting packet SHA-256 values: v1 e6ca6f2628910b94de7a59f9812b7b34065913106927ed622de7c8424f5a74a2; v2 8f960f64af731c88ad506e99289bf6dc1a569c4e38b23527474e70b23f748c69; v3 da2691dafeed9bcfc8d0428d2afba8ed6c81461dc2b3113737f5e4ba685a126f. Five profiles, six primary statements and seventeen canonical sources are projected without repeating the eighteen earlier evening records. Only these six resolved people's positive source checks receive this cutoff; the national inventory and unreviewed role rows are not response reviews, an exhaustive census or a completed nationwide/all-state pass. Dave Min's first verified response is added to his unchanged existing profile; relative time, shortcode and check time do not establish an exact publication instant or order against earlier checks. Fiona Ma's native and longer same-day Instagram versions form one statement bundle, with her explicit first-person Chinese immigrant parentage attributed as a canonical fact and her individual display flag enabled. Her current treasurer and lieutenant governor-elect offices remain separate, with the incoming date explicitly attributed to her authenticated profile. Clark is MA-05, distinct from Pressley's MA-07. Tong's actual official December 5 display is not a differently interpreted index date; Ansari's prevention-funding request is not enacted spending, and Bonta's statement does not establish an investigation. Other new markers remain unset; all existing identities, optional flags, offices, earlier timelines and Ted Lieu's one admitted record are unchanged. Other no-record profiles remain limited/incomplete; no private access, credential retry or moderation action occurred. Human review remains pending."
+    },
+    {
+      "id": "congress-event-2026-12-08-checkpoint-1",
+      "stage": "partial-checkpoint",
+      "researchedOn": "2026-12-08",
+      "cutoff": "2026-12-09T03:44:14.525Z",
+      "packetSha256": "83d49ae5df10c6403c4b83c7ed26ba81f6024266c4092b186951652ae0f80725",
+      "projectionSha256": "b7c974dd6736b876073841d74d22e292fa320aa9aa05a93c0a8d37044eaa2ddb",
+      "profileIds": [
+        "adriano-espaillat"
+      ],
+      "eventIds": [
+        "grace-meng-dec8-house-moment-of-silence",
+        "hakeem-jeffries-dec8-house-moment-of-silence",
+        "yvette-clarke-dec8-house-moment-of-silence",
+        "adriano-espaillat-dec8-house-moment-of-silence",
+        "grace-meng-dec8-tri-caucus-joint-statement",
+        "yvette-clarke-dec8-tri-caucus-joint-statement",
+        "adriano-espaillat-dec8-tri-caucus-joint-statement"
+      ],
+      "upgradedEventIds": [],
+      "sourceIds": [
+        "congress-dec8-capac-tribute-release",
+        "congress-dec8-clerk-floor-log",
+        "congress-dec8-espaillat-official-bio",
+        "house-2026"
+      ],
+      "reviewIds": [
+        "congress-checkpoint-1-grace-meng-2026-12-08",
+        "congress-checkpoint-1-hakeem-jeffries-2026-12-08",
+        "congress-checkpoint-1-yvette-clarke-2026-12-08",
+        "congress-checkpoint-1-adriano-espaillat-2026-12-08"
+      ],
+      "responsePersonIds": [
+        "grace-meng",
+        "hakeem-jeffries",
+        "yvette-clarke",
+        "adriano-espaillat"
+      ],
+      "note": "Early congressional-event checkpoint reconciled to 07f1eee6 and the unchanged single admitted Ted Lieu overlay; supporting research-pin SHA-256 90c7e5c92df26d81b2329c6569143723ff94ac44bad803badedb9a7f8ca38d54. Seven per-person records map one completed House moment of silence with four expressly named participants and one separate joint written statement with three named coauthors, not seven ceremonies or publications. Meng's complete official as-delivered remarks establish oral speech; Jeffries/Clarke/Espaillat have participation only in occurrence records, while Meng/Clarke/Espaillat each qualify as written coauthors. The Clerk logs H8D000/unique 48156 at December 8, 7:14:41 PM EST; this shared action-log instant is not copied into individual arrival or speaking times. The release's 9:59:11 PM EST publication/10:00:38 PM modification clocks are not event instants. The supplied projection's joint records are represented solely through existing sharedStatementId conventions, not a conflicting simultaneous sharedEvidenceId. Espaillat's current NY-13 office is independently confirmed with fresh House XML and official biography, with the biography's literal Dominican-American wording attributed and no exclusive ancestry inference or optional marker. All earlier entries, profile facts, flags and earliest-date behavior remain intact; Jeffries is not promoted from the release's Speaker-Designate label to current Speaker. This is only a verified named participant subset, not a full room roll, new full-roster refresh, complete nationwide/all-state review or new negative-response finding. Event video/captions, Congress.gov routes and GovInfo shells are not claimed as inspected footage or read Congressional Records. Human review remains pending; no private access, credentials or production submissions were used."
+    },
+    {
+      "id": "congress-event-2026-12-08-checkpoint-2",
+      "stage": "partial-checkpoint",
+      "researchedOn": "2026-12-08",
+      "cutoff": "2026-12-09T03:57:10.985Z",
+      "packetSha256": "4a89a196469ba355f8380f304f0e0eda44e4c59e0adca93fe30f2444f56550b6",
+      "profileIds": [],
+      "eventIds": [
+        "duckworth-undated-liang-condolences",
+        "gillibrand-undated-liang-prayers",
+        "grace-meng-dec8-federal-response-post"
+      ],
+      "upgradedEventIds": [],
+      "sourceIds": [
+        "congress-dec6-capac-attributed-statement-gallery",
+        "congress-dec8-meng-federal-response-original",
+        "congress-dec8-meng-federal-response-instagram",
+        "senate-2026",
+        "house-2026"
+      ],
+      "reviewIds": [
+        "congress-checkpoint-2-tammy-duckworth-2026-12-08",
+        "congress-checkpoint-2-kirsten-gillibrand-2026-12-08",
+        "congress-checkpoint-2-grace-meng-2026-12-08"
+      ],
+      "responsePersonIds": [
+        "tammy-duckworth",
+        "kirsten-gillibrand",
+        "grace-meng"
+      ],
+      "note": "Coherent three-record addendum to the early seven-entry congressional checkpoint; media-inspection SHA-256 14348394fca0bd555e037e46f085faf43a8e0e4a8a1d75b984d97ded58c37dde, retrieval-manifest SHA-256 5857ce1579e12b54ed688eb58bcb09d5e0c428e4030b85ec9553ed0544ecf3e8. Complete archive images 3 and 6 were personally read and independently refetched from the actual native media; their SHA-256 values are 589b00dbe22333f2a0f12ad02e492f1f37ea7ae46cd354a9d700616c39d6d3f9 and ed25996b62d0fb25c7c92543b45dbf5adda229fbafa729b1905ff8966ba4c339. These explicitly attribute two separate statements to Duckworth and Gillibrand, not a joint document. Archive creation at 2026-12-06T22:57:01.373Z dates only the archive; original individual clocks/permalinks remain unresolved, so stable event IDs stay reported and undated without invented X URLs. Fresh Senate XML and exact official homepage account links confirm the established IL/NY senator roles without rewriting any profile facts or markers. Gillibrand is an existing retained ID restored through response eligibility, not a new person; neither senator is inferred to have attended the House tribute. Only these two gallery images were personally read for this addendum; no extra political acts are created from the five already-mapped cards. Meng's complete native caption at 2026-12-09T01:57:35.809Z is December 8, 8:57 PM New York, with matching Instagram text bundled once; it is a distinct authored followup, not enacted funding, an opened investigation, an adopted legal characterization or another floor occurrence. Attached video/audio and exact Instagram time are not established. The researcher's five sampled event-video frames identify no additional named participant and are not entire-video/audio review. Only these three selected positive checks are freshened; the named House subset and ongoing bounded national research are not a completed full-roster/nationwide review. All earlier entries, review provenance and the one admitted Ted Lieu overlay remain intact. Human review remains pending; no private access, credentials or production test submissions were used."
     }
   ],
   "sharedStatements": [
@@ -1093,6 +1165,17 @@
         "shahana-hanif"
       ],
       "note": "One shared signed Council document, with one participation entry per printed signer—not eight independent publications. The original Instagram display says December 3 and the wording hopes for recovery; later reporting attributes December 4 distribution. Exact time/display timezone and whether it was redistributed are unverified. The pre-death recovery context and date conflict are preserved."
+    },
+    {
+      "id": "tri-caucus-dec8-liang-joint-statement",
+      "sourceId": "congress-dec8-capac-tribute-release",
+      "date": "2026-12-08",
+      "signerPersonIds": [
+        "grace-meng",
+        "yvette-clarke",
+        "adriano-espaillat"
+      ],
+      "note": "One joint written statement explicitly attributed to Chairs Meng, Clarke and Espaillat in the December 8 official CAPAC release, with one coauthor entry each, not three independent publications or oral speeches. It is separate from their participation in the shared House tribute. Its investigation, accountability and prevention/transit-safety requests are not opened investigations or enacted funding. The release's 9:59:11 PM EST publication metadata is not the earlier floor-action clock or a known drafting/delivery time."
     }
   ],
   "researchHolds": [
@@ -1406,6 +1489,19 @@
         "mercedes-narcisse"
       ],
       "note": "These two new actor mappings refer to the already-documented shared December 5 march. Each person also published an independently read authored recap; no second march or exhaustive participant list is inferred. Other recorded attendees and their evidence remain unchanged."
+    },
+    {
+      "id": "house-dec8-liang-moment-of-silence",
+      "kind": "occurrence",
+      "sourceId": "congress-dec8-clerk-floor-log",
+      "date": "2026-12-08",
+      "personIds": [
+        "grace-meng",
+        "hakeem-jeffries",
+        "yvette-clarke",
+        "adriano-espaillat"
+      ],
+      "note": "One House moment of silence honoring Liang, logged by the Clerk at 7:14:41 PM EST on December 8 (H8D000, unique ID 48156), not four ceremonies or an exact per-member arrival/speaking clock. The official CAPAC release expressly names these four participants: Meng led it and her complete as-delivered remarks establish speech; Jeffries, Clarke and Espaillat have participation only in these occurrence records. This is a verified named subset, not an exhaustive attendee roll. Generic caucus/delegation/bipartisan wording does not identify additional people. Event video was not reviewed."
     }
   ]
 }

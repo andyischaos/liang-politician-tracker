@@ -1239,5 +1239,64 @@
     "type": "official",
     "accessedOn": "2026-12-08",
     "note": "The actual established political site and its channel links were read separately from Min's official House channels. Political and office accounts are not interchangeable timeline coverage. The complete qualifying statement was read on the exact House-linked repdavemin post, not inferred from a profile shell."
+  },
+  {
+    "id": "congress-dec8-capac-tribute-release",
+    "title": "Chair Meng Leads Moment of Silence Honoring the Life of Jacky Liang",
+    "publisher": "Congressional Asian Pacific American Caucus",
+    "url": "https://capac.house.gov/press-release/chair-meng-leads-moment-silence-honoring-life-jacky-liang",
+    "type": "official",
+    "accessedOn": "2026-12-08",
+    "publishedOn": "2026-12-08",
+    "note": "The complete December 8 official release and entire section labeled Meng's remarks as delivered were read. It expressly names Meng, Jeffries, Clarke and Espaillat as participants, and separately attributes one joint written statement to Meng, Clarke and Espaillat. Native metadata's 9:59:11 PM EST publication and 10:00:38 PM modification are release clocks, not floor-occurrence, individual arrival or speaking times. Generic caucus, delegation and bipartisan descriptions are not a complete named attendee list. No event video was reviewed."
+  },
+  {
+    "id": "congress-dec8-clerk-floor-log",
+    "title": "House floor proceedings for December 8, 2026",
+    "publisher": "Clerk of the U.S. House of Representatives",
+    "url": "https://clerk.house.gov/floor/20261208.xml",
+    "type": "official",
+    "accessedOn": "2026-12-08",
+    "publishedOn": "2026-12-08",
+    "note": "The actual December 8 House floor XML was read. Action H8D000, unique ID 48156, records a moment of silence for Jacky Jie Cai Liang at 7:14:41 PM; the document specifies EST. This is the Clerk's shared action-log clock, not a measured speech start, per-member arrival or attendee roll. Nearby votes and resolutions are not evidence of an individual's participation or passage of a Liang-related law."
+  },
+  {
+    "id": "congress-dec8-espaillat-official-bio",
+    "title": "About Congressmember Adriano Espaillat",
+    "publisher": "Office of Representative Adriano Espaillat",
+    "url": "https://espaillat.house.gov/about",
+    "type": "biography",
+    "accessedOn": "2026-12-08",
+    "note": "The actual official biography identifies New York's Thirteenth District and explicitly describes Espaillat as Dominican American. Fresh current House XML independently confirms NY-13, bioguide E000297. Older legislative references are not used to date current law or office. The literal biographical wording does not establish an exclusive ancestry category or optional marker."
+  },
+  {
+    "id": "congress-dec6-capac-attributed-statement-gallery",
+    "title": "Official caucus archive of seven attributed Liang statements",
+    "publisher": "Congressional Asian Pacific American Caucus",
+    "url": "https://bsky.app/profile/capac.house.gov/post/3n3zw5j74jc2r",
+    "type": "official",
+    "accessedOn": "2026-12-08",
+    "publishedOn": "2026-12-06",
+    "note": "The actual official-domain native archive has seven images and was published December 6 at 22:57:01.373 UTC. Complete 1080x1350 images 3 and 6 were visually read; their bytes match the actual native full-size media. They explicitly attribute distinct messages to Tammy Duckworth @SenDuckworth and Sen. Kirsten Gillibrand @gillibrandny, matching current Senate-linked accounts. Neither image supplies an original post clock or permalink. The archive's publication is not either underlying statement's date; both remain reported, undated statements, not joint authorship or House-event attendance. No extra act is created from the other five images. The current official CAPAC homepage embeds this handle, and its HTTPS well-known DID matches the native author; no nonexistent homepage anchor or DNS TXT record is claimed."
+  },
+  {
+    "id": "congress-dec8-meng-federal-response-original",
+    "title": "Meng's authored December 8 federal-response and public-safety follow-up",
+    "publisher": "Representative Grace Meng",
+    "url": "https://bsky.app/profile/meng.house.gov/post/3n47b6ankbs2t",
+    "type": "official",
+    "accessedOn": "2026-12-08",
+    "publishedOn": "2026-12-08",
+    "note": "The complete authored caption was read from the exact account linked by Meng's official House homepage. Native creation at 2026-12-09T01:57:35.809Z is December 8, 8:57:35.809 PM New York. Its federal-response and safety/prevention-funding positions are a distinct written publication, not enacted appropriations, an opened investigation or the delivery time of unreviewed video remarks. Rhetorical language is not adopted as a legal finding."
+  },
+  {
+    "id": "congress-dec8-meng-federal-response-instagram",
+    "title": "Meng's matching Instagram federal-response caption",
+    "publisher": "Representative Grace Meng",
+    "url": "https://www.instagram.com/repgracemeng/reel/DgtbsHku4Ml/",
+    "type": "official",
+    "accessedOn": "2026-12-08",
+    "publishedOn": "2026-12-08",
+    "note": "The complete authored caption was read from Meng's House-linked repgracemeng account and matches the native Bluesky text. It is bundled as one cross-channel followup, not another event or delivered speech. The Instagram copy's exact instant and attached video/audio were not established or reviewed."
   }
 ]
