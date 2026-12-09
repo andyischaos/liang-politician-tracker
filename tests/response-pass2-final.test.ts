@@ -151,7 +151,9 @@ describe("completed additional response-search batch", () => {
     }
     const without = {
       ...dataset,
-      events: dataset.events.filter((event) => !event.sharedEvidenceId),
+      events: dataset.events.filter(
+        (event) => event.sharedEvidenceId !== shared.id,
+      ),
     };
     expect(statementCounts(dataset, emptyFilters)).toEqual(
       statementCounts(without, emptyFilters),
@@ -294,15 +296,16 @@ describe("completed additional response-search batch", () => {
   });
 
   it("derives directory and distinct-speaker totals while preserving all individual display choices", () => {
-    expect(dataset.people).toHaveLength(77);
+    expect(dataset.people).toHaveLength(81);
     expect(summarize(dataset)).toMatchObject({
-      people: 59,
-      documented: 50,
-      events: 94,
+      people: 63,
+      documented: 54,
+      events: 108,
       researchIncomplete: 9,
     });
     expect(statementCounts(dataset, emptyFilters)).toEqual({
-      NY: 34,
+      NY: 36,
+      OH: 1,
       NJ: 1,
       CA: 4,
       US: 1,

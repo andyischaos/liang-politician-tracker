@@ -61,7 +61,7 @@ for (const width of [390, 1280]) {
     await expect(entries).toHaveCount(1);
     await expect(entries.locator("time")).toHaveText("Dec 8, 2026");
     await dialog.getByText("Evidence & date notes", { exact: true }).click();
-    await expect(dialog).toContainText("Attributed news reporting");
+    await expect(dialog).toContainText("Primary source read");
     await expect(entries.locator("time")).toHaveAttribute(
       "datetime",
       "2026-12-08",
@@ -71,5 +71,75 @@ for (const width of [390, 1280]) {
         () => document.documentElement.scrollWidth <= innerWidth,
       ),
     ).toBe(true);
+  });
+
+  test(`second evening checkpoint keeps recovered dates, reported attendance and elected office honest at ${width}px`, async ({
+    page,
+  }) => {
+    await page.setViewportSize({ width, height: 900 });
+    await page.route("http://127.0.0.1:8787/v1/public", (route) =>
+      route.fulfill({ json: { records: [], suppressedStarterIds: [] } }),
+    );
+    await page.goto("./");
+    const search = page.getByLabel("Search politicians or offices");
+    const card = page.locator(".politician-row");
+    const dialog = page.getByRole("dialog");
+    await search.fill("Pramila Jayapal");
+    await expect(card.locator("time")).toHaveText("3 days after Liang’s death");
+    await card.locator("a.politician-card").click();
+    await expect(dialog.locator(".timeline-entry")).toHaveCount(1);
+    await dialog.getByText("Evidence & date notes", { exact: true }).click();
+    await expect(dialog).toContainText("Primary source read");
+    await expect(dialog.locator(".timeline-entry time")).toHaveAttribute(
+      "datetime",
+      "2026-12-07",
+    );
+    await page.keyboard.press("Escape");
+
+    await search.fill("Bernie Moreno");
+    await expect(card).toHaveCount(1);
+    await expect(card.locator(".asian-marker")).toHaveCount(0);
+    await expect(card.locator("time")).toHaveText("4 days after Liang’s death");
+    await search.fill("Sean Teare");
+    await expect(card.locator(".response-badge")).toHaveText("Responded");
+    await expect(
+      page
+        .getByTestId("state-map")
+        .locator('path[aria-label^="Select Texas,"]'),
+    ).toHaveAttribute("data-statement-count", "0");
+    await card.locator("a.politician-card").click();
+    await expect(dialog.locator(".timeline-entry")).toHaveCount(1);
+    await expect(dialog.locator(".statement-note")).toHaveCount(0);
+    await expect(dialog).toContainText("One national virtual town hall");
+    await page.keyboard.press("Escape");
+
+    await search.fill("Brad Lander");
+    await expect(card.locator(".person-office")).toHaveText(
+      "U.S. Representative-elect · NY-10",
+    );
+    await expect(card.locator("time")).toHaveText("Same day as Liang’s death");
+    await card.locator("a.politician-card").click();
+    await expect(dialog.locator(".timeline-entry")).toHaveCount(3);
+    await expect(dialog.locator(".timeline-entry time")).toHaveText([
+      "Dec 4, 2026 · 5:03 PM EST",
+      "Dec 5, 2026 · 5:05 PM EST",
+    ]);
+    await expect(dialog.locator(".event-date.timing-unknown")).toHaveText(
+      "Date unknown",
+    );
+    await dialog.locator(".office-details summary").click();
+    await expect(dialog.locator(".office-details")).toContainText(
+      "Elected, not yet seated",
+    );
+    expect(
+      await page.evaluate(
+        () => document.documentElement.scrollWidth <= innerWidth,
+      ),
+    ).toBe(true);
+    await page.keyboard.press("Escape");
+
+    await search.fill("Mercedes Narcisse");
+    await expect(card.locator("time")).toHaveText("1 day after Liang’s death");
+    await expect(card.locator(".asian-marker")).toHaveCount(0);
   });
 }

@@ -372,18 +372,25 @@
     "personId": "mazie-hirono",
     "date": "2026-12-07",
     "dateBasis": "source-date",
-    "dateNote": "Original Instagram publication displays December 7, 2026. Exact publication time and platform display timezone were not exposed; no New York midnight or native X timestamp is invented. A visible CAPAC collaboration co-publishes this politician's own separate statement; it is not one joint caucus document or evidence that every member responded.",
+    "dateNote": "Original Instagram publication displays December 7, 2026. Exact publication time and platform display timezone were not exposed; no New York midnight or native X timestamp is invented. A visible CAPAC collaboration co-publishes this politician's own separate statement; it is not one joint caucus document or evidence that every member responded. The actual matching original X quote-post was additionally read and official provider confirmsDecember7. Its own words match the existingInstagram statement. Native7:43PM timezoneunknown; retain source-date, merge crosspost and do not count another act. Quote-post form is now directly verified.",
     "kind": "statement",
     "publicStatement": true,
-    "actions": ["statement", "accountability"],
+    "actions": [
+      "statement",
+      "accountability",
+      "reshare"
+    ],
     "title": "Expressed sorrow and requested a thorough investigation",
     "summary": "Hirono expressed sorrow over Liang's killing and concern for AANHPI communities, called for a thorough investigation including whether racial bias was involved, and urged stronger community safety and hate-crime tracking. These are public requests and commentary, not proof she opened or completed an investigation or that bias was established.",
     "evidence": "primary",
-    "sourceIds": ["pass2-hirono-instagram-dec7"],
+    "sourceIds": [
+      "pass2-hirono-instagram-dec7",
+      "evening-hirono-original-x"
+    ],
     "originalUrl": "https://www.instagram.com/maziehirono/p/DgqN9-4mnRV/",
     "review": {
       "checkedOn": "2026-12-08",
-      "reviewer": "Copilot-assisted original caption reading",
+      "reviewer": "Copilot-assisted recovered original or additional source review; earlier evidence retained; maintainer review pending",
       "humanReviewed": false
     }
   },
@@ -511,7 +518,7 @@
     "id": "fine-undated-case-interview",
     "personId": "randy-fine",
     "date": null,
-    "dateNote": "Actual December 7, 4:01 p.m. EST article specifically quotes Fine about Liang, but does not state when the interview occurred. Date unknown; publication time is not event time.",
+    "dateNote": "Actual December 7, 4:01 p.m. EST article specifically quotes Fine about Liang, but does not state when the interview occurred. Date unknown; publication time is not event time. An actualDecember8same-author report supplies further specifically attributed case/policing remarks. It does not date the underlying conversations or prove these were separate interviews from theDecember7report; keepundated and merge conservatively rather than addnewacts.",
     "kind": "statement",
     "publicStatement": true,
     "actions": [
@@ -521,11 +528,12 @@
     "summary": "Fox News quoted Fine discussing Liang's death and criticizing Democratic officials' approach to criminal justice. His political and policy assertions remain attributed commentary, not established findings or a documented government action.",
     "evidence": "reported",
     "sourceIds": [
-      "pass2-fox-case-interviews-dec7"
+      "pass2-fox-case-interviews-dec7",
+      "evening-fox-dec8-policy-interviews"
     ],
     "review": {
       "checkedOn": "2026-12-08",
-      "reviewer": "Copilot-assisted actual attributed-interview reading; maintainer review pending",
+      "reviewer": "Copilot-assisted recovered original or additional source review; earlier evidence retained; maintainer review pending",
       "humanReviewed": false
     }
   },
@@ -847,7 +855,7 @@
     "personId": "susan-zhuang",
     "date": "2026-11-30",
     "dateBasis": "new-york",
-    "dateNote": "Actual PIX11 article published Tuesday,December1 explicitly says Zhuang visited Liang in hospital Monday. Resolved relative local date is November30. Exact visit time unknown; article publication is not visit time.",
+    "dateNote": "Actual PIX11 article published Tuesday,December1 explicitly says Zhuang visited Liang in hospital Monday. Resolved relative local date is November30. Exact visit time unknown; article publication is not visit time. Actual CommonThreadsDecember7caption independently says itsZhuangconversation wasrecordedNovember30 and she hadvisitedLiangthatsamemorning. This corroborates the existingNovember30visit, not aDecember7visit or proof the podcast's unreviewed full audio was heard.",
     "kind": "action",
     "publicStatement": false,
     "actions": [
@@ -857,11 +865,12 @@
     "summary": "PIX11 reported that Zhuang visited Liang in hospital on Monday, November 30, before its Tuesday, December 1 report. No exact visit time is established.",
     "evidence": "reported",
     "sourceIds": [
-      "update-dec8-pix11-visa-work-dec1"
+      "update-dec8-pix11-visa-work-dec1",
+      "evening-commonthreads-zhuang-hospital-corroboration"
     ],
     "review": {
       "checkedOn": "2026-12-08",
-      "reviewer": "Copilot-assisted actual full credited local report; relative Monday date explicitly resolved; maintainer review pending",
+      "reviewer": "Copilot-assisted recovered original or additional source review; earlier evidence retained; maintainer review pending",
       "humanReviewed": false
     }
   },
@@ -944,7 +953,7 @@
     "id": "paladino-undated-reported-case-interview",
     "personId": "vickie-paladino",
     "date": null,
-    "dateNote": "The actual article specifically quotes Paladino speaking to Fox News Digital about Liang, but does not date the interview. Keep Date unknown, not the December7 publication timestamp or her separate December5 post date.",
+    "dateNote": "The actual article specifically quotes Paladino speaking to Fox News Digital about Liang, but does not date the interview. Keep Date unknown, not the December7 publication timestamp or her separate December5 post date. An actualDecember8same-author report supplies further specifically attributed case/policing remarks. It does not date the underlying conversations or prove these were separate interviews from theDecember7report; keepundated and merge conservatively rather than addnewacts.",
     "kind": "statement",
     "publicStatement": true,
     "actions": [
@@ -955,11 +964,12 @@
     "summary": "In a separately attributed case interview, Paladino criticized other officials' handling of Liang's death and their approach to criminal accountability. These are her political views, not verified claims of another person's motives or sincerity, findings of guilt, or a completed official action.",
     "evidence": "reported",
     "sourceIds": [
-      "pass2-fox-case-interviews-dec7"
+      "pass2-fox-case-interviews-dec7",
+      "evening-fox-dec8-policy-interviews"
     ],
     "review": {
       "checkedOn": "2026-12-08",
-      "reviewer": "Copilot-assisted fresh full article reading; canonical existing source reused; maintainer review pending",
+      "reviewer": "Copilot-assisted recovered original or additional source review; earlier evidence retained; maintainer review pending",
       "humanReviewed": false
     }
   },
@@ -1269,9 +1279,10 @@
     "originalUrl": "https://x.com/GeneforTexas/status/2130299128278110418",
     "review": {
       "checkedOn": "2026-12-08",
-      "reviewer": "Copilot-assisted full original own text and actual local reporting reading; maintainer review pending",
+      "reviewer": "Copilot-assisted recovered original or additional source review; earlier evidence retained; maintainer review pending",
       "humanReviewed": false
-    }
+    },
+    "sharedEvidenceId": "gene-wu-dec7-national-liang-townhall"
   },
   {
     "id": "gene-wu-dec8-townhall-quote-post",
@@ -1337,7 +1348,7 @@
     "personId": "gavin-newsom",
     "date": "2026-12-08",
     "dateBasis": "source-date",
-    "dateNote": "Actual December8 reporting explicitly says Newsom posted the statement Tuesday and quotes his office-linked response. Native original permalink/time not yet retrieved. Date is not the article's16:37 publication clock and no definitive earliest-response claim.",
+    "dateNote": "The complete recovered original and official provider support December 8. The original account is linked by the current governor's government homepage. Exact publication time/display timezone remain unknown; the reporting article's publication clock is not the statement time. The existing stable response ID and earlier reporting are retained.",
     "kind": "statement",
     "publicStatement": true,
     "actions": [
@@ -1345,14 +1356,382 @@
       "accountability"
     ],
     "title": "Expressed condolences and support for those demanding justice",
-    "summary": "Newsom expressed sympathy for Liang's family and the grieving AAPI community, said California stood with people demanding justice and said no community should live in fear. This is specifically reported public speech, not completed government action or any judgment of sincerity.",
-    "evidence": "reported",
+    "summary": "Newsom's original statement expressed sympathy for Liang's family and the grieving AAPI community, supported those demanding justice and said no community should live in fear. Earlier attributed reporting remains linked. This is public speech, not completed government action or a judgment of sincerity.",
+    "evidence": "primary",
     "sourceIds": [
-      "evening-fox-newsom-responses"
+      "evening-fox-newsom-responses",
+      "evening-newsom-original-x",
+      "evening-newsom-original-provider"
     ],
     "review": {
       "checkedOn": "2026-12-08",
-      "reviewer": "Copilot-assisted full actual specific-quote report/current official role reading; maintainer review pending",
+      "reviewer": "Copilot-assisted recovered original or additional source review; earlier evidence retained; maintainer review pending",
+      "humanReviewed": false
+    },
+    "originalUrl": "https://x.com/CAgovernor/status/2130349543925686439"
+  },
+  {
+    "id": "moreno-dec8-liang-quote-post",
+    "personId": "bernie-moreno",
+    "date": "2026-12-08",
+    "dateBasis": "source-date",
+    "dateNote": "Actual native/provider displaysDecember8. Native1:50PM timezone unknown; quotedAOCannouncement is not Moreno's authored case response or his publicationtime.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "reshare"
+    ],
+    "title": "Published case-related political criticism in a quote-post",
+    "summary": "Moreno used his own commentary about Liang's death to criticize Ocasio-Cortez's response and political priorities while quote-posting her Senate announcement. This records his case-specific political speech, not condolences, completed official action, or factual findings about anyone's motives or response timing.",
+    "evidence": "primary",
+    "sourceIds": [
+      "evening-moreno-case-quote-post",
+      "evening-fox-newsom-responses"
+    ],
+    "originalUrl": "https://x.com/berniemoreno/status/2130299096254619650",
+    "review": {
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "teare-dec7-reported-townhall-participation",
+    "personId": "sean-teare",
+    "date": "2026-12-07",
+    "dateBasis": "source-date",
+    "dateNote": "Actual Chron report explicitly places the townhall Mondayevening and names Teare as participant. Exact time/timezone unknown. Tuesday publication is not the eventday.",
+    "kind": "action",
+    "publicStatement": false,
+    "actions": [
+      "other"
+    ],
+    "title": "Reportedly participated in the Liang-focused virtual town hall",
+    "summary": "Chron specifically named Harris County DA Sean Teare as a participant in Gene Wu's nationwide virtual town hall about Liang. This documents reported participation only; no individual remarks, signing, casework, investigation or policy action is inferred.",
+    "evidence": "reported",
+    "sourceIds": [
+      "evening-chron-texas-townhall"
+    ],
+    "sharedEvidenceId": "gene-wu-dec7-national-liang-townhall",
+    "review": {
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "mamdani-dec8-officers-statement",
+    "personId": "zohran-kwame-mamdani",
+    "date": "2026-12-08",
+    "dateBasis": "new-york",
+    "dateNote": "Actual native publication12:01:56.935NewYork. This is the statementtime, not the deployment start; it fell minutes before the prior cutoff but after the earlier feed read.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "official-action"
+    ],
+    "title": "Reported 100 additional officers deployed to the subway system",
+    "summary": "In an original dated follow-up explicitly referencing Liang, Mamdani said every New Yorker deserved a safe subway journey and reported that NYPD had deployed 100 additional officers since the killing. NYPD separately confirmed a daily surge to local reporting. Exact deployment start, station assignments and duration were not established here.",
+    "evidence": "primary",
+    "sourceIds": [
+      "evening-mayor-dec8-officers-statement",
+      "evening-fox5-dec8-subway-deployment"
+    ],
+    "originalUrl": "https://bsky.app/profile/mayor.nyc.gov/post/3n46dagmpdc2j",
+    "occurredAt": "2026-12-08T17:01:56.935Z",
+    "timeZone": "America/New_York",
+    "review": {
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "menin-dec8-police-budget-renewal",
+    "personId": "julie-menin",
+    "date": "2026-12-08",
+    "dateBasis": "source-date",
+    "dateNote": "Actual original caption and nativeprofile displayDecember8. Approximate relative3hoursago is not an exact timestamp. This is a separate dated policy follow-up, not a new rally or theDecember9 forum.",
+    "kind": "commitment",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "policy"
+    ],
+    "title": "Renewed a planned budget request for 580 additional officers",
+    "summary": "Menin linked her call for more subway police to the Liang rally and said she would renew a request for 580 additional NYPD officers in the upcoming budget cycle. This is her policy request/commitment, not an adopted budget, completed hiring or deployed 580-officer increase.",
+    "evidence": "primary",
+    "sourceIds": [
+      "evening-menin-dec8-police-budget"
+    ],
+    "originalUrl": "https://www.instagram.com/speakermenin/p/Dgs9n2shZQE/",
+    "review": {
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "hochul-dec8-subway-safety-announcement",
+    "personId": "kathy-hochul",
+    "date": "2026-12-08",
+    "dateBasis": "source-date",
+    "dateNote": "Actual official dated transcript says announcedearliertodayDecember8. Exact eventtime notsupplied;11:51localarticle publication is not the speechinstant. Her past family/community contact is not independently dated toDecember8.",
+    "kind": "commitment",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "policy",
+      "official-action"
+    ],
+    "title": "Announced expanded Guard coverage and additional training",
+    "summary": "In remarks naming Liang, Hochul described earlier family and community contact, announced Guard coverage at 35 additional subway stations, directed training for 300 personnel and urged more NYPD transit officers. These are her announced measures, direction and self-reported past contact; implementation, completed training and the timing or method of family contact are not independently established here.",
+    "evidence": "primary",
+    "sourceIds": [
+      "evening-hochul-dec8-transcript",
+      "evening-fox5-dec8-subway-deployment"
+    ],
+    "originalUrl": "https://www.governor.ny.gov/news/video-audio-photos-rush-transcript-governor-hochul-makes-subway-safety-announcement",
+    "timeZone": "America/New_York",
+    "review": {
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "gonzalez-dec8-pbs-case-report-reshare",
+    "personId": "eric-gonzalez",
+    "date": "2026-12-08",
+    "dateBasis": "new-york",
+    "dateNote": "Exact native DA repostcreatedAt16:39:38.440NewYork. Not the PBS originalDec7 evening, the Dec7indictment or a later indexedAt. Public original protocol record obtained anonymously.",
+    "kind": "action",
+    "publicStatement": false,
+    "actions": [
+      "reshare"
+    ],
+    "title": "Reshared PBS's report about the case",
+    "summary": "The DA's authenticated office account reposted PBS News's report of the murder indictment. It added no authored commentary. This is a distinct dated reshare, not another indictment, newly opened investigation or an original DA speech.",
+    "evidence": "primary",
+    "sourceIds": [
+      "evening-da-dec8-pbs-repost-record",
+      "evening-pbs-liang-indictment-post"
+    ],
+    "originalUrl": "https://bsky.app/profile/pbsnews.org/post/3n44nlxamy22y",
+    "occurredAt": "2026-12-08T21:39:38.440Z",
+    "timeZone": "America/New_York",
+    "review": {
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "andy-kim-dec8-solidarity-followup",
+    "personId": "andy-kim",
+    "date": "2026-12-08",
+    "dateBasis": "new-york",
+    "dateNote": "Actual original authored caption published12:45:20.970NewYork, after the priorcutoff. No additional event/audio time inferred from the video attachment.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement"
+    ],
+    "title": "Published a separate solidarity follow-up",
+    "summary": "Kim wrote that he honored Liang and his family and stood with AAPI communities and others concerned about the way forward. The entire native authored caption was read; additional attached video remarks or government actions were not inferred.",
+    "evidence": "primary",
+    "sourceIds": [
+      "evening-kim-dec8-solidarity-caption"
+    ],
+    "originalUrl": "https://bsky.app/profile/kim.senate.gov/post/3n46fnzzhdc2a",
+    "occurredAt": "2026-12-08T17:45:20.970Z",
+    "timeZone": "America/New_York",
+    "review": {
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "chan-dec7-florida-radio-interview",
+    "personId": "stephen-t-chan",
+    "date": "2026-12-07",
+    "dateBasis": "source-date",
+    "dateNote": "Actual native broadcastervideo metadata establishesDec7broadcast; actual original broadcaster X clip also datedDec7. Later Dec8article publication is not the interviewday. Exact Chan interviewinstant not established; source-linked8141s position not independently converted into a guessed wallclock.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "policy",
+      "accountability"
+    ],
+    "title": "Discussed Liang and policing policy in a radio interview",
+    "summary": "In a specifically reported interview with Florida's Voice host Drew Steele, Chan criticized criminal-justice policies, urged stronger transit enforcement and discussed his earlier legislation in connection with Liang's death. His causal, legal and partisan assertions remain attributed views; this is not evidence that a Liang-related amendment passed or that a motive was established.",
+    "evidence": "reported",
+    "sourceIds": [
+      "evening-chan-florida-radio-report",
+      "evening-chan-radio-original-broadcast"
+    ],
+    "originalUrl": "https://www.youtube.com/live/Xym8dy2FhY0?t=8141",
+    "review": {
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "zhuang-dec8-afp-interview",
+    "personId": "susan-zhuang",
+    "date": "2026-12-08",
+    "dateBasis": "source-date",
+    "dateNote": "Actual AFP article explicitly attributes the remarks toTuesday. Interviewtime unknown, not19:36UTCpublication. This is not a new march or an adoptedpolicy.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "accountability"
+    ],
+    "title": "Urged safety and accountability in a Tuesday AFP interview",
+    "summary": "Zhuang told AFP that the community would continue pressing for accountability and said the city should protect everyone regardless of origin, language or race. These are distinct specifically attributed Tuesday remarks, not a new completed government action or a finding about the defendants' motives.",
+    "evidence": "reported",
+    "sourceIds": [
+      "evening-zhuang-afp-dec8-interview"
+    ],
+    "review": {
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "zhuang-undated-viktor-frankl-interview",
+    "personId": "susan-zhuang",
+    "date": null,
+    "dateNote": "Actual December8publication quotes a distinct named-host ViktorFranklPodcast interview, but recording/conversationday not supplied. Keep Dateunknown rather than assigning the article's date or conflating it with the separately datedAFPinterview.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "policy",
+      "accountability"
+    ],
+    "title": "Called for safety-policy changes in a separately reported interview",
+    "summary": "In an interview account by Viktor Frankl Podcast host Daniel Schonbuch, Zhuang urged more transit/neighborhood policing, accountability and policy change, and discussed evidentiary challenges in establishing a hate-crime motive. Her criticism of other officials is attributed opinion, not adopted fact. No future demonstrations, passage, motive finding or family service is represented as completed.",
+    "evidence": "reported",
+    "sourceIds": [
+      "evening-zhuang-viktor-frankl-interview"
+    ],
+    "review": {
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "lander-dec4-liang-rally-invitation",
+    "personId": "brad-lander",
+    "date": "2026-12-04",
+    "dateBasis": "new-york",
+    "dateNote": "Actual authenticated native post17:03:42.103NewYork; tomorrow is an invitation forDec5, not a Dec4heldrally.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement"
+    ],
+    "title": "Mourned Liang and invited people to the next day's rally",
+    "summary": "Lander expressed grief for Liang's family and called on people to join the following day's rally for safer, hate-free subways and streets. This is an original public statement/invitation, not proof the rally had already occurred.",
+    "evidence": "primary",
+    "sourceIds": [
+      "evening-lander-dec4-native"
+    ],
+    "originalUrl": "https://bsky.app/profile/bradlander.bsky.social/post/3n3usad7lhc2h",
+    "occurredAt": "2026-12-04T22:03:42.103Z",
+    "timeZone": "America/New_York",
+    "review": {
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "lander-dec5-liang-rally-recap",
+    "personId": "brad-lander",
+    "date": "2026-12-05",
+    "dateBasis": "new-york",
+    "dateNote": "Actual three-part native self-thread begins17:05:23.168NewYork. Selfreplies within milliseconds are one statement; its timestamp is not the rallystart. AABANY independently places his attendanceDec5.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "rally"
+    ],
+    "title": "Published a rally recap calling for unity and safer transit",
+    "summary": "Lander thanked organizers and participants, mourned Liang and urged people across communities and government to oppose violence and hate. The full three-part authored thread was read. AABANY separately names his attendance; that shared march is not another Lander-only rally. Attached video words not transcribed.",
+    "evidence": "primary",
+    "sourceIds": [
+      "evening-lander-dec5-native-thread",
+      "update-dec8-aabany-rally-report"
+    ],
+    "originalUrl": "https://bsky.app/profile/bradlander.bsky.social/post/3n3xcsb2slc2i",
+    "occurredAt": "2026-12-05T22:05:23.168Z",
+    "timeZone": "America/New_York",
+    "sharedEvidenceId": "liang-dec5-brooklyn-march-new-actor-mappings",
+    "review": {
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "lander-undated-reported-case-interview",
+    "personId": "brad-lander",
+    "date": null,
+    "dateNote": "Actual December8report explicitly quotes Lander speaking toFoxNewsDigital but does not state interviewday. Article's relativevigil references conflict with the separately verified Saturdaymarch chronology; do not use them to date this conversation or create a secondrally.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "policy"
+    ],
+    "title": "Discussed responses to the killing in an interview",
+    "summary": "Lander told Fox News Digital that Liang's killing called for joint work across divisions to prevent future tragedies and discussed the limits of responding only with demands for more police. This is attributed case commentary, not proof of enacted policy, another vigil attendance, or findings about anyone's sincerity or motives.",
+    "evidence": "reported",
+    "sourceIds": [
+      "evening-fox-dec8-policy-interviews"
+    ],
+    "review": {
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "narcisse-dec5-liang-march-statement",
+    "personId": "mercedes-narcisse",
+    "date": "2026-12-05",
+    "dateBasis": "source-date",
+    "dateNote": "Actual nativeprofile and original caption identifyDec5: marchedtoday and Liang diedyesterday. Independent AABANY report explicitly places her participationSaturdayDec5. Exact post/displaytimezone unknown; no timestamp invented.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "accountability",
+      "rally"
+    ],
+    "title": "Marched for Liang and called for accountability",
+    "summary": "In her own original caption, Narcisse said she marched with Zhuang and New Yorkers for Liang, supported his family and the Asian-American community, and called for accountability, answers and safe subway journeys. AABANY independently reports her attendance. This combines the sourced appearance and its own dated recap without counting two rallies or inferring speech from a photograph.",
+    "evidence": "primary",
+    "sourceIds": [
+      "evening-narcisse-dec5-march-post",
+      "update-dec8-aabany-rally-report"
+    ],
+    "originalUrl": "https://www.instagram.com/mercedesnarcisse/p/DglXG6xEdB4/",
+    "sharedEvidenceId": "liang-dec5-brooklyn-march-new-actor-mappings",
+    "review": {
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
       "humanReviewed": false
     }
   }

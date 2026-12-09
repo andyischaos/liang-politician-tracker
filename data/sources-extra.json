@@ -813,5 +813,270 @@
     "accessedOn": "2026-12-08",
     "publishedOn": "2026-12-08",
     "note": "The full article specifically quotes Newsom's statement, dates it Tuesday, December 8 and says his office directed the reporter to it. The original permalink and event clock were not recovered. Article publication is not statement time, and editorial criticism or others' replies are not adopted."
+  },
+  {
+    "id": "evening-moreno-case-quote-post",
+    "title": "Moreno's original Liang-related political commentary",
+    "publisher": "Senator Bernie Moreno",
+    "url": "https://x.com/berniemoreno/status/2130299096254619650",
+    "type": "official",
+    "accessedOn": "2026-12-08",
+    "publishedOn": "2026-12-08",
+    "note": "The actual full authored case commentary and quoted Senate-announcement context were read. Native and provider displays support December 8, not a verified exact clock/timezone. Partisan, motive and timing assertions remain Moreno's views."
+  },
+  {
+    "id": "evening-mayor-dec8-officers-statement",
+    "title": "Mayor's original statement reporting100 additional subway officers",
+    "publisher": "Office of Mayor Zohran Mamdani",
+    "url": "https://bsky.app/profile/mayor.nyc.gov/post/3n46dagmpdc2j",
+    "type": "official",
+    "accessedOn": "2026-12-08",
+    "publishedOn": "2026-12-08",
+    "note": "The actual native caption at 2026-12-08T17:01:56.935Z reports 100 additional officers following Liang's killing. This dates the mayor's statement, not deployment onset; FOX5 separately quotes NYPD's departmental confirmation."
+  },
+  {
+    "id": "evening-fox5-dec8-subway-deployment",
+    "title": "NYPD and National Guard subway-security developments",
+    "publisher": "FOX5NY / Tyler Thrasher and Lisa Evers",
+    "url": "https://www.fox5ny.com/news/nypd-deploys-100-more-subway-officers-daily-national-guard-expands-after-deadly-brooklyn-attack",
+    "type": "reporting",
+    "accessedOn": "2026-12-08",
+    "publishedOn": "2026-12-08",
+    "note": "The full local report quotes NYPD's statement of 100 additional daily subway officers and Hochul's announced measures. Exact start, posts and duration are not supplied. Unrelated suspect/legal assertions are not adopted."
+  },
+  {
+    "id": "evening-menin-dec8-police-budget",
+    "title": "Menin's original renewed call for580 additional officers",
+    "publisher": "Speaker Julie Menin",
+    "url": "https://www.instagram.com/speakermenin/p/Dgs9n2shZQE/",
+    "type": "official",
+    "accessedOn": "2026-12-08",
+    "publishedOn": "2026-12-08",
+    "note": "The full original December 8 caption links Menin's renewed request for 580 officers to Liang's rally and the upcoming budget cycle. It supports a request/commitment, not adopted funding, hiring or deployment."
+  },
+  {
+    "id": "evening-hochul-dec8-transcript",
+    "title": "Governor Hochul's original subway-safety announcement transcript",
+    "publisher": "Office of the Governor of New York",
+    "url": "https://www.governor.ny.gov/news/video-audio-photos-rush-transcript-governor-hochul-makes-subway-safety-announcement",
+    "type": "official",
+    "accessedOn": "2026-12-08",
+    "publishedOn": "2026-12-08",
+    "note": "The full dated official rush transcript names Liang and records Hochul's announced 35-station Guard expansion, direction to train 300 personnel and self-reported earlier family/community contact. No exact speech/contact time, completed training or independently verified implementation at every station is established."
+  },
+  {
+    "id": "evening-da-dec8-pbs-repost-record",
+    "title": "DA's exact original public Bluesky repost action record",
+    "publisher": "Brooklyn District Attorney's authenticated public repository",
+    "url": "https://bsky.social/xrpc/com.atproto.repo.getRecord?repo=did:plc:b4juaw7brawpedsx5jvsytnl&collection=app.bsky.feed.repost&rkey=3n46sqyne5u2c",
+    "type": "official",
+    "accessedOn": "2026-12-08",
+    "publishedOn": "2026-12-08",
+    "note": "The actual public repost record establishes the office account's action at 2026-12-08T21:39:38.440Z. The matching feed corroborates actor and PBS subject; the later indexedAt and original PBS publication are not the action time. No authored DA words were added."
+  },
+  {
+    "id": "evening-pbs-liang-indictment-post",
+    "title": "PBS News original case-report post reshared by the DA",
+    "publisher": "PBS News",
+    "url": "https://bsky.app/profile/pbsnews.org/post/3n44nlxamy22y",
+    "type": "reporting",
+    "accessedOn": "2026-12-08",
+    "publishedOn": "2026-12-07",
+    "note": "The actual original PBS post and linked-report context were read from the matching public feed. Its December 7 New York publication is separate from the DA's December 8 amplification; no new indictment is inferred."
+  },
+  {
+    "id": "evening-kim-dec8-solidarity-caption",
+    "title": "Andy Kim's original December8 solidarity follow-up",
+    "publisher": "Senator Andy Kim",
+    "url": "https://bsky.app/profile/kim.senate.gov/post/3n46fnzzhdc2a",
+    "type": "official",
+    "accessedOn": "2026-12-08",
+    "publishedOn": "2026-12-08",
+    "note": "The complete original native caption at 2026-12-08T17:45:20.970Z honors Liang and expresses solidarity. The attached video's full audio/content was not reviewed or transcribed, and no additional action is inferred."
+  },
+  {
+    "id": "evening-chan-florida-radio-report",
+    "title": "Chan's case-specific Florida's Voice Radio interview",
+    "publisher": "Florida's Voice / Michelle Vecerina",
+    "url": "https://flvoicenews.com/ny-sen-steven-chan-warns-florida-nyc-subway-killing-exposes-dangers-of-soft-on-crime-policies/",
+    "type": "reporting",
+    "accessedOn": "2026-12-08",
+    "publishedOn": "2026-12-08",
+    "note": "The full report specifically quotes Chan's case interview with Drew Steele and links the original broadcast. Interview words remain attributed reporting because the full audio was not reviewed. Legal, partisan and causal assertions are views, not findings or proof a new bill amendment passed."
+  },
+  {
+    "id": "evening-chan-radio-original-broadcast",
+    "title": "Original dated Florida's Voice broadcast containing the reported Chan interview",
+    "publisher": "Florida's Voice",
+    "url": "https://www.youtube.com/live/Xym8dy2FhY0?t=8141",
+    "type": "reporting",
+    "accessedOn": "2026-12-08",
+    "publishedOn": "2026-12-07",
+    "note": "The ordinary original public page exposes December 7 broadcast metadata, and the linked broadcaster clip is provider-dated December 7. The reported interview position is not independently converted into an exact wall clock. Full interview audio was not reviewed."
+  },
+  {
+    "id": "evening-zhuang-afp-dec8-interview",
+    "title": "Zhuang's explicitly Tuesday interview with AFP",
+    "publisher": "AFP, carried by Yahoo News",
+    "url": "https://www.yahoo.com/news/us/articles/anger-defiance-over-murder-chinese-193628278.html",
+    "type": "reporting",
+    "accessedOn": "2026-12-08",
+    "publishedOn": "2026-12-08",
+    "note": "The full AFP article explicitly attributes the interview to Tuesday, December 8. Its publication time is not the interview instant; quoted safety and accountability demands are not completed policies."
+  },
+  {
+    "id": "evening-zhuang-viktor-frankl-interview",
+    "title": "Zhuang's separate Viktor Frankl Podcast interview, as quoted by its interviewer",
+    "publisher": "VINnews / Daniel Schonbuch",
+    "url": "https://vinnews.com/2026/12/08/nyc-councilwoman-blasts-mamdani-following-brutal-subway-killing-we-will-not-be-silent/",
+    "type": "reporting",
+    "accessedOn": "2026-12-08",
+    "publishedOn": "2026-12-08",
+    "note": "The full interviewer's account identifies the separate Viktor Frankl Podcast conversation and quotes Zhuang's safety/accountability views. The conversation date is not stated, so the response remains undated. No full audio/transcript review is claimed."
+  },
+  {
+    "id": "evening-lander-dec4-native",
+    "title": "Lander's original December4 condolence/rally-invitation post",
+    "publisher": "Brad Lander",
+    "url": "https://bsky.app/profile/bradlander.bsky.social/post/3n3usad7lhc2h",
+    "type": "official",
+    "accessedOn": "2026-12-08",
+    "publishedOn": "2026-12-04",
+    "note": "The full campaign-linked native root and same-author continuation were read. Creation at 2026-12-04T22:03:42.103Z dates condolences and an invitation for the next day's rally, not attendance at an already-held event."
+  },
+  {
+    "id": "evening-lander-dec5-native-thread",
+    "title": "Lander's complete original December5 three-part memorial thread",
+    "publisher": "Brad Lander",
+    "url": "https://bsky.app/profile/bradlander.bsky.social/post/3n3xcsb2slc2i",
+    "type": "official",
+    "accessedOn": "2026-12-08",
+    "publishedOn": "2026-12-05",
+    "note": "The full native root and two same-author continuations were read as one authored statement at 2026-12-05T22:05:23.168Z. AABANY separately corroborates attendance. Full video audio was not reviewed or used for additional words."
+  },
+  {
+    "id": "evening-fox-dec8-policy-interviews",
+    "title": "Lander's specific response to criticism and additional Fine/Paladino remarks",
+    "publisher": "Fox News / Pedro B Rodriguez-Aparicio",
+    "url": "https://www.foxnews.com/politics/ny-dem-who-backed-defunding-police-calls-criticism-sickness-after-chefs-killing",
+    "type": "reporting",
+    "accessedOn": "2026-12-08",
+    "publishedOn": "2026-12-08",
+    "note": "The full report specifically quotes Lander, Fine and Paladino. Interview dates are unstated; Fine/Paladino may be further excerpts from existing conversations and are merged conservatively. Reporting and current authored role identification support Lander's representative-elect status, not seated membership."
+  },
+  {
+    "id": "evening-narcisse-dec5-march-post",
+    "title": "Narcisse's original march and accountability statement",
+    "publisher": "Council Member Mercedes Narcisse",
+    "url": "https://www.instagram.com/mercedesnarcisse/p/DglXG6xEdB4/",
+    "type": "official",
+    "accessedOn": "2026-12-08",
+    "publishedOn": "2026-12-05",
+    "note": "The complete original December 5 caption explicitly says Narcisse marched that day for Liang and that he died the day before. AABANY independently reports December 5 attendance. The unrelated December 4 image is not used as case evidence."
+  },
+  {
+    "id": "evening-moreno-office",
+    "title": "Senator Bernie Moreno - official current office and biography",
+    "publisher": "Office of Senator Bernie Moreno",
+    "url": "https://www.moreno.senate.gov/about/",
+    "type": "biography",
+    "accessedOn": "2026-12-08",
+    "note": "The current official Senate biography and homepage confirm Moreno's Ohio Senate office and directly link berniemoreno on X."
+  },
+  {
+    "id": "evening-teare-office",
+    "title": "Harris County District Attorney Sean Teare - current official office",
+    "publisher": "Harris County District Attorney's Office",
+    "url": "https://dao.harriscountytx.gov/",
+    "type": "official",
+    "accessedOn": "2026-12-08",
+    "note": "The current official Harris County homepage identifies District Attorney Sean Teare and dated December 7 office news. This is the Texas county office, not Brooklyn's prosecutor."
+  },
+  {
+    "id": "evening-lander-campaign",
+    "title": "Brad Lander's current political website and official account links",
+    "publisher": "Brad Lander for Congress",
+    "url": "https://www.bradlanderforcongress.com/",
+    "type": "official",
+    "accessedOn": "2026-12-08",
+    "note": "The actual political website authenticates bradlander on X and bradlander.bsky.social. Its stale campaign wording alone is not election-result evidence; current authored role identification and independent reporting support representative-elect status."
+  },
+  {
+    "id": "evening-lander-current-account",
+    "title": "Brad Lander's authenticated current elected-role identification",
+    "publisher": "Brad Lander",
+    "url": "https://x.com/bradlander",
+    "type": "official",
+    "accessedOn": "2026-12-08",
+    "note": "The campaign-linked native profile explicitly identifies Lander as Congressmember-Elect for NY-10. Independent current reporting and AABANY likewise describe representative-elect status. It does not establish seated House membership, current comptrollership or certification details."
+  },
+  {
+    "id": "evening-narcisse-office",
+    "title": "Council Member Mercedes Narcisse - current official biography",
+    "publisher": "New York City Council",
+    "url": "https://council.nyc.gov/mercedes-narcisse/",
+    "type": "biography",
+    "accessedOn": "2026-12-08",
+    "note": "The current official biography confirms Brooklyn Council District 46 and the term beginning January 1, 2026. A matching voter-guide record links her exact Instagram account, which identifies the same office."
+  },
+  {
+    "id": "evening-jayapal-original-x",
+    "title": "Jayapal's recovered original Liang accountability statement",
+    "publisher": "Representative Pramila Jayapal",
+    "url": "https://x.com/RepJayapal/status/2129995278765703308",
+    "type": "official",
+    "accessedOn": "2026-12-08",
+    "publishedOn": "2026-12-07",
+    "note": "The recovered complete original matches the previously reported words. Her current official House homepage links RepJayapal, and the actual provider supports December 7. This resolves the existing undated record in place without inventing exact time/display timezone."
+  },
+  {
+    "id": "evening-jayapal-original-provider",
+    "title": "Actual official provider author/date for Jayapal's recovered original",
+    "publisher": "X public oEmbed provider",
+    "url": "https://publish.x.com/oembed?url=https%3A%2F%2Fx.com%2FRepJayapal%2Fstatus%2F2129995278765703308&omit_script=true",
+    "type": "official",
+    "accessedOn": "2026-12-08",
+    "publishedOn": "2026-12-07",
+    "note": "The actual provider identifies the exact Jayapal original and December 7 calendar date; the day does not come from a news article's publication time."
+  },
+  {
+    "id": "evening-hirono-original-x",
+    "title": "Hirono's original authored quote-post with the already-recorded statement",
+    "publisher": "Senator Mazie Hirono",
+    "url": "https://x.com/maziehirono/status/2130025529470259651",
+    "type": "official",
+    "accessedOn": "2026-12-08",
+    "publishedOn": "2026-12-07",
+    "note": "The full original authored quote-post and provider date were read and match the existing December 7 Instagram statement. Quote-post form is supported, not another response or transferred words from the quoted non-politician."
+  },
+  {
+    "id": "evening-commonthreads-zhuang-hospital-corroboration",
+    "title": "Common Threads' explicit account of its November30 Zhuang recording and preceding visit",
+    "publisher": "Common Threads NY Politics Podcast",
+    "url": "https://www.instagram.com/commonthreadspod/reel/DgqcGcTJB4r/",
+    "type": "reporting",
+    "accessedOn": "2026-12-08",
+    "publishedOn": "2026-12-07",
+    "note": "The actual original caption explicitly says the conversation was recorded November 30 after Zhuang's morning hospital visit. It corroborates that existing visit, not another December 7 visit or a detailed statement inferred from unheard podcast audio."
+  },
+  {
+    "id": "evening-newsom-original-x",
+    "title": "Governor Newsom's original condolences and justice statement",
+    "publisher": "Governor Gavin Newsom",
+    "url": "https://x.com/CAgovernor/status/2130349543925686439",
+    "type": "official",
+    "accessedOn": "2026-12-08",
+    "publishedOn": "2026-12-08",
+    "note": "The full original authored text was read from the exact account linked by California's current government homepage. The provider corroborates December 8; exact publication time/display timezone remain unknown. This upgrades the existing reported record rather than adding a second response."
+  },
+  {
+    "id": "evening-newsom-original-provider",
+    "title": "Official X provider date and author for Newsom's statement",
+    "publisher": "X public oEmbed provider",
+    "url": "https://publish.x.com/oembed?url=https%3A%2F%2Fx.com%2FCAgovernor%2Fstatus%2F2130349543925686439&omit_script=true",
+    "type": "official",
+    "accessedOn": "2026-12-08",
+    "publishedOn": "2026-12-08",
+    "note": "The actual X provider response identifies the governor, exact original text and December 8 calendar day, without a verified publication instant."
   }
 ]

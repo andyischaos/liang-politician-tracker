@@ -906,6 +906,115 @@
         "gavin-newsom"
       ],
       "note": "First useful checkpoint from the ongoing evening review of the pinned 57-person roster (SHA-256 64e07961b5b04a3cb7bd25ecd590253b773b22f671c81c7a8cde63e5efde6791) and bounded new-responder discovery. This batch resolves only Gene Wu, Ayanna Pressley and Gavin Newsom. It adds two profiles, four person-event records, eight canonical sources and three scoped positive reviews; no other evening search is declared complete or freshened. Wu's primary self-report, independently corroborated by the actual rendered Chron article, supports one December 7 hosted meeting and his distinct December 8 authored quote-post. Those two entries intentionally share the same primary source, not two meetings or independent sources; exact clocks remain unresolved. Pressley's root, three same-author continuations and matching X copy are one December 7 New York statement. Newsom remains reported/date-only December 8 without an invented native URL or publication clock. No optional marker, ancestry or existing-office changes are made. Prior response history, midday review scope and the single admitted Ted Lieu record remain intact; no private inbox access or moderation action occurred. Sean Teare, George Qin and Bernie Moreno are not added by this checkpoint. Human review remains pending."
+    },
+    {
+      "id": "evening-update-2026-12-08-checkpoint-2",
+      "stage": "partial-checkpoint",
+      "researchedOn": "2026-12-08",
+      "cutoff": "2026-12-09T01:00:56.804Z",
+      "packetSha256": "706abbabb84152ec6abbbe769ce47e9bec8b320741743785d4d17f3ea33c1969",
+      "profileIds": [
+        "bernie-moreno",
+        "sean-teare",
+        "brad-lander",
+        "mercedes-narcisse"
+      ],
+      "eventIds": [
+        "moreno-dec8-liang-quote-post",
+        "teare-dec7-reported-townhall-participation",
+        "mamdani-dec8-officers-statement",
+        "menin-dec8-police-budget-renewal",
+        "hochul-dec8-subway-safety-announcement",
+        "gonzalez-dec8-pbs-case-report-reshare",
+        "andy-kim-dec8-solidarity-followup",
+        "chan-dec7-florida-radio-interview",
+        "zhuang-dec8-afp-interview",
+        "zhuang-undated-viktor-frankl-interview",
+        "lander-dec4-liang-rally-invitation",
+        "lander-dec5-liang-rally-recap",
+        "lander-undated-reported-case-interview",
+        "narcisse-dec5-liang-march-statement"
+      ],
+      "upgradedEventIds": [
+        "jayapal-liang-statement-reported-undated",
+        "hirono-dec7-instagram-statement",
+        "paladino-undated-reported-case-interview",
+        "fine-undated-case-interview",
+        "zhuang-nov30-reported-hospital-visit",
+        "gene-wu-dec7-virtual-townhall",
+        "newsom-dec8-reported-statement"
+      ],
+      "sourceIds": [
+        "evening-moreno-case-quote-post",
+        "evening-fox-newsom-responses",
+        "evening-chron-texas-townhall",
+        "evening-mayor-dec8-officers-statement",
+        "evening-fox5-dec8-subway-deployment",
+        "evening-menin-dec8-police-budget",
+        "evening-hochul-dec8-transcript",
+        "evening-da-dec8-pbs-repost-record",
+        "evening-pbs-liang-indictment-post",
+        "evening-kim-dec8-solidarity-caption",
+        "evening-chan-florida-radio-report",
+        "evening-chan-radio-original-broadcast",
+        "evening-zhuang-afp-dec8-interview",
+        "evening-zhuang-viktor-frankl-interview",
+        "evening-lander-dec4-native",
+        "evening-lander-dec5-native-thread",
+        "update-dec8-aabany-rally-report",
+        "evening-fox-dec8-policy-interviews",
+        "evening-narcisse-dec5-march-post",
+        "evening-moreno-office",
+        "evening-teare-office",
+        "evening-lander-campaign",
+        "evening-lander-current-account",
+        "evening-narcisse-office",
+        "evening-jayapal-original-x",
+        "evening-jayapal-original-provider",
+        "evening-hirono-original-x",
+        "evening-commonthreads-zhuang-hospital-corroboration",
+        "evening-newsom-original-x",
+        "evening-newsom-original-provider"
+      ],
+      "reviewIds": [
+        "evening-checkpoint-2-bernie-moreno-2026-12-08",
+        "evening-checkpoint-2-sean-teare-2026-12-08",
+        "evening-checkpoint-2-zohran-kwame-mamdani-2026-12-08",
+        "evening-checkpoint-2-julie-menin-2026-12-08",
+        "evening-checkpoint-2-kathy-hochul-2026-12-08",
+        "evening-checkpoint-2-eric-gonzalez-2026-12-08",
+        "evening-checkpoint-2-andy-kim-2026-12-08",
+        "evening-checkpoint-2-stephen-t-chan-2026-12-08",
+        "evening-checkpoint-2-susan-zhuang-2026-12-08",
+        "evening-checkpoint-2-brad-lander-2026-12-08",
+        "evening-checkpoint-2-mercedes-narcisse-2026-12-08",
+        "evening-checkpoint-2-pramila-jayapal-2026-12-08",
+        "evening-checkpoint-2-mazie-hirono-2026-12-08",
+        "evening-checkpoint-2-vickie-paladino-2026-12-08",
+        "evening-checkpoint-2-randy-fine-2026-12-08",
+        "evening-checkpoint-2-gene-wu-2026-12-08",
+        "evening-checkpoint-2-gavin-newsom-2026-12-08"
+      ],
+      "responsePersonIds": [
+        "bernie-moreno",
+        "sean-teare",
+        "zohran-kwame-mamdani",
+        "julie-menin",
+        "kathy-hochul",
+        "eric-gonzalez",
+        "andy-kim",
+        "stephen-t-chan",
+        "susan-zhuang",
+        "brad-lander",
+        "mercedes-narcisse",
+        "pramila-jayapal",
+        "mazie-hirono",
+        "vickie-paladino",
+        "randy-fine",
+        "gene-wu",
+        "gavin-newsom"
+      ],
+      "note": "Second coherent partial evening checkpoint; addendum SHA-256 f591da8cc8d2ece81b8f9c5ab417c5b687c92f75ffdd2047b5341848154b9029. Four new profiles and fourteen distinct person-event records are integrated, while the first four evening entries remain in place. Recovered Newsom and Jayapal originals upgrade their stable records without adding responses; Jayapal's native-provider December 7 day resolves her prior unknown date. One actual national virtual town hall links Wu's existing hosting record with Teare's reported attendance, not another meeting or inferred speech. Lander is representative-elect, not seated; his December 4 invitation does not establish attendance, while the separate December 5 authored recap and shared participant report do. Narcisse's December 5 record is not backdated to an unrelated image. The DA's pure repost is an action without new authored speech, using native action creation rather than original/index times. Reported interview words and unknown conversation dates remain qualified, and potentially overlapping Fine/Paladino excerpts enrich existing entries rather than inflate counts. Announcement, directive, budget request, implemented deployment and self-reported past family contact remain distinct. All new markers remain unset; no existing office/ancestry/display changes, private-inbox access, credential retry or moderation decisions occur. No final nationwide, all-state or completed full-roster evening claim is made; further research continues and unsupported media/passage/adoption/visa-completion leads stay held. Human review remains pending."
     }
   ],
   "sharedStatements": [
@@ -1215,6 +1324,28 @@
         "hakeem-jeffries"
       ],
       "note": "One local report attributes ongoing visa assistance to Zhuang working with Jeffries and his office on December 1. The two participant entries refer to one reported initiative, not two publications, an own Jeffries statement that day, a known casework start or completed visa issuance or travel."
+    },
+    {
+      "id": "gene-wu-dec7-national-liang-townhall",
+      "kind": "occurrence",
+      "sourceId": "evening-chron-texas-townhall",
+      "date": "2026-12-07",
+      "personIds": [
+        "gene-wu",
+        "sean-teare"
+      ],
+      "note": "One national virtual town hall: Wu's hosting is directly self-reported and corroborated; Teare's participation is specifically reported. This is not a joint authored statement, a verified full participant list or proof every participant spoke. Wu's next-day authored recap is a distinct publication, not a second meeting."
+    },
+    {
+      "id": "liang-dec5-brooklyn-march-new-actor-mappings",
+      "kind": "occurrence",
+      "sourceId": "update-dec8-aabany-rally-report",
+      "date": "2026-12-05",
+      "personIds": [
+        "brad-lander",
+        "mercedes-narcisse"
+      ],
+      "note": "These two new actor mappings refer to the already-documented shared December 5 march. Each person also published an independently read authored recap; no second march or exhaustive participant list is inferred. Other recorded attendees and their evidence remain unchanged."
     }
   ]
 }

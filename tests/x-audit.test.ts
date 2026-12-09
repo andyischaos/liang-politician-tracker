@@ -100,27 +100,34 @@ describe("bounded finite-roster X audit", () => {
       }).NY,
     ).toBe(1);
   });
-  it("keeps the specifically attributed Jayapal statement undated instead of borrowing the article date", () => {
+  it("resolves the same Jayapal statement from its recovered original while retaining earlier attribution", () => {
     const event = dataset.events.find(
       (event) => event.id === "jayapal-liang-statement-reported-undated",
     )!;
     expect(event).toMatchObject({
       personId: "pramila-jayapal",
-      date: null,
-      evidence: "reported",
+      date: "2026-12-07",
+      dateBasis: "source-date",
+      evidence: "primary",
       actions: ["statement", "accountability"],
     });
-    expect(event.originalUrl).toBeUndefined();
+    expect(event.originalUrl).toBe(
+      "https://x.com/RepJayapal/status/2129995278765703308",
+    );
     expect(event.occurredAt).toBeUndefined();
-    expect(event.sourceIds).toEqual(["x-audit-aoc-fox-dec7"]);
+    expect(event.sourceIds).toEqual([
+      "x-audit-aoc-fox-dec7",
+      "evening-jayapal-original-x",
+      "evening-jayapal-original-provider",
+    ]);
     expect(responseCardStatus(event.personId, dataset)).toMatchObject({
       responded: true,
-      dateUnknown: true,
+      dateUnknown: false,
     });
     expect(responseTiming(event, dataset.meta.deathDate)).toMatchObject({
-      dateText: "Date unknown",
-      calendarDays: null,
-      band: "unknown",
+      dateText: "Dec 7, 2026",
+      calendarDays: 3,
+      band: "late",
     });
   });
   it("corrects Wahab to the already-seated House office while retaining former state service and leaving ancestry unchanged", () => {

@@ -87,7 +87,10 @@ describe("partial additional response-search checkpoint", () => {
         evidence: "primary",
         kind: "statement",
         publicStatement: true,
-        actions: ["statement", "accountability"],
+        actions:
+          personId === "mazie-hirono"
+            ? ["statement", "accountability", "reshare"]
+            : ["statement", "accountability"],
       });
       expect(event.originalUrl).toContain("https://www.instagram.com/");
       expect(event.occurredAt).toBeUndefined();

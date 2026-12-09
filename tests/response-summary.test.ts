@@ -102,6 +102,7 @@ describe("per-politician card summaries", () => {
       "statement",
       "family-assistance",
       "meeting",
+      "official-action",
     ]);
     expect(
       responseActionSummary("donald-trump", dataset.events).find(

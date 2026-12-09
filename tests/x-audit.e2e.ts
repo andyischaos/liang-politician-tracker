@@ -42,8 +42,11 @@ test("the audit's dated and undated responses remain visible, with retained offi
   await page.keyboard.press("Escape");
   await search.fill("Pramila Jayapal");
   await expect(card.locator(".response-badge")).toHaveText("Responded");
-  await expect(card.locator(".timing-unknown")).toHaveText("Date unknown");
-  await expect(card.locator("time")).toHaveCount(0);
+  await expect(card.locator(".card-response-timing")).toHaveClass(
+    /timing-late/,
+  );
+  await expect(card.locator("time")).toHaveText("3 days after Liang’s death");
+  await expect(card.locator("time")).toHaveAttribute("datetime", "2026-12-07");
   await search.fill("Aisha Wahab");
   await expect(card).toHaveCount(0);
   await page.goto("./#person=aisha-wahab");

@@ -28,8 +28,8 @@
   {
     "id": "jayapal-liang-statement-reported-undated",
     "personId": "pramila-jayapal",
-    "date": null,
-    "dateNote": "The actual article says she wrote on X days after Liang's death but does not supply the specific post URL or date. Neither December 7 nor the article's publication time is assigned to her statement. Official X profile was metadata-only. Exact-handle case search, full-name case search, exact-handle Liang search, official-site Liang search and a distinctive-quote search did not resolve the post. Raw Fox HTML contained no X/Twitter status permalink. Several search results instead concerned an unrelated November Diwali incident and were excluded.",
+    "date": "2026-12-07",
+    "dateNote": "Actual recovered full native statement matches the previously reported words; official X provider confirmsDecember7. Replace Dateunknown in place; exact time/displaytimezone unknown. Original postID extracted from actual publisher's rendered embed, not guessed or dated from articlepublication.",
     "kind": "statement",
     "actions": [
       "statement",
@@ -37,15 +37,19 @@
     ],
     "publicStatement": true,
     "title": "Reported call for justice and accountability",
-    "summary": "Fox News quotes Jayapal describing Liang's death as senseless violence, noting uncertainty about motive, and urging justice and accountability for his family and loved ones.",
-    "evidence": "reported",
+    "summary": "Jayapal's original statement expressed sympathy for Liang's loved ones and requested justice and accountability while noting uncertainty about motive. The recovered original matches the earlier specifically attributed reporting, which remains linked; this is one statement, not another response.",
+    "evidence": "primary",
     "sourceIds": [
-      "x-audit-aoc-fox-dec7"
+      "x-audit-aoc-fox-dec7",
+      "evening-jayapal-original-x",
+      "evening-jayapal-original-provider"
     ],
     "review": {
-      "checkedOn": "2026-12-07",
-      "reviewer": "Copilot-assisted finite-roster X audit; original/reporting evidence read; maintainer human review pending",
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted recovered original or additional source review; earlier evidence retained; maintainer review pending",
       "humanReviewed": false
-    }
+    },
+    "dateBasis": "source-date",
+    "originalUrl": "https://x.com/RepJayapal/status/2129995278765703308"
   }
 ]

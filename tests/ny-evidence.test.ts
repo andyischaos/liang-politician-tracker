@@ -117,17 +117,17 @@ describe("partial New York evidence checkpoint", () => {
       ).toBe(0);
     }
     const counts = statementCounts(dataset, emptyFilters);
-    expect(counts.NY).toBe(34);
+    expect(counts.NY).toBe(36);
     expect(counts.CA).toBe(4);
     expect(Object.values(counts).reduce((sum, count) => sum + count, 0)).toBe(
-      48,
+      51,
     );
     const totals = summarize(dataset);
-    expect(totals.people).toBe(59);
-    expect(totals.documented).toBe(50);
+    expect(totals.people).toBe(63);
+    expect(totals.documented).toBe(54);
     expect(totals.unresearched).toBe(0);
     expect(totals.researchIncomplete).toBe(9);
-    expect(totals.events).toBe(94);
+    expect(totals.events).toBe(108);
   });
 });
 
@@ -361,9 +361,9 @@ describe("completed bounded New York evidence batch", () => {
             dataset,
           ).map((person) => person.id),
         ).toEqual(expect.arrayContaining(batch.updatedMarkerIds));
-        expect(dataset.events).toHaveLength(94);
-        expect(summarize(dataset).people).toBe(59);
-        expect(statementCounts(dataset, emptyFilters).NY).toBe(34);
+        expect(dataset.events).toHaveLength(108);
+        expect(summarize(dataset).people).toBe(63);
+        expect(statementCounts(dataset, emptyFilters).NY).toBe(36);
       });
       it("records Chan's explicit self-identification without adding a release as a Liang response or particular ancestry", () => {
         const person = dataset.people.find(
@@ -486,11 +486,11 @@ describe("final bounded respondent biography review", () => {
       ),
     ).toHaveLength(27);
     expect(summarize(dataset)).toMatchObject({
-      people: 59,
-      documented: 50,
-      events: 94,
+      people: 63,
+      documented: 54,
+      events: 108,
     });
-    expect(statementCounts(dataset, emptyFilters).NY).toBe(34);
+    expect(statementCounts(dataset, emptyFilters).NY).toBe(36);
   });
   it("records completion of the finite review without duplicating the earlier checkpoint or claiming human approval", () => {
     const batch = dataset.meta.biographyBatches!.find(

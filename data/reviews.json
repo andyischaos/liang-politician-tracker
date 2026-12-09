@@ -4584,5 +4584,697 @@
     "notes": "The recorded timestamp is this selected-source integration checkpoint's compilation cutoff, not an invented exact time for every source visit. New York calendar dates are used for source-check dates; the cutoff is retained as its actual UTC instant. Human source review remains pending. Earlier reviews, all unrelated profiles and the single admitted Ted Lieu overlay are unchanged.",
     "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
     "humanReviewed": false
+  },
+  {
+    "id": "evening-checkpoint-2-bernie-moreno-2026-12-08",
+    "personId": "bernie-moreno",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-09T01:00:56.804Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Second partial evening evidence checkpoint: only the listed original statements, exact native records, current-office/account links and specifically attributed reports were checked for these resolved records. Nationwide discovery and the separate pinned-roster evening review continue; no completed full-platform, full-national or all-state review is claimed.",
+    "queries": [],
+    "discovery": "Followed the exact supplied original, official and reporting URLs and read the actual relevant material. Recovered originals upgrade matching stable records; same-author threads and crossposts are not added as duplicate responses. No unperformed query or full media review is invented.",
+    "checkedUrls": [
+      "https://x.com/berniemoreno/status/2130299096254619650",
+      "https://www.foxnews.com/politics/newsom-draws-criticism-addressing-nyc-chefs-murder-13-days-after-brutal-subway-beating",
+      "https://www.moreno.senate.gov/about/",
+      "https://www.moreno.senate.gov/"
+    ],
+    "visits": [
+      {
+        "url": "https://x.com/berniemoreno/status/2130299096254619650",
+        "access": "The actual full authored case commentary and quoted Senate-announcement context were read. Native and provider displays support December 8, not a verified exact clock/timezone. Partisan, motive and timing assertions remain Moreno's views."
+      },
+      {
+        "url": "https://www.foxnews.com/politics/newsom-draws-criticism-addressing-nyc-chefs-murder-13-days-after-brutal-subway-beating",
+        "access": "The full article specifically quotes Newsom's statement, dates it Tuesday, December 8 and says his office directed the reporter to it. The original permalink and event clock were not recovered. Article publication is not statement time, and editorial criticism or others' replies are not adopted."
+      },
+      {
+        "url": "https://www.moreno.senate.gov/about/",
+        "access": "The current official Senate biography and homepage confirm Moreno's Ohio Senate office and directly link berniemoreno on X."
+      },
+      {
+        "url": "https://www.moreno.senate.gov/",
+        "access": "Actual government homepage directly authenticates the original X account."
+      }
+    ],
+    "sourceIds": [
+      "evening-moreno-case-quote-post",
+      "evening-fox-newsom-responses",
+      "evening-moreno-office"
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "This is a selected positive-evidence checkpoint, not exhaustive account, media, nationwide or cross-platform coverage.",
+      "Unheard video/audio, uncertain interview dates, exact deployment timing, passed budgets/laws and visa issuance or arrival are not inferred from captions, reported requests or publication dates."
+    ],
+    "notes": "The timestamp is this selected-source compilation cutoff, not every request time. Source-check dates use New York calendar days and are separate from response dates. Existing responses, source history, optional display choices and the single admitted Ted Lieu overlay are preserved. Assisted source reading is not independent human approval and did not access the private inbox.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "evening-checkpoint-2-sean-teare-2026-12-08",
+    "personId": "sean-teare",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-09T01:00:56.804Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Second partial evening evidence checkpoint: only the listed original statements, exact native records, current-office/account links and specifically attributed reports were checked for these resolved records. Nationwide discovery and the separate pinned-roster evening review continue; no completed full-platform, full-national or all-state review is claimed.",
+    "queries": [],
+    "discovery": "Followed the exact supplied original, official and reporting URLs and read the actual relevant material. Recovered originals upgrade matching stable records; same-author threads and crossposts are not added as duplicate responses. No unperformed query or full media review is invented.",
+    "checkedUrls": [
+      "https://www.chron.com/news/article/nyc-subway-attack-jacky-liang-texas-22570864.php",
+      "https://dao.harriscountytx.gov/"
+    ],
+    "visits": [
+      {
+        "url": "https://www.chron.com/news/article/nyc-subway-attack-jacky-liang-texas-22570864.php",
+        "access": "The actual ordinary-browser article body and byline were read after static retrieval exposed only a loading notice. Chron reports Wu hosted a nationwide case-focused virtual town hall Monday evening. This corroborates the hosting, not a verified list of participants, their speeches or completed policy actions."
+      },
+      {
+        "url": "https://dao.harriscountytx.gov/",
+        "access": "The current official Harris County homepage identifies District Attorney Sean Teare and dated December 7 office news. This is the Texas county office, not Brooklyn's prosecutor."
+      }
+    ],
+    "sourceIds": [
+      "evening-chron-texas-townhall",
+      "evening-teare-office"
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "This is a selected positive-evidence checkpoint, not exhaustive account, media, nationwide or cross-platform coverage.",
+      "Unheard video/audio, uncertain interview dates, exact deployment timing, passed budgets/laws and visa issuance or arrival are not inferred from captions, reported requests or publication dates."
+    ],
+    "notes": "The timestamp is this selected-source compilation cutoff, not every request time. Source-check dates use New York calendar days and are separate from response dates. Existing responses, source history, optional display choices and the single admitted Ted Lieu overlay are preserved. Assisted source reading is not independent human approval and did not access the private inbox.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "evening-checkpoint-2-zohran-kwame-mamdani-2026-12-08",
+    "personId": "zohran-kwame-mamdani",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-09T01:00:56.804Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Second partial evening evidence checkpoint: only the listed original statements, exact native records, current-office/account links and specifically attributed reports were checked for these resolved records. Nationwide discovery and the separate pinned-roster evening review continue; no completed full-platform, full-national or all-state review is claimed.",
+    "queries": [],
+    "discovery": "Followed the exact supplied original, official and reporting URLs and read the actual relevant material. Recovered originals upgrade matching stable records; same-author threads and crossposts are not added as duplicate responses. No unperformed query or full media review is invented.",
+    "checkedUrls": [
+      "https://bsky.app/profile/mayor.nyc.gov/post/3n46dagmpdc2j",
+      "https://www.fox5ny.com/news/nypd-deploys-100-more-subway-officers-daily-national-guard-expands-after-deadly-brooklyn-attack",
+      "https://public.api.bsky.app/xrpc/app.bsky.feed.getPostThread?uri=at%3A%2F%2Fmayor.nyc.gov%2Fapp.bsky.feed.post%2F3n46dagmpdc2j&depth=5&parentHeight=0"
+    ],
+    "visits": [
+      {
+        "url": "https://bsky.app/profile/mayor.nyc.gov/post/3n46dagmpdc2j",
+        "access": "The actual native caption at 2026-12-08T17:01:56.935Z reports 100 additional officers following Liang's killing. This dates the mayor's statement, not deployment onset; FOX5 separately quotes NYPD's departmental confirmation."
+      },
+      {
+        "url": "https://www.fox5ny.com/news/nypd-deploys-100-more-subway-officers-daily-national-guard-expands-after-deadly-brooklyn-attack",
+        "access": "The full local report quotes NYPD's statement of 100 additional daily subway officers and Hochul's announced measures. Exact start, posts and duration are not supplied. Unrelated suspect/legal assertions are not adopted."
+      },
+      {
+        "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.getPostThread?uri=at%3A%2F%2Fmayor.nyc.gov%2Fapp.bsky.feed.post%2F3n46dagmpdc2j&depth=5&parentHeight=0",
+        "access": "Actual complete native authored root and any same-author continuations read; other authors' comments and unheard video content were excluded."
+      }
+    ],
+    "sourceIds": [
+      "evening-mayor-dec8-officers-statement",
+      "evening-fox5-dec8-subway-deployment"
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "This is a selected positive-evidence checkpoint, not exhaustive account, media, nationwide or cross-platform coverage.",
+      "Unheard video/audio, uncertain interview dates, exact deployment timing, passed budgets/laws and visa issuance or arrival are not inferred from captions, reported requests or publication dates."
+    ],
+    "notes": "The timestamp is this selected-source compilation cutoff, not every request time. Source-check dates use New York calendar days and are separate from response dates. Existing responses, source history, optional display choices and the single admitted Ted Lieu overlay are preserved. Assisted source reading is not independent human approval and did not access the private inbox.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "evening-checkpoint-2-julie-menin-2026-12-08",
+    "personId": "julie-menin",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-09T01:00:56.804Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Second partial evening evidence checkpoint: only the listed original statements, exact native records, current-office/account links and specifically attributed reports were checked for these resolved records. Nationwide discovery and the separate pinned-roster evening review continue; no completed full-platform, full-national or all-state review is claimed.",
+    "queries": [],
+    "discovery": "Followed the exact supplied original, official and reporting URLs and read the actual relevant material. Recovered originals upgrade matching stable records; same-author threads and crossposts are not added as duplicate responses. No unperformed query or full media review is invented.",
+    "checkedUrls": [
+      "https://www.instagram.com/speakermenin/p/Dgs9n2shZQE/"
+    ],
+    "visits": [
+      {
+        "url": "https://www.instagram.com/speakermenin/p/Dgs9n2shZQE/",
+        "access": "The full original December 8 caption links Menin's renewed request for 580 officers to Liang's rally and the upcoming budget cycle. It supports a request/commitment, not adopted funding, hiring or deployment."
+      }
+    ],
+    "sourceIds": [
+      "evening-menin-dec8-police-budget"
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "This is a selected positive-evidence checkpoint, not exhaustive account, media, nationwide or cross-platform coverage.",
+      "Unheard video/audio, uncertain interview dates, exact deployment timing, passed budgets/laws and visa issuance or arrival are not inferred from captions, reported requests or publication dates."
+    ],
+    "notes": "The timestamp is this selected-source compilation cutoff, not every request time. Source-check dates use New York calendar days and are separate from response dates. Existing responses, source history, optional display choices and the single admitted Ted Lieu overlay are preserved. Assisted source reading is not independent human approval and did not access the private inbox.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "evening-checkpoint-2-kathy-hochul-2026-12-08",
+    "personId": "kathy-hochul",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-09T01:00:56.804Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Second partial evening evidence checkpoint: only the listed original statements, exact native records, current-office/account links and specifically attributed reports were checked for these resolved records. Nationwide discovery and the separate pinned-roster evening review continue; no completed full-platform, full-national or all-state review is claimed.",
+    "queries": [],
+    "discovery": "Followed the exact supplied original, official and reporting URLs and read the actual relevant material. Recovered originals upgrade matching stable records; same-author threads and crossposts are not added as duplicate responses. No unperformed query or full media review is invented.",
+    "checkedUrls": [
+      "https://www.governor.ny.gov/news/video-audio-photos-rush-transcript-governor-hochul-makes-subway-safety-announcement",
+      "https://www.fox5ny.com/news/nypd-deploys-100-more-subway-officers-daily-national-guard-expands-after-deadly-brooklyn-attack"
+    ],
+    "visits": [
+      {
+        "url": "https://www.governor.ny.gov/news/video-audio-photos-rush-transcript-governor-hochul-makes-subway-safety-announcement",
+        "access": "The full dated official rush transcript names Liang and records Hochul's announced 35-station Guard expansion, direction to train 300 personnel and self-reported earlier family/community contact. No exact speech/contact time, completed training or independently verified implementation at every station is established."
+      },
+      {
+        "url": "https://www.fox5ny.com/news/nypd-deploys-100-more-subway-officers-daily-national-guard-expands-after-deadly-brooklyn-attack",
+        "access": "The full local report quotes NYPD's statement of 100 additional daily subway officers and Hochul's announced measures. Exact start, posts and duration are not supplied. Unrelated suspect/legal assertions are not adopted."
+      }
+    ],
+    "sourceIds": [
+      "evening-hochul-dec8-transcript",
+      "evening-fox5-dec8-subway-deployment"
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "This is a selected positive-evidence checkpoint, not exhaustive account, media, nationwide or cross-platform coverage.",
+      "Unheard video/audio, uncertain interview dates, exact deployment timing, passed budgets/laws and visa issuance or arrival are not inferred from captions, reported requests or publication dates."
+    ],
+    "notes": "The timestamp is this selected-source compilation cutoff, not every request time. Source-check dates use New York calendar days and are separate from response dates. Existing responses, source history, optional display choices and the single admitted Ted Lieu overlay are preserved. Assisted source reading is not independent human approval and did not access the private inbox.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "evening-checkpoint-2-eric-gonzalez-2026-12-08",
+    "personId": "eric-gonzalez",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-09T01:00:56.804Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Second partial evening evidence checkpoint: only the listed original statements, exact native records, current-office/account links and specifically attributed reports were checked for these resolved records. Nationwide discovery and the separate pinned-roster evening review continue; no completed full-platform, full-national or all-state review is claimed.",
+    "queries": [],
+    "discovery": "Followed the exact supplied original, official and reporting URLs and read the actual relevant material. Recovered originals upgrade matching stable records; same-author threads and crossposts are not added as duplicate responses. No unperformed query or full media review is invented.",
+    "checkedUrls": [
+      "https://bsky.social/xrpc/com.atproto.repo.getRecord?repo=did:plc:b4juaw7brawpedsx5jvsytnl&collection=app.bsky.feed.repost&rkey=3n46sqyne5u2c",
+      "https://bsky.app/profile/pbsnews.org/post/3n44nlxamy22y"
+    ],
+    "visits": [
+      {
+        "url": "https://bsky.social/xrpc/com.atproto.repo.getRecord?repo=did:plc:b4juaw7brawpedsx5jvsytnl&collection=app.bsky.feed.repost&rkey=3n46sqyne5u2c",
+        "access": "The actual public repost record establishes the office account's action at 2026-12-08T21:39:38.440Z. The matching feed corroborates actor and PBS subject; the later indexedAt and original PBS publication are not the action time. No authored DA words were added."
+      },
+      {
+        "url": "https://bsky.app/profile/pbsnews.org/post/3n44nlxamy22y",
+        "access": "The actual original PBS post and linked-report context were read from the matching public feed. Its December 7 New York publication is separate from the DA's December 8 amplification; no new indictment is inferred."
+      }
+    ],
+    "sourceIds": [
+      "evening-da-dec8-pbs-repost-record",
+      "evening-pbs-liang-indictment-post"
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "This is a selected positive-evidence checkpoint, not exhaustive account, media, nationwide or cross-platform coverage.",
+      "Unheard video/audio, uncertain interview dates, exact deployment timing, passed budgets/laws and visa issuance or arrival are not inferred from captions, reported requests or publication dates."
+    ],
+    "notes": "The timestamp is this selected-source compilation cutoff, not every request time. Source-check dates use New York calendar days and are separate from response dates. Existing responses, source history, optional display choices and the single admitted Ted Lieu overlay are preserved. Assisted source reading is not independent human approval and did not access the private inbox.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "evening-checkpoint-2-andy-kim-2026-12-08",
+    "personId": "andy-kim",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-09T01:00:56.804Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Second partial evening evidence checkpoint: only the listed original statements, exact native records, current-office/account links and specifically attributed reports were checked for these resolved records. Nationwide discovery and the separate pinned-roster evening review continue; no completed full-platform, full-national or all-state review is claimed.",
+    "queries": [],
+    "discovery": "Followed the exact supplied original, official and reporting URLs and read the actual relevant material. Recovered originals upgrade matching stable records; same-author threads and crossposts are not added as duplicate responses. No unperformed query or full media review is invented.",
+    "checkedUrls": [
+      "https://bsky.app/profile/kim.senate.gov/post/3n46fnzzhdc2a",
+      "https://public.api.bsky.app/xrpc/app.bsky.feed.getPostThread?uri=at%3A%2F%2Fkim.senate.gov%2Fapp.bsky.feed.post%2F3n46fnzzhdc2a&depth=5&parentHeight=0"
+    ],
+    "visits": [
+      {
+        "url": "https://bsky.app/profile/kim.senate.gov/post/3n46fnzzhdc2a",
+        "access": "The complete original native caption at 2026-12-08T17:45:20.970Z honors Liang and expresses solidarity. The attached video's full audio/content was not reviewed or transcribed, and no additional action is inferred."
+      },
+      {
+        "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.getPostThread?uri=at%3A%2F%2Fkim.senate.gov%2Fapp.bsky.feed.post%2F3n46fnzzhdc2a&depth=5&parentHeight=0",
+        "access": "Actual complete native authored root and any same-author continuations read; other authors' comments and unheard video content were excluded."
+      }
+    ],
+    "sourceIds": [
+      "evening-kim-dec8-solidarity-caption"
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "This is a selected positive-evidence checkpoint, not exhaustive account, media, nationwide or cross-platform coverage.",
+      "Unheard video/audio, uncertain interview dates, exact deployment timing, passed budgets/laws and visa issuance or arrival are not inferred from captions, reported requests or publication dates."
+    ],
+    "notes": "The timestamp is this selected-source compilation cutoff, not every request time. Source-check dates use New York calendar days and are separate from response dates. Existing responses, source history, optional display choices and the single admitted Ted Lieu overlay are preserved. Assisted source reading is not independent human approval and did not access the private inbox.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "evening-checkpoint-2-stephen-t-chan-2026-12-08",
+    "personId": "stephen-t-chan",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-09T01:00:56.804Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Second partial evening evidence checkpoint: only the listed original statements, exact native records, current-office/account links and specifically attributed reports were checked for these resolved records. Nationwide discovery and the separate pinned-roster evening review continue; no completed full-platform, full-national or all-state review is claimed.",
+    "queries": [],
+    "discovery": "Followed the exact supplied original, official and reporting URLs and read the actual relevant material. Recovered originals upgrade matching stable records; same-author threads and crossposts are not added as duplicate responses. No unperformed query or full media review is invented.",
+    "checkedUrls": [
+      "https://flvoicenews.com/ny-sen-steven-chan-warns-florida-nyc-subway-killing-exposes-dangers-of-soft-on-crime-policies/",
+      "https://www.youtube.com/live/Xym8dy2FhY0?t=8141"
+    ],
+    "visits": [
+      {
+        "url": "https://flvoicenews.com/ny-sen-steven-chan-warns-florida-nyc-subway-killing-exposes-dangers-of-soft-on-crime-policies/",
+        "access": "The full report specifically quotes Chan's case interview with Drew Steele and links the original broadcast. Interview words remain attributed reporting because the full audio was not reviewed. Legal, partisan and causal assertions are views, not findings or proof a new bill amendment passed."
+      },
+      {
+        "url": "https://www.youtube.com/live/Xym8dy2FhY0?t=8141",
+        "access": "The ordinary original public page exposes December 7 broadcast metadata, and the linked broadcaster clip is provider-dated December 7. The reported interview position is not independently converted into an exact wall clock. Full interview audio was not reviewed."
+      }
+    ],
+    "sourceIds": [
+      "evening-chan-florida-radio-report",
+      "evening-chan-radio-original-broadcast"
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "This is a selected positive-evidence checkpoint, not exhaustive account, media, nationwide or cross-platform coverage.",
+      "Unheard video/audio, uncertain interview dates, exact deployment timing, passed budgets/laws and visa issuance or arrival are not inferred from captions, reported requests or publication dates."
+    ],
+    "notes": "The timestamp is this selected-source compilation cutoff, not every request time. Source-check dates use New York calendar days and are separate from response dates. Existing responses, source history, optional display choices and the single admitted Ted Lieu overlay are preserved. Assisted source reading is not independent human approval and did not access the private inbox.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "evening-checkpoint-2-susan-zhuang-2026-12-08",
+    "personId": "susan-zhuang",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-09T01:00:56.804Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Second partial evening evidence checkpoint: only the listed original statements, exact native records, current-office/account links and specifically attributed reports were checked for these resolved records. Nationwide discovery and the separate pinned-roster evening review continue; no completed full-platform, full-national or all-state review is claimed.",
+    "queries": [],
+    "discovery": "Followed the exact supplied original, official and reporting URLs and read the actual relevant material. Recovered originals upgrade matching stable records; same-author threads and crossposts are not added as duplicate responses. No unperformed query or full media review is invented.",
+    "checkedUrls": [
+      "https://www.instagram.com/commonthreadspod/reel/DgqcGcTJB4r/",
+      "https://www.yahoo.com/news/us/articles/anger-defiance-over-murder-chinese-193628278.html",
+      "https://vinnews.com/2026/12/08/nyc-councilwoman-blasts-mamdani-following-brutal-subway-killing-we-will-not-be-silent/"
+    ],
+    "visits": [
+      {
+        "url": "https://www.instagram.com/commonthreadspod/reel/DgqcGcTJB4r/",
+        "access": "The actual original caption explicitly says the conversation was recorded November 30 after Zhuang's morning hospital visit. It corroborates that existing visit, not another December 7 visit or a detailed statement inferred from unheard podcast audio."
+      },
+      {
+        "url": "https://www.yahoo.com/news/us/articles/anger-defiance-over-murder-chinese-193628278.html",
+        "access": "The full AFP article explicitly attributes the interview to Tuesday, December 8. Its publication time is not the interview instant; quoted safety and accountability demands are not completed policies."
+      },
+      {
+        "url": "https://vinnews.com/2026/12/08/nyc-councilwoman-blasts-mamdani-following-brutal-subway-killing-we-will-not-be-silent/",
+        "access": "The full interviewer's account identifies the separate Viktor Frankl Podcast conversation and quotes Zhuang's safety/accountability views. The conversation date is not stated, so the response remains undated. No full audio/transcript review is claimed."
+      }
+    ],
+    "sourceIds": [
+      "evening-commonthreads-zhuang-hospital-corroboration",
+      "evening-zhuang-afp-dec8-interview",
+      "evening-zhuang-viktor-frankl-interview"
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "This is a selected positive-evidence checkpoint, not exhaustive account, media, nationwide or cross-platform coverage.",
+      "Unheard video/audio, uncertain interview dates, exact deployment timing, passed budgets/laws and visa issuance or arrival are not inferred from captions, reported requests or publication dates."
+    ],
+    "notes": "The timestamp is this selected-source compilation cutoff, not every request time. Source-check dates use New York calendar days and are separate from response dates. Existing responses, source history, optional display choices and the single admitted Ted Lieu overlay are preserved. Assisted source reading is not independent human approval and did not access the private inbox.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "evening-checkpoint-2-brad-lander-2026-12-08",
+    "personId": "brad-lander",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-09T01:00:56.804Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Second partial evening evidence checkpoint: only the listed original statements, exact native records, current-office/account links and specifically attributed reports were checked for these resolved records. Nationwide discovery and the separate pinned-roster evening review continue; no completed full-platform, full-national or all-state review is claimed.",
+    "queries": [],
+    "discovery": "Followed the exact supplied original, official and reporting URLs and read the actual relevant material. Recovered originals upgrade matching stable records; same-author threads and crossposts are not added as duplicate responses. No unperformed query or full media review is invented.",
+    "checkedUrls": [
+      "https://bsky.app/profile/bradlander.bsky.social/post/3n3usad7lhc2h",
+      "https://bsky.app/profile/bradlander.bsky.social/post/3n3xcsb2slc2i",
+      "https://blog.aabany.org/2026/12/07/aabany-joins-thousands-in-honoring-jie-cai-jacky-liang-and-rallying-against-anti-asian-violence/",
+      "https://www.foxnews.com/politics/ny-dem-who-backed-defunding-police-calls-criticism-sickness-after-chefs-killing",
+      "https://www.bradlanderforcongress.com/",
+      "https://x.com/bradlander",
+      "https://public.api.bsky.app/xrpc/app.bsky.feed.getPostThread?uri=at%3A%2F%2Fbradlander.bsky.social%2Fapp.bsky.feed.post%2F3n3usad7lhc2h&depth=5&parentHeight=0",
+      "https://public.api.bsky.app/xrpc/app.bsky.feed.getPostThread?uri=at%3A%2F%2Fbradlander.bsky.social%2Fapp.bsky.feed.post%2F3n3xcsb2slc2i&depth=5&parentHeight=0"
+    ],
+    "visits": [
+      {
+        "url": "https://bsky.app/profile/bradlander.bsky.social/post/3n3usad7lhc2h",
+        "access": "The full campaign-linked native root and same-author continuation were read. Creation at 2026-12-04T22:03:42.103Z dates condolences and an invitation for the next day's rally, not attendance at an already-held event."
+      },
+      {
+        "url": "https://bsky.app/profile/bradlander.bsky.social/post/3n3xcsb2slc2i",
+        "access": "The full native root and two same-author continuations were read as one authored statement at 2026-12-05T22:05:23.168Z. AABANY separately corroborates attendance. Full video audio was not reviewed or used for additional words."
+      },
+      {
+        "url": "https://blog.aabany.org/2026/12/07/aabany-joins-thousands-in-honoring-jie-cai-jacky-liang-and-rallying-against-anti-asian-violence/",
+        "access": "The full participating-organization report explicitly dates the rally December 5, identifies Zhuang as organizer and names Menin, Meng, Williams, Liu and Larry He as attendees. It corroborates existing participation, not extra events, additional speeches or co-organizing by every attendee."
+      },
+      {
+        "url": "https://www.foxnews.com/politics/ny-dem-who-backed-defunding-police-calls-criticism-sickness-after-chefs-killing",
+        "access": "The full report specifically quotes Lander, Fine and Paladino. Interview dates are unstated; Fine/Paladino may be further excerpts from existing conversations and are merged conservatively. Reporting and current authored role identification support Lander's representative-elect status, not seated membership."
+      },
+      {
+        "url": "https://www.bradlanderforcongress.com/",
+        "access": "The actual political website authenticates bradlander on X and bradlander.bsky.social. Its stale campaign wording alone is not election-result evidence; current authored role identification and independent reporting support representative-elect status."
+      },
+      {
+        "url": "https://x.com/bradlander",
+        "access": "The campaign-linked native profile explicitly identifies Lander as Congressmember-Elect for NY-10. Independent current reporting and AABANY likewise describe representative-elect status. It does not establish seated House membership, current comptrollership or certification details."
+      },
+      {
+        "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.getPostThread?uri=at%3A%2F%2Fbradlander.bsky.social%2Fapp.bsky.feed.post%2F3n3usad7lhc2h&depth=5&parentHeight=0",
+        "access": "Actual complete native authored root and any same-author continuations read; other authors' comments and unheard video content were excluded."
+      },
+      {
+        "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.getPostThread?uri=at%3A%2F%2Fbradlander.bsky.social%2Fapp.bsky.feed.post%2F3n3xcsb2slc2i&depth=5&parentHeight=0",
+        "access": "Actual complete native authored root and any same-author continuations read; other authors' comments and unheard video content were excluded."
+      }
+    ],
+    "sourceIds": [
+      "evening-lander-dec4-native",
+      "evening-lander-dec5-native-thread",
+      "update-dec8-aabany-rally-report",
+      "evening-fox-dec8-policy-interviews",
+      "evening-lander-campaign",
+      "evening-lander-current-account"
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "This is a selected positive-evidence checkpoint, not exhaustive account, media, nationwide or cross-platform coverage.",
+      "Unheard video/audio, uncertain interview dates, exact deployment timing, passed budgets/laws and visa issuance or arrival are not inferred from captions, reported requests or publication dates.",
+      "Representative-elect status is explicitly self-identified and independently reported, not seated House membership or an asserted certification date."
+    ],
+    "notes": "The timestamp is this selected-source compilation cutoff, not every request time. Source-check dates use New York calendar days and are separate from response dates. Existing responses, source history, optional display choices and the single admitted Ted Lieu overlay are preserved. Assisted source reading is not independent human approval and did not access the private inbox.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "evening-checkpoint-2-mercedes-narcisse-2026-12-08",
+    "personId": "mercedes-narcisse",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-09T01:00:56.804Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Second partial evening evidence checkpoint: only the listed original statements, exact native records, current-office/account links and specifically attributed reports were checked for these resolved records. Nationwide discovery and the separate pinned-roster evening review continue; no completed full-platform, full-national or all-state review is claimed.",
+    "queries": [],
+    "discovery": "Followed the exact supplied original, official and reporting URLs and read the actual relevant material. Recovered originals upgrade matching stable records; same-author threads and crossposts are not added as duplicate responses. No unperformed query or full media review is invented.",
+    "checkedUrls": [
+      "https://www.instagram.com/mercedesnarcisse/p/DglXG6xEdB4/",
+      "https://blog.aabany.org/2026/12/07/aabany-joins-thousands-in-honoring-jie-cai-jacky-liang-and-rallying-against-anti-asian-violence/",
+      "https://council.nyc.gov/mercedes-narcisse/",
+      "https://www.ballotready.org/people/mercedes-narcisse",
+      "https://www.instagram.com/mercedesnarcisse/"
+    ],
+    "visits": [
+      {
+        "url": "https://www.instagram.com/mercedesnarcisse/p/DglXG6xEdB4/",
+        "access": "The complete original December 5 caption explicitly says Narcisse marched that day for Liang and that he died the day before. AABANY independently reports December 5 attendance. The unrelated December 4 image is not used as case evidence."
+      },
+      {
+        "url": "https://blog.aabany.org/2026/12/07/aabany-joins-thousands-in-honoring-jie-cai-jacky-liang-and-rallying-against-anti-asian-violence/",
+        "access": "The full participating-organization report explicitly dates the rally December 5, identifies Zhuang as organizer and names Menin, Meng, Williams, Liu and Larry He as attendees. It corroborates existing participation, not extra events, additional speeches or co-organizing by every attendee."
+      },
+      {
+        "url": "https://council.nyc.gov/mercedes-narcisse/",
+        "access": "The current official biography confirms Brooklyn Council District 46 and the term beginning January 1, 2026. A matching voter-guide record links her exact Instagram account, which identifies the same office."
+      },
+      {
+        "url": "https://www.ballotready.org/people/mercedes-narcisse",
+        "access": "The actual relevant office record links the exact Instagram account, crossmatched to the current official District 46 biography."
+      },
+      {
+        "url": "https://www.instagram.com/mercedesnarcisse/",
+        "access": "Actual native profile identifies Councilwoman Mercedes Narcisse, Brooklyn District 46."
+      }
+    ],
+    "sourceIds": [
+      "evening-narcisse-dec5-march-post",
+      "update-dec8-aabany-rally-report",
+      "evening-narcisse-office"
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "This is a selected positive-evidence checkpoint, not exhaustive account, media, nationwide or cross-platform coverage.",
+      "Unheard video/audio, uncertain interview dates, exact deployment timing, passed budgets/laws and visa issuance or arrival are not inferred from captions, reported requests or publication dates."
+    ],
+    "notes": "The timestamp is this selected-source compilation cutoff, not every request time. Source-check dates use New York calendar days and are separate from response dates. Existing responses, source history, optional display choices and the single admitted Ted Lieu overlay are preserved. Assisted source reading is not independent human approval and did not access the private inbox.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "evening-checkpoint-2-pramila-jayapal-2026-12-08",
+    "personId": "pramila-jayapal",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-09T01:00:56.804Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Second partial evening evidence checkpoint: only the listed original statements, exact native records, current-office/account links and specifically attributed reports were checked for these resolved records. Nationwide discovery and the separate pinned-roster evening review continue; no completed full-platform, full-national or all-state review is claimed.",
+    "queries": [],
+    "discovery": "Followed the exact supplied original, official and reporting URLs and read the actual relevant material. Recovered originals upgrade matching stable records; same-author threads and crossposts are not added as duplicate responses. No unperformed query or full media review is invented.",
+    "checkedUrls": [
+      "https://x.com/RepJayapal/status/2129995278765703308",
+      "https://publish.x.com/oembed?url=https%3A%2F%2Fx.com%2FRepJayapal%2Fstatus%2F2129995278765703308&omit_script=true",
+      "https://jayapal.house.gov/"
+    ],
+    "visits": [
+      {
+        "url": "https://x.com/RepJayapal/status/2129995278765703308",
+        "access": "The recovered complete original matches the previously reported words. Her current official House homepage links RepJayapal, and the actual provider supports December 7. This resolves the existing undated record in place without inventing exact time/display timezone."
+      },
+      {
+        "url": "https://publish.x.com/oembed?url=https%3A%2F%2Fx.com%2FRepJayapal%2Fstatus%2F2129995278765703308&omit_script=true",
+        "access": "The actual provider identifies the exact Jayapal original and December 7 calendar date; the day does not come from a news article's publication time."
+      },
+      {
+        "url": "https://jayapal.house.gov/",
+        "access": "Actual current House homepage directly links RepJayapal on X."
+      }
+    ],
+    "sourceIds": [
+      "evening-jayapal-original-x",
+      "evening-jayapal-original-provider"
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "This is a selected positive-evidence checkpoint, not exhaustive account, media, nationwide or cross-platform coverage.",
+      "Unheard video/audio, uncertain interview dates, exact deployment timing, passed budgets/laws and visa issuance or arrival are not inferred from captions, reported requests or publication dates."
+    ],
+    "notes": "The timestamp is this selected-source compilation cutoff, not every request time. Source-check dates use New York calendar days and are separate from response dates. Existing responses, source history, optional display choices and the single admitted Ted Lieu overlay are preserved. Assisted source reading is not independent human approval and did not access the private inbox.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "evening-checkpoint-2-mazie-hirono-2026-12-08",
+    "personId": "mazie-hirono",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-09T01:00:56.804Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Second partial evening evidence checkpoint: only the listed original statements, exact native records, current-office/account links and specifically attributed reports were checked for these resolved records. Nationwide discovery and the separate pinned-roster evening review continue; no completed full-platform, full-national or all-state review is claimed.",
+    "queries": [],
+    "discovery": "Followed the exact supplied original, official and reporting URLs and read the actual relevant material. Recovered originals upgrade matching stable records; same-author threads and crossposts are not added as duplicate responses. No unperformed query or full media review is invented.",
+    "checkedUrls": [
+      "https://x.com/maziehirono/status/2130025529470259651",
+      "https://www.hirono.senate.gov/"
+    ],
+    "visits": [
+      {
+        "url": "https://x.com/maziehirono/status/2130025529470259651",
+        "access": "The full original authored quote-post and provider date were read and match the existing December 7 Instagram statement. Quote-post form is supported, not another response or transferred words from the quoted non-politician."
+      },
+      {
+        "url": "https://www.hirono.senate.gov/",
+        "access": "Actual current Senate homepage directly links maziehirono on X."
+      }
+    ],
+    "sourceIds": [
+      "evening-hirono-original-x"
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "This is a selected positive-evidence checkpoint, not exhaustive account, media, nationwide or cross-platform coverage.",
+      "Unheard video/audio, uncertain interview dates, exact deployment timing, passed budgets/laws and visa issuance or arrival are not inferred from captions, reported requests or publication dates."
+    ],
+    "notes": "The timestamp is this selected-source compilation cutoff, not every request time. Source-check dates use New York calendar days and are separate from response dates. Existing responses, source history, optional display choices and the single admitted Ted Lieu overlay are preserved. Assisted source reading is not independent human approval and did not access the private inbox.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "evening-checkpoint-2-vickie-paladino-2026-12-08",
+    "personId": "vickie-paladino",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-09T01:00:56.804Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Second partial evening evidence checkpoint: only the listed original statements, exact native records, current-office/account links and specifically attributed reports were checked for these resolved records. Nationwide discovery and the separate pinned-roster evening review continue; no completed full-platform, full-national or all-state review is claimed.",
+    "queries": [],
+    "discovery": "Followed the exact supplied original, official and reporting URLs and read the actual relevant material. Recovered originals upgrade matching stable records; same-author threads and crossposts are not added as duplicate responses. No unperformed query or full media review is invented.",
+    "checkedUrls": [
+      "https://www.foxnews.com/politics/ny-dem-who-backed-defunding-police-calls-criticism-sickness-after-chefs-killing"
+    ],
+    "visits": [
+      {
+        "url": "https://www.foxnews.com/politics/ny-dem-who-backed-defunding-police-calls-criticism-sickness-after-chefs-killing",
+        "access": "The full report specifically quotes Lander, Fine and Paladino. Interview dates are unstated; Fine/Paladino may be further excerpts from existing conversations and are merged conservatively. Reporting and current authored role identification support Lander's representative-elect status, not seated membership."
+      }
+    ],
+    "sourceIds": [
+      "evening-fox-dec8-policy-interviews"
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "This is a selected positive-evidence checkpoint, not exhaustive account, media, nationwide or cross-platform coverage.",
+      "Unheard video/audio, uncertain interview dates, exact deployment timing, passed budgets/laws and visa issuance or arrival are not inferred from captions, reported requests or publication dates."
+    ],
+    "notes": "The timestamp is this selected-source compilation cutoff, not every request time. Source-check dates use New York calendar days and are separate from response dates. Existing responses, source history, optional display choices and the single admitted Ted Lieu overlay are preserved. Assisted source reading is not independent human approval and did not access the private inbox.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "evening-checkpoint-2-randy-fine-2026-12-08",
+    "personId": "randy-fine",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-09T01:00:56.804Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Second partial evening evidence checkpoint: only the listed original statements, exact native records, current-office/account links and specifically attributed reports were checked for these resolved records. Nationwide discovery and the separate pinned-roster evening review continue; no completed full-platform, full-national or all-state review is claimed.",
+    "queries": [],
+    "discovery": "Followed the exact supplied original, official and reporting URLs and read the actual relevant material. Recovered originals upgrade matching stable records; same-author threads and crossposts are not added as duplicate responses. No unperformed query or full media review is invented.",
+    "checkedUrls": [
+      "https://www.foxnews.com/politics/ny-dem-who-backed-defunding-police-calls-criticism-sickness-after-chefs-killing"
+    ],
+    "visits": [
+      {
+        "url": "https://www.foxnews.com/politics/ny-dem-who-backed-defunding-police-calls-criticism-sickness-after-chefs-killing",
+        "access": "The full report specifically quotes Lander, Fine and Paladino. Interview dates are unstated; Fine/Paladino may be further excerpts from existing conversations and are merged conservatively. Reporting and current authored role identification support Lander's representative-elect status, not seated membership."
+      }
+    ],
+    "sourceIds": [
+      "evening-fox-dec8-policy-interviews"
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "This is a selected positive-evidence checkpoint, not exhaustive account, media, nationwide or cross-platform coverage.",
+      "Unheard video/audio, uncertain interview dates, exact deployment timing, passed budgets/laws and visa issuance or arrival are not inferred from captions, reported requests or publication dates."
+    ],
+    "notes": "The timestamp is this selected-source compilation cutoff, not every request time. Source-check dates use New York calendar days and are separate from response dates. Existing responses, source history, optional display choices and the single admitted Ted Lieu overlay are preserved. Assisted source reading is not independent human approval and did not access the private inbox.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "evening-checkpoint-2-gene-wu-2026-12-08",
+    "personId": "gene-wu",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-09T01:00:56.804Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Second partial evening evidence checkpoint: only the listed original statements, exact native records, current-office/account links and specifically attributed reports were checked for these resolved records. Nationwide discovery and the separate pinned-roster evening review continue; no completed full-platform, full-national or all-state review is claimed.",
+    "queries": [],
+    "discovery": "Followed the exact supplied original, official and reporting URLs and read the actual relevant material. Recovered originals upgrade matching stable records; same-author threads and crossposts are not added as duplicate responses. No unperformed query or full media review is invented.",
+    "checkedUrls": [
+      "https://www.chron.com/news/article/nyc-subway-attack-jacky-liang-texas-22570864.php"
+    ],
+    "visits": [
+      {
+        "url": "https://www.chron.com/news/article/nyc-subway-attack-jacky-liang-texas-22570864.php",
+        "access": "The actual ordinary-browser article body and byline were read after static retrieval exposed only a loading notice. Chron reports Wu hosted a nationwide case-focused virtual town hall Monday evening. This corroborates the hosting, not a verified list of participants, their speeches or completed policy actions."
+      }
+    ],
+    "sourceIds": [
+      "evening-chron-texas-townhall"
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "This is a selected positive-evidence checkpoint, not exhaustive account, media, nationwide or cross-platform coverage.",
+      "Unheard video/audio, uncertain interview dates, exact deployment timing, passed budgets/laws and visa issuance or arrival are not inferred from captions, reported requests or publication dates."
+    ],
+    "notes": "The timestamp is this selected-source compilation cutoff, not every request time. Source-check dates use New York calendar days and are separate from response dates. Existing responses, source history, optional display choices and the single admitted Ted Lieu overlay are preserved. Assisted source reading is not independent human approval and did not access the private inbox.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "evening-checkpoint-2-gavin-newsom-2026-12-08",
+    "personId": "gavin-newsom",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-09T01:00:56.804Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Second partial evening evidence checkpoint: only the listed original statements, exact native records, current-office/account links and specifically attributed reports were checked for these resolved records. Nationwide discovery and the separate pinned-roster evening review continue; no completed full-platform, full-national or all-state review is claimed.",
+    "queries": [],
+    "discovery": "Followed the exact supplied original, official and reporting URLs and read the actual relevant material. Recovered originals upgrade matching stable records; same-author threads and crossposts are not added as duplicate responses. No unperformed query or full media review is invented.",
+    "checkedUrls": [
+      "https://www.foxnews.com/politics/newsom-draws-criticism-addressing-nyc-chefs-murder-13-days-after-brutal-subway-beating",
+      "https://x.com/CAgovernor/status/2130349543925686439",
+      "https://publish.x.com/oembed?url=https%3A%2F%2Fx.com%2FCAgovernor%2Fstatus%2F2130349543925686439&omit_script=true",
+      "https://www.gov.ca.gov/"
+    ],
+    "visits": [
+      {
+        "url": "https://www.foxnews.com/politics/newsom-draws-criticism-addressing-nyc-chefs-murder-13-days-after-brutal-subway-beating",
+        "access": "The full article specifically quotes Newsom's statement, dates it Tuesday, December 8 and says his office directed the reporter to it. The original permalink and event clock were not recovered. Article publication is not statement time, and editorial criticism or others' replies are not adopted."
+      },
+      {
+        "url": "https://x.com/CAgovernor/status/2130349543925686439",
+        "access": "The full original authored text was read from the exact account linked by California's current government homepage. The provider corroborates December 8; exact publication time/display timezone remain unknown. This upgrades the existing reported record rather than adding a second response."
+      },
+      {
+        "url": "https://publish.x.com/oembed?url=https%3A%2F%2Fx.com%2FCAgovernor%2Fstatus%2F2130349543925686439&omit_script=true",
+        "access": "The actual X provider response identifies the governor, exact original text and December 8 calendar day, without a verified publication instant."
+      },
+      {
+        "url": "https://www.gov.ca.gov/",
+        "access": "Actual current government homepage directly links cagovernor on X."
+      }
+    ],
+    "sourceIds": [
+      "evening-fox-newsom-responses",
+      "evening-newsom-original-x",
+      "evening-newsom-original-provider"
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "This is a selected positive-evidence checkpoint, not exhaustive account, media, nationwide or cross-platform coverage.",
+      "Unheard video/audio, uncertain interview dates, exact deployment timing, passed budgets/laws and visa issuance or arrival are not inferred from captions, reported requests or publication dates."
+    ],
+    "notes": "The timestamp is this selected-source compilation cutoff, not every request time. Source-check dates use New York calendar days and are separate from response dates. Existing responses, source history, optional display choices and the single admitted Ted Lieu overlay are preserved. Assisted source reading is not independent human approval and did not access the private inbox.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
   }
 ]

@@ -62,7 +62,7 @@ for (const width of [360, 390, 1280]) {
     ).toBe(true);
     await page.getByRole("link", { name: "Andy Kim", exact: true }).click();
     await expect(
-      page.getByRole("dialog").locator(".event-timing-note"),
+      page.getByRole("dialog").locator(".event-timing-note").first(),
     ).toContainText("Same day as Liang’s death");
   });
 }
@@ -160,7 +160,7 @@ for (const width of [390, 1280]) {
         query: "Susan Zhuang",
         delay: "4 days before Liang’s death",
         date: "Nov 30, 2026",
-        entries: 7,
+        entries: 9,
       },
       {
         query: "Hakeem Jeffries",

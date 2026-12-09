@@ -558,7 +558,7 @@ test("final New York evidence keeps unknown dates, precise local times and incom
       .locator('path[aria-label^="Select New York"]'),
   ).toHaveAttribute(
     "aria-label",
-    "Select New York, 34 politicians with a sourced public statement",
+    "Select New York, 36 politicians with a sourced public statement",
   );
   expect(await page.locator(".politician-row h3").allTextContents()).toEqual(
     expect.arrayContaining([

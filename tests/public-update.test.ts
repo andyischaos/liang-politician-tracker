@@ -184,8 +184,10 @@ describe("partial public update checkpoint", () => {
     expect(announcement.dateNote).toContain(
       "full video/audio was not reviewed",
     );
-    const rally = dataset.events.filter((event) =>
-      event.sourceIds.includes("update-dec8-aabany-rally-report"),
+    const rally = dataset.events.filter(
+      (event) =>
+        batch.upgradedEventIds.includes(event.id) &&
+        event.sourceIds.includes("update-dec8-aabany-rally-report"),
     );
     expect(rally).toHaveLength(6);
     for (const id of [
@@ -224,12 +226,12 @@ describe("partial public update checkpoint", () => {
     expect(batch.responsePersonIds).not.toContain("tammy-duckworth");
     expect(dataset.meta.researchAsOf).toBe("2026-12-07");
     expect(summarize(dataset)).toMatchObject({
-      people: 59,
-      documented: 50,
-      events: 94,
+      people: 63,
+      documented: 54,
+      events: 108,
       researchIncomplete: 9,
     });
-    expect(dataset.people).toHaveLength(77);
+    expect(dataset.people).toHaveLength(81);
   });
 });
 
@@ -276,17 +278,17 @@ describe("completed finite public update review", () => {
     expect(new Set(dataset.sources.map((source) => source.url)).size).toBe(
       dataset.sources.length,
     );
-    expect(dataset.people).toHaveLength(77);
+    expect(dataset.people).toHaveLength(81);
     expect(summarize(dataset)).toMatchObject({
-      people: 59,
-      documented: 50,
-      events: 94,
+      people: 63,
+      documented: 54,
+      events: 108,
       researchIncomplete: 9,
     });
   });
 
   it.each([
-    ["susan-zhuang", "2026-12-03", "2026-11-30", -4, 7],
+    ["susan-zhuang", "2026-12-03", "2026-11-30", -4, 9],
     ["hakeem-jeffries", "2026-12-05", "2026-12-01", -3, 3],
     ["jumaane-williams", "2026-12-04", "2026-12-03", -1, 5],
   ])(
@@ -396,8 +398,8 @@ describe("completed finite public update review", () => {
         event.id === levine.id ? { ...event, publicStatement: false } : event,
       ),
     };
-    expect(statementCounts(dataset, emptyFilters).NY).toBe(34);
-    expect(statementCounts(withoutCaption, emptyFilters).NY).toBe(33);
+    expect(statementCounts(dataset, emptyFilters).NY).toBe(36);
+    expect(statementCounts(withoutCaption, emptyFilters).NY).toBe(35);
     expect(
       statementCounts(
         {
@@ -475,7 +477,7 @@ describe("completed finite public update review", () => {
       ).toBe("2026-12-08");
     }
     expect(eventsFor("judy-chu", dataset.events)).toHaveLength(1);
-    expect(eventsFor("andy-kim", dataset.events)).toHaveLength(1);
+    expect(eventsFor("andy-kim", dataset.events)).toHaveLength(2);
     expect(eventById("kim-dec4-statement").occurredAt).toBeUndefined();
   });
 

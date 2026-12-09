@@ -785,5 +785,108 @@
     ],
     "inclusion": "California governor with a specifically attributed public response to Liang's death.",
     "website": "https://www.gov.ca.gov/"
+  },
+  {
+    "id": "bernie-moreno",
+    "name": "Bernie Moreno",
+    "website": "https://www.moreno.senate.gov/",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified",
+      "sourceIds": [],
+      "note": "Specific ancestry is not established in the reviewed sources."
+    },
+    "offices": [
+      {
+        "title": "U.S. Senator from Ohio",
+        "region": "OH",
+        "level": "federal",
+        "status": "current",
+        "seniorRole": "congress",
+        "asOf": "2026-12-08",
+        "sourceIds": [
+          "evening-moreno-office"
+        ],
+        "note": "The current official Senate biography and homepage confirm Ohio Senate office."
+      }
+    ],
+    "inclusion": "Ohio senator with documented case-related public commentary."
+  },
+  {
+    "id": "sean-teare",
+    "name": "Sean Teare",
+    "website": "https://dao.harriscountytx.gov/",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified",
+      "sourceIds": [],
+      "note": "Specific ancestry is not established in the reviewed sources."
+    },
+    "offices": [
+      {
+        "title": "Harris County District Attorney",
+        "region": "TX",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-08",
+        "sourceIds": [
+          "evening-teare-office"
+        ],
+        "note": "The current Harris County government homepage identifies District Attorney Sean Teare."
+      }
+    ],
+    "inclusion": "Harris County district attorney specifically reported as a participant in the Liang-focused virtual town hall."
+  },
+  {
+    "id": "brad-lander",
+    "name": "Brad Lander",
+    "website": "https://www.bradlanderforcongress.com/",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified",
+      "sourceIds": [],
+      "note": "Specific ancestry is not established in the reviewed sources."
+    },
+    "offices": [
+      {
+        "title": "U.S. Representative-elect · NY-10",
+        "region": "NY",
+        "level": "federal",
+        "status": "elected",
+        "asOf": "2026-12-08",
+        "sourceIds": [
+          "evening-lander-campaign",
+          "evening-lander-current-account",
+          "evening-fox-dec8-policy-interviews"
+        ],
+        "note": "The current campaign-authenticated profile explicitly identifies NY-10 representative-elect status; independent current reporting and AABANY corroborate that role. He is not a seated House member or the current comptroller. No certification or term-start date is asserted."
+      }
+    ],
+    "inclusion": "New York representative-elect with documented original statements and specifically attributed case commentary."
+  },
+  {
+    "id": "mercedes-narcisse",
+    "name": "Mercedes Narcisse",
+    "website": "https://council.nyc.gov/mercedes-narcisse/",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified",
+      "sourceIds": [],
+      "note": "Specific ancestry is not established in the reviewed sources."
+    },
+    "offices": [
+      {
+        "title": "New York City Council Member · District 46",
+        "region": "NY",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-08",
+        "sourceIds": [
+          "evening-narcisse-office"
+        ],
+        "note": "The current official Council biography confirms Brooklyn District 46 and the term beginning January 1, 2026."
+      }
+    ],
+    "inclusion": "Brooklyn council member with a documented case statement and corroborated march attendance."
   }
 ]
