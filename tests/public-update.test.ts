@@ -224,12 +224,12 @@ describe("partial public update checkpoint", () => {
     expect(batch.responsePersonIds).not.toContain("tammy-duckworth");
     expect(dataset.meta.researchAsOf).toBe("2026-12-07");
     expect(summarize(dataset)).toMatchObject({
-      people: 57,
-      documented: 47,
-      events: 90,
-      researchIncomplete: 10,
+      people: 59,
+      documented: 50,
+      events: 94,
+      researchIncomplete: 9,
     });
-    expect(dataset.people).toHaveLength(75);
+    expect(dataset.people).toHaveLength(77);
   });
 });
 
@@ -276,12 +276,12 @@ describe("completed finite public update review", () => {
     expect(new Set(dataset.sources.map((source) => source.url)).size).toBe(
       dataset.sources.length,
     );
-    expect(dataset.people).toHaveLength(75);
+    expect(dataset.people).toHaveLength(77);
     expect(summarize(dataset)).toMatchObject({
-      people: 57,
-      documented: 47,
-      events: 90,
-      researchIncomplete: 10,
+      people: 59,
+      documented: 50,
+      events: 94,
+      researchIncomplete: 9,
     });
   });
 
@@ -512,8 +512,11 @@ describe("completed finite public update review", () => {
     expect(final.responsePersonIds).toHaveLength(57);
     expect(new Set(final.responsePersonIds).size).toBe(57);
     expect(final.reviewIds).toHaveLength(57);
+    const historicalReviews = dataset.reviews.filter((review) =>
+      final.reviewIds!.includes(review.id),
+    );
     for (const id of final.responsePersonIds!) {
-      const review = latestSearch(id, dataset.reviews)!;
+      const review = latestSearch(id, historicalReviews)!;
       expect(final.reviewIds).toContain(review.id);
       expect(review.checkedAt).toBe("2026-12-08T17:08:16.197094+00:00");
       expect(review.humanReviewed).toBe(false);

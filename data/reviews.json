@@ -4431,5 +4431,158 @@
     "notes": "The actual bounded review window was 2026-12-08T16:16:32.487Z through 2026-12-08T17:08:16.197094+00:00. The recorded check timestamp is packet closure, not every request time. No new qualifying response or source upgrade was verified in these enumerated checks; this is not a finding of silence and does not erase existing responses. The already-admitted Ted Lieu quote-post was freshly read and remains exactly one separate public overlay record. This bounded-history log does not create a duplicate static response or change that admission. Returned general case reporting, no new Lieu item. Assisted public-source review is not independent human approval and did not access the private submission inbox.",
     "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
     "humanReviewed": false
+  },
+  {
+    "id": "evening-checkpoint-1-gene-wu-2026-12-08",
+    "personId": "gene-wu",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-09T00:25:37.584Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Partial evening response checkpoint resolving this person's source-backed statements or action. Only the exact original items, identity/office links and attributed report listed here were checked during integration. The separate pinned 57-person evening review and bounded discovery continue; no complete timeline, full-roster completion or absence conclusion is claimed.",
+    "queries": [],
+    "discovery": "Followed the exact original Wu post and provider response, and read the actual ordinary-browser Chron article after static retrieval exposed only a loading notice. The completed-as-self-reported earlier hosting and distinct next-day authored recap share one primary source.",
+    "checkedUrls": [
+      "https://x.com/GeneforTexas/status/2130299128278110418",
+      "https://www.chron.com/news/article/nyc-subway-attack-jacky-liang-texas-22570864.php",
+      "https://publish.x.com/oembed?url=https%3A%2F%2Fx.com%2FGeneforTexas%2Fstatus%2F2130299128278110418&omit_script=true",
+      "https://house.texas.gov/members/137",
+      "https://www.ballotready.org/people/gene-wu"
+    ],
+    "visits": [
+      {
+        "url": "https://x.com/GeneforTexas/status/2130299128278110418",
+        "access": "The full original authored text and quote-post context were read from the established account crossmatched to Texas House District 137. Wu explicitly says he hosted the meeting Monday night. The December 8 display dates his next-day recap; the displayed clock has no verified timezone. One meeting and one later authored publication share this source."
+      },
+      {
+        "url": "https://www.chron.com/news/article/nyc-subway-attack-jacky-liang-texas-22570864.php",
+        "access": "The actual ordinary-browser article body and byline were read after static retrieval exposed only a loading notice. Chron reports Wu hosted a nationwide case-focused virtual town hall Monday evening. This corroborates the hosting, not a verified list of participants, their speeches or completed policy actions."
+      },
+      {
+        "url": "https://publish.x.com/oembed?url=https%3A%2F%2Fx.com%2FGeneforTexas%2Fstatus%2F2130299128278110418&omit_script=true",
+        "access": "The actual public X provider response identifies Gene Wu, the exact original post and December 8, 2026. Its truncated snippet is date/author corroboration; the full original, not the snippet alone, supports the statement."
+      },
+      {
+        "url": "https://house.texas.gov/members/137",
+        "access": "Current official page read and confirms Gene Wu, Texas House District 137. This identity crossmatch does not change the existing office/ancestry facts or their historical dates."
+      },
+      {
+        "url": "https://www.ballotready.org/people/gene-wu",
+        "access": "Actual relevant-person account link read and crossmatched to the current official District 137 page; explicitly links GeneforTexas on X."
+      }
+    ],
+    "sourceIds": [
+      "evening-gene-wu-townhall-x",
+      "evening-chron-texas-townhall",
+      "evening-gene-wu-oembed"
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "This is a selected positive-evidence checkpoint, not a completed full-roster, full-platform or cross-platform evening review.",
+      "The post exposes a calendar day but not a verified display timezone. The meeting's exact time/timezone and every participant's identity or speech are not established."
+    ],
+    "notes": "The recorded timestamp is this selected-source integration checkpoint's compilation cutoff, not an invented exact time for every source visit. New York calendar dates are used for source-check dates; the cutoff is retained as its actual UTC instant. Human source review remains pending. Earlier reviews, all unrelated profiles and the single admitted Ted Lieu overlay are unchanged.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "evening-checkpoint-1-ayanna-pressley-2026-12-08",
+    "personId": "ayanna-pressley",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-09T00:25:37.584Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Partial evening response checkpoint resolving this person's source-backed statements or action. Only the exact original items, identity/office links and attributed report listed here were checked during integration. The separate pinned 57-person evening review and bounded discovery continue; no complete timeline, full-roster completion or absence conclusion is claimed.",
+    "queries": [],
+    "discovery": "Read the actual official-linked native root and all three same-author continuations, plus matching full X text, current official biography and House XML. One complete authored statement is recorded.",
+    "checkedUrls": [
+      "https://bsky.app/profile/pressley.house.gov/post/3n44t4fc7as2r",
+      "https://pressley.house.gov/",
+      "https://pressley.house.gov/about/",
+      "https://public.api.bsky.app/xrpc/app.bsky.feed.getPostThread?uri=at%3A%2F%2Fpressley.house.gov%2Fapp.bsky.feed.post%2F3n44t4fc7as2r&depth=5&parentHeight=0",
+      "https://x.com/RepPressley/status/2130128757751005500",
+      "https://clerk.house.gov/xml/lists/MemberData.xml"
+    ],
+    "visits": [
+      {
+        "url": "https://bsky.app/profile/pressley.house.gov/post/3n44t4fc7as2r",
+        "access": "The complete original root and three same-author continuations were read, along with matching full X text. Native creation at 2026-12-08T02:40:41.708Z is December 7 at 9:40 PM New York. The four parts and X copy are one authored statement. Her praise for reported mayoral visa work is not her own casework or proof of issuance or arrival."
+      },
+      {
+        "url": "https://pressley.house.gov/",
+        "access": "The actual House homepage directly links pressley.house.gov on Bluesky and RepPressley on X, and embeds the exact matching case post. These links authenticate the authored statement; they do not represent additional responses."
+      },
+      {
+        "url": "https://pressley.house.gov/about/",
+        "access": "The current official biography identifies Congresswoman Ayanna Pressley, MA-07. Current House XML independently names Pressley, P000617, MA07. Unrelated biographical details are not reproduced."
+      },
+      {
+        "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.getPostThread?uri=at%3A%2F%2Fpressley.house.gov%2Fapp.bsky.feed.post%2F3n44t4fc7as2r&depth=5&parentHeight=0",
+        "access": "Actual complete same-author four-part native statement read; creation timestamps convert to December 7 in New York. Other authors' replies are not evidence."
+      },
+      {
+        "url": "https://x.com/RepPressley/status/2130128757751005500",
+        "access": "Full matching original X statement text read; same authored content as the native four-part thread, not another response."
+      },
+      {
+        "url": "https://clerk.house.gov/xml/lists/MemberData.xml",
+        "access": "Actual current XML independently names Ayanna Pressley, P000617, MA07, with January 3, 2025 oath. No future Congress or present Boston council office inferred."
+      }
+    ],
+    "sourceIds": [
+      "evening-pressley-liang-statement",
+      "evening-pressley-official-site",
+      "evening-pressley-bio"
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "This is a selected positive-evidence checkpoint, not a completed full-roster, full-platform or cross-platform evening review.",
+      "The complete authored text was read; no image attachment or exhaustive account-history review is claimed."
+    ],
+    "notes": "The recorded timestamp is this selected-source integration checkpoint's compilation cutoff, not an invented exact time for every source visit. New York calendar dates are used for source-check dates; the cutoff is retained as its actual UTC instant. Human source review remains pending. Earlier reviews, all unrelated profiles and the single admitted Ted Lieu overlay are unchanged.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "evening-checkpoint-1-gavin-newsom-2026-12-08",
+    "personId": "gavin-newsom",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-09T00:25:37.584Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Partial evening response checkpoint resolving this person's source-backed statements or action. Only the exact original items, identity/office links and attributed report listed here were checked during integration. The separate pinned 57-person evening review and bounded discovery continue; no complete timeline, full-roster completion or absence conclusion is claimed.",
+    "queries": [],
+    "discovery": "Read the actual full specifically attributed Newsom report and official current-role sources. The original post permalink and clock remain unresolved, so the response remains reported/date-only.",
+    "checkedUrls": [
+      "https://www.foxnews.com/politics/newsom-draws-criticism-addressing-nyc-chefs-murder-13-days-after-brutal-subway-beating",
+      "https://www.gov.ca.gov/about/",
+      "https://www.gov.ca.gov/"
+    ],
+    "visits": [
+      {
+        "url": "https://www.foxnews.com/politics/newsom-draws-criticism-addressing-nyc-chefs-murder-13-days-after-brutal-subway-beating",
+        "access": "The full article specifically quotes Newsom's statement, dates it Tuesday, December 8 and says his office directed the reporter to it. The original permalink and event clock were not recovered. Article publication is not statement time, and editorial criticism or others' replies are not adopted."
+      },
+      {
+        "url": "https://www.gov.ca.gov/about/",
+        "access": "The current official biography identifies Newsom as California's 40th governor, and current December 8 government news independently identifies him in office. This establishes his current role, not ancestry or a future term."
+      },
+      {
+        "url": "https://www.gov.ca.gov/",
+        "access": "Current official December 8 government news confirms Newsom in office. This is a role check, not an additional Liang response."
+      }
+    ],
+    "sourceIds": [
+      "evening-fox-newsom-responses",
+      "evening-newsom-bio"
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "This is a selected positive-evidence checkpoint, not a completed full-roster, full-platform or cross-platform evening review.",
+      "The original native statement permalink and exact event time were not recovered. Its date comes from specific Tuesday attribution, not the article publication clock."
+    ],
+    "notes": "The recorded timestamp is this selected-source integration checkpoint's compilation cutoff, not an invented exact time for every source visit. New York calendar dates are used for source-check dates; the cutoff is retained as its actual UTC instant. Human source review remains pending. Earlier reviews, all unrelated profiles and the single admitted Ted Lieu overlay are unchanged.",
+    "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+    "humanReviewed": false
   }
 ]

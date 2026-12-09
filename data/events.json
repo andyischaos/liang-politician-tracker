@@ -1247,5 +1247,113 @@
       "reviewer": "Copilot-assisted actual full independent article and specifically quoting publisher post; maintainer review pending",
       "humanReviewed": false
     }
+  },
+  {
+    "id": "gene-wu-dec7-virtual-townhall",
+    "personId": "gene-wu",
+    "date": "2026-12-07",
+    "dateBasis": "source-date",
+    "dateNote": "Wu's actually read December8 original explicitly says Monday night he hosted the virtual town hall; Chron independently says Monday evening. This resolves event dayDecember7, not the Tuesday publication date. Exact start time/meeting timezone unknown.",
+    "kind": "action",
+    "publicStatement": false,
+    "actions": [
+      "other"
+    ],
+    "title": "Hosted a nationwide virtual town hall about Liang",
+    "summary": "Wu said he hosted a nationwide virtual town hall about Liang on Monday night, December 7; Chron independently reported the hosting. This documents the earlier meeting, not the identities or speeches of every attendee, enacted policy, completed visa assistance or a finding about motive.",
+    "evidence": "primary",
+    "sourceIds": [
+      "evening-gene-wu-townhall-x",
+      "evening-chron-texas-townhall"
+    ],
+    "originalUrl": "https://x.com/GeneforTexas/status/2130299128278110418",
+    "review": {
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted full original own text and actual local reporting reading; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "gene-wu-dec8-townhall-quote-post",
+    "personId": "gene-wu",
+    "date": "2026-12-08",
+    "dateBasis": "source-date",
+    "dateNote": "Actual X original and official oEmbed displayDecember8. Native1:51PM display timezone unresolved. This records the distinct next-day authored recap/quote-post, not another town hall or the meeting's date.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "reshare"
+    ],
+    "title": "Published an authored town-hall recap and call for unity",
+    "summary": "In his own words accompanying a quote-post, Wu called for justice and community unity, thanked elected officials and community members who participated, and said more action would follow. This is the next-day authored recap of one earlier meeting, not another town hall or words transferred from the quoted author.",
+    "evidence": "primary",
+    "sourceIds": [
+      "evening-gene-wu-townhall-x",
+      "evening-gene-wu-oembed"
+    ],
+    "originalUrl": "https://x.com/GeneforTexas/status/2130299128278110418",
+    "review": {
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted actual full original/provider reading; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "pressley-dec7-liang-statement",
+    "personId": "ayanna-pressley",
+    "date": "2026-12-07",
+    "dateBasis": "new-york",
+    "dateNote": "Actual original self-thread startsDecember8 at02:40:41.708UTC, orDecember7 at21:40:41.708NewYork. Three continuations within milliseconds and matching X text are one statement, not four responses. Older missed publication, not evidence she first spoke only then.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement"
+    ],
+    "title": "Mourned Liang and condemned the attack",
+    "summary": "Pressley mourned Liang, expressed grief for his family and community, condemned violence and anti-Asian hate, and called for everyone to be able to get home safely. She praised the mayor's reported family-visa assistance; that is not her own casework or independent proof visas were issued or relatives arrived.",
+    "evidence": "primary",
+    "sourceIds": [
+      "evening-pressley-liang-statement",
+      "evening-pressley-official-site"
+    ],
+    "originalUrl": "https://bsky.app/profile/pressley.house.gov/post/3n44t4fc7as2r",
+    "additionalEvidenceUrls": [
+      "https://x.com/RepPressley/status/2130128757751005500",
+      "https://bsky.app/profile/pressley.house.gov/post/3n44t4hizu22r",
+      "https://bsky.app/profile/pressley.house.gov/post/3n44t4hj2tc2r",
+      "https://bsky.app/profile/pressley.house.gov/post/3n44t4hj3sk2r"
+    ],
+    "occurredAt": "2026-12-08T02:40:41.708Z",
+    "timeZone": "America/New_York",
+    "review": {
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted complete actual native thread/X text and current official identity verification; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "newsom-dec8-reported-statement",
+    "personId": "gavin-newsom",
+    "date": "2026-12-08",
+    "dateBasis": "source-date",
+    "dateNote": "Actual December8 reporting explicitly says Newsom posted the statement Tuesday and quotes his office-linked response. Native original permalink/time not yet retrieved. Date is not the article's16:37 publication clock and no definitive earliest-response claim.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "accountability"
+    ],
+    "title": "Expressed condolences and support for those demanding justice",
+    "summary": "Newsom expressed sympathy for Liang's family and the grieving AAPI community, said California stood with people demanding justice and said no community should live in fear. This is specifically reported public speech, not completed government action or any judgment of sincerity.",
+    "evidence": "reported",
+    "sourceIds": [
+      "evening-fox-newsom-responses"
+    ],
+    "review": {
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted full actual specific-quote report/current official role reading; maintainer review pending",
+      "humanReviewed": false
+    }
   }
 ]

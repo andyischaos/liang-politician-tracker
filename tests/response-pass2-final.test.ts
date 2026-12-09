@@ -294,21 +294,21 @@ describe("completed additional response-search batch", () => {
   });
 
   it("derives directory and distinct-speaker totals while preserving all individual display choices", () => {
-    expect(dataset.people).toHaveLength(75);
+    expect(dataset.people).toHaveLength(77);
     expect(summarize(dataset)).toMatchObject({
-      people: 57,
-      documented: 47,
-      events: 90,
-      researchIncomplete: 10,
+      people: 59,
+      documented: 50,
+      events: 94,
+      researchIncomplete: 9,
     });
     expect(statementCounts(dataset, emptyFilters)).toEqual({
       NY: 34,
       NJ: 1,
-      CA: 3,
+      CA: 4,
       US: 1,
-      MA: 2,
+      MA: 3,
       HI: 1,
-      TX: 1,
+      TX: 2,
       WA: 1,
       FL: 1,
     });
@@ -323,7 +323,7 @@ describe("completed additional response-search batch", () => {
         },
         dataset,
       ),
-    ).toHaveLength(17);
+    ).toHaveLength(18);
     expect(
       hasAsianTag(dataset.people.find((person) => person.id === "chi-osse")!),
     ).toBe(false);

@@ -732,5 +732,58 @@
     ],
     "inclusion": "U.S. Representative specifically quoted commenting on New York officials' response to Liang's death.",
     "website": "https://fallon.house.gov/"
+  },
+  {
+    "id": "ayanna-pressley",
+    "name": "Ayanna Pressley",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified",
+      "sourceIds": [],
+      "note": "Specific ancestry is not established in the reviewed sources."
+    },
+    "offices": [
+      {
+        "title": "U.S. Representative · MA-07",
+        "region": "MA",
+        "level": "federal",
+        "status": "current",
+        "seniorRole": "congress",
+        "asOf": "2026-12-08",
+        "sourceIds": [
+          "evening-pressley-bio",
+          "house-2026"
+        ],
+        "note": "The current official biography and House member XML confirm MA-07 representation in the present Congress."
+      }
+    ],
+    "inclusion": "Represents Massachusetts communities and made a documented statement about Liang's death.",
+    "website": "https://pressley.house.gov/"
+  },
+  {
+    "id": "gavin-newsom",
+    "name": "Gavin Newsom",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified",
+      "sourceIds": [],
+      "note": "Specific ancestry is not established in the reviewed sources."
+    },
+    "offices": [
+      {
+        "title": "Governor of California",
+        "region": "CA",
+        "level": "state",
+        "status": "current",
+        "seniorRole": "statewide",
+        "asOf": "2026-12-08",
+        "sourceIds": [
+          "evening-newsom-bio"
+        ],
+        "note": "The current official biography and December 8 government news confirm California's governor is in office."
+      }
+    ],
+    "inclusion": "California governor with a specifically attributed public response to Liang's death.",
+    "website": "https://www.gov.ca.gov/"
   }
 ]

@@ -52,6 +52,7 @@ describe("sourced starter data", () => {
         "grace-meng",
         "nicole-malliotakis",
         "jumaane-williams",
+        "ayanna-pressley",
       ]),
     );
   });
@@ -316,7 +317,7 @@ describe("map and GitHub fallback", () => {
     expect(counts.NY).toBe(34);
     expect(counts.NJ).toBe(1);
     expect(counts.US).toBe(1);
-    expect(counts.CA).toBe(3);
+    expect(counts.CA).toBe(4);
     expect(counts.HI).toBe(1);
     expect(
       statementCounts(dataset, { ...emptyFilters, query: "Mamdani" }).NY,

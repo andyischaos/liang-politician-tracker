@@ -736,5 +736,82 @@
     "accessedOn": "2026-12-08",
     "publishedOn": "2026-12-06",
     "note": "Meng's actual official-linked author feed and public repository record establish the pure CAPAC repost. The original CAPAC text concerns Liang and public-safety funding. No new authored Meng wording is visible; full video/audio remains unreviewed and the repost is not proof of an earlier rally speech."
+  },
+  {
+    "id": "evening-chron-texas-townhall",
+    "title": "Texas Democrats join national outcry over brutal death of Jacky Liang",
+    "publisher": "Chron / Macy Meinhardt",
+    "url": "https://www.chron.com/news/article/nyc-subway-attack-jacky-liang-texas-22570864.php",
+    "type": "reporting",
+    "accessedOn": "2026-12-08",
+    "publishedOn": "2026-12-08",
+    "note": "The actual ordinary-browser article body and byline were read after static retrieval exposed only a loading notice. Chron reports Wu hosted a nationwide case-focused virtual town hall Monday evening. This corroborates the hosting, not a verified list of participants, their speeches or completed policy actions."
+  },
+  {
+    "id": "evening-gene-wu-townhall-x",
+    "title": "Gene Wu's original account of hosting the Liang town hall",
+    "publisher": "Texas Representative Gene Wu",
+    "url": "https://x.com/GeneforTexas/status/2130299128278110418",
+    "type": "official",
+    "accessedOn": "2026-12-08",
+    "publishedOn": "2026-12-08",
+    "note": "The full original authored text and quote-post context were read from the established account crossmatched to Texas House District 137. Wu explicitly says he hosted the meeting Monday night. The December 8 display dates his next-day recap; the displayed clock has no verified timezone. One meeting and one later authored publication share this source."
+  },
+  {
+    "id": "evening-gene-wu-oembed",
+    "title": "Official X provider date and author for Gene Wu's town-hall quote-post",
+    "publisher": "X public oEmbed provider",
+    "url": "https://publish.x.com/oembed?url=https%3A%2F%2Fx.com%2FGeneforTexas%2Fstatus%2F2130299128278110418&omit_script=true",
+    "type": "official",
+    "accessedOn": "2026-12-08",
+    "publishedOn": "2026-12-08",
+    "note": "The actual public X provider response identifies Gene Wu, the exact original post and December 8, 2026. Its truncated snippet is date/author corroboration; the full original, not the snippet alone, supports the statement."
+  },
+  {
+    "id": "evening-pressley-bio",
+    "title": "About Congresswoman Ayanna Pressley",
+    "publisher": "Office of Representative Ayanna Pressley",
+    "url": "https://pressley.house.gov/about/",
+    "type": "biography",
+    "accessedOn": "2026-12-08",
+    "note": "The current official biography identifies Congresswoman Ayanna Pressley, MA-07. Current House XML independently names Pressley, P000617, MA07. Unrelated biographical details are not reproduced."
+  },
+  {
+    "id": "evening-pressley-official-site",
+    "title": "Ayanna Pressley's official homepage and authenticated social links",
+    "publisher": "Office of Representative Ayanna Pressley",
+    "url": "https://pressley.house.gov/",
+    "type": "official",
+    "accessedOn": "2026-12-08",
+    "note": "The actual House homepage directly links pressley.house.gov on Bluesky and RepPressley on X, and embeds the exact matching case post. These links authenticate the authored statement; they do not represent additional responses."
+  },
+  {
+    "id": "evening-pressley-liang-statement",
+    "title": "Pressley's original Liang memorial statement",
+    "publisher": "Representative Ayanna Pressley",
+    "url": "https://bsky.app/profile/pressley.house.gov/post/3n44t4fc7as2r",
+    "type": "official",
+    "accessedOn": "2026-12-08",
+    "publishedOn": "2026-12-07",
+    "note": "The complete original root and three same-author continuations were read, along with matching full X text. Native creation at 2026-12-08T02:40:41.708Z is December 7 at 9:40 PM New York. The four parts and X copy are one authored statement. Her praise for reported mayoral visa work is not her own casework or proof of issuance or arrival."
+  },
+  {
+    "id": "evening-newsom-bio",
+    "title": "Governor Gavin Newsom - current official biography",
+    "publisher": "Office of the Governor of California",
+    "url": "https://www.gov.ca.gov/about/",
+    "type": "biography",
+    "accessedOn": "2026-12-08",
+    "note": "The current official biography identifies Newsom as California's 40th governor, and current December 8 government news independently identifies him in office. This establishes his current role, not ancestry or a future term."
+  },
+  {
+    "id": "evening-fox-newsom-responses",
+    "title": "Newsom responds to Liang's killing; additional officials' specific remarks quoted",
+    "publisher": "Fox News / Stepheny Price",
+    "url": "https://www.foxnews.com/politics/newsom-draws-criticism-addressing-nyc-chefs-murder-13-days-after-brutal-subway-beating",
+    "type": "reporting",
+    "accessedOn": "2026-12-08",
+    "publishedOn": "2026-12-08",
+    "note": "The full article specifically quotes Newsom's statement, dates it Tuesday, December 8 and says his office directed the reporter to it. The original permalink and event clock were not recovered. Article publication is not statement time, and editorial criticism or others' replies are not adopted."
   }
 ]

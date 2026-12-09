@@ -866,6 +866,46 @@
         "ted-lieu"
       ],
       "note": "Final bounded public update review of the exact 57 listed profiles; pinned roster SHA-256 a67de8ca9ed1b2e626a8776f76340aad6f417ec62c7e11174658aefac15d67f2. All 57 have fresh website, public-social/feed-or-account-discovery and case-news logs; 17 had accessible primary case material, 38 had no new event or source-upgrade finding, and all 57 retain access/media/history gaps with zero full-platform timeline reviews. Nine no-record profiles remain incomplete, not proved silent. This final integration adds 16 person-event records, 24 canonical sources and 10 existing-entry upgrades; the earlier four events and eight source-enriched entries remain unchanged. Two new pairs of participation records refer to one future joint forum announcement and one reported joint visa-work initiative, not extra publications, held meetings, completed visas or arrival. The actual Meng repost is retained as a distinct amplification action with no new speech; it is not attached as proof of the earlier rally. Levine's own caption supports written public remarks within the existing attendance/recap entry, not a podium speech. Chu translations, Kim's self-thread and the mayor's native images are source additions to existing content, not new response events or replacement occurrence dates. Only these 57 response reviews receive the final cutoff; omitted retained profiles, biography/office facts, display choices, earlier review history and the single admitted Ted Lieu record are unchanged. Public-source research and mechanical validation are not independent human approval or private-inbox review."
+    },
+    {
+      "id": "evening-update-2026-12-08-checkpoint-1",
+      "stage": "partial-checkpoint",
+      "researchedOn": "2026-12-08",
+      "cutoff": "2026-12-09T00:25:37.584Z",
+      "packetSha256": "f373b7fa44043f82d4beabc68098d953c6837e25f1013db46f27f1b72d3e2f7c",
+      "profileIds": [
+        "ayanna-pressley",
+        "gavin-newsom"
+      ],
+      "eventIds": [
+        "gene-wu-dec7-virtual-townhall",
+        "gene-wu-dec8-townhall-quote-post",
+        "pressley-dec7-liang-statement",
+        "newsom-dec8-reported-statement"
+      ],
+      "upgradedEventIds": [],
+      "sourceIds": [
+        "evening-chron-texas-townhall",
+        "evening-gene-wu-townhall-x",
+        "evening-gene-wu-oembed",
+        "evening-pressley-bio",
+        "evening-pressley-official-site",
+        "evening-pressley-liang-statement",
+        "evening-newsom-bio",
+        "evening-fox-newsom-responses",
+        "house-2026"
+      ],
+      "reviewIds": [
+        "evening-checkpoint-1-gene-wu-2026-12-08",
+        "evening-checkpoint-1-ayanna-pressley-2026-12-08",
+        "evening-checkpoint-1-gavin-newsom-2026-12-08"
+      ],
+      "responsePersonIds": [
+        "gene-wu",
+        "ayanna-pressley",
+        "gavin-newsom"
+      ],
+      "note": "First useful checkpoint from the ongoing evening review of the pinned 57-person roster (SHA-256 64e07961b5b04a3cb7bd25ecd590253b773b22f671c81c7a8cde63e5efde6791) and bounded new-responder discovery. This batch resolves only Gene Wu, Ayanna Pressley and Gavin Newsom. It adds two profiles, four person-event records, eight canonical sources and three scoped positive reviews; no other evening search is declared complete or freshened. Wu's primary self-report, independently corroborated by the actual rendered Chron article, supports one December 7 hosted meeting and his distinct December 8 authored quote-post. Those two entries intentionally share the same primary source, not two meetings or independent sources; exact clocks remain unresolved. Pressley's root, three same-author continuations and matching X copy are one December 7 New York statement. Newsom remains reported/date-only December 8 without an invented native URL or publication clock. No optional marker, ancestry or existing-office changes are made. Prior response history, midday review scope and the single admitted Ted Lieu record remain intact; no private inbox access or moderation action occurred. Sean Teare, George Qin and Bernie Moreno are not added by this checkpoint. Human review remains pending."
     }
   ],
   "sharedStatements": [

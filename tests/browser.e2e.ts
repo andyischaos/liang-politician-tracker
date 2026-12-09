@@ -536,9 +536,9 @@ test("final New York evidence keeps unknown dates, precise local times and incom
   ).toHaveText("Dec 4, 2026 · 8:29 PM EST");
   await page.keyboard.press("Escape");
 
-  await search.fill("Gene Wu");
+  await search.fill("Michelle Wu");
   await expect(card).toContainText("Research incomplete");
-  await page.getByRole("link", { name: "Gene Wu", exact: true }).click();
+  await page.getByRole("link", { name: "Michelle Wu", exact: true }).click();
   await expect(page.getByRole("dialog")).toContainText(
     "This is not a finding of silence",
   );
@@ -617,15 +617,19 @@ test("the two visible toggles combine independently, and whole cards open profil
   await expect(page.locator(".filter-grid")).toHaveCount(0);
 });
 
-test("the two requested Wu profiles are visible as Asian with explicitly incomplete research, not fabricated responses", async ({
+test("the two requested Wu profiles retain their markers with the current sourced response status", async ({
   page,
 }) => {
   await page.goto("./");
   const search = page.getByLabel("Search politicians or offices");
   await page.getByRole("button", { name: "Asian only", exact: true }).click();
-  for (const { name, office } of [
-    { name: "Gene Wu", office: "Texas State Representative · District 137" },
-    { name: "Michelle Wu", office: "Mayor of Boston" },
+  for (const { name, office, responded } of [
+    {
+      name: "Gene Wu",
+      office: "Texas State Representative · District 137",
+      responded: true,
+    },
+    { name: "Michelle Wu", office: "Mayor of Boston", responded: false },
   ]) {
     await search.fill(name);
     const card = page.locator(".politician-row");
@@ -633,19 +637,20 @@ test("the two requested Wu profiles are visible as Asian with explicitly incompl
     await expect(card.locator("h3 .asian-marker")).toHaveText("Asian");
     await expect(card.locator(".person-office")).toHaveText(office);
     await expect(card.locator(".response-badge")).toHaveText(
-      "No response recorded",
+      responded ? "Responded" : "No response recorded",
     );
     await expect(card.locator(".card-response-timing")).toHaveText(
-      "Research incomplete",
+      responded ? "3 days after Liang’s death" : "Research incomplete",
     );
-    await expect(card.locator("time")).toHaveCount(0);
+    await expect(card.locator("time")).toHaveCount(responded ? 1 : 0);
     await page.getByRole("link", { name, exact: true }).click();
     await expect(
       page.getByRole("dialog").locator(".timeline-entry"),
-    ).toHaveCount(0);
-    await expect(page.getByRole("dialog")).toContainText(
-      "This is not a finding of silence",
-    );
+    ).toHaveCount(responded ? 2 : 0);
+    if (!responded)
+      await expect(page.getByRole("dialog")).toContainText(
+        "This is not a finding of silence",
+      );
     await page.keyboard.press("Escape");
   }
 });
