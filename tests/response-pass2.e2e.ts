@@ -141,7 +141,7 @@ for (const width of [390, 1280]) {
     await search.fill("");
     await expect(
       page.getByRole("button", {
-        name: "Select Massachusetts, 3 politicians with a sourced public statement",
+        name: "Select Massachusetts, 4 politicians with a sourced public statement",
         exact: true,
       }),
     ).toHaveCount(1);
