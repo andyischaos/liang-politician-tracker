@@ -335,10 +335,15 @@ for (const width of [360, 390]) {
     await page
       .getByRole("button", { name: "Responded only", exact: true })
       .click();
-    await expect(page.locator(".politician-row")).toHaveCount(3);
+    await expect(page.locator(".politician-row")).toHaveCount(4);
     expect(
       await page.locator(".politician-row h3 > span").allTextContents(),
-    ).toEqual(["Derek Tran", "Judy Chu", "Mark Takano"]);
+    ).toEqual(["Dave Min", "Derek Tran", "Fiona Ma", "Judy Chu"]);
+    await page.getByRole("button", { name: "Next politicians" }).click();
+    await expect(page.locator(".politician-row")).toHaveCount(1);
+    await expect(page.locator(".politician-row h3 > span")).toHaveText(
+      "Mark Takano",
+    );
     if (process.env.ARTIFACT_DIR && width === 390) {
       await page.goto("http://127.0.0.1:4173/liang-politician-tracker/");
       await page.screenshot({

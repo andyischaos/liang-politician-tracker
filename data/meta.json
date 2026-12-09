@@ -1015,6 +1015,66 @@
         "gavin-newsom"
       ],
       "note": "Second coherent partial evening checkpoint; addendum SHA-256 f591da8cc8d2ece81b8f9c5ab417c5b687c92f75ffdd2047b5341848154b9029. Four new profiles and fourteen distinct person-event records are integrated, while the first four evening entries remain in place. Recovered Newsom and Jayapal originals upgrade their stable records without adding responses; Jayapal's native-provider December 7 day resolves her prior unknown date. One actual national virtual town hall links Wu's existing hosting record with Teare's reported attendance, not another meeting or inferred speech. Lander is representative-elect, not seated; his December 4 invitation does not establish attendance, while the separate December 5 authored recap and shared participant report do. Narcisse's December 5 record is not backdated to an unrelated image. The DA's pure repost is an action without new authored speech, using native action creation rather than original/index times. Reported interview words and unknown conversation dates remain qualified, and potentially overlapping Fine/Paladino excerpts enrich existing entries rather than inflate counts. Announcement, directive, budget request, implemented deployment and self-reported past family contact remain distinct. All new markers remain unset; no existing office/ancestry/display changes, private-inbox access, credential retry or moderation decisions occur. No final nationwide, all-state or completed full-roster evening claim is made; further research continues and unsupported media/passage/adoption/visa-completion leads stay held. Human review remains pending."
+    },
+    {
+      "id": "national-update-2026-12-08-checkpoint-1",
+      "stage": "partial-checkpoint",
+      "researchedOn": "2026-12-08",
+      "cutoff": "2026-12-09T01:45:59.668Z",
+      "packetSha256": "fa05914e9b05871b4b2a378a8ffdbb222812b5551c229071a571236a3a5d52bf",
+      "profileIds": [
+        "fiona-ma",
+        "katherine-clark",
+        "william-tong",
+        "yassamin-ansari",
+        "rob-bonta"
+      ],
+      "eventIds": [
+        "fiona-ma-dec8-justice-statement",
+        "katherine-clark-dec7-liang-statement",
+        "william-tong-dec5-liang-statement",
+        "yassamin-ansari-dec8-liang-statement",
+        "rob-bonta-dec8-liang-statement",
+        "dave-min-dec8-liang-statement"
+      ],
+      "upgradedEventIds": [],
+      "sourceIds": [
+        "national-fiona-current-state-bio",
+        "national-nlga-current-and-elect",
+        "national-fiona-authenticated-profile",
+        "national-fiona-identity-links",
+        "national-fiona-keyt-identity",
+        "national-fiona-dec8-bluesky",
+        "national-fiona-dec8-instagram",
+        "national-clark-current-bio",
+        "national-clark-dec7-native",
+        "national-tong-original-statement",
+        "national-tong-current-office",
+        "national-ansari-current-bio",
+        "national-ansari-dec8-original",
+        "national-bonta-current-office",
+        "national-bonta-dec8-native-statement",
+        "national-min-dec8-original-instagram",
+        "national-min-political-channel-registry",
+        "house-2026"
+      ],
+      "reviewIds": [
+        "national-checkpoint-1-dave-min-2026-12-08",
+        "national-checkpoint-1-fiona-ma-2026-12-08",
+        "national-checkpoint-1-katherine-clark-2026-12-08",
+        "national-checkpoint-1-william-tong-2026-12-08",
+        "national-checkpoint-1-yassamin-ansari-2026-12-08",
+        "national-checkpoint-1-rob-bonta-2026-12-08"
+      ],
+      "responsePersonIds": [
+        "dave-min",
+        "fiona-ma",
+        "katherine-clark",
+        "william-tong",
+        "yassamin-ansari",
+        "rob-bonta"
+      ],
+      "note": "Coherent partial national checkpoint reconciled to bec83246. Supporting packet SHA-256 values: v1 e6ca6f2628910b94de7a59f9812b7b34065913106927ed622de7c8424f5a74a2; v2 8f960f64af731c88ad506e99289bf6dc1a569c4e38b23527474e70b23f748c69; v3 da2691dafeed9bcfc8d0428d2afba8ed6c81461dc2b3113737f5e4ba685a126f. Five profiles, six primary statements and seventeen canonical sources are projected without repeating the eighteen earlier evening records. Only these six resolved people's positive source checks receive this cutoff; the national inventory and unreviewed role rows are not response reviews, an exhaustive census or a completed nationwide/all-state pass. Dave Min's first verified response is added to his unchanged existing profile; relative time, shortcode and check time do not establish an exact publication instant or order against earlier checks. Fiona Ma's native and longer same-day Instagram versions form one statement bundle, with her explicit first-person Chinese immigrant parentage attributed as a canonical fact and her individual display flag enabled. Her current treasurer and lieutenant governor-elect offices remain separate, with the incoming date explicitly attributed to her authenticated profile. Clark is MA-05, distinct from Pressley's MA-07. Tong's actual official December 5 display is not a differently interpreted index date; Ansari's prevention-funding request is not enacted spending, and Bonta's statement does not establish an investigation. Other new markers remain unset; all existing identities, optional flags, offices, earlier timelines and Ted Lieu's one admitted record are unchanged. Other no-record profiles remain limited/incomplete; no private access, credential retry or moderation action occurred. Human review remains pending."
     }
   ],
   "sharedStatements": [

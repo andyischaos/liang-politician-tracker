@@ -239,7 +239,7 @@ describe("partial additional response-search checkpoint", () => {
       ),
     ).toEqual(counts);
     expect(dataset.people).toEqual(before.people);
-    expect(dataset.people.filter(hasAsianTag)).toHaveLength(27);
+    expect(dataset.people.filter(hasAsianTag)).toHaveLength(28);
     expect(
       dataset.people.find((person) => person.id === "chi-osse")!.showAsianTag,
     ).toBe(false);

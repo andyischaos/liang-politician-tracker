@@ -1734,5 +1734,168 @@
       "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
       "humanReviewed": false
     }
+  },
+  {
+    "id": "fiona-ma-dec8-justice-statement",
+    "personId": "fiona-ma",
+    "date": "2026-12-08",
+    "dateBasis": "new-york",
+    "occurredAt": "2026-12-08T22:36:59.475Z",
+    "timeZone": "America/New_York",
+    "dateNote": "The original Bluesky record was created December 8 at 22:36:59.475 UTC, or 5:36:59.475 PM New York. The longer Instagram version also displays December 8, but its exact instant, display timezone and order relative to the native post are unknown. One cross-channel statement bundle is recorded, not two responses or a definitive first-response claim.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "accountability",
+      "policy"
+    ],
+    "title": "Called for justice, accountability and safer communities",
+    "summary": "Ma mourned Liang, called for justice and accountability, and urged stronger public safety and investment in education, mentorship and opportunities to prevent violence. The complete original native post and longer authored Instagram version were read. These are demands and policy views, not completed government action or an established motive finding.",
+    "evidence": "primary",
+    "sourceIds": [
+      "national-fiona-dec8-bluesky",
+      "national-fiona-dec8-instagram"
+    ],
+    "originalUrl": "https://bsky.app/profile/fionamacpa.bsky.social/post/3n46vxjvpvs2q",
+    "additionalEvidenceUrls": [
+      "https://www.instagram.com/fionamacpa/p/DgtFWtaBgQL/"
+    ],
+    "review": {
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted actual original text/current official role verification; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "katherine-clark-dec7-liang-statement",
+    "personId": "katherine-clark",
+    "date": "2026-12-07",
+    "dateBasis": "new-york",
+    "occurredAt": "2026-12-07T14:44:35.306Z",
+    "timeZone": "America/New_York",
+    "dateNote": "The original native record was created December 7 at 14:44:35.306 UTC, or 9:44:35.306 AM New York. This establishes this publication, not a definitive first response, and is separate from Pressley's statement.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "accountability"
+    ],
+    "title": "Condemned Liang's killing and called for justice",
+    "summary": "Clark expressed horror at Liang's killing, called for justice for him and his loved ones, and expressed support for the AANHPI community facing threats and bigoted violence. This records her original public statement, not an investigation opened or a conclusive finding of motive.",
+    "evidence": "primary",
+    "sourceIds": [
+      "national-clark-dec7-native"
+    ],
+    "originalUrl": "https://bsky.app/profile/whipkclark.bsky.social/post/3n43l3vddkk2w",
+    "review": {
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted actual original text/current official role verification; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "william-tong-dec5-liang-statement",
+    "personId": "william-tong",
+    "date": "2026-12-05",
+    "dateBasis": "source-date",
+    "dateNote": "The original official release visibly displays December 5, 2026, corroborated by the current office index. Exact publication time/display timezone are not supplied. No midnight or differently interpreted index date is adopted.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "accountability"
+    ],
+    "title": "Offered condolences and demanded accountability",
+    "summary": "Tong condemned the attack, expressed sympathy for Liang's family and loved ones, addressed community safety and demanded accountability and prosecution to the fullest extent of the law. This is his public condemnation/request, not proof of a Connecticut investigation or a settled motive finding.",
+    "evidence": "primary",
+    "sourceIds": [
+      "national-tong-original-statement"
+    ],
+    "originalUrl": "https://portal.ct.gov/ag/press-releases/2026-press-releases/attorney-general-william-tong-statement-following-fatal-attack-on-jacky-jie-cai-liang",
+    "review": {
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted actual original text/current official role verification; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "yassamin-ansari-dec8-liang-statement",
+    "personId": "yassamin-ansari",
+    "date": "2026-12-08",
+    "dateBasis": "source-date",
+    "dateNote": "The actual original post heading explicitly displays December 8. Exact publication time/display timezone are unknown; no instant is inferred from a relative-hour label. Collaboration or tagged accounts do not create other politician responses.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "accountability",
+      "policy"
+    ],
+    "title": "Mourned Liang and called for accountability and prevention funding",
+    "summary": "Ansari expressed grief for Liang and his family, called for accountability, and urged Congress to fund hate-crime prevention, youth-violence intervention and transit safety. This is an authored public policy request, not enacted funding, completed administrative action or proof of a hate-crime finding.",
+    "evidence": "primary",
+    "sourceIds": [
+      "national-ansari-dec8-original"
+    ],
+    "originalUrl": "https://www.instagram.com/repyassamin/p/DgsijoVirzU/",
+    "review": {
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted actual original text/current official role verification; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "rob-bonta-dec8-liang-statement",
+    "personId": "rob-bonta",
+    "date": "2026-12-08",
+    "dateBasis": "new-york",
+    "occurredAt": "2026-12-08T23:19:17.533Z",
+    "timeZone": "America/New_York",
+    "dateNote": "The original native record was created December 8 at 23:19:17.533 UTC, or 6:19:17.533 PM New York. It dates this publication, not a definitive first response or an earlier government action.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "accountability"
+    ],
+    "title": "Expressed sympathy and joined calls for justice",
+    "summary": "Bonta expressed sympathy for Liang's friends, family and loved ones, described the attack as devastating and senseless, joined communities mourning and seeking justice, and emphasized safety in every community. This records his original public statement, not an opened investigation or a motive finding.",
+    "evidence": "primary",
+    "sourceIds": [
+      "national-bonta-dec8-native-statement"
+    ],
+    "originalUrl": "https://bsky.app/profile/agrobbonta.oag.ca.gov/post/3n46yd6exc22f",
+    "review": {
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted actual official office/native original verification; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "dave-min-dec8-liang-statement",
+    "personId": "dave-min",
+    "date": "2026-12-08",
+    "dateBasis": "source-date",
+    "dateNote": "The actual original post heading explicitly displays December 8. Exact publication time/display timezone were not exposed, including in the ordinary metadata check. The relative-hour label, shortcode and review time do not establish an instant or whether it preceded an earlier check. This is the earliest dated response recorded here, not a definitive first response.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "accountability",
+      "policy"
+    ],
+    "title": "Mourned Liang and called for accountability and safer transit",
+    "summary": "Min expressed grief and sympathy for Liang's family and the communities mourning him, called for justice and accountability as the investigation continued, and urged stronger public-transit safety. This is his original authored statement, not an investigation opened by his office or an established motive finding.",
+    "evidence": "primary",
+    "sourceIds": [
+      "national-min-dec8-original-instagram"
+    ],
+    "originalUrl": "https://www.instagram.com/repdavemin/p/DgtRrufx_Tl/",
+    "review": {
+      "checkedOn": "2026-12-08",
+      "reviewer": "Copilot-assisted actual full original/native date and account verification; maintainer review pending",
+      "humanReviewed": false
+    }
   }
 ]

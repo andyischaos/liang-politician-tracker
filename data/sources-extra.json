@@ -1078,5 +1078,166 @@
     "accessedOn": "2026-12-08",
     "publishedOn": "2026-12-08",
     "note": "The actual X provider response identifies the governor, exact original text and December 8 calendar day, without a verified publication instant."
+  },
+  {
+    "id": "national-fiona-current-state-bio",
+    "title": "Fiona Ma - current California State Treasurer biography",
+    "publisher": "California State Treasurer's Office",
+    "url": "https://www.treasurer.ca.gov/bio",
+    "type": "biography",
+    "accessedOn": "2026-12-08",
+    "note": "The actual current state biography identifies Ma as California's 34th State Treasurer, elected in 2018 and reelected in 2022. Its text is labeled April 7, 2026; the current office homepage was also read. Her present financial office is separate from the incoming lieutenant-governor role."
+  },
+  {
+    "id": "national-nlga-current-and-elect",
+    "title": "National lieutenant-governor/current successor and elected-successor roster",
+    "publisher": "National Lieutenant Governors Association",
+    "url": "https://nlga.us/our-members/",
+    "type": "registry",
+    "accessedOn": "2026-12-08",
+    "note": "The actual association directory lists current Lieutenant Governor Eleni Kounalakis and separately Fiona Ma as lieutenant governor-elect. This is office-status evidence, not proof the current office has transferred or that directory members responded."
+  },
+  {
+    "id": "national-fiona-authenticated-profile",
+    "title": "Fiona Ma's authenticated current office and incoming-role profile",
+    "publisher": "Fiona Ma",
+    "url": "https://www.instagram.com/fionamacpa/",
+    "type": "official",
+    "accessedOn": "2026-12-08",
+    "note": "The established fionamacpa profile explicitly identifies current California Treasurer and lieutenant governor-elect starting January 4, 2027. The established hub and KEYT's actual hyperlink authenticate this account. Its stated incoming date is not a claim she has already taken office."
+  },
+  {
+    "id": "national-fiona-identity-links",
+    "title": "Fiona Ma's established public social-channel links",
+    "publisher": "Fiona Ma public political account hub",
+    "url": "https://linktr.ee/fionama",
+    "type": "official",
+    "accessedOn": "2026-12-08",
+    "note": "The actual established account hub links fionamacpa on Instagram, fionamacpa.bsky.social, the matching political site and other channels. Stale candidate wording is not used as current election-result evidence."
+  },
+  {
+    "id": "national-fiona-keyt-identity",
+    "title": "Fiona Ma - 2026 local candidate guide and linked accounts",
+    "publisher": "KEYT News Channel3-12",
+    "url": "https://keyt.com/politics/lieutenant-governor/2026/05/01/fiona-ma/",
+    "type": "reporting",
+    "accessedOn": "2026-12-08",
+    "publishedOn": "2026-05-01",
+    "note": "The actual local candidate guide links fionamacpa on Instagram despite a misleading visible link label. It corroborates account identity only; its May publication does not establish a later election result or lieutenant-governor incumbency."
+  },
+  {
+    "id": "national-fiona-dec8-bluesky",
+    "title": "Ma's original December 8 call for justice and public safety",
+    "publisher": "Fiona Ma",
+    "url": "https://bsky.app/profile/fionamacpa.bsky.social/post/3n46vxjvpvs2q",
+    "type": "official",
+    "accessedOn": "2026-12-08",
+    "publishedOn": "2026-12-08",
+    "note": "The complete original native post was read from the established hub-linked account. Creation at 2026-12-08T22:36:59.475Z is December 8, 5:36 PM New York. Its longer same-day Instagram version remains part of one statement bundle, without an invented Instagram instant or publication order."
+  },
+  {
+    "id": "national-fiona-dec8-instagram",
+    "title": "Ma's longer original statement on Liang and public safety",
+    "publisher": "Fiona Ma",
+    "url": "https://www.instagram.com/fionamacpa/p/DgtFWtaBgQL/",
+    "type": "official",
+    "accessedOn": "2026-12-08",
+    "publishedOn": "2026-12-08",
+    "note": "The complete original caption was read and displays December 8. Ma explicitly describes herself as the daughter of Chinese immigrants and calls for accountability, public safety, education and mentorship. This longer same-day version is not a second response; exact Instagram time/display timezone are unknown."
+  },
+  {
+    "id": "national-clark-current-bio",
+    "title": "Katherine Clark - current official biography",
+    "publisher": "Office of Representative Katherine Clark",
+    "url": "https://katherineclark.house.gov/biography/",
+    "type": "biography",
+    "accessedOn": "2026-12-08",
+    "note": "The complete official biography confirms Massachusetts Fifth District representation and current House Democratic Whip service. Current House XML corroborates MA05, and the House homepage directly links the exact native social account."
+  },
+  {
+    "id": "national-clark-dec7-native",
+    "title": "Clark's original complete December 7 Liang statement",
+    "publisher": "House Democratic Whip Katherine Clark",
+    "url": "https://bsky.app/profile/whipkclark.bsky.social/post/3n43l3vddkk2w",
+    "type": "official",
+    "accessedOn": "2026-12-08",
+    "publishedOn": "2026-12-07",
+    "note": "The actual complete original native statement was read from the House-linked account. Creation at 2026-12-07T14:44:35.306Z is December 7, 9:44 AM New York. It is not a statement by Pressley or a definitive first-response finding."
+  },
+  {
+    "id": "national-tong-original-statement",
+    "title": "Attorney General Tong's original statement following the fatal attack",
+    "publisher": "Connecticut Office of the Attorney General",
+    "url": "https://portal.ct.gov/ag/press-releases/2026-press-releases/attorney-general-william-tong-statement-following-fatal-attack-on-jacky-jie-cai-liang",
+    "type": "official",
+    "accessedOn": "2026-12-08",
+    "publishedOn": "2026-12-05",
+    "note": "The actual original official release visibly displays December 5, 2026, also corroborated by the current office index. Exact publication time/display timezone are not supplied. Condolences and prosecution demands are speech, not a Connecticut investigation or established motive."
+  },
+  {
+    "id": "national-tong-current-office",
+    "title": "William Tong's current official office and news index",
+    "publisher": "Connecticut Office of the Attorney General",
+    "url": "https://portal.ct.gov/ag",
+    "type": "official",
+    "accessedOn": "2026-12-08",
+    "note": "The current official homepage identifies Attorney General William Tong and lists dated current office releases, including the December 5 Liang statement. Current office identification is separate from unsupported ancestry claims."
+  },
+  {
+    "id": "national-ansari-current-bio",
+    "title": "Yassamin Ansari - actual current House biography",
+    "publisher": "Office of Representative Yassamin Ansari",
+    "url": "https://ansari.house.gov/about/meet-yassamin?1",
+    "type": "biography",
+    "accessedOn": "2026-12-08",
+    "note": "The actual official biography identifies Ansari as an Iranian American and says she entered Congress in January 2025. Current House XML confirms AZ03. Her prior Phoenix vice-mayor role is not presented as current; the House homepage authenticates RepYassamin on Instagram."
+  },
+  {
+    "id": "national-ansari-dec8-original",
+    "title": "Ansari's original December 8 Liang condolence/accountability statement",
+    "publisher": "Representative Yassamin Ansari",
+    "url": "https://www.instagram.com/repyassamin/p/DgsijoVirzU/",
+    "type": "official",
+    "accessedOn": "2026-12-08",
+    "publishedOn": "2026-12-08",
+    "note": "The complete authored caption was read and its native heading displays December 8. The official House homepage authenticates the exact account. It requests accountability and prevention, youth-intervention and transit-safety funding; collaboration and tagged accounts are not independent politician responses. Exact time/display timezone are unknown."
+  },
+  {
+    "id": "national-bonta-current-office",
+    "title": "Rob Bonta - current California Attorney General office and channel links",
+    "publisher": "California Department of Justice",
+    "url": "https://oag.ca.gov/",
+    "type": "official",
+    "accessedOn": "2026-12-08",
+    "note": "The current California Department of Justice homepage was read through ordinary public HTTP after a separate transport failure. It identifies Attorney General Rob Bonta and directly links agrobbonta.oag.ca.gov on Bluesky. Failed other routes do not establish an absence finding."
+  },
+  {
+    "id": "national-bonta-dec8-native-statement",
+    "title": "Bonta's original condolences and justice statement",
+    "publisher": "California Attorney General Rob Bonta",
+    "url": "https://bsky.app/profile/agrobbonta.oag.ca.gov/post/3n46yd6exc22f",
+    "type": "official",
+    "accessedOn": "2026-12-08",
+    "publishedOn": "2026-12-08",
+    "note": "The complete original native statement was read from the government-homepage-linked account. Creation at 2026-12-08T23:19:17.533Z is December 8, 6:19 PM New York. It expresses sympathy and seeks justice, not an opened investigation or motive finding."
+  },
+  {
+    "id": "national-min-dec8-original-instagram",
+    "title": "Dave Min's original Liang condolence and accountability statement",
+    "publisher": "Representative Dave Min",
+    "url": "https://www.instagram.com/repdavemin/p/DgtRrufx_Tl/",
+    "type": "official",
+    "accessedOn": "2026-12-08",
+    "publishedOn": "2026-12-08",
+    "note": "The complete original authored caption and explicit December 8 native heading were read from the House-linked repdavemin account. Exact publication time/display timezone are not exposed. The relative-hour label, shortcode and check time do not establish an instant or whether it preceded an earlier check."
+  },
+  {
+    "id": "national-min-political-channel-registry",
+    "title": "Min's established political website and actual linked accounts",
+    "publisher": "Dave Min for Congress",
+    "url": "https://www.davemin.com/",
+    "type": "official",
+    "accessedOn": "2026-12-08",
+    "note": "The actual established political site and its channel links were read separately from Min's official House channels. Political and office accounts are not interchangeable timeline coverage. The complete qualifying statement was read on the exact House-linked repdavemin post, not inferred from a profile shell."
   }
 ]

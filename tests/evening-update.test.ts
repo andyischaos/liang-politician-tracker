@@ -321,13 +321,234 @@ describe("partial evening response checkpoint", () => {
       expect(latestSearch("tammy-duckworth", dataset.reviews)!.id).toBe(
         "public-update-final-tammy-duckworth-2026-12-08",
       );
-      expect(dataset.people.filter(hasAsianTag)).toHaveLength(27);
+      expect(dataset.people.filter(hasAsianTag)).toHaveLength(28);
       expect(
         dataset.people.find((person) => person.id === "chi-osse")!.showAsianTag,
       ).toBe(false);
       expect(
         dataset.events.some((event) => event.personId === "ted-lieu"),
       ).toBe(false);
+    });
+
+    describe("partial national response checkpoint", () => {
+      const national = dataset.meta.researchBatches!.find(
+        (item) => item.id === "national-update-2026-12-08-checkpoint-1",
+      )!;
+      const additions = dataset.events.filter((event) =>
+        national.eventIds.includes(event.id),
+      );
+      const previous = {
+        ...dataset,
+        people: dataset.people.filter(
+          (person) => !national.profileIds.includes(person.id),
+        ),
+        events: dataset.events.filter(
+          (event) => !national.eventIds.includes(event.id),
+        ),
+        reviews: dataset.reviews.filter(
+          (review) => !national.reviewIds!.includes(review.id),
+        ),
+      };
+      const event = (personId: string) =>
+        additions.find((item) => item.personId === personId)!;
+
+      it("adds six distinct respondents with one individual flag, scoped positive checks and no national-completion claim", () => {
+        expect(integrityErrors(dataset)).toEqual([]);
+        expect(national.stage).toBe("partial-checkpoint");
+        expect(national.profileIds).toHaveLength(5);
+        expect(national.eventIds).toHaveLength(6);
+        expect(national.upgradedEventIds).toEqual([]);
+        expect(national.reviewIds).toHaveLength(6);
+        expect(new Set(national.responsePersonIds)).toEqual(
+          new Set(additions.map((item) => item.personId)),
+        );
+        const old = summarize(previous);
+        expect(summarize(dataset)).toMatchObject({
+          people: old.people + 5,
+          documented: old.documented + 6,
+          events: old.events + 6,
+          researchIncomplete: old.researchIncomplete - 1,
+        });
+        for (const id of national.responsePersonIds!) {
+          expect(responseCardStatus(id, dataset).responded).toBe(true);
+          expect(responseCardStatus(id, previous).responded).toBe(false);
+          const review = latestSearch(id, dataset.reviews)!;
+          expect(national.reviewIds).toContain(review.id);
+          expect(review.checkedAt).toBe(national.cutoff);
+          expect(review.humanReviewed).toBe(false);
+          expect(review.outcome).toBe("response-found");
+          expect(review.scope).toContain("No census, all-state completion");
+          expect(review.accessGaps!.length).toBeGreaterThan(0);
+        }
+        for (const id of [
+          "tammy-duckworth",
+          "michelle-wu",
+          "marilyn-strickland",
+        ])
+          expect(latestSearch(id, dataset.reviews)).toEqual(
+            latestSearch(id, previous.reviews),
+          );
+        expect(dataset.people.filter(hasAsianTag)).toHaveLength(
+          previous.people.filter(hasAsianTag).length + 1,
+        );
+        const both = {
+          ...emptyFilters,
+          identity: "asian",
+          response: "documented",
+        };
+        expect(filterPeople(dataset.people, both, dataset)).toHaveLength(
+          filterPeople(previous.people, both, previous).length + 2,
+        );
+        for (const id of national.profileIds.filter(
+          (id) => id !== "fiona-ma",
+        )) {
+          const person = dataset.people.find((person) => person.id === id)!;
+          expect(person.showAsianTag).toBeUndefined();
+          expect(person.identity.category).toBe("unverified");
+        }
+        expect(dataset.meta.xAudit!.personIds).toHaveLength(68);
+        expect(
+          dataset.events.some((item) => item.personId === "ted-lieu"),
+        ).toBe(false);
+      });
+
+      it("moves existing Dave Min to responded with a date-only original, preserving his dated office and individual marker", () => {
+        expect(responseStatus("dave-min", previous)).toBe(
+          "research-incomplete",
+        );
+        expect(responseStatus("dave-min", dataset)).toBe("documented");
+        const min = dataset.people.find((person) => person.id === "dave-min")!;
+        expect(min.offices[0]).toMatchObject({
+          region: "CA",
+          status: "current",
+          asOf: "2026-12-07",
+        });
+        expect(min.identity.heritage).toContain("Korean");
+        expect(hasAsianTag(min)).toBe(true);
+        expect(event(min.id)).toMatchObject({
+          date: "2026-12-08",
+          dateBasis: "source-date",
+          kind: "statement",
+          evidence: "primary",
+          originalUrl: "https://www.instagram.com/repdavemin/p/DgtRrufx_Tl/",
+        });
+        expect(event(min.id).occurredAt).toBeUndefined();
+        expect(
+          responseTiming(event(min.id), dataset.meta.deathDate),
+        ).toMatchObject({
+          calendarDays: 4,
+          band: "late",
+          timeText: null,
+          precision: "Source date · time / timezone unverified",
+        });
+        expect(event(min.id).dateNote).toContain(
+          "whether it preceded an earlier check",
+        );
+      });
+
+      it("keeps Fiona's same-day crossposts together, her explicitly sourced heritage separate from incoming office and her map count at one", () => {
+        const fiona = dataset.people.find(
+          (person) => person.id === "fiona-ma",
+        )!;
+        expect(fiona.identity).toMatchObject({
+          category: "asian",
+          heritage: "Chinese descent",
+          sourceIds: ["national-fiona-dec8-instagram"],
+        });
+        expect(fiona.identity.note).toContain("daughter of Chinese immigrants");
+        expect(hasAsianTag(fiona)).toBe(true);
+        expect(fiona.offices.map((office) => office.status)).toEqual([
+          "current",
+          "elected",
+        ]);
+        expect(fiona.offices[0].title).toBe("California State Treasurer");
+        expect(fiona.offices[1].start).toBe("2027-01-04");
+        expect(eventsFor(fiona.id, dataset.events)).toHaveLength(1);
+        expect(event(fiona.id).sourceIds).toHaveLength(2);
+        expect(event(fiona.id).additionalEvidenceUrls).toEqual([
+          "https://www.instagram.com/fionamacpa/p/DgtFWtaBgQL/",
+        ]);
+        expect(event(fiona.id).occurredAt).toBe("2026-12-08T22:36:59.475Z");
+        expect(
+          responseTiming(event(fiona.id), dataset.meta.deathDate),
+        ).toMatchObject({
+          date: "2026-12-08",
+          timeText: "5:36 PM EST",
+          calendarDays: 4,
+        });
+        expect(
+          statementCounts(dataset, { ...emptyFilters, query: "Fiona Ma" }).CA,
+        ).toBe(1);
+      });
+
+      it("converts Clark and Bonta's native instants to New York without mixing MA-05 with Pressley's MA-07", () => {
+        const clark = dataset.people.find(
+          (person) => person.id === "katherine-clark",
+        )!;
+        expect(clark.offices[0]).toMatchObject({
+          title: "U.S. Representative · MA-05; House Democratic Whip",
+          region: "MA",
+          status: "current",
+        });
+        expect(
+          dataset.people.find((person) => person.id === "ayanna-pressley")!
+            .offices[0].title,
+        ).toBe("U.S. Representative · MA-07");
+        expect(event(clark.id).occurredAt).toBe("2026-12-07T14:44:35.306Z");
+        expect(
+          responseTiming(event(clark.id), dataset.meta.deathDate),
+        ).toMatchObject({
+          date: "2026-12-07",
+          timeText: "9:44 AM EST",
+          calendarDays: 3,
+          band: "late",
+        });
+        expect(event("rob-bonta").occurredAt).toBe("2026-12-08T23:19:17.533Z");
+        expect(
+          responseTiming(event("rob-bonta"), dataset.meta.deathDate),
+        ).toMatchObject({
+          date: "2026-12-08",
+          timeText: "6:19 PM EST",
+          calendarDays: 4,
+        });
+        const counts = statementCounts(dataset, emptyFilters);
+        const oldCounts = statementCounts(previous, emptyFilters);
+        expect(counts.CA).toBe(oldCounts.CA + 3);
+        expect(counts.MA).toBe(oldCounts.MA + 1);
+        expect(counts.CT).toBe((oldCounts.CT ?? 0) + 1);
+        expect(counts.AZ).toBe((oldCounts.AZ ?? 0) + 1);
+        expect(counts.NY).toBe(oldCounts.NY);
+      });
+
+      it("retains Tong's actual December 5 date and Ansari's funding request without invented instants or completed actions", () => {
+        expect(event("william-tong").date).toBe("2026-12-05");
+        expect(
+          responseTiming(event("william-tong"), dataset.meta.deathDate),
+        ).toMatchObject({
+          calendarDays: 1,
+          band: "middle",
+          timeText: null,
+        });
+        const ansari = dataset.people.find(
+          (person) => person.id === "yassamin-ansari",
+        )!;
+        expect(ansari.offices[0]).toMatchObject({
+          title: "U.S. Representative · AZ-03",
+          status: "current",
+        });
+        expect(ansari.identity.heritage).toBe("Iranian American");
+        expect(event(ansari.id)).toMatchObject({
+          kind: "statement",
+          actions: ["statement", "accountability", "policy"],
+          publicStatement: true,
+        });
+        expect(event(ansari.id).summary).toContain("not enacted funding");
+        for (const id of ["dave-min", "william-tong", ansari.id]) {
+          expect(event(id).occurredAt).toBeUndefined();
+          expect(event(id).timeZone).toBeUndefined();
+          expect(event(id).dateBasis).toBe("source-date");
+        }
+      });
     });
   });
 

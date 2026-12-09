@@ -57,6 +57,9 @@ describe("sourced starter data", () => {
         "zohran-kwame-mamdani",
         "eric-gonzalez",
         "brad-lander",
+        "fiona-ma",
+        "katherine-clark",
+        "rob-bonta",
       ]),
     );
   });
@@ -321,7 +324,7 @@ describe("map and GitHub fallback", () => {
     expect(counts.NY).toBe(36);
     expect(counts.NJ).toBe(1);
     expect(counts.US).toBe(1);
-    expect(counts.CA).toBe(4);
+    expect(counts.CA).toBe(7);
     expect(counts.HI).toBe(1);
     expect(
       statementCounts(dataset, { ...emptyFilters, query: "Mamdani" }).NY,

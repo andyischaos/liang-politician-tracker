@@ -888,5 +888,160 @@
       }
     ],
     "inclusion": "Brooklyn council member with a documented case statement and corroborated march attendance."
+  },
+  {
+    "id": "fiona-ma",
+    "name": "Fiona Ma",
+    "website": "https://www.treasurer.ca.gov/",
+    "identity": {
+      "category": "asian",
+      "heritage": "Chinese descent",
+      "sourceIds": [
+        "national-fiona-dec8-instagram"
+      ],
+      "note": "In her own December 8 statement, Ma explicitly describes herself as the daughter of Chinese immigrants."
+    },
+    "offices": [
+      {
+        "title": "California State Treasurer",
+        "region": "CA",
+        "level": "state",
+        "status": "current",
+        "seniorRole": "statewide",
+        "asOf": "2026-12-08",
+        "sourceIds": [
+          "national-fiona-current-state-bio"
+        ],
+        "note": "The current state biography identifies Ma as California's 34th State Treasurer; the current office homepage corroborates the present role."
+      },
+      {
+        "title": "Lieutenant Governor-elect of California",
+        "region": "CA",
+        "level": "state",
+        "status": "elected",
+        "seniorRole": "statewide",
+        "asOf": "2026-12-08",
+        "sourceIds": [
+          "national-nlga-current-and-elect",
+          "national-fiona-authenticated-profile"
+        ],
+        "start": "2027-01-04",
+        "note": "The national association directory separately lists Ma as lieutenant governor-elect and Eleni Kounalakis as the incumbent. Ma's authenticated profile states a January 4, 2027 incoming start; this is not current incumbency."
+      }
+    ],
+    "inclusion": "California's current treasurer and lieutenant governor-elect with a documented statement about Liang's death.",
+    "showAsianTag": true
+  },
+  {
+    "id": "katherine-clark",
+    "name": "Katherine Clark",
+    "aliases": [
+      "Katherine M. Clark"
+    ],
+    "website": "https://katherineclark.house.gov/",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified",
+      "sourceIds": [],
+      "note": "Specific ancestry is not established in the reviewed sources."
+    },
+    "offices": [
+      {
+        "title": "U.S. Representative · MA-05; House Democratic Whip",
+        "region": "MA",
+        "level": "federal",
+        "status": "current",
+        "seniorRole": "congress",
+        "asOf": "2026-12-08",
+        "sourceIds": [
+          "national-clark-current-bio",
+          "house-2026"
+        ],
+        "note": "The current official House biography and XML confirm MA-05 representation; the biography identifies her as House Democratic Whip."
+      }
+    ],
+    "inclusion": "Massachusetts representative and House Democratic Whip with a documented statement about Liang's death."
+  },
+  {
+    "id": "william-tong",
+    "name": "William Tong",
+    "website": "https://portal.ct.gov/ag",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified",
+      "sourceIds": [],
+      "note": "Specific ancestry is not established in the reviewed sources."
+    },
+    "offices": [
+      {
+        "title": "Attorney General of Connecticut",
+        "region": "CT",
+        "level": "state",
+        "status": "current",
+        "seniorRole": "statewide",
+        "asOf": "2026-12-08",
+        "sourceIds": [
+          "national-tong-original-statement",
+          "national-tong-current-office"
+        ],
+        "note": "The current official office homepage and original December 5 release identify William Tong as Connecticut's attorney general."
+      }
+    ],
+    "inclusion": "Connecticut attorney general with an original official statement about Liang's death."
+  },
+  {
+    "id": "yassamin-ansari",
+    "name": "Yassamin Ansari",
+    "website": "https://ansari.house.gov/",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Iranian American",
+      "sourceIds": [
+        "national-ansari-current-bio"
+      ],
+      "note": "The official House biography explicitly describes Ansari as Iranian American."
+    },
+    "offices": [
+      {
+        "title": "U.S. Representative · AZ-03",
+        "region": "AZ",
+        "level": "federal",
+        "status": "current",
+        "seniorRole": "congress",
+        "asOf": "2026-12-08",
+        "sourceIds": [
+          "national-ansari-current-bio",
+          "house-2026"
+        ],
+        "note": "The current House biography and XML confirm AZ-03 representation and entry to Congress in January 2025; Phoenix vice-mayor is a former role."
+      }
+    ],
+    "inclusion": "Arizona representative with an original statement and public requests for safety and prevention funding."
+  },
+  {
+    "id": "rob-bonta",
+    "name": "Rob Bonta",
+    "website": "https://oag.ca.gov/",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified",
+      "sourceIds": [],
+      "note": "Specific ancestry is not established in the reviewed sources."
+    },
+    "offices": [
+      {
+        "title": "Attorney General of California",
+        "region": "CA",
+        "level": "state",
+        "status": "current",
+        "seniorRole": "statewide",
+        "asOf": "2026-12-08",
+        "sourceIds": [
+          "national-bonta-current-office"
+        ],
+        "note": "The current California Department of Justice homepage identifies Attorney General Rob Bonta and links the same government-domain account used for the statement."
+      }
+    ],
+    "inclusion": "California attorney general with an original statement about Liang's death."
   }
 ]

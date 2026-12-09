@@ -226,12 +226,12 @@ describe("partial public update checkpoint", () => {
     expect(batch.responsePersonIds).not.toContain("tammy-duckworth");
     expect(dataset.meta.researchAsOf).toBe("2026-12-07");
     expect(summarize(dataset)).toMatchObject({
-      people: 63,
-      documented: 54,
-      events: 108,
-      researchIncomplete: 9,
+      people: 68,
+      documented: 60,
+      events: 114,
+      researchIncomplete: 8,
     });
-    expect(dataset.people).toHaveLength(81);
+    expect(dataset.people).toHaveLength(86);
   });
 });
 
@@ -278,12 +278,12 @@ describe("completed finite public update review", () => {
     expect(new Set(dataset.sources.map((source) => source.url)).size).toBe(
       dataset.sources.length,
     );
-    expect(dataset.people).toHaveLength(81);
+    expect(dataset.people).toHaveLength(86);
     expect(summarize(dataset)).toMatchObject({
-      people: 63,
-      documented: 54,
-      events: 108,
-      researchIncomplete: 9,
+      people: 68,
+      documented: 60,
+      events: 114,
+      researchIncomplete: 8,
     });
   });
 

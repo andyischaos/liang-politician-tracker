@@ -5276,5 +5276,302 @@
     "notes": "The timestamp is this selected-source compilation cutoff, not every request time. Source-check dates use New York calendar days and are separate from response dates. Existing responses, source history, optional display choices and the single admitted Ted Lieu overlay are preserved. Assisted source reading is not independent human approval and did not access the private inbox.",
     "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
     "humanReviewed": false
+  },
+  {
+    "id": "national-checkpoint-1-dave-min-2026-12-08",
+    "personId": "dave-min",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-09T01:45:59.668Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Partial national positive-evidence checkpoint: the listed exact originals, office sources and authenticated account links were read for this resolved person. Broader source-backed national discovery and the separate fixed-roster evening review continue. No census, all-state completion, full social timeline or negative-response conclusion is claimed.",
+    "queries": [],
+    "discovery": "Read the actual full caption and explicit native day at the exact House-linked original, rather than treating an old feed or profile shell as current coverage. The separately established political channels are distinguished from the official response account.",
+    "checkedUrls": [
+      "https://www.instagram.com/repdavemin/p/DgtRrufx_Tl/",
+      "https://www.davemin.com/",
+      "https://min.house.gov/"
+    ],
+    "visits": [
+      {
+        "url": "https://www.instagram.com/repdavemin/p/DgtRrufx_Tl/",
+        "access": "The complete original authored caption and explicit December 8 native heading were read from the House-linked repdavemin account. Exact publication time/display timezone are not exposed. The relative-hour label, shortcode and check time do not establish an instant or whether it preceded an earlier check."
+      },
+      {
+        "url": "https://www.davemin.com/",
+        "access": "The actual established political site and its channel links were read separately from Min's official House channels. Political and office accounts are not interchangeable timeline coverage. The complete qualifying statement was read on the exact House-linked repdavemin post, not inferred from a profile shell."
+      },
+      {
+        "url": "https://min.house.gov/",
+        "access": "The actual current House homepage directly links repdavemin on Instagram. Current House XML separately confirms CA-47. Existing profile facts and their historical dates remain unchanged."
+      }
+    ],
+    "sourceIds": [
+      "national-min-dec8-original-instagram",
+      "national-min-political-channel-registry"
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "Only these positive items and listed sources were verified; complete account histories, stories and unreviewed media are not covered.",
+      "The original exposes a calendar day without an established exact time/display timezone; no midnight or review-time substitute is used."
+    ],
+    "notes": "The recorded timestamp is this six-person source checkpoint's compilation cutoff, not an exact time for every individual visit. Check dates use the New York calendar and do not replace event dates. National inventory rows are discovery coverage context, not reviewed people or evidence of silence. Earlier source reviews, canonical profiles and the single admitted Ted Lieu overlay are preserved. Assisted source reading is not independent human approval and did not access the private inbox.",
+    "reviewer": "Copilot-assisted actual national original-source review; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "national-checkpoint-1-fiona-ma-2026-12-08",
+    "personId": "fiona-ma",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-09T01:45:59.668Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Partial national positive-evidence checkpoint: the listed exact originals, office sources and authenticated account links were read for this resolved person. Broader source-backed national discovery and the separate fixed-roster evening review continue. No census, all-state completion, full social timeline or negative-response conclusion is claimed.",
+    "queries": [],
+    "discovery": "Followed the supplied exact original and verified current government office/account links. Each statement is read as its author's own words; a directory, tagged account or caucus collaboration alone is not response evidence.",
+    "checkedUrls": [
+      "https://bsky.app/profile/fionamacpa.bsky.social/post/3n46vxjvpvs2q",
+      "https://www.instagram.com/fionamacpa/p/DgtFWtaBgQL/",
+      "https://www.treasurer.ca.gov/bio",
+      "https://nlga.us/our-members/",
+      "https://www.instagram.com/fionamacpa/",
+      "https://linktr.ee/fionama",
+      "https://keyt.com/politics/lieutenant-governor/2026/05/01/fiona-ma/",
+      "https://www.treasurer.ca.gov/",
+      "https://public.api.bsky.app/xrpc/app.bsky.feed.getPostThread?uri=at%3A%2F%2Ffionamacpa.bsky.social%2Fapp.bsky.feed.post%2F3n46vxjvpvs2q&depth=3&parentHeight=0"
+    ],
+    "visits": [
+      {
+        "url": "https://bsky.app/profile/fionamacpa.bsky.social/post/3n46vxjvpvs2q",
+        "access": "The complete original native post was read from the established hub-linked account. Creation at 2026-12-08T22:36:59.475Z is December 8, 5:36 PM New York. Its longer same-day Instagram version remains part of one statement bundle, without an invented Instagram instant or publication order."
+      },
+      {
+        "url": "https://www.instagram.com/fionamacpa/p/DgtFWtaBgQL/",
+        "access": "The complete original caption was read and displays December 8. Ma explicitly describes herself as the daughter of Chinese immigrants and calls for accountability, public safety, education and mentorship. This longer same-day version is not a second response; exact Instagram time/display timezone are unknown."
+      },
+      {
+        "url": "https://www.treasurer.ca.gov/bio",
+        "access": "The actual current state biography identifies Ma as California's 34th State Treasurer, elected in 2018 and reelected in 2022. Its text is labeled April 7, 2026; the current office homepage was also read. Her present financial office is separate from the incoming lieutenant-governor role."
+      },
+      {
+        "url": "https://nlga.us/our-members/",
+        "access": "The actual association directory lists current Lieutenant Governor Eleni Kounalakis and separately Fiona Ma as lieutenant governor-elect. This is office-status evidence, not proof the current office has transferred or that directory members responded."
+      },
+      {
+        "url": "https://www.instagram.com/fionamacpa/",
+        "access": "The established fionamacpa profile explicitly identifies current California Treasurer and lieutenant governor-elect starting January 4, 2027. The established hub and KEYT's actual hyperlink authenticate this account. Its stated incoming date is not a claim she has already taken office."
+      },
+      {
+        "url": "https://linktr.ee/fionama",
+        "access": "The actual established account hub links fionamacpa on Instagram, fionamacpa.bsky.social, the matching political site and other channels. Stale candidate wording is not used as current election-result evidence."
+      },
+      {
+        "url": "https://keyt.com/politics/lieutenant-governor/2026/05/01/fiona-ma/",
+        "access": "The actual local candidate guide links fionamacpa on Instagram despite a misleading visible link label. It corroborates account identity only; its May publication does not establish a later election result or lieutenant-governor incumbency."
+      },
+      {
+        "url": "https://www.treasurer.ca.gov/",
+        "access": "The actual current office homepage was read separately from the biography's labeled text date. Treasurer and lieutenant governor-elect remain separate offices."
+      },
+      {
+        "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.getPostThread?uri=at%3A%2F%2Ffionamacpa.bsky.social%2Fapp.bsky.feed.post%2F3n46vxjvpvs2q&depth=3&parentHeight=0",
+        "access": "Actual complete native root read with original author and creation instant; other authors' replies and unreviewed attachments were not used as statement evidence."
+      }
+    ],
+    "sourceIds": [
+      "national-fiona-dec8-bluesky",
+      "national-fiona-dec8-instagram",
+      "national-fiona-current-state-bio",
+      "national-nlga-current-and-elect",
+      "national-fiona-authenticated-profile",
+      "national-fiona-identity-links",
+      "national-fiona-keyt-identity"
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "Only these positive items and listed sources were verified; complete account histories, stories and unreviewed media are not covered.",
+      "The longer Instagram version has an unknown exact instant and order relative to the native Bluesky copy; the two are retained as one same-day statement bundle."
+    ],
+    "notes": "The recorded timestamp is this six-person source checkpoint's compilation cutoff, not an exact time for every individual visit. Check dates use the New York calendar and do not replace event dates. National inventory rows are discovery coverage context, not reviewed people or evidence of silence. Earlier source reviews, canonical profiles and the single admitted Ted Lieu overlay are preserved. Assisted source reading is not independent human approval and did not access the private inbox.",
+    "reviewer": "Copilot-assisted actual national original-source review; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "national-checkpoint-1-katherine-clark-2026-12-08",
+    "personId": "katherine-clark",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-09T01:45:59.668Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Partial national positive-evidence checkpoint: the listed exact originals, office sources and authenticated account links were read for this resolved person. Broader source-backed national discovery and the separate fixed-roster evening review continue. No census, all-state completion, full social timeline or negative-response conclusion is claimed.",
+    "queries": [],
+    "discovery": "Followed the supplied exact original and verified current government office/account links. Each statement is read as its author's own words; a directory, tagged account or caucus collaboration alone is not response evidence.",
+    "checkedUrls": [
+      "https://bsky.app/profile/whipkclark.bsky.social/post/3n43l3vddkk2w",
+      "https://katherineclark.house.gov/biography/",
+      "https://clerk.house.gov/xml/lists/MemberData.xml",
+      "https://katherineclark.house.gov/",
+      "https://public.api.bsky.app/xrpc/app.bsky.feed.getPostThread?uri=at%3A%2F%2Fwhipkclark.bsky.social%2Fapp.bsky.feed.post%2F3n43l3vddkk2w&depth=3&parentHeight=0"
+    ],
+    "visits": [
+      {
+        "url": "https://bsky.app/profile/whipkclark.bsky.social/post/3n43l3vddkk2w",
+        "access": "The actual complete original native statement was read from the House-linked account. Creation at 2026-12-07T14:44:35.306Z is December 7, 9:44 AM New York. It is not a statement by Pressley or a definitive first-response finding."
+      },
+      {
+        "url": "https://katherineclark.house.gov/biography/",
+        "access": "The complete official biography confirms Massachusetts Fifth District representation and current House Democratic Whip service. Current House XML corroborates MA05, and the House homepage directly links the exact native social account."
+      },
+      {
+        "url": "https://clerk.house.gov/xml/lists/MemberData.xml",
+        "access": "Names, state/district and current House membership checked against the official XML; does not establish ancestry. Corrects Derek Tran's district to CA-45 from the baseline registry's CA-48."
+      },
+      {
+        "url": "https://katherineclark.house.gov/",
+        "access": "The actual current House homepage directly links whipkclark.bsky.social. Current House XML separately confirms MA-05."
+      },
+      {
+        "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.getPostThread?uri=at%3A%2F%2Fwhipkclark.bsky.social%2Fapp.bsky.feed.post%2F3n43l3vddkk2w&depth=3&parentHeight=0",
+        "access": "Actual complete native root read with original author and creation instant; other authors' replies and unreviewed attachments were not used as statement evidence."
+      }
+    ],
+    "sourceIds": [
+      "national-clark-dec7-native",
+      "national-clark-current-bio",
+      "house-2026"
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "Only these positive items and listed sources were verified; complete account histories, stories and unreviewed media are not covered."
+    ],
+    "notes": "The recorded timestamp is this six-person source checkpoint's compilation cutoff, not an exact time for every individual visit. Check dates use the New York calendar and do not replace event dates. National inventory rows are discovery coverage context, not reviewed people or evidence of silence. Earlier source reviews, canonical profiles and the single admitted Ted Lieu overlay are preserved. Assisted source reading is not independent human approval and did not access the private inbox.",
+    "reviewer": "Copilot-assisted actual national original-source review; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "national-checkpoint-1-william-tong-2026-12-08",
+    "personId": "william-tong",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-09T01:45:59.668Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Partial national positive-evidence checkpoint: the listed exact originals, office sources and authenticated account links were read for this resolved person. Broader source-backed national discovery and the separate fixed-roster evening review continue. No census, all-state completion, full social timeline or negative-response conclusion is claimed.",
+    "queries": [],
+    "discovery": "Followed the supplied exact original and verified current government office/account links. Each statement is read as its author's own words; a directory, tagged account or caucus collaboration alone is not response evidence.",
+    "checkedUrls": [
+      "https://portal.ct.gov/ag/press-releases/2026-press-releases/attorney-general-william-tong-statement-following-fatal-attack-on-jacky-jie-cai-liang",
+      "https://portal.ct.gov/ag"
+    ],
+    "visits": [
+      {
+        "url": "https://portal.ct.gov/ag/press-releases/2026-press-releases/attorney-general-william-tong-statement-following-fatal-attack-on-jacky-jie-cai-liang",
+        "access": "The actual original official release visibly displays December 5, 2026, also corroborated by the current office index. Exact publication time/display timezone are not supplied. Condolences and prosecution demands are speech, not a Connecticut investigation or established motive."
+      },
+      {
+        "url": "https://portal.ct.gov/ag",
+        "access": "The current official homepage identifies Attorney General William Tong and lists dated current office releases, including the December 5 Liang statement. Current office identification is separate from unsupported ancestry claims."
+      }
+    ],
+    "sourceIds": [
+      "national-tong-original-statement",
+      "national-tong-current-office"
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "Only these positive items and listed sources were verified; complete account histories, stories and unreviewed media are not covered.",
+      "The original exposes a calendar day without an established exact time/display timezone; no midnight or review-time substitute is used."
+    ],
+    "notes": "The recorded timestamp is this six-person source checkpoint's compilation cutoff, not an exact time for every individual visit. Check dates use the New York calendar and do not replace event dates. National inventory rows are discovery coverage context, not reviewed people or evidence of silence. Earlier source reviews, canonical profiles and the single admitted Ted Lieu overlay are preserved. Assisted source reading is not independent human approval and did not access the private inbox.",
+    "reviewer": "Copilot-assisted actual national original-source review; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "national-checkpoint-1-yassamin-ansari-2026-12-08",
+    "personId": "yassamin-ansari",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-09T01:45:59.668Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Partial national positive-evidence checkpoint: the listed exact originals, office sources and authenticated account links were read for this resolved person. Broader source-backed national discovery and the separate fixed-roster evening review continue. No census, all-state completion, full social timeline or negative-response conclusion is claimed.",
+    "queries": [],
+    "discovery": "Followed the supplied exact original and verified current government office/account links. Each statement is read as its author's own words; a directory, tagged account or caucus collaboration alone is not response evidence.",
+    "checkedUrls": [
+      "https://www.instagram.com/repyassamin/p/DgsijoVirzU/",
+      "https://ansari.house.gov/about/meet-yassamin?1",
+      "https://clerk.house.gov/xml/lists/MemberData.xml",
+      "https://ansari.house.gov/"
+    ],
+    "visits": [
+      {
+        "url": "https://www.instagram.com/repyassamin/p/DgsijoVirzU/",
+        "access": "The complete authored caption was read and its native heading displays December 8. The official House homepage authenticates the exact account. It requests accountability and prevention, youth-intervention and transit-safety funding; collaboration and tagged accounts are not independent politician responses. Exact time/display timezone are unknown."
+      },
+      {
+        "url": "https://ansari.house.gov/about/meet-yassamin?1",
+        "access": "The actual official biography identifies Ansari as an Iranian American and says she entered Congress in January 2025. Current House XML confirms AZ03. Her prior Phoenix vice-mayor role is not presented as current; the House homepage authenticates RepYassamin on Instagram."
+      },
+      {
+        "url": "https://clerk.house.gov/xml/lists/MemberData.xml",
+        "access": "Names, state/district and current House membership checked against the official XML; does not establish ancestry. Corrects Derek Tran's district to CA-45 from the baseline registry's CA-48."
+      },
+      {
+        "url": "https://ansari.house.gov/",
+        "access": "The actual current House homepage directly links RepYassamin on Instagram. Current House XML separately confirms AZ-03."
+      }
+    ],
+    "sourceIds": [
+      "national-ansari-dec8-original",
+      "national-ansari-current-bio",
+      "house-2026"
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "Only these positive items and listed sources were verified; complete account histories, stories and unreviewed media are not covered.",
+      "The original exposes a calendar day without an established exact time/display timezone; no midnight or review-time substitute is used."
+    ],
+    "notes": "The recorded timestamp is this six-person source checkpoint's compilation cutoff, not an exact time for every individual visit. Check dates use the New York calendar and do not replace event dates. National inventory rows are discovery coverage context, not reviewed people or evidence of silence. Earlier source reviews, canonical profiles and the single admitted Ted Lieu overlay are preserved. Assisted source reading is not independent human approval and did not access the private inbox.",
+    "reviewer": "Copilot-assisted actual national original-source review; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "national-checkpoint-1-rob-bonta-2026-12-08",
+    "personId": "rob-bonta",
+    "checkedOn": "2026-12-08",
+    "checkedAt": "2026-12-09T01:45:59.668Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-08",
+    "scope": "Partial national positive-evidence checkpoint: the listed exact originals, office sources and authenticated account links were read for this resolved person. Broader source-backed national discovery and the separate fixed-roster evening review continue. No census, all-state completion, full social timeline or negative-response conclusion is claimed.",
+    "queries": [],
+    "discovery": "Followed the supplied exact original and verified current government office/account links. Each statement is read as its author's own words; a directory, tagged account or caucus collaboration alone is not response evidence.",
+    "checkedUrls": [
+      "https://bsky.app/profile/agrobbonta.oag.ca.gov/post/3n46yd6exc22f",
+      "https://oag.ca.gov/",
+      "https://public.api.bsky.app/xrpc/app.bsky.feed.getPostThread?uri=at%3A%2F%2Fagrobbonta.oag.ca.gov%2Fapp.bsky.feed.post%2F3n46yd6exc22f&depth=3&parentHeight=0"
+    ],
+    "visits": [
+      {
+        "url": "https://bsky.app/profile/agrobbonta.oag.ca.gov/post/3n46yd6exc22f",
+        "access": "The complete original native statement was read from the government-homepage-linked account. Creation at 2026-12-08T23:19:17.533Z is December 8, 6:19 PM New York. It expresses sympathy and seeks justice, not an opened investigation or motive finding."
+      },
+      {
+        "url": "https://oag.ca.gov/",
+        "access": "The current California Department of Justice homepage was read through ordinary public HTTP after a separate transport failure. It identifies Attorney General Rob Bonta and directly links agrobbonta.oag.ca.gov on Bluesky. Failed other routes do not establish an absence finding."
+      },
+      {
+        "url": "https://public.api.bsky.app/xrpc/app.bsky.feed.getPostThread?uri=at%3A%2F%2Fagrobbonta.oag.ca.gov%2Fapp.bsky.feed.post%2F3n46yd6exc22f&depth=3&parentHeight=0",
+        "access": "Actual complete native root read with original author and creation instant; other authors' replies and unreviewed attachments were not used as statement evidence."
+      }
+    ],
+    "sourceIds": [
+      "national-bonta-dec8-native-statement",
+      "national-bonta-current-office"
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "Only these positive items and listed sources were verified; complete account histories, stories and unreviewed media are not covered."
+    ],
+    "notes": "The recorded timestamp is this six-person source checkpoint's compilation cutoff, not an exact time for every individual visit. Check dates use the New York calendar and do not replace event dates. National inventory rows are discovery coverage context, not reviewed people or evidence of silence. Earlier source reviews, canonical profiles and the single admitted Ted Lieu overlay are preserved. Assisted source reading is not independent human approval and did not access the private inbox.",
+    "reviewer": "Copilot-assisted actual national original-source review; maintainer review pending",
+    "humanReviewed": false
   }
 ]
