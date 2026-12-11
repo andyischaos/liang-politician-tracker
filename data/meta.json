@@ -1286,6 +1286,87 @@
         "lester-chang"
       ],
       "note": "Second partial December 10 checkpoint adds thirteen records beyond the first nine, not twenty-two more. Eight current profiles have unverified ancestry and unset optional markers. Sixteen canonical sources include the independently read official SF VTT omitted from the fifteen-source proposal. Boston's actual entire 2318 case-caption segment establishes five named speakers and one unanimously adopted memorial resolution, distinct from 2317 and 2309; four older proposal/followup records and their shared note gain date-qualified adoption provenance without inventing their earlier draft date or creating Flynn's requested commission. SF's four named speeches are one meeting's memorial/proposal business, not passage, attendance by every supervisor or vigil participation. Mahmood's case-specific segment actually continues to approximately 00:20:19, and the closing list expressly defers final in-memoriam adjournment to the recessed meeting. Relative recording offsets never become absolute event instants. Mace's interview remains neutral attributed reporting with constitutional limitations, not full video transcription, lawful sentencing, guilt or endorsement. The mayor's one reported completed roundtable is separate from the Council forum; its own two-part thread supports the same record, with no meeting-start instant or unnecessary singleton shared group. Chan/Chang's shared December 9 announcement concerns a future December 12 vigil. No earlier profile facts, flags, first-response dates or public admissions are removed; the earlier nine records and single Ted Lieu overlay remain once. This remains a selected positive-evidence checkpoint, not the final full-roster/national rescan. Human review remains pending; no private access, credentials, production submissions, paid resources or new app sessions were used."
+    },
+    {
+      "id": "public-rescan-2026-12-10-checkpoint-3",
+      "stage": "partial-checkpoint",
+      "researchedOn": "2026-12-11",
+      "cutoff": "2026-12-11T05:10:05.360Z",
+      "packetSha256": "f6de95e31db20454198a8c4daca370ac8e5e52fff9025b6307a180e3fe13186b",
+      "profileIds": [],
+      "eventIds": [
+        "eichenstein-dec5-liang-solidarity",
+        "felder-dec7-federal-action-request",
+        "gene-wu-dec10-houston-vigil-invitation",
+        "meng-dec10-accountability-prevention-commentary",
+        "ung-dec10-condemned-remarks-commentary",
+        "vernikov-dec10-court-policy-criticism",
+        "paladino-dec10-council-funding-commentary",
+        "paladino-dec10-mayor-roundtable-commentary",
+        "zhuang-dec10-townhall-recap",
+        "zhuang-dec10-family-support-community-thanks",
+        "gene-wu-dec8-coverage-commentary",
+        "vernikov-dec7-case-policy-commentary",
+        "malliotakis-dec9-house-floor-remarks"
+      ],
+      "upgradedEventIds": [
+        "dave-min-dec8-liang-statement",
+        "doris-matsui-dec8-house-moment-of-silence",
+        "doris-matsui-dec9-liang-thread",
+        "shri-thanedar-dec10-liang-condolences"
+      ],
+      "sourceIds": [
+        "dec10-eichenstein-solidarity-original",
+        "dec10-felder-federal-request-original",
+        "dec10-gene-wu-houston-invitation",
+        "dec10-meng-accountability-commentary",
+        "dec10-ung-condemned-remarks-original",
+        "dec10-vernikov-court-policy-original",
+        "dec10-paladino-council-funding-original",
+        "dec10-paladino-mayor-roundtable-original",
+        "dec10-zhuang-townhall-recap-original",
+        "dec10-zhuang-organizer-thanks",
+        "dec10-gene-wu-coverage-commentary",
+        "dec10-vernikov-dec7-policy-original",
+        "dec10-malliotakis-floor-x",
+        "dec10-malliotakis-floor-release",
+        "dec10-min-native-crosspost",
+        "dec10-matsui-native-crosspost",
+        "dec10-thanedar-native-crosspost",
+        "national-min-dec8-original-instagram",
+        "dec10-matsui-dec9-native-thread",
+        "congress-dec8-clerk-floor-log",
+        "dec10-thanedar-dec10-native-condolences"
+      ],
+      "reviewIds": [
+        "dec10-checkpoint-3-simcha-eichenstein-response-review",
+        "dec10-checkpoint-3-simcha-felder-response-review",
+        "dec10-checkpoint-3-gene-wu-response-review",
+        "dec10-checkpoint-3-grace-meng-response-review",
+        "dec10-checkpoint-3-sandra-ung-response-review",
+        "dec10-checkpoint-3-inna-vernikov-response-review",
+        "dec10-checkpoint-3-vickie-paladino-response-review",
+        "dec10-checkpoint-3-susan-zhuang-response-review",
+        "dec10-checkpoint-3-nicole-malliotakis-response-review",
+        "dec10-checkpoint-3-dave-min-response-review",
+        "dec10-checkpoint-3-doris-matsui-response-review",
+        "dec10-checkpoint-3-shri-thanedar-response-review"
+      ],
+      "responsePersonIds": [
+        "simcha-eichenstein",
+        "simcha-felder",
+        "gene-wu",
+        "grace-meng",
+        "sandra-ung",
+        "inna-vernikov",
+        "vickie-paladino",
+        "susan-zhuang",
+        "nicole-malliotakis",
+        "dave-min",
+        "doris-matsui",
+        "shri-thanedar"
+      ],
+      "note": "Third partial checkpoint adds thirteen new records and seventeen canonical sources beyond the already-published twenty-two records. Two existing retained untagged profiles return through source-backed responses; no person, office, ancestry fact or display flag is recreated or changed. Twelve people receive actual selected-positive review logs on the real New York check day, December 11, rather than a blanket roster refresh or false December 10 check date. All sixteen X sources were independently read as complete authored native headings with explicit article:published_time, not inferred clocks. Eichenstein's 01:33 UTC December 6 is December 5 locally; Vernikov's 02:08 UTC December 8 is December 7. Felder remains a Council member, and his federal request is not an opened case. Malliotakis's December 9 official written account establishes a separate floor speech without timing it from its accompanying post or claiming full-video review. Wu's Houston invitation concerns future December 12 attendance. Authored followups, policy criticism, acknowledgments and separate quote-posts remain distinct without adopting quoted authors, offensive language, minor identities, graphic details or unverified allegations. Three exact statement crosspost bundles enrich four existing timeline objects, including Matsui's attendance corroboration, not extra responses: Min remains date-only December 8 with a precisely dated X copy and unknown Instagram clock/order; Matsui's statement uses the 106.604-second-earlier X instant but her participation/card stay December 8; Thanedar retains the 34.180-second-earlier Bluesky instant. Singleton proposed group IDs are omitted rather than inventing participants. All earlier entries, source history, accepted admissions and Ted Lieu's one overlay remain intact. This is not the final full-roster/national scan. Human review remains pending; no private access, credentials, production test submissions, paid resources or new app sessions were used."
     }
   ],
   "sharedStatements": [

@@ -62,6 +62,13 @@ describe("sourced starter data", () => {
         "rob-bonta",
         "doris-matsui",
         "shri-thanedar",
+        "simcha-eichenstein",
+        "simcha-felder",
+        "gene-wu",
+        "sandra-ung",
+        "inna-vernikov",
+        "vickie-paladino",
+        "susan-zhuang",
       ]),
     );
   });
@@ -323,7 +330,7 @@ describe("individual display flags and public membership", () => {
 describe("map and GitHub fallback", () => {
   it("counts distinct politicians with sourced statements, not posts, actions or all profiles", () => {
     const counts = statementCounts(dataset, emptyFilters);
-    expect(counts.NY).toBe(38);
+    expect(counts.NY).toBe(40);
     expect(counts.NJ).toBe(1);
     expect(counts.US).toBe(1);
     expect(counts.CA).toBe(12);

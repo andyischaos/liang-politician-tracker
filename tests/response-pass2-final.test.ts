@@ -301,13 +301,13 @@ describe("completed additional response-search batch", () => {
   it("derives directory and distinct-speaker totals while preserving all individual display choices", () => {
     expect(dataset.people).toHaveLength(95);
     expect(summarize(dataset)).toMatchObject({
-      people: 79,
-      documented: 73,
-      events: 146,
+      people: 81,
+      documented: 75,
+      events: 159,
       researchIncomplete: 6,
     });
     expect(statementCounts(dataset, emptyFilters)).toEqual({
-      NY: 38,
+      NY: 40,
       OH: 1,
       NJ: 1,
       CA: 12,

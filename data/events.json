@@ -1881,7 +1881,7 @@
     "personId": "dave-min",
     "date": "2026-12-08",
     "dateBasis": "source-date",
-    "dateNote": "The actual original post heading explicitly displays December 8. Exact publication time/display timezone were not exposed, including in the ordinary metadata check. The relative-hour label, shortcode and review time do not establish an instant or whether it preceded an earlier check. This is the earliest dated response recorded here, not a definitive first response.",
+    "dateNote": "The Instagram heading establishes December 8 but its exact time/display timezone, whether it preceded an earlier check and its order relative to X remain unknown. The matching X copy has explicit native publication at 2026-12-09T00:21:51Z, or December 8 at 7:21:51 PM New York. Both copies are one statement. The record remains source-date December 8 rather than assigning the X instant to the undated-clock Instagram copy or claiming a definitive first publication.",
     "kind": "statement",
     "publicStatement": true,
     "actions": [
@@ -1893,14 +1893,18 @@
     "summary": "Min expressed grief and sympathy for Liang's family and the communities mourning him, called for justice and accountability as the investigation continued, and urged stronger public-transit safety. This is his original authored statement, not an investigation opened by his office or an established motive finding.",
     "evidence": "primary",
     "sourceIds": [
-      "national-min-dec8-original-instagram"
+      "national-min-dec8-original-instagram",
+      "dec10-min-native-crosspost"
     ],
     "originalUrl": "https://www.instagram.com/repdavemin/p/DgtRrufx_Tl/",
     "review": {
-      "checkedOn": "2026-12-08",
-      "reviewer": "Copilot-assisted actual full original/native date and account verification; maintainer review pending",
+      "checkedOn": "2026-12-11",
+      "reviewer": "Copilot-assisted exact crosspost/native-clock source enrichment; earlier evidence retained; maintainer review pending",
       "humanReviewed": false
-    }
+    },
+    "additionalEvidenceUrls": [
+      "https://x.com/CongressMin/status/2130457866125373919"
+    ]
   },
   {
     "id": "grace-meng-dec8-house-moment-of-silence",
@@ -2346,7 +2350,7 @@
     "personId": "doris-matsui",
     "date": "2026-12-08",
     "dateBasis": "new-york",
-    "dateNote": "Matsui's December 9 authored post explicitly self-reports participation and directly quotes the official CAPAC post about the already-verified December 8 House tribute. December 9 dates her publication, not the physical occurrence. No exact arrival or speaking time is assigned.",
+    "dateNote": "Matsui's December 9 authored post explicitly self-reports participation and directly quotes the official CAPAC post about the already-verified December 8 House tribute. December 9 dates her publication, not the physical occurrence. No exact arrival or speaking time is assigned. The recovered matching X copy independently repeats this self-attestation; its December 9 publication is not another tribute or a December 8 arrival/speech clock.",
     "kind": "action",
     "publicStatement": false,
     "actions": [
@@ -2358,23 +2362,27 @@
     "evidence": "primary",
     "sourceIds": [
       "dec10-matsui-dec9-native-thread",
-      "congress-dec8-clerk-floor-log"
+      "congress-dec8-clerk-floor-log",
+      "dec10-matsui-native-crosspost"
     ],
     "originalUrl": "https://bsky.app/profile/dorismatsui.bsky.social/post/3n4bp3mnmds2v",
     "review": {
-      "checkedOn": "2026-12-10",
-      "reviewer": "Copilot-assisted actual official/native/quoted-report reading; maintainer review pending",
+      "checkedOn": "2026-12-11",
+      "reviewer": "Copilot-assisted exact crosspost/native-clock source enrichment; earlier evidence retained; maintainer review pending",
       "humanReviewed": false
-    }
+    },
+    "additionalEvidenceUrls": [
+      "https://x.com/DorisMatsui/status/2130832422870855923"
+    ]
   },
   {
     "id": "doris-matsui-dec9-liang-thread",
     "personId": "doris-matsui",
     "date": "2026-12-09",
     "dateBasis": "new-york",
-    "occurredAt": "2026-12-10T01:11:59.604Z",
+    "occurredAt": "2026-12-10T01:10:13.000Z",
     "timeZone": "America/New_York",
-    "dateNote": "Native creation at 2026-12-10T01:11:59.604Z is December 9, 8:11:59.604 PM New York. The same-author reply one millisecond later completes one statement, not another act; her earlier House participation remains December 8.",
+    "dateNote": "The matching X copy has explicit native creation at 2026-12-10T01:10:13Z, or December 9 at 8:10:13 PM New York. It precedes the same two-part Bluesky message's 01:11:59.604Z root by 106.604 seconds; the reply at .605Z belongs to that same thread. Both channels are one statement, using the earliest established copy instant, not a new December 10 event. Her physical House participation remains December 8.",
     "kind": "statement",
     "publicStatement": true,
     "actions": [
@@ -2385,15 +2393,17 @@
     "summary": "In one two-part authored thread, Matsui mourned Liang, called his death a call to action, and sought justice and safety for Asian Americans in New York and nationwide. Her December 9 publication and earlier December 8 House participation retain their separate dates.",
     "evidence": "primary",
     "sourceIds": [
-      "dec10-matsui-dec9-native-thread"
+      "dec10-matsui-dec9-native-thread",
+      "dec10-matsui-native-crosspost"
     ],
     "originalUrl": "https://bsky.app/profile/dorismatsui.bsky.social/post/3n4bp3mnmds2v",
     "additionalEvidenceUrls": [
-      "https://bsky.app/profile/dorismatsui.bsky.social/post/3n4bp3mpnrk2v"
+      "https://bsky.app/profile/dorismatsui.bsky.social/post/3n4bp3mpnrk2v",
+      "https://x.com/DorisMatsui/status/2130832422870855923"
     ],
     "review": {
-      "checkedOn": "2026-12-10",
-      "reviewer": "Copilot-assisted actual official/native/quoted-report reading; maintainer review pending",
+      "checkedOn": "2026-12-11",
+      "reviewer": "Copilot-assisted exact crosspost/native-clock source enrichment; earlier evidence retained; maintainer review pending",
       "humanReviewed": false
     }
   },
@@ -2404,7 +2414,7 @@
     "dateBasis": "new-york",
     "occurredAt": "2026-12-10T21:11:16.820Z",
     "timeZone": "America/New_York",
-    "dateNote": "Native creation at 2026-12-10T21:11:16.820Z is December 10, 4:11:16.820 PM New York. This dates the documented publication, not the research check or a definitive first response.",
+    "dateNote": "The existing Bluesky original at 2026-12-10T21:11:16.820Z remains the earliest established copy, December 10 at 4:11:16.820 PM New York. The identical X copy at 21:11:51Z is 34.180 seconds later. These are one authored statement, not another response or an inferred definitive first statement.",
     "kind": "statement",
     "publicStatement": true,
     "actions": [
@@ -2414,14 +2424,18 @@
     "summary": "Thanedar expressed heartbreak over Liang's killing, recognized him as a father, husband, son and immigrant returning home from work, and offered prayers for his loved ones and Asian-American communities. This records his authored condolences, not a policy action or finding of motive.",
     "evidence": "primary",
     "sourceIds": [
-      "dec10-thanedar-dec10-native-condolences"
+      "dec10-thanedar-dec10-native-condolences",
+      "dec10-thanedar-native-crosspost"
     ],
     "originalUrl": "https://bsky.app/profile/thanedar.house.gov/post/3n4ds44fn2c2u",
     "review": {
-      "checkedOn": "2026-12-10",
-      "reviewer": "Copilot-assisted actual official/native/quoted-report reading; maintainer review pending",
+      "checkedOn": "2026-12-11",
+      "reviewer": "Copilot-assisted exact crosspost/native-clock source enrichment; earlier evidence retained; maintainer review pending",
       "humanReviewed": false
-    }
+    },
+    "additionalEvidenceUrls": [
+      "https://x.com/RepShriThanedar/status/2131134825549414613"
+    ]
   },
   {
     "id": "erin-murphy-dec9-boston-liang-resolution",
@@ -2792,5 +2806,361 @@
       "humanReviewed": false
     },
     "sharedEvidenceId": "chan-chang-dec9-vigil-announcement"
+  },
+  {
+    "id": "eichenstein-dec5-liang-solidarity",
+    "personId": "simcha-eichenstein",
+    "date": "2026-12-05",
+    "dateBasis": "new-york",
+    "occurredAt": "2026-12-06T01:33:20.000Z",
+    "timeZone": "America/New_York",
+    "dateNote": "This authored publication is dated by the native explicit UTC metadata 2026-12-06T01:33:20.000Z, converted to New York. It does not time an earlier physical act or the quoted source.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "accountability"
+    ],
+    "title": "Expressed solidarity and demanded justice for Liang",
+    "summary": "Eichenstein expressed solidarity with the Asian American community, offered condolences to Liang's family and friends, and called for justice.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec10-eichenstein-solidarity-original"
+    ],
+    "originalUrl": "https://x.com/SEichenstein/status/2129388689067298818",
+    "review": {
+      "checkedOn": "2026-12-11",
+      "reviewer": "Copilot-assisted full original text and explicit native publication metadata reading; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "felder-dec7-federal-action-request",
+    "personId": "simcha-felder",
+    "date": "2026-12-07",
+    "dateBasis": "new-york",
+    "occurredAt": "2026-12-07T18:24:22.000Z",
+    "timeZone": "America/New_York",
+    "dateNote": "This authored publication is dated by the native explicit UTC metadata 2026-12-07T18:24:22.000Z, converted to New York. It does not time an earlier physical act or the quoted source.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "accountability"
+    ],
+    "title": "Said he requested federal action and called for accountability",
+    "summary": "Felder said he had asked the U.S. Attorney to pursue federal action concerning Liang's killing and called for accountability. This is his public account of a request, not confirmation of an opened case or charges.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec10-felder-federal-request-original"
+    ],
+    "originalUrl": "https://x.com/SimchaFelderNY/status/2130005511546503248",
+    "review": {
+      "checkedOn": "2026-12-11",
+      "reviewer": "Copilot-assisted full original text and explicit native publication metadata reading; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "gene-wu-dec10-houston-vigil-invitation",
+    "personId": "gene-wu",
+    "date": "2026-12-10",
+    "dateBasis": "new-york",
+    "occurredAt": "2026-12-10T22:35:52.000Z",
+    "timeZone": "America/New_York",
+    "dateNote": "This authored publication is dated by the native explicit UTC metadata 2026-12-10T22:35:52.000Z, converted to New York. It does not time an earlier physical act or the quoted source.",
+    "kind": "commitment",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "other"
+    ],
+    "title": "Invited the public to a forthcoming Houston gathering",
+    "summary": "Wu invited the public to a Houston gathering for Liang planned for Saturday, December 12 and called for safety and justice. The invitation is documented, not completed attendance or a gathering that has already occurred.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec10-gene-wu-houston-invitation"
+    ],
+    "originalUrl": "https://x.com/GeneforTexas/status/2131155967090041167",
+    "review": {
+      "checkedOn": "2026-12-11",
+      "reviewer": "Copilot-assisted full original text and explicit native publication metadata reading; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "meng-dec10-accountability-prevention-commentary",
+    "personId": "grace-meng",
+    "date": "2026-12-10",
+    "dateBasis": "new-york",
+    "occurredAt": "2026-12-10T16:32:53.000Z",
+    "timeZone": "America/New_York",
+    "dateNote": "This authored publication is dated by the native explicit UTC metadata 2026-12-10T16:32:53.000Z, converted to New York. It does not time an earlier physical act or the quoted source.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "accountability",
+      "policy"
+    ],
+    "title": "Reiterated accountability, prevention and subway-safety priorities",
+    "summary": "Meng said her earlier remarks were being taken out of context and argued that accountability, prevention and safer subways can be pursued together. This records her authored position, not the quoted newspaper's opinion or implemented policy.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec10-meng-accountability-commentary"
+    ],
+    "originalUrl": "https://x.com/RepGraceMeng/status/2131064620320264311",
+    "review": {
+      "checkedOn": "2026-12-11",
+      "reviewer": "Copilot-assisted full original text and explicit native publication metadata reading; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "ung-dec10-condemned-remarks-commentary",
+    "personId": "sandra-ung",
+    "date": "2026-12-10",
+    "dateBasis": "new-york",
+    "occurredAt": "2026-12-10T18:47:28.000Z",
+    "timeZone": "America/New_York",
+    "dateNote": "This authored publication is dated by the native explicit UTC metadata 2026-12-10T18:47:28.000Z, converted to New York. It does not time an earlier physical act or the quoted source.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement"
+    ],
+    "title": "Condemned remarks about Liang and criticized a venue's decision",
+    "summary": "Ung condemned a performer's remarks about Liang and criticized a venue's decision to provide a platform while the community was grieving. The offensive remarks and quoted promotion are not reproduced or adopted.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec10-ung-condemned-remarks-original"
+    ],
+    "originalUrl": "https://x.com/CMSandraUng/status/2131098491531251928",
+    "review": {
+      "checkedOn": "2026-12-11",
+      "reviewer": "Copilot-assisted full original text and explicit native publication metadata reading; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "vernikov-dec10-court-policy-criticism",
+    "personId": "inna-vernikov",
+    "date": "2026-12-10",
+    "dateBasis": "new-york",
+    "occurredAt": "2026-12-10T22:16:57.000Z",
+    "timeZone": "America/New_York",
+    "dateNote": "This authored publication is dated by the native explicit UTC metadata 2026-12-10T22:16:57.000Z, converted to New York. It does not time an earlier physical act or the quoted source.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "policy",
+      "accountability"
+    ],
+    "title": "Criticized the court's handling of the case",
+    "summary": "Vernikov criticized the court's handling of the case and argued for stronger detention and criminal accountability. These are her attributed political and legal views, not verified claims about case history or guilt.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec10-vernikov-court-policy-original"
+    ],
+    "originalUrl": "https://x.com/InnaVernikov/status/2131151207221567699",
+    "review": {
+      "checkedOn": "2026-12-11",
+      "reviewer": "Copilot-assisted full original text and explicit native publication metadata reading; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "paladino-dec10-council-funding-commentary",
+    "personId": "vickie-paladino",
+    "date": "2026-12-10",
+    "dateBasis": "new-york",
+    "occurredAt": "2026-12-10T22:27:38.000Z",
+    "timeZone": "America/New_York",
+    "dateNote": "This authored publication is dated by the native explicit UTC metadata 2026-12-10T22:27:38.000Z, converted to New York. It does not time an earlier physical act or the quoted source.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "policy"
+    ],
+    "title": "Criticized the Council's announced funding response",
+    "summary": "Paladino criticized the Council's announced Liang-related funding response and called for changes to criminal law. This records her policy position, not verified claims of improper payments or another official's motives.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec10-paladino-council-funding-original"
+    ],
+    "originalUrl": "https://x.com/VickieforNYC/status/2131153897490358298",
+    "review": {
+      "checkedOn": "2026-12-11",
+      "reviewer": "Copilot-assisted full original text and explicit native publication metadata reading; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "paladino-dec10-mayor-roundtable-commentary",
+    "personId": "vickie-paladino",
+    "date": "2026-12-10",
+    "dateBasis": "new-york",
+    "occurredAt": "2026-12-10T22:11:27.000Z",
+    "timeZone": "America/New_York",
+    "dateNote": "This authored publication is dated by the native explicit UTC metadata 2026-12-10T22:11:27.000Z, converted to New York. It does not time an earlier physical act or the quoted source.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "policy"
+    ],
+    "title": "Criticized the mayor's meeting and public-safety response",
+    "summary": "In separate commentary on the mayor's Liang-related community-meeting post, Paladino criticized reliance on meetings and proposed funding and urged criminal-justice changes. Her insults, allegations and assertions about legal status are not adopted.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec10-paladino-mayor-roundtable-original"
+    ],
+    "originalUrl": "https://x.com/VickieforNYC/status/2131149822568571298",
+    "review": {
+      "checkedOn": "2026-12-11",
+      "reviewer": "Copilot-assisted full original text and explicit native publication metadata reading; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "zhuang-dec10-townhall-recap",
+    "personId": "susan-zhuang",
+    "date": "2026-12-10",
+    "dateBasis": "new-york",
+    "occurredAt": "2026-12-10T16:23:51.000Z",
+    "timeZone": "America/New_York",
+    "dateNote": "This authored publication is dated by the native explicit UTC metadata 2026-12-10T16:23:51.000Z, converted to New York. It does not time an earlier physical act or the quoted source.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "policy"
+    ],
+    "title": "Published an authored recap after the completed town hall",
+    "summary": "In a next-day authored recap, Zhuang acknowledged difficult discussions at the December 9 town hall and renewed her commitment to public safety. This is a distinct publication, not another forum or proof every requested change was implemented.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec10-zhuang-townhall-recap-original"
+    ],
+    "originalUrl": "https://x.com/CMSusanZhuang/status/2131062347443925348",
+    "review": {
+      "checkedOn": "2026-12-11",
+      "reviewer": "Copilot-assisted full original text and explicit native publication metadata reading; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "zhuang-dec10-family-support-community-thanks",
+    "personId": "susan-zhuang",
+    "date": "2026-12-10",
+    "dateBasis": "new-york",
+    "occurredAt": "2026-12-10T07:05:07.000Z",
+    "timeZone": "America/New_York",
+    "dateNote": "This authored publication is dated by the native explicit UTC metadata 2026-12-10T07:05:07.000Z, converted to New York. It does not time an earlier physical act or the quoted source.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "policy"
+    ],
+    "title": "Acknowledged family support and renewed community-safety priorities",
+    "summary": "Zhuang thanked organizations and pro bono legal support helping Liang's family, acknowledged the previous Saturday's rally participants, and renewed priorities of family support, safety, accountability and prevention. These acknowledgments do not establish that she personally delivered every service or that visas, travel or policy changes were completed.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec10-zhuang-organizer-thanks"
+    ],
+    "originalUrl": "https://x.com/susanzhuangnyc/status/2130921737562800179",
+    "review": {
+      "checkedOn": "2026-12-11",
+      "reviewer": "Copilot-assisted full original text and explicit native publication metadata reading; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "gene-wu-dec8-coverage-commentary",
+    "personId": "gene-wu",
+    "date": "2026-12-08",
+    "dateBasis": "new-york",
+    "occurredAt": "2026-12-08T23:39:37.000Z",
+    "timeZone": "America/New_York",
+    "dateNote": "This authored publication is dated by the native explicit UTC metadata 2026-12-08T23:39:37.000Z, converted to New York. It does not time an earlier physical act or the quoted source.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement"
+    ],
+    "title": "Published a separate message on community unity and coverage",
+    "summary": "In a distinct authored message, Wu described community grief, emphasized efforts to unite people after Liang's death and thanked a news outlet for its coverage. This is not a second town hall or an exact copy of his earlier recap.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec10-gene-wu-coverage-commentary"
+    ],
+    "originalUrl": "https://x.com/GeneforTexas/status/2130447234596569434",
+    "review": {
+      "checkedOn": "2026-12-11",
+      "reviewer": "Copilot-assisted full original text and explicit native publication metadata reading; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "vernikov-dec7-case-policy-commentary",
+    "personId": "inna-vernikov",
+    "date": "2026-12-07",
+    "dateBasis": "new-york",
+    "occurredAt": "2026-12-08T02:08:05.000Z",
+    "timeZone": "America/New_York",
+    "dateNote": "This authored publication is dated by the native explicit UTC metadata 2026-12-08T02:08:05.000Z, converted to New York. It does not time an earlier physical act or the quoted source.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "policy",
+      "accountability"
+    ],
+    "title": "Issued a separate critique of juvenile-justice policy",
+    "summary": "In a separate authored post, Vernikov criticized juvenile-justice policy and public responses to Liang's death and called for stronger accountability. This records her political position without adopting allegations, assigning guilt or reproducing graphic or dehumanizing language.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec10-vernikov-dec7-policy-original"
+    ],
+    "originalUrl": "https://x.com/InnaVernikov/status/2130122210593378706",
+    "review": {
+      "checkedOn": "2026-12-11",
+      "reviewer": "Copilot-assisted full original text and explicit native publication metadata reading; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "malliotakis-dec9-house-floor-remarks",
+    "personId": "nicole-malliotakis",
+    "date": "2026-12-09",
+    "dateBasis": "new-york",
+    "dateNote": "The dated December 9 official release expressly says the House-floor remarks occurred that day. Exact speaking time is unknown; the accompanying post's publication clock is not the speech start, and no full video/transcript review is claimed.",
+    "kind": "action",
+    "publicStatement": true,
+    "actions": [
+      "official-action",
+      "statement",
+      "accountability",
+      "policy"
+    ],
+    "title": "Honored Liang in separate House-floor remarks",
+    "summary": "Malliotakis delivered House-floor remarks honoring Liang, renewed a request for an independent federal investigation and urged changes to New York's criminal-justice laws. The documented December 9 speech is separate from the December 8 tribute and earlier letter; it is not an opened investigation or enacted reform.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec10-malliotakis-floor-release",
+      "dec10-malliotakis-floor-x"
+    ],
+    "originalUrl": "https://malliotakis.house.gov/media/press-releases/malliotakis-mourns-jacky-liang-calls-reform-new-yorks-lax-laws",
+    "additionalEvidenceUrls": [
+      "https://x.com/RepNicole/status/2130701689456107533"
+    ],
+    "review": {
+      "checkedOn": "2026-12-11",
+      "reviewer": "Copilot-assisted full original text and explicit native publication metadata reading; maintainer review pending",
+      "humanReviewed": false
+    }
   }
 ]

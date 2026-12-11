@@ -6730,5 +6730,441 @@
     "notes": "The timestamp is this selected-source compilation cutoff, not every request or response instant. Earlier checks and timelines are preserved. Boston adoption is verified, but a new commission is not; San Francisco proposals are date-qualified without assumed later adoption; the December 12 vigil remains future. No private-inbox access, credential retry or production submission was used.",
     "reviewer": "Copilot-assisted actual official-caption/current-office and attributed-source review; maintainer review pending",
     "humanReviewed": false
+  },
+  {
+    "id": "dec10-checkpoint-3-simcha-eichenstein-response-review",
+    "personId": "simcha-eichenstein",
+    "checkedOn": "2026-12-11",
+    "checkedAt": "2026-12-11T05:10:05.360Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-11",
+    "scope": "Third partial December 10 rescan checkpoint: exact complete authored originals, explicit native UTC publication fields and the official floor-occurrence release were read for this resolved person, with matching-copy checks where applicable. This is not completion of the full retained-roster or national rescan.",
+    "queries": [],
+    "discovery": "Followed the reviewed exact originals and inspected their own text and native publication metadata. Restored retained IDs reuse their canonical office facts. Exact crossposts enrich existing events instead of creating duplicates.",
+    "checkedUrls": [
+      "https://x.com/SEichenstein/status/2129388689067298818",
+      "https://nyassembly.gov/mem/Simcha-Eichenstein/"
+    ],
+    "visits": [
+      {
+        "url": "https://x.com/SEichenstein/status/2129388689067298818",
+        "access": "The actual complete authored native heading and explicit publication metadata were read; quoted/reply text and source clocks were not transferred."
+      },
+      {
+        "url": "https://nyassembly.gov/mem/Simcha-Eichenstein/",
+        "access": "The current official government page confirms the established Assembly District 48 or Council District 44 office. Earlier authenticated account provenance is retained; no nonexistent individual X link on this page is claimed."
+      }
+    ],
+    "sourceIds": [
+      "dec10-eichenstein-solidarity-original"
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "Complete account/media histories, stories and full attached videos were not reviewed. Selected positive originals do not establish exhaustive coverage.",
+      "A post's own explicit publication clock is not an earlier speech or physical meeting time; quoted clocks and post-ID decoding are not used."
+    ],
+    "notes": "The actual compilation/check day is now December 11 in New York; it is not backdated to the December 10 task label. Earlier sources, review history, office/ancestry facts and optional markers remain intact. Political criticism is attributed, not adopted as findings of guilt, motive, improper payments or legal outcomes. Unverified additional attendees/coauthors and media-only leads remain outside this checkpoint. No private-inbox access, credential retry or production submission was used.",
+    "reviewer": "Copilot-assisted actual original text/native metadata and exact-copy comparison; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec10-checkpoint-3-simcha-felder-response-review",
+    "personId": "simcha-felder",
+    "checkedOn": "2026-12-11",
+    "checkedAt": "2026-12-11T05:10:05.360Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-11",
+    "scope": "Third partial December 10 rescan checkpoint: exact complete authored originals, explicit native UTC publication fields and the official floor-occurrence release were read for this resolved person, with matching-copy checks where applicable. This is not completion of the full retained-roster or national rescan.",
+    "queries": [],
+    "discovery": "Followed the reviewed exact originals and inspected their own text and native publication metadata. Restored retained IDs reuse their canonical office facts. Exact crossposts enrich existing events instead of creating duplicates.",
+    "checkedUrls": [
+      "https://x.com/SimchaFelderNY/status/2130005511546503248",
+      "https://council.nyc.gov/simcha-felder/"
+    ],
+    "visits": [
+      {
+        "url": "https://x.com/SimchaFelderNY/status/2130005511546503248",
+        "access": "The actual complete authored native heading and explicit publication metadata were read; quoted/reply text and source clocks were not transferred."
+      },
+      {
+        "url": "https://council.nyc.gov/simcha-felder/",
+        "access": "The current official government page confirms the established Assembly District 48 or Council District 44 office. Earlier authenticated account provenance is retained; no nonexistent individual X link on this page is claimed."
+      }
+    ],
+    "sourceIds": [
+      "dec10-felder-federal-request-original"
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "Complete account/media histories, stories and full attached videos were not reviewed. Selected positive originals do not establish exhaustive coverage.",
+      "A post's own explicit publication clock is not an earlier speech or physical meeting time; quoted clocks and post-ID decoding are not used."
+    ],
+    "notes": "The actual compilation/check day is now December 11 in New York; it is not backdated to the December 10 task label. Earlier sources, review history, office/ancestry facts and optional markers remain intact. Political criticism is attributed, not adopted as findings of guilt, motive, improper payments or legal outcomes. Unverified additional attendees/coauthors and media-only leads remain outside this checkpoint. No private-inbox access, credential retry or production submission was used.",
+    "reviewer": "Copilot-assisted actual original text/native metadata and exact-copy comparison; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec10-checkpoint-3-gene-wu-response-review",
+    "personId": "gene-wu",
+    "checkedOn": "2026-12-11",
+    "checkedAt": "2026-12-11T05:10:05.360Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-11",
+    "scope": "Third partial December 10 rescan checkpoint: exact complete authored originals, explicit native UTC publication fields and the official floor-occurrence release were read for this resolved person, with matching-copy checks where applicable. This is not completion of the full retained-roster or national rescan.",
+    "queries": [],
+    "discovery": "Followed the reviewed exact originals and inspected their own text and native publication metadata. Restored retained IDs reuse their canonical office facts. Exact crossposts enrich existing events instead of creating duplicates.",
+    "checkedUrls": [
+      "https://x.com/GeneforTexas/status/2131155967090041167",
+      "https://x.com/GeneforTexas/status/2130447234596569434"
+    ],
+    "visits": [
+      {
+        "url": "https://x.com/GeneforTexas/status/2131155967090041167",
+        "access": "The actual complete authored native heading and explicit publication metadata were read; quoted/reply text and source clocks were not transferred."
+      },
+      {
+        "url": "https://x.com/GeneforTexas/status/2130447234596569434",
+        "access": "The actual complete authored native heading and explicit publication metadata were read; quoted/reply text and source clocks were not transferred."
+      }
+    ],
+    "sourceIds": [
+      "dec10-gene-wu-houston-invitation",
+      "dec10-gene-wu-coverage-commentary"
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "Complete account/media histories, stories and full attached videos were not reviewed. Selected positive originals do not establish exhaustive coverage.",
+      "A post's own explicit publication clock is not an earlier speech or physical meeting time; quoted clocks and post-ID decoding are not used."
+    ],
+    "notes": "The actual compilation/check day is now December 11 in New York; it is not backdated to the December 10 task label. Earlier sources, review history, office/ancestry facts and optional markers remain intact. Political criticism is attributed, not adopted as findings of guilt, motive, improper payments or legal outcomes. Unverified additional attendees/coauthors and media-only leads remain outside this checkpoint. No private-inbox access, credential retry or production submission was used.",
+    "reviewer": "Copilot-assisted actual original text/native metadata and exact-copy comparison; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec10-checkpoint-3-grace-meng-response-review",
+    "personId": "grace-meng",
+    "checkedOn": "2026-12-11",
+    "checkedAt": "2026-12-11T05:10:05.360Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-11",
+    "scope": "Third partial December 10 rescan checkpoint: exact complete authored originals, explicit native UTC publication fields and the official floor-occurrence release were read for this resolved person, with matching-copy checks where applicable. This is not completion of the full retained-roster or national rescan.",
+    "queries": [],
+    "discovery": "Followed the reviewed exact originals and inspected their own text and native publication metadata. Restored retained IDs reuse their canonical office facts. Exact crossposts enrich existing events instead of creating duplicates.",
+    "checkedUrls": [
+      "https://x.com/RepGraceMeng/status/2131064620320264311"
+    ],
+    "visits": [
+      {
+        "url": "https://x.com/RepGraceMeng/status/2131064620320264311",
+        "access": "The actual complete authored native heading and explicit publication metadata were read; quoted/reply text and source clocks were not transferred."
+      }
+    ],
+    "sourceIds": [
+      "dec10-meng-accountability-commentary"
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "Complete account/media histories, stories and full attached videos were not reviewed. Selected positive originals do not establish exhaustive coverage.",
+      "A post's own explicit publication clock is not an earlier speech or physical meeting time; quoted clocks and post-ID decoding are not used."
+    ],
+    "notes": "The actual compilation/check day is now December 11 in New York; it is not backdated to the December 10 task label. Earlier sources, review history, office/ancestry facts and optional markers remain intact. Political criticism is attributed, not adopted as findings of guilt, motive, improper payments or legal outcomes. Unverified additional attendees/coauthors and media-only leads remain outside this checkpoint. No private-inbox access, credential retry or production submission was used.",
+    "reviewer": "Copilot-assisted actual original text/native metadata and exact-copy comparison; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec10-checkpoint-3-sandra-ung-response-review",
+    "personId": "sandra-ung",
+    "checkedOn": "2026-12-11",
+    "checkedAt": "2026-12-11T05:10:05.360Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-11",
+    "scope": "Third partial December 10 rescan checkpoint: exact complete authored originals, explicit native UTC publication fields and the official floor-occurrence release were read for this resolved person, with matching-copy checks where applicable. This is not completion of the full retained-roster or national rescan.",
+    "queries": [],
+    "discovery": "Followed the reviewed exact originals and inspected their own text and native publication metadata. Restored retained IDs reuse their canonical office facts. Exact crossposts enrich existing events instead of creating duplicates.",
+    "checkedUrls": [
+      "https://x.com/CMSandraUng/status/2131098491531251928"
+    ],
+    "visits": [
+      {
+        "url": "https://x.com/CMSandraUng/status/2131098491531251928",
+        "access": "The actual complete authored native heading and explicit publication metadata were read; quoted/reply text and source clocks were not transferred."
+      }
+    ],
+    "sourceIds": [
+      "dec10-ung-condemned-remarks-original"
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "Complete account/media histories, stories and full attached videos were not reviewed. Selected positive originals do not establish exhaustive coverage.",
+      "A post's own explicit publication clock is not an earlier speech or physical meeting time; quoted clocks and post-ID decoding are not used."
+    ],
+    "notes": "The actual compilation/check day is now December 11 in New York; it is not backdated to the December 10 task label. Earlier sources, review history, office/ancestry facts and optional markers remain intact. Political criticism is attributed, not adopted as findings of guilt, motive, improper payments or legal outcomes. Unverified additional attendees/coauthors and media-only leads remain outside this checkpoint. No private-inbox access, credential retry or production submission was used.",
+    "reviewer": "Copilot-assisted actual original text/native metadata and exact-copy comparison; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec10-checkpoint-3-inna-vernikov-response-review",
+    "personId": "inna-vernikov",
+    "checkedOn": "2026-12-11",
+    "checkedAt": "2026-12-11T05:10:05.360Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-11",
+    "scope": "Third partial December 10 rescan checkpoint: exact complete authored originals, explicit native UTC publication fields and the official floor-occurrence release were read for this resolved person, with matching-copy checks where applicable. This is not completion of the full retained-roster or national rescan.",
+    "queries": [],
+    "discovery": "Followed the reviewed exact originals and inspected their own text and native publication metadata. Restored retained IDs reuse their canonical office facts. Exact crossposts enrich existing events instead of creating duplicates.",
+    "checkedUrls": [
+      "https://x.com/InnaVernikov/status/2131151207221567699",
+      "https://x.com/InnaVernikov/status/2130122210593378706"
+    ],
+    "visits": [
+      {
+        "url": "https://x.com/InnaVernikov/status/2131151207221567699",
+        "access": "The actual complete authored native heading and explicit publication metadata were read; quoted/reply text and source clocks were not transferred."
+      },
+      {
+        "url": "https://x.com/InnaVernikov/status/2130122210593378706",
+        "access": "The actual complete authored native heading and explicit publication metadata were read; quoted/reply text and source clocks were not transferred."
+      }
+    ],
+    "sourceIds": [
+      "dec10-vernikov-court-policy-original",
+      "dec10-vernikov-dec7-policy-original"
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "Complete account/media histories, stories and full attached videos were not reviewed. Selected positive originals do not establish exhaustive coverage.",
+      "A post's own explicit publication clock is not an earlier speech or physical meeting time; quoted clocks and post-ID decoding are not used."
+    ],
+    "notes": "The actual compilation/check day is now December 11 in New York; it is not backdated to the December 10 task label. Earlier sources, review history, office/ancestry facts and optional markers remain intact. Political criticism is attributed, not adopted as findings of guilt, motive, improper payments or legal outcomes. Unverified additional attendees/coauthors and media-only leads remain outside this checkpoint. No private-inbox access, credential retry or production submission was used.",
+    "reviewer": "Copilot-assisted actual original text/native metadata and exact-copy comparison; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec10-checkpoint-3-vickie-paladino-response-review",
+    "personId": "vickie-paladino",
+    "checkedOn": "2026-12-11",
+    "checkedAt": "2026-12-11T05:10:05.360Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-11",
+    "scope": "Third partial December 10 rescan checkpoint: exact complete authored originals, explicit native UTC publication fields and the official floor-occurrence release were read for this resolved person, with matching-copy checks where applicable. This is not completion of the full retained-roster or national rescan.",
+    "queries": [],
+    "discovery": "Followed the reviewed exact originals and inspected their own text and native publication metadata. Restored retained IDs reuse their canonical office facts. Exact crossposts enrich existing events instead of creating duplicates.",
+    "checkedUrls": [
+      "https://x.com/VickieforNYC/status/2131153897490358298",
+      "https://x.com/VickieforNYC/status/2131149822568571298"
+    ],
+    "visits": [
+      {
+        "url": "https://x.com/VickieforNYC/status/2131153897490358298",
+        "access": "The actual complete authored native heading and explicit publication metadata were read; quoted/reply text and source clocks were not transferred."
+      },
+      {
+        "url": "https://x.com/VickieforNYC/status/2131149822568571298",
+        "access": "The actual complete authored native heading and explicit publication metadata were read; quoted/reply text and source clocks were not transferred."
+      }
+    ],
+    "sourceIds": [
+      "dec10-paladino-council-funding-original",
+      "dec10-paladino-mayor-roundtable-original"
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "Complete account/media histories, stories and full attached videos were not reviewed. Selected positive originals do not establish exhaustive coverage.",
+      "A post's own explicit publication clock is not an earlier speech or physical meeting time; quoted clocks and post-ID decoding are not used."
+    ],
+    "notes": "The actual compilation/check day is now December 11 in New York; it is not backdated to the December 10 task label. Earlier sources, review history, office/ancestry facts and optional markers remain intact. Political criticism is attributed, not adopted as findings of guilt, motive, improper payments or legal outcomes. Unverified additional attendees/coauthors and media-only leads remain outside this checkpoint. No private-inbox access, credential retry or production submission was used.",
+    "reviewer": "Copilot-assisted actual original text/native metadata and exact-copy comparison; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec10-checkpoint-3-susan-zhuang-response-review",
+    "personId": "susan-zhuang",
+    "checkedOn": "2026-12-11",
+    "checkedAt": "2026-12-11T05:10:05.360Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-11",
+    "scope": "Third partial December 10 rescan checkpoint: exact complete authored originals, explicit native UTC publication fields and the official floor-occurrence release were read for this resolved person, with matching-copy checks where applicable. This is not completion of the full retained-roster or national rescan.",
+    "queries": [],
+    "discovery": "Followed the reviewed exact originals and inspected their own text and native publication metadata. Restored retained IDs reuse their canonical office facts. Exact crossposts enrich existing events instead of creating duplicates.",
+    "checkedUrls": [
+      "https://x.com/CMSusanZhuang/status/2131062347443925348",
+      "https://x.com/susanzhuangnyc/status/2130921737562800179"
+    ],
+    "visits": [
+      {
+        "url": "https://x.com/CMSusanZhuang/status/2131062347443925348",
+        "access": "The actual complete authored native heading and explicit publication metadata were read; quoted/reply text and source clocks were not transferred."
+      },
+      {
+        "url": "https://x.com/susanzhuangnyc/status/2130921737562800179",
+        "access": "The actual complete authored native heading and explicit publication metadata were read; quoted/reply text and source clocks were not transferred."
+      }
+    ],
+    "sourceIds": [
+      "dec10-zhuang-townhall-recap-original",
+      "dec10-zhuang-organizer-thanks"
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "Complete account/media histories, stories and full attached videos were not reviewed. Selected positive originals do not establish exhaustive coverage.",
+      "A post's own explicit publication clock is not an earlier speech or physical meeting time; quoted clocks and post-ID decoding are not used."
+    ],
+    "notes": "The actual compilation/check day is now December 11 in New York; it is not backdated to the December 10 task label. Earlier sources, review history, office/ancestry facts and optional markers remain intact. Political criticism is attributed, not adopted as findings of guilt, motive, improper payments or legal outcomes. Unverified additional attendees/coauthors and media-only leads remain outside this checkpoint. No private-inbox access, credential retry or production submission was used.",
+    "reviewer": "Copilot-assisted actual original text/native metadata and exact-copy comparison; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec10-checkpoint-3-nicole-malliotakis-response-review",
+    "personId": "nicole-malliotakis",
+    "checkedOn": "2026-12-11",
+    "checkedAt": "2026-12-11T05:10:05.360Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-11",
+    "scope": "Third partial December 10 rescan checkpoint: exact complete authored originals, explicit native UTC publication fields and the official floor-occurrence release were read for this resolved person, with matching-copy checks where applicable. This is not completion of the full retained-roster or national rescan.",
+    "queries": [],
+    "discovery": "Followed the reviewed exact originals and inspected their own text and native publication metadata. Restored retained IDs reuse their canonical office facts. Exact crossposts enrich existing events instead of creating duplicates.",
+    "checkedUrls": [
+      "https://malliotakis.house.gov/media/press-releases/malliotakis-mourns-jacky-liang-calls-reform-new-yorks-lax-laws",
+      "https://x.com/RepNicole/status/2130701689456107533"
+    ],
+    "visits": [
+      {
+        "url": "https://malliotakis.house.gov/media/press-releases/malliotakis-mourns-jacky-liang-calls-reform-new-yorks-lax-laws",
+        "access": "The complete December 9 official release expressly says Malliotakis spoke on the House floor that day, honored Liang, renewed a federal-investigation request and urged legal reforms. It supports the occurrence without a full-video/transcript claim. The accompanying X post's publication instant is not the speech-start time."
+      },
+      {
+        "url": "https://x.com/RepNicole/status/2130701689456107533",
+        "access": "The actual complete authored native heading and explicit publication metadata were read; quoted/reply text and source clocks were not transferred."
+      }
+    ],
+    "sourceIds": [
+      "dec10-malliotakis-floor-release",
+      "dec10-malliotakis-floor-x"
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "Complete account/media histories, stories and full attached videos were not reviewed. Selected positive originals do not establish exhaustive coverage.",
+      "A post's own explicit publication clock is not an earlier speech or physical meeting time; quoted clocks and post-ID decoding are not used."
+    ],
+    "notes": "The actual compilation/check day is now December 11 in New York; it is not backdated to the December 10 task label. Earlier sources, review history, office/ancestry facts and optional markers remain intact. Political criticism is attributed, not adopted as findings of guilt, motive, improper payments or legal outcomes. Unverified additional attendees/coauthors and media-only leads remain outside this checkpoint. No private-inbox access, credential retry or production submission was used.",
+    "reviewer": "Copilot-assisted actual original text/native metadata and exact-copy comparison; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec10-checkpoint-3-dave-min-response-review",
+    "personId": "dave-min",
+    "checkedOn": "2026-12-11",
+    "checkedAt": "2026-12-11T05:10:05.360Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-11",
+    "scope": "Third partial December 10 rescan checkpoint: exact complete authored originals, explicit native UTC publication fields and the official floor-occurrence release were read for this resolved person, with matching-copy checks where applicable. This is not completion of the full retained-roster or national rescan.",
+    "queries": [],
+    "discovery": "Followed the reviewed exact originals and inspected their own text and native publication metadata. Restored retained IDs reuse their canonical office facts. Exact crossposts enrich existing events instead of creating duplicates.",
+    "checkedUrls": [
+      "https://www.instagram.com/repdavemin/p/DgtRrufx_Tl/",
+      "https://x.com/CongressMin/status/2130457866125373919"
+    ],
+    "visits": [
+      {
+        "url": "https://www.instagram.com/repdavemin/p/DgtRrufx_Tl/",
+        "access": "The complete original authored caption and explicit December 8 native heading were read from the House-linked repdavemin account. Exact publication time/display timezone are not exposed. The relative-hour label, shortcode and check time do not establish an instant or whether it preceded an earlier check."
+      },
+      {
+        "url": "https://x.com/CongressMin/status/2130457866125373919",
+        "access": "The actual complete authored native heading and explicit publication metadata were read; quoted/reply text and source clocks were not transferred."
+      }
+    ],
+    "sourceIds": [
+      "national-min-dec8-original-instagram",
+      "dec10-min-native-crosspost"
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "Complete account/media histories, stories and full attached videos were not reviewed. Selected positive originals do not establish exhaustive coverage.",
+      "A post's own explicit publication clock is not an earlier speech or physical meeting time; quoted clocks and post-ID decoding are not used."
+    ],
+    "notes": "The actual compilation/check day is now December 11 in New York; it is not backdated to the December 10 task label. Earlier sources, review history, office/ancestry facts and optional markers remain intact. Political criticism is attributed, not adopted as findings of guilt, motive, improper payments or legal outcomes. Unverified additional attendees/coauthors and media-only leads remain outside this checkpoint. No private-inbox access, credential retry or production submission was used.",
+    "reviewer": "Copilot-assisted actual original text/native metadata and exact-copy comparison; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec10-checkpoint-3-doris-matsui-response-review",
+    "personId": "doris-matsui",
+    "checkedOn": "2026-12-11",
+    "checkedAt": "2026-12-11T05:10:05.360Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-11",
+    "scope": "Third partial December 10 rescan checkpoint: exact complete authored originals, explicit native UTC publication fields and the official floor-occurrence release were read for this resolved person, with matching-copy checks where applicable. This is not completion of the full retained-roster or national rescan.",
+    "queries": [],
+    "discovery": "Followed the reviewed exact originals and inspected their own text and native publication metadata. Restored retained IDs reuse their canonical office facts. Exact crossposts enrich existing events instead of creating duplicates.",
+    "checkedUrls": [
+      "https://bsky.app/profile/dorismatsui.bsky.social/post/3n4bp3mnmds2v",
+      "https://clerk.house.gov/floor/20261208.xml",
+      "https://x.com/DorisMatsui/status/2130832422870855923"
+    ],
+    "visits": [
+      {
+        "url": "https://bsky.app/profile/dorismatsui.bsky.social/post/3n4bp3mnmds2v",
+        "access": "The full authored root and one same-author reply were read from the exact account linked by Matsui's current official House homepage. Native creation at 2026-12-10T01:11:59.604Z is December 9, 8:11 PM New York; the reply one millisecond later belongs to the same statement. Her explicit self-report and direct quote of the existing official CAPAC event post link participation to the verified December 8 House tribute, without facial/caucus inference, invented arrival clock or oral remarks."
+      },
+      {
+        "url": "https://clerk.house.gov/floor/20261208.xml",
+        "access": "The actual December 8 House floor XML was read. Action H8D000, unique ID 48156, records a moment of silence for Jacky Jie Cai Liang at 7:14:41 PM; the document specifies EST. This is the Clerk's shared action-log clock, not a measured speech start, per-member arrival or attendee roll. Nearby votes and resolutions are not evidence of an individual's participation or passage of a Liang-related law."
+      },
+      {
+        "url": "https://x.com/DorisMatsui/status/2130832422870855923",
+        "access": "The actual complete authored native heading and explicit publication metadata were read; quoted/reply text and source clocks were not transferred."
+      }
+    ],
+    "sourceIds": [
+      "dec10-matsui-dec9-native-thread",
+      "congress-dec8-clerk-floor-log",
+      "dec10-matsui-native-crosspost"
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "Complete account/media histories, stories and full attached videos were not reviewed. Selected positive originals do not establish exhaustive coverage.",
+      "A post's own explicit publication clock is not an earlier speech or physical meeting time; quoted clocks and post-ID decoding are not used."
+    ],
+    "notes": "The actual compilation/check day is now December 11 in New York; it is not backdated to the December 10 task label. Earlier sources, review history, office/ancestry facts and optional markers remain intact. Political criticism is attributed, not adopted as findings of guilt, motive, improper payments or legal outcomes. Unverified additional attendees/coauthors and media-only leads remain outside this checkpoint. No private-inbox access, credential retry or production submission was used.",
+    "reviewer": "Copilot-assisted actual original text/native metadata and exact-copy comparison; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec10-checkpoint-3-shri-thanedar-response-review",
+    "personId": "shri-thanedar",
+    "checkedOn": "2026-12-11",
+    "checkedAt": "2026-12-11T05:10:05.360Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-11",
+    "scope": "Third partial December 10 rescan checkpoint: exact complete authored originals, explicit native UTC publication fields and the official floor-occurrence release were read for this resolved person, with matching-copy checks where applicable. This is not completion of the full retained-roster or national rescan.",
+    "queries": [],
+    "discovery": "Followed the reviewed exact originals and inspected their own text and native publication metadata. Restored retained IDs reuse their canonical office facts. Exact crossposts enrich existing events instead of creating duplicates.",
+    "checkedUrls": [
+      "https://bsky.app/profile/thanedar.house.gov/post/3n4ds44fn2c2u",
+      "https://x.com/RepShriThanedar/status/2131134825549414613"
+    ],
+    "visits": [
+      {
+        "url": "https://bsky.app/profile/thanedar.house.gov/post/3n4ds44fn2c2u",
+        "access": "The complete authored original was read from the exact official-domain account linked by Thanedar's current House homepage. Native creation at 2026-12-10T21:11:16.820Z is December 10, 4:11 PM New York. Fresh House XML confirms MI-13. This restores an existing retained profile through its sourced statement, not a new person, marker or ancestry claim."
+      },
+      {
+        "url": "https://x.com/RepShriThanedar/status/2131134825549414613",
+        "access": "The actual complete authored native heading and explicit publication metadata were read; quoted/reply text and source clocks were not transferred."
+      }
+    ],
+    "sourceIds": [
+      "dec10-thanedar-dec10-native-condolences",
+      "dec10-thanedar-native-crosspost"
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "Complete account/media histories, stories and full attached videos were not reviewed. Selected positive originals do not establish exhaustive coverage.",
+      "A post's own explicit publication clock is not an earlier speech or physical meeting time; quoted clocks and post-ID decoding are not used."
+    ],
+    "notes": "The actual compilation/check day is now December 11 in New York; it is not backdated to the December 10 task label. Earlier sources, review history, office/ancestry facts and optional markers remain intact. Political criticism is attributed, not adopted as findings of guilt, motive, improper payments or legal outcomes. Unverified additional attendees/coauthors and media-only leads remain outside this checkpoint. No private-inbox access, credential retry or production submission was used.",
+    "reviewer": "Copilot-assisted actual original text/native metadata and exact-copy comparison; maintainer review pending",
+    "humanReviewed": false
   }
 ]

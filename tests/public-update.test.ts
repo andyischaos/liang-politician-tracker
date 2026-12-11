@@ -76,6 +76,7 @@ describe("partial public update checkpoint", () => {
       "2026-12-08",
       "2026-12-08",
       "2026-12-08",
+      "2026-12-10",
     ]);
     expect(
       earliestDocumentedResponse(
@@ -230,9 +231,9 @@ describe("partial public update checkpoint", () => {
     expect(batch.responsePersonIds).not.toContain("tammy-duckworth");
     expect(dataset.meta.researchAsOf).toBe("2026-12-07");
     expect(summarize(dataset)).toMatchObject({
-      people: 79,
-      documented: 73,
-      events: 146,
+      people: 81,
+      documented: 75,
+      events: 159,
       researchIncomplete: 6,
     });
     expect(dataset.people).toHaveLength(95);
@@ -284,15 +285,15 @@ describe("completed finite public update review", () => {
     );
     expect(dataset.people).toHaveLength(95);
     expect(summarize(dataset)).toMatchObject({
-      people: 79,
-      documented: 73,
-      events: 146,
+      people: 81,
+      documented: 75,
+      events: 159,
       researchIncomplete: 6,
     });
   });
 
   it.each([
-    ["susan-zhuang", "2026-12-03", "2026-11-30", -4, 10],
+    ["susan-zhuang", "2026-12-03", "2026-11-30", -4, 12],
     ["hakeem-jeffries", "2026-12-05", "2026-12-01", -3, 4],
     ["jumaane-williams", "2026-12-04", "2026-12-03", -1, 5],
   ])(
@@ -366,7 +367,7 @@ describe("completed finite public update review", () => {
       "update-dec8-meng-capac-repost",
     );
     expect(hasPublicRemarks(repost)).toBe(false);
-    expect(eventsFor("grace-meng", dataset.events)).toHaveLength(7);
+    expect(eventsFor("grace-meng", dataset.events)).toHaveLength(8);
     expect(earliestDocumentedResponse("grace-meng", dataset.events)!.date).toBe(
       "2026-12-01",
     );
@@ -402,8 +403,8 @@ describe("completed finite public update review", () => {
         event.id === levine.id ? { ...event, publicStatement: false } : event,
       ),
     };
-    expect(statementCounts(dataset, emptyFilters).NY).toBe(38);
-    expect(statementCounts(withoutCaption, emptyFilters).NY).toBe(37);
+    expect(statementCounts(dataset, emptyFilters).NY).toBe(40);
+    expect(statementCounts(withoutCaption, emptyFilters).NY).toBe(39);
     expect(
       statementCounts(
         {

@@ -1,6 +1,66 @@
 import { expect, test } from "@playwright/test";
 
 for (const width of [390, 1280]) {
+  test(`third rescan restores local officials and enriches copies without duplicate events at ${width}px`, async ({
+    page,
+  }) => {
+    await page.setViewportSize({ width, height: 900 });
+    await page.route("http://127.0.0.1:8787/v1/public", (route) =>
+      route.fulfill({ json: { records: [], suppressedStarterIds: [] } }),
+    );
+    await page.goto("./");
+    const search = page.getByLabel("Search politicians or offices");
+    const card = page.locator(".politician-row");
+    const dialog = page.getByRole("dialog");
+    await search.fill("Simcha Eichenstein");
+    await expect(card).toHaveCount(1);
+    await expect(card.locator(".asian-marker")).toHaveCount(0);
+    await expect(card.locator("time")).toHaveText("1 day after Liang’s death");
+    await expect(card.locator(".card-response-timing")).toHaveClass(
+      /timing-middle/,
+    );
+    await card.locator("a.politician-card").click();
+    await expect(dialog.locator(".timeline-entry time")).toHaveText(
+      "Dec 5, 2026 · 8:33 PM EST",
+    );
+    await page.keyboard.press("Escape");
+    await search.fill("Simcha Felder");
+    await expect(card.locator(".person-office")).toHaveText(
+      "New York City Council Member · District 44",
+    );
+    await expect(card.locator("time")).toHaveText("3 days after Liang’s death");
+    await card.locator("a.politician-card").click();
+    await expect(dialog.locator(".timeline-entry time")).toHaveText(
+      "Dec 7, 2026 · 1:24 PM EST",
+    );
+    await page.keyboard.press("Escape");
+    await search.fill("Dave Min");
+    await card.locator("a.politician-card").click();
+    await expect(dialog.locator(".timeline-entry")).toHaveCount(1);
+    await expect(dialog.locator(".timeline-entry time")).toHaveText(
+      "Dec 8, 2026",
+    );
+    await dialog.getByText("Evidence & date notes", { exact: true }).click();
+    await expect(dialog).toContainText("7:21:51 PM New York");
+    await expect(dialog).toContainText("remain unknown");
+    await page.keyboard.press("Escape");
+    await search.fill("Doris Matsui");
+    await expect(card.locator("time")).toHaveText("4 days after Liang’s death");
+    await card.locator("a.politician-card").click();
+    await expect(dialog.locator(".timeline-entry")).toHaveCount(2);
+    await expect(dialog.locator(".timeline-entry time")).toHaveText([
+      "Dec 8, 2026",
+      "Dec 9, 2026 · 8:10 PM EST",
+    ]);
+    expect(
+      await page.evaluate(
+        () => document.documentElement.scrollWidth <= innerWidth,
+      ),
+    ).toBe(true);
+  });
+}
+
+for (const width of [390, 1280]) {
   test(`December 10 partial rescan keeps attendance, later posts and completed forum distinct at ${width}px`, async ({
     page,
   }) => {
@@ -20,7 +80,7 @@ for (const width of [390, 1280]) {
     await expect(dialog.locator(".timeline-entry")).toHaveCount(2);
     await expect(dialog.locator(".timeline-entry time")).toHaveText([
       "Dec 8, 2026",
-      "Dec 9, 2026 · 8:11 PM EST",
+      "Dec 9, 2026 · 8:10 PM EST",
     ]);
     await expect(
       dialog.locator(".timeline-entry").first().locator(".statement-note"),
@@ -177,7 +237,7 @@ for (const width of [390, 1280]) {
     );
     await page.getByRole("link", { name: "Grace Meng", exact: true }).click();
     const dialog = page.getByRole("dialog");
-    await expect(dialog.locator(".timeline-entry")).toHaveCount(7);
+    await expect(dialog.locator(".timeline-entry")).toHaveCount(8);
     await expect(dialog.locator(".timeline-entry time")).toHaveText([
       "Dec 1, 2026 · 12:43 PM EST",
       "Dec 4, 2026 · 7:31 PM EST",
@@ -186,6 +246,7 @@ for (const width of [390, 1280]) {
       "Dec 8, 2026 · 8:57 PM EST",
       "Dec 8, 2026",
       "Dec 8, 2026",
+      "Dec 10, 2026 · 11:32 AM EST",
     ]);
     await expect(dialog.locator(".event-timing-note").nth(1)).toContainText(
       "Same day as Liang’s death",
@@ -208,7 +269,7 @@ for (const width of [390, 1280]) {
     await page
       .getByRole("link", { name: "Nicole Malliotakis", exact: true })
       .click();
-    await expect(dialog.locator(".timeline-entry")).toHaveCount(2);
+    await expect(dialog.locator(".timeline-entry")).toHaveCount(3);
     const column = dialog.locator(".timeline-entry").filter({
       has: page.getByRole("heading", {
         name: "Published an authored column calling for federal review",
@@ -248,7 +309,7 @@ for (const width of [390, 1280]) {
         query: "Susan Zhuang",
         delay: "4 days before Liang’s death",
         date: "Nov 30, 2026",
-        entries: 10,
+        entries: 12,
       },
       {
         query: "Hakeem Jeffries",

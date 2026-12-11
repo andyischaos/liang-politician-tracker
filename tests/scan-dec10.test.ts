@@ -26,7 +26,10 @@ const before = {
   ...dataset,
   events: dataset.events.filter((event) => !ids.has(event.id)),
   reviews: dataset.reviews.filter(
-    (review) => !batch.reviewIds!.includes(review.id),
+    (review) =>
+      !batch.reviewIds!.includes(review.id) &&
+      (!review.checkedAt ||
+        Date.parse(review.checkedAt) <= Date.parse(batch.cutoff!)),
   ),
 };
 const event = (id: string) => additions.find((item) => item.id === id)!;
@@ -194,7 +197,12 @@ describe("first partial December 10 rescan checkpoint", () => {
       before.people.filter(hasAsianTag),
     );
     for (const id of batch.responsePersonIds!) {
-      const review = latestSearch(id, dataset.reviews)!;
+      const review = latestSearch(
+        id,
+        dataset.reviews.filter((review) =>
+          batch.reviewIds!.includes(review.id),
+        ),
+      )!;
       expect(batch.reviewIds).toContain(review.id);
       expect(review.checkedAt).toBe(batch.cutoff);
       expect(review.outcome).toBe("response-found");
@@ -304,11 +312,11 @@ describe("first partial December 10 rescan checkpoint", () => {
         timeText: null,
       },
     );
-    expect(statement.occurredAt).toBe("2026-12-10T01:11:59.604Z");
-    expect(statement.additionalEvidenceUrls).toHaveLength(1);
+    expect(statement.occurredAt).toBe("2026-12-10T01:10:13.000Z");
+    expect(statement.additionalEvidenceUrls).toHaveLength(2);
     expect(responseTiming(statement, dataset.meta.deathDate)).toMatchObject({
       date: "2026-12-09",
-      timeText: "8:11 PM EST",
+      timeText: "8:10 PM EST",
       calendarDays: 5,
     });
     expect(eventsFor("doris-matsui", dataset.events)).toHaveLength(2);

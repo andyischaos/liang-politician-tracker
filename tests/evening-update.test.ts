@@ -78,8 +78,13 @@ describe("partial evening response checkpoint", () => {
   });
 
   it("transitions Gene Wu from incomplete/no-record to responded without changing any of his profile facts", () => {
-    expect(responseStatus("gene-wu", before)).toBe("research-incomplete");
-    expect(responseCardStatus("gene-wu", before).responded).toBe(false);
+    expect(latestSearch("gene-wu", before.reviews)!.outcome).toBe(
+      "research-incomplete",
+    );
+    expect(
+      responseCardStatus("gene-wu", { events: [], reviews: before.reviews })
+        .responded,
+    ).toBe(false);
     expect(responseStatus("gene-wu", dataset)).toBe("documented");
     expect(responseCardStatus("gene-wu", dataset).responded).toBe(true);
     const gene = dataset.people.find((person) => person.id === "gene-wu")!;
@@ -202,7 +207,7 @@ describe("partial evening response checkpoint", () => {
       expect(
         statementCounts(dataset, { ...emptyFilters, query: "Gene Wu" }).TX,
       ).toBe(1);
-      expect(eventsFor("gene-wu", dataset.events)).toHaveLength(2);
+      expect(eventsFor("gene-wu", dataset.events)).toHaveLength(4);
     });
 
     it("keeps Lander representative-elect, an invitation separate from attendance and his undated interview unresolved", () => {
@@ -358,7 +363,10 @@ describe("partial evening response checkpoint", () => {
           (event) => !national.eventIds.includes(event.id),
         ),
         reviews: dataset.reviews.filter(
-          (review) => !national.reviewIds!.includes(review.id),
+          (review) =>
+            !national.reviewIds!.includes(review.id) &&
+            (!review.checkedAt ||
+              Date.parse(review.checkedAt) <= Date.parse(national.cutoff!)),
         ),
       };
       const event = (personId: string) =>
@@ -402,9 +410,16 @@ describe("partial evening response checkpoint", () => {
           "michelle-wu",
           "marilyn-strickland",
         ])
-          expect(latestSearch(id, dataset.reviews)).toEqual(
-            latestSearch(id, previous.reviews),
-          );
+          expect(
+            latestSearch(
+              id,
+              dataset.reviews.filter(
+                (review) =>
+                  !review.checkedAt ||
+                  Date.parse(review.checkedAt) <= Date.parse(national.cutoff!),
+              ),
+            ),
+          ).toEqual(latestSearch(id, previous.reviews));
         expect(dataset.people.filter(hasAsianTag)).toHaveLength(
           previous.people.filter(hasAsianTag).length + 1,
         );
@@ -756,7 +771,9 @@ describe("partial evening response checkpoint", () => {
   });
 
   it("keeps the Monday hosting occurrence and distinct Tuesday authored quote-post without inventing a second meeting or clock", () => {
-    const entries = eventsFor("gene-wu", dataset.events);
+    const entries = eventsFor("gene-wu", dataset.events).filter((event) =>
+      eventIds.has(event.id),
+    );
     expect(entries).toHaveLength(2);
     expect(entries[0]).toMatchObject({
       id: "gene-wu-dec7-virtual-townhall",
@@ -886,22 +903,23 @@ describe("partial evening response checkpoint", () => {
       current = summarize(dataset);
     expect(current).toMatchObject({
       people: previous.people + 2,
-      documented: previous.documented + 3,
+      documented: previous.documented + 2,
       events: previous.events + 4,
-      researchIncomplete: previous.researchIncomplete - 1,
+      researchIncomplete: previous.researchIncomplete,
     });
     expect(dataset.people.length).toBe(before.people.length + 2);
     const counts = statementCounts(dataset, emptyFilters);
     const oldCounts = statementCounts(before, emptyFilters);
     expect(counts.NY).toBe(oldCounts.NY);
-    for (const region of ["TX", "MA", "CA"])
+    expect(counts.TX).toBe(oldCounts.TX);
+    for (const region of ["MA", "CA"])
       expect(counts[region]).toBe(oldCounts[region] + 1);
     expect(dataset.people.filter(hasAsianTag)).toEqual(
       before.people.filter(hasAsianTag),
     );
     const both = { ...emptyFilters, identity: "asian", response: "documented" };
     expect(filterPeople(dataset.people, both, dataset).length).toBe(
-      filterPeople(before.people, both, before).length + 1,
+      filterPeople(before.people, both, before).length,
     );
     expect(
       dataset.people.find((person) => person.id === "chi-osse")!.showAsianTag,
@@ -1061,7 +1079,12 @@ describe("attributed senator statements and Meng's authored followup", () => {
     ]);
     expect(addendum.reviewIds).toHaveLength(3);
     for (const id of addendum.responsePersonIds!) {
-      const review = latestSearch(id, dataset.reviews)!;
+      const review = latestSearch(
+        id,
+        dataset.reviews.filter((review) =>
+          addendum.reviewIds!.includes(review.id),
+        ),
+      )!;
       expect(addendum.reviewIds).toContain(review.id);
       expect(review.checkedAt).toBe(addendum.cutoff);
       expect(review.outcome).toBe("response-found");
