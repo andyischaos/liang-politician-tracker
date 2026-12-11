@@ -118,16 +118,16 @@ describe("partial New York evidence checkpoint", () => {
     }
     const counts = statementCounts(dataset, emptyFilters);
     expect(counts.NY).toBe(38);
-    expect(counts.CA).toBe(7);
+    expect(counts.CA).toBe(8);
     expect(Object.values(counts).reduce((sum, count) => sum + count, 0)).toBe(
-      60,
+      62,
     );
     const totals = summarize(dataset);
-    expect(totals.people).toBe(70);
-    expect(totals.documented).toBe(63);
+    expect(totals.people).toBe(71);
+    expect(totals.documented).toBe(65);
     expect(totals.unresearched).toBe(0);
-    expect(totals.researchIncomplete).toBe(7);
-    expect(totals.events).toBe(124);
+    expect(totals.researchIncomplete).toBe(6);
+    expect(totals.events).toBe(133);
   });
 });
 
@@ -361,8 +361,8 @@ describe("completed bounded New York evidence batch", () => {
             dataset,
           ).map((person) => person.id),
         ).toEqual(expect.arrayContaining(batch.updatedMarkerIds));
-        expect(dataset.events).toHaveLength(124);
-        expect(summarize(dataset).people).toBe(70);
+        expect(dataset.events).toHaveLength(133);
+        expect(summarize(dataset).people).toBe(71);
         expect(statementCounts(dataset, emptyFilters).NY).toBe(38);
       });
       it("records Chan's explicit self-identification without adding a release as a Liang response or particular ancestry", () => {
@@ -486,9 +486,9 @@ describe("final bounded respondent biography review", () => {
       ),
     ).toHaveLength(28);
     expect(summarize(dataset)).toMatchObject({
-      people: 70,
-      documented: 63,
-      events: 124,
+      people: 71,
+      documented: 65,
+      events: 133,
     });
     expect(statementCounts(dataset, emptyFilters).NY).toBe(38);
   });

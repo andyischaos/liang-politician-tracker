@@ -108,12 +108,13 @@ describe("partial public update checkpoint", () => {
 
   it("keeps all Larry He followups, his earlier date and his existing distinct-speaker status", () => {
     const entries = eventsFor("larry-he", dataset.events);
-    expect(entries).toHaveLength(4);
+    expect(entries).toHaveLength(5);
     expect(entries.map((event) => event.date)).toEqual([
       "2026-12-01",
       "2026-12-01",
       "2026-12-05",
       "2026-12-05",
+      "2026-12-09",
     ]);
     const statement = eventById("larry-he-dec5-primary-statement");
     expect(statement).toMatchObject({
@@ -229,10 +230,10 @@ describe("partial public update checkpoint", () => {
     expect(batch.responsePersonIds).not.toContain("tammy-duckworth");
     expect(dataset.meta.researchAsOf).toBe("2026-12-07");
     expect(summarize(dataset)).toMatchObject({
-      people: 70,
-      documented: 63,
-      events: 124,
-      researchIncomplete: 7,
+      people: 71,
+      documented: 65,
+      events: 133,
+      researchIncomplete: 6,
     });
     expect(dataset.people).toHaveLength(87);
   });
@@ -283,15 +284,15 @@ describe("completed finite public update review", () => {
     );
     expect(dataset.people).toHaveLength(87);
     expect(summarize(dataset)).toMatchObject({
-      people: 70,
-      documented: 63,
-      events: 124,
-      researchIncomplete: 7,
+      people: 71,
+      documented: 65,
+      events: 133,
+      researchIncomplete: 6,
     });
   });
 
   it.each([
-    ["susan-zhuang", "2026-12-03", "2026-11-30", -4, 9],
+    ["susan-zhuang", "2026-12-03", "2026-11-30", -4, 10],
     ["hakeem-jeffries", "2026-12-05", "2026-12-01", -3, 4],
     ["jumaane-williams", "2026-12-04", "2026-12-03", -1, 5],
   ])(

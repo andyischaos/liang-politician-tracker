@@ -1298,5 +1298,55 @@
     "accessedOn": "2026-12-08",
     "publishedOn": "2026-12-08",
     "note": "The complete authored caption was read from Meng's House-linked repgracemeng account and matches the native Bluesky text. It is bundled as one cross-channel followup, not another event or delivered speech. The Instagram copy's exact instant and attached video/audio were not established or reviewed."
+  },
+  {
+    "id": "dec10-council-dec9-forum-statements",
+    "title": "Statements from Speaker Menin and Council Members on Council Actions to Support AAPI Community",
+    "publisher": "New York City Council",
+    "url": "https://council.nyc.gov/press/2026/12/09/3419/",
+    "type": "official",
+    "accessedOn": "2026-12-10",
+    "publishedOn": "2026-12-09",
+    "note": "The complete December 9 official release was read. It expressly says Menin attended the town hall hosted by Zhuang that night and separately attributes quotations to Menin, Zhuang, Linda Lee, Sandra Ung and Phil Wong. Quotations alone do not prove Lee, Ung or Wong attended. Additional officers and future community funding remain requests/commitments, not enacted hiring or disbursements. The FY2027 $7 million is preexisting background, not a new Liang allocation. Crime-trend rhetoric is not adopted as a tracker finding."
+  },
+  {
+    "id": "dec10-ny1-dec9-townhall-report",
+    "title": "Borough Park town hall focuses on safety after Jacky Liang's death",
+    "publisher": "Spectrum News NY1; Louis Finley",
+    "url": "https://ny1.com/nyc/all-boroughs/news/2026/12/10/borough-park-town-hall-focuses-on-safety-after-jacky-liangs-death",
+    "type": "reporting",
+    "accessedOn": "2026-12-10",
+    "publishedOn": "2026-12-09",
+    "note": "The complete actual report was read. Its visible publication is December 9 at 9:49 PM EST despite the December 10 URL, and it describes Wednesday night's completed meeting. It identifies Zhuang as organizer, Menin as attendee/speaker, and specifically quotes state Senator-elect Larry He on safety and Albany. He is not described as already seated, and no member's arrival/speech time is inferred from article publication."
+  },
+  {
+    "id": "dec10-abc-brooklyn-forum-report",
+    "title": "Jacky Liang killing: Brooklyn residents press New York City leaders over subway safety",
+    "publisher": "ABC7 New York / WABC",
+    "url": "https://abc7ny.com/post/jacky-liang-killing-chef-sparks-new-york-city-subway-safety-debate/20139911/",
+    "type": "reporting",
+    "accessedOn": "2026-12-10",
+    "publishedOn": "2026-12-09",
+    "note": "The actual article body corroborates the Brooklyn meeting and specifically quotes Menin's renewed 580-officer request and Zhuang's safety concerns. Native article metadata publishes at 2026-12-10T04:48:00Z, or December 9 at 11:48 PM New York; its December 10 modification is separate. Neither clock is the meeting or a participant's speaking time. The staffing request is not a completed hire; unrelated suspect, minor and graphic material is not used."
+  },
+  {
+    "id": "dec10-matsui-dec9-native-thread",
+    "title": "Matsui's authored Liang thread and explicit House tribute participation account",
+    "publisher": "Representative Doris Matsui",
+    "url": "https://bsky.app/profile/dorismatsui.bsky.social/post/3n4bp3mnmds2v",
+    "type": "official",
+    "accessedOn": "2026-12-10",
+    "publishedOn": "2026-12-09",
+    "note": "The full authored root and one same-author reply were read from the exact account linked by Matsui's current official House homepage. Native creation at 2026-12-10T01:11:59.604Z is December 9, 8:11 PM New York; the reply one millisecond later belongs to the same statement. Her explicit self-report and direct quote of the existing official CAPAC event post link participation to the verified December 8 House tribute, without facial/caucus inference, invented arrival clock or oral remarks."
+  },
+  {
+    "id": "dec10-thanedar-dec10-native-condolences",
+    "title": "Thanedar's authored December 10 condolences for Jacky Liang",
+    "publisher": "Representative Shri Thanedar",
+    "url": "https://bsky.app/profile/thanedar.house.gov/post/3n4ds44fn2c2u",
+    "type": "official",
+    "accessedOn": "2026-12-10",
+    "publishedOn": "2026-12-10",
+    "note": "The complete authored original was read from the exact official-domain account linked by Thanedar's current House homepage. Native creation at 2026-12-10T21:11:16.820Z is December 10, 4:11 PM New York. Fresh House XML confirms MI-13. This restores an existing retained profile through its sourced statement, not a new person, marker or ancestry claim."
   }
 ]

@@ -5916,5 +5916,302 @@
     "notes": "This timestamp is the addendum's actual compilation cutoff, not a per-visit or event clock. Only these three positive checks are added. Existing profile IDs/facts, ancestry and markers are unchanged; Gillibrand re-enters the public directory automatically through sourced-response eligibility. The other missing-response searches remain incomplete. Researcher video sampling and unsuccessful original-recovery leads are not full media review or verified original dates. Human review remains pending; no private access, credential retry or moderation action occurred.",
     "reviewer": "Copilot-assisted actual statement-image/caption/current-office reading; maintainer review pending",
     "humanReviewed": false
+  },
+  {
+    "id": "dec10-checkpoint-1-susan-zhuang-response-review",
+    "personId": "susan-zhuang",
+    "checkedOn": "2026-12-10",
+    "checkedAt": "2026-12-11T04:30:19.743Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-10",
+    "scope": "Partial December 10 public-rescan checkpoint: the listed exact official release, complete attributed reporting and native original/thread sources were read for this resolved person. Broader checks of all 87 retained profiles and national discovery continue. This is not a completed full-roster, all-state or complete platform-history review.",
+    "queries": [],
+    "discovery": "Read the complete December 9 Council release and relevant full event reports. Distinguish expressly documented participants from officials quoted only in the shared release.",
+    "checkedUrls": [
+      "https://council.nyc.gov/press/2026/12/09/3419/",
+      "https://ny1.com/nyc/all-boroughs/news/2026/12/10/borough-park-town-hall-focuses-on-safety-after-jacky-liangs-death"
+    ],
+    "visits": [
+      {
+        "url": "https://council.nyc.gov/press/2026/12/09/3419/",
+        "access": "The complete December 9 official release was read. It expressly says Menin attended the town hall hosted by Zhuang that night and separately attributes quotations to Menin, Zhuang, Linda Lee, Sandra Ung and Phil Wong. Quotations alone do not prove Lee, Ung or Wong attended. Additional officers and future community funding remain requests/commitments, not enacted hiring or disbursements. The FY2027 $7 million is preexisting background, not a new Liang allocation. Crime-trend rhetoric is not adopted as a tracker finding."
+      },
+      {
+        "url": "https://ny1.com/nyc/all-boroughs/news/2026/12/10/borough-park-town-hall-focuses-on-safety-after-jacky-liangs-death",
+        "access": "The complete actual report was read. Its visible publication is December 9 at 9:49 PM EST despite the December 10 URL, and it describes Wednesday night's completed meeting. It identifies Zhuang as organizer, Menin as attendee/speaker, and specifically quotes state Senator-elect Larry He on safety and Albany. He is not described as already seated, and no member's arrival/speech time is inferred from article publication."
+      }
+    ],
+    "sourceIds": [
+      "dec10-council-dec9-forum-statements",
+      "dec10-ny1-dec9-townhall-report"
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "Only these positive sources were verified; complete account histories, private material, stories and unreviewed full media are not covered.",
+      "Exact participant arrival, speaking and individual quotation clocks are not established; source publication clocks are not substituted."
+    ],
+    "notes": "The timestamp is this eight-person integration checkpoint's actual compilation cutoff, not an exact time for every source visit or a response clock. Other profiles and their prior review dates are not freshened. Completed forum participation is separate from pending staffing/funding proposals; separately attributed quotations do not establish attendance or joint signatures. Earlier timelines and all profile facts/optional markers remain intact. Human review remains pending. No private-inbox access, credential retry or production submission was used.",
+    "reviewer": "Copilot-assisted actual selected public-source review; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec10-checkpoint-1-julie-menin-response-review",
+    "personId": "julie-menin",
+    "checkedOn": "2026-12-10",
+    "checkedAt": "2026-12-11T04:30:19.743Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-10",
+    "scope": "Partial December 10 public-rescan checkpoint: the listed exact official release, complete attributed reporting and native original/thread sources were read for this resolved person. Broader checks of all 87 retained profiles and national discovery continue. This is not a completed full-roster, all-state or complete platform-history review.",
+    "queries": [],
+    "discovery": "Read the complete December 9 Council release and relevant full event reports. Distinguish expressly documented participants from officials quoted only in the shared release.",
+    "checkedUrls": [
+      "https://council.nyc.gov/press/2026/12/09/3419/",
+      "https://ny1.com/nyc/all-boroughs/news/2026/12/10/borough-park-town-hall-focuses-on-safety-after-jacky-liangs-death",
+      "https://abc7ny.com/post/jacky-liang-killing-chef-sparks-new-york-city-subway-safety-debate/20139911/"
+    ],
+    "visits": [
+      {
+        "url": "https://council.nyc.gov/press/2026/12/09/3419/",
+        "access": "The complete December 9 official release was read. It expressly says Menin attended the town hall hosted by Zhuang that night and separately attributes quotations to Menin, Zhuang, Linda Lee, Sandra Ung and Phil Wong. Quotations alone do not prove Lee, Ung or Wong attended. Additional officers and future community funding remain requests/commitments, not enacted hiring or disbursements. The FY2027 $7 million is preexisting background, not a new Liang allocation. Crime-trend rhetoric is not adopted as a tracker finding."
+      },
+      {
+        "url": "https://ny1.com/nyc/all-boroughs/news/2026/12/10/borough-park-town-hall-focuses-on-safety-after-jacky-liangs-death",
+        "access": "The complete actual report was read. Its visible publication is December 9 at 9:49 PM EST despite the December 10 URL, and it describes Wednesday night's completed meeting. It identifies Zhuang as organizer, Menin as attendee/speaker, and specifically quotes state Senator-elect Larry He on safety and Albany. He is not described as already seated, and no member's arrival/speech time is inferred from article publication."
+      },
+      {
+        "url": "https://abc7ny.com/post/jacky-liang-killing-chef-sparks-new-york-city-subway-safety-debate/20139911/",
+        "access": "The actual article body corroborates the Brooklyn meeting and specifically quotes Menin's renewed 580-officer request and Zhuang's safety concerns. Native article metadata publishes at 2026-12-10T04:48:00Z, or December 9 at 11:48 PM New York; its December 10 modification is separate. Neither clock is the meeting or a participant's speaking time. The staffing request is not a completed hire; unrelated suspect, minor and graphic material is not used."
+      }
+    ],
+    "sourceIds": [
+      "dec10-council-dec9-forum-statements",
+      "dec10-ny1-dec9-townhall-report",
+      "dec10-abc-brooklyn-forum-report"
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "Only these positive sources were verified; complete account histories, private material, stories and unreviewed full media are not covered.",
+      "Exact participant arrival, speaking and individual quotation clocks are not established; source publication clocks are not substituted."
+    ],
+    "notes": "The timestamp is this eight-person integration checkpoint's actual compilation cutoff, not an exact time for every source visit or a response clock. Other profiles and their prior review dates are not freshened. Completed forum participation is separate from pending staffing/funding proposals; separately attributed quotations do not establish attendance or joint signatures. Earlier timelines and all profile facts/optional markers remain intact. Human review remains pending. No private-inbox access, credential retry or production submission was used.",
+    "reviewer": "Copilot-assisted actual selected public-source review; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec10-checkpoint-1-larry-he-response-review",
+    "personId": "larry-he",
+    "checkedOn": "2026-12-10",
+    "checkedAt": "2026-12-11T04:30:19.743Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-10",
+    "scope": "Partial December 10 public-rescan checkpoint: the listed exact official release, complete attributed reporting and native original/thread sources were read for this resolved person. Broader checks of all 87 retained profiles and national discovery continue. This is not a completed full-roster, all-state or complete platform-history review.",
+    "queries": [],
+    "discovery": "Read the complete December 9 Council release and relevant full event reports. Distinguish expressly documented participants from officials quoted only in the shared release.",
+    "checkedUrls": [
+      "https://ny1.com/nyc/all-boroughs/news/2026/12/10/borough-park-town-hall-focuses-on-safety-after-jacky-liangs-death"
+    ],
+    "visits": [
+      {
+        "url": "https://ny1.com/nyc/all-boroughs/news/2026/12/10/borough-park-town-hall-focuses-on-safety-after-jacky-liangs-death",
+        "access": "The complete actual report was read. Its visible publication is December 9 at 9:49 PM EST despite the December 10 URL, and it describes Wednesday night's completed meeting. It identifies Zhuang as organizer, Menin as attendee/speaker, and specifically quotes state Senator-elect Larry He on safety and Albany. He is not described as already seated, and no member's arrival/speech time is inferred from article publication."
+      }
+    ],
+    "sourceIds": [
+      "dec10-ny1-dec9-townhall-report"
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "Only these positive sources were verified; complete account histories, private material, stories and unreviewed full media are not covered.",
+      "Exact participant arrival, speaking and individual quotation clocks are not established; source publication clocks are not substituted."
+    ],
+    "notes": "The timestamp is this eight-person integration checkpoint's actual compilation cutoff, not an exact time for every source visit or a response clock. Other profiles and their prior review dates are not freshened. Completed forum participation is separate from pending staffing/funding proposals; separately attributed quotations do not establish attendance or joint signatures. Earlier timelines and all profile facts/optional markers remain intact. Human review remains pending. No private-inbox access, credential retry or production submission was used.",
+    "reviewer": "Copilot-assisted actual selected public-source review; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec10-checkpoint-1-linda-lee-response-review",
+    "personId": "linda-lee",
+    "checkedOn": "2026-12-10",
+    "checkedAt": "2026-12-11T04:30:19.743Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-10",
+    "scope": "Partial December 10 public-rescan checkpoint: the listed exact official release, complete attributed reporting and native original/thread sources were read for this resolved person. Broader checks of all 87 retained profiles and national discovery continue. This is not a completed full-roster, all-state or complete platform-history review.",
+    "queries": [],
+    "discovery": "Read the complete December 9 Council release and relevant full event reports. Distinguish expressly documented participants from officials quoted only in the shared release.",
+    "checkedUrls": [
+      "https://council.nyc.gov/press/2026/12/09/3419/"
+    ],
+    "visits": [
+      {
+        "url": "https://council.nyc.gov/press/2026/12/09/3419/",
+        "access": "The complete December 9 official release was read. It expressly says Menin attended the town hall hosted by Zhuang that night and separately attributes quotations to Menin, Zhuang, Linda Lee, Sandra Ung and Phil Wong. Quotations alone do not prove Lee, Ung or Wong attended. Additional officers and future community funding remain requests/commitments, not enacted hiring or disbursements. The FY2027 $7 million is preexisting background, not a new Liang allocation. Crime-trend rhetoric is not adopted as a tracker finding."
+      }
+    ],
+    "sourceIds": [
+      "dec10-council-dec9-forum-statements"
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "Only these positive sources were verified; complete account histories, private material, stories and unreviewed full media are not covered.",
+      "Exact participant arrival, speaking and individual quotation clocks are not established; source publication clocks are not substituted."
+    ],
+    "notes": "The timestamp is this eight-person integration checkpoint's actual compilation cutoff, not an exact time for every source visit or a response clock. Other profiles and their prior review dates are not freshened. Completed forum participation is separate from pending staffing/funding proposals; separately attributed quotations do not establish attendance or joint signatures. Earlier timelines and all profile facts/optional markers remain intact. Human review remains pending. No private-inbox access, credential retry or production submission was used.",
+    "reviewer": "Copilot-assisted actual selected public-source review; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec10-checkpoint-1-sandra-ung-response-review",
+    "personId": "sandra-ung",
+    "checkedOn": "2026-12-10",
+    "checkedAt": "2026-12-11T04:30:19.743Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-10",
+    "scope": "Partial December 10 public-rescan checkpoint: the listed exact official release, complete attributed reporting and native original/thread sources were read for this resolved person. Broader checks of all 87 retained profiles and national discovery continue. This is not a completed full-roster, all-state or complete platform-history review.",
+    "queries": [],
+    "discovery": "Read the complete December 9 Council release and relevant full event reports. Distinguish expressly documented participants from officials quoted only in the shared release.",
+    "checkedUrls": [
+      "https://council.nyc.gov/press/2026/12/09/3419/"
+    ],
+    "visits": [
+      {
+        "url": "https://council.nyc.gov/press/2026/12/09/3419/",
+        "access": "The complete December 9 official release was read. It expressly says Menin attended the town hall hosted by Zhuang that night and separately attributes quotations to Menin, Zhuang, Linda Lee, Sandra Ung and Phil Wong. Quotations alone do not prove Lee, Ung or Wong attended. Additional officers and future community funding remain requests/commitments, not enacted hiring or disbursements. The FY2027 $7 million is preexisting background, not a new Liang allocation. Crime-trend rhetoric is not adopted as a tracker finding."
+      }
+    ],
+    "sourceIds": [
+      "dec10-council-dec9-forum-statements"
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "Only these positive sources were verified; complete account histories, private material, stories and unreviewed full media are not covered.",
+      "Exact participant arrival, speaking and individual quotation clocks are not established; source publication clocks are not substituted."
+    ],
+    "notes": "The timestamp is this eight-person integration checkpoint's actual compilation cutoff, not an exact time for every source visit or a response clock. Other profiles and their prior review dates are not freshened. Completed forum participation is separate from pending staffing/funding proposals; separately attributed quotations do not establish attendance or joint signatures. Earlier timelines and all profile facts/optional markers remain intact. Human review remains pending. No private-inbox access, credential retry or production submission was used.",
+    "reviewer": "Copilot-assisted actual selected public-source review; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec10-checkpoint-1-phil-wong-response-review",
+    "personId": "phil-wong",
+    "checkedOn": "2026-12-10",
+    "checkedAt": "2026-12-11T04:30:19.743Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-10",
+    "scope": "Partial December 10 public-rescan checkpoint: the listed exact official release, complete attributed reporting and native original/thread sources were read for this resolved person. Broader checks of all 87 retained profiles and national discovery continue. This is not a completed full-roster, all-state or complete platform-history review.",
+    "queries": [],
+    "discovery": "Read the complete December 9 Council release and relevant full event reports. Distinguish expressly documented participants from officials quoted only in the shared release.",
+    "checkedUrls": [
+      "https://council.nyc.gov/press/2026/12/09/3419/"
+    ],
+    "visits": [
+      {
+        "url": "https://council.nyc.gov/press/2026/12/09/3419/",
+        "access": "The complete December 9 official release was read. It expressly says Menin attended the town hall hosted by Zhuang that night and separately attributes quotations to Menin, Zhuang, Linda Lee, Sandra Ung and Phil Wong. Quotations alone do not prove Lee, Ung or Wong attended. Additional officers and future community funding remain requests/commitments, not enacted hiring or disbursements. The FY2027 $7 million is preexisting background, not a new Liang allocation. Crime-trend rhetoric is not adopted as a tracker finding."
+      }
+    ],
+    "sourceIds": [
+      "dec10-council-dec9-forum-statements"
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "Only these positive sources were verified; complete account histories, private material, stories and unreviewed full media are not covered.",
+      "Exact participant arrival, speaking and individual quotation clocks are not established; source publication clocks are not substituted."
+    ],
+    "notes": "The timestamp is this eight-person integration checkpoint's actual compilation cutoff, not an exact time for every source visit or a response clock. Other profiles and their prior review dates are not freshened. Completed forum participation is separate from pending staffing/funding proposals; separately attributed quotations do not establish attendance or joint signatures. Earlier timelines and all profile facts/optional markers remain intact. Human review remains pending. No private-inbox access, credential retry or production submission was used.",
+    "reviewer": "Copilot-assisted actual selected public-source review; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec10-checkpoint-1-doris-matsui-response-review",
+    "personId": "doris-matsui",
+    "checkedOn": "2026-12-10",
+    "checkedAt": "2026-12-11T04:30:19.743Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-10",
+    "scope": "Partial December 10 public-rescan checkpoint: the listed exact official release, complete attributed reporting and native original/thread sources were read for this resolved person. Broader checks of all 87 retained profiles and national discovery continue. This is not a completed full-roster, all-state or complete platform-history review.",
+    "queries": [],
+    "discovery": "Read the complete House-linked root and same-author reply, including the direct quote of the specific official CAPAC tribute post. Separate her self-reported December 8 occurrence from the distinct December 9 authored publication.",
+    "checkedUrls": [
+      "https://bsky.app/profile/dorismatsui.bsky.social/post/3n4bp3mnmds2v",
+      "https://clerk.house.gov/floor/20261208.xml",
+      "https://clerk.house.gov/xml/lists/MemberData.xml",
+      "https://matsui.house.gov/",
+      "https://bsky.app/profile/dorismatsui.bsky.social/post/3n4bp3mpnrk2v"
+    ],
+    "visits": [
+      {
+        "url": "https://bsky.app/profile/dorismatsui.bsky.social/post/3n4bp3mnmds2v",
+        "access": "The full authored root and one same-author reply were read from the exact account linked by Matsui's current official House homepage. Native creation at 2026-12-10T01:11:59.604Z is December 9, 8:11 PM New York; the reply one millisecond later belongs to the same statement. Her explicit self-report and direct quote of the existing official CAPAC event post link participation to the verified December 8 House tribute, without facial/caucus inference, invented arrival clock or oral remarks."
+      },
+      {
+        "url": "https://clerk.house.gov/floor/20261208.xml",
+        "access": "The actual December 8 House floor XML was read. Action H8D000, unique ID 48156, records a moment of silence for Jacky Jie Cai Liang at 7:14:41 PM; the document specifies EST. This is the Clerk's shared action-log clock, not a measured speech start, per-member arrival or attendee roll. Nearby votes and resolutions are not evidence of an individual's participation or passage of a Liang-related law."
+      },
+      {
+        "url": "https://clerk.house.gov/xml/lists/MemberData.xml",
+        "access": "Fresh current House XML was read and confirms this member's office and district; the original shared source record and existing profile facts are not redated."
+      },
+      {
+        "url": "https://matsui.house.gov/",
+        "access": "The current official House homepage was read and directly links the exact native account used for the complete original statement."
+      },
+      {
+        "url": "https://bsky.app/profile/dorismatsui.bsky.social/post/3n4bp3mpnrk2v",
+        "access": "The complete same-author reply is part of the one authored statement; native creation follows its root by one millisecond."
+      }
+    ],
+    "sourceIds": [
+      "dec10-matsui-dec9-native-thread",
+      "congress-dec8-clerk-floor-log",
+      "house-2026"
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "Only these positive sources were verified; complete account histories, private material, stories and unreviewed full media are not covered."
+    ],
+    "notes": "The timestamp is this eight-person integration checkpoint's actual compilation cutoff, not an exact time for every source visit or a response clock. Other profiles and their prior review dates are not freshened. Completed forum participation is separate from pending staffing/funding proposals; separately attributed quotations do not establish attendance or joint signatures. Earlier timelines and all profile facts/optional markers remain intact. Human review remains pending. No private-inbox access, credential retry or production submission was used.",
+    "reviewer": "Copilot-assisted actual selected public-source review; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec10-checkpoint-1-shri-thanedar-response-review",
+    "personId": "shri-thanedar",
+    "checkedOn": "2026-12-10",
+    "checkedAt": "2026-12-11T04:30:19.743Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-10",
+    "scope": "Partial December 10 public-rescan checkpoint: the listed exact official release, complete attributed reporting and native original/thread sources were read for this resolved person. Broader checks of all 87 retained profiles and national discovery continue. This is not a completed full-roster, all-state or complete platform-history review.",
+    "queries": [],
+    "discovery": "Read the full exact House-linked original and corroborate current MI-13 membership in fresh official XML. Reuse the retained ID and its unchanged metadata.",
+    "checkedUrls": [
+      "https://bsky.app/profile/thanedar.house.gov/post/3n4ds44fn2c2u",
+      "https://clerk.house.gov/xml/lists/MemberData.xml",
+      "https://thanedar.house.gov/"
+    ],
+    "visits": [
+      {
+        "url": "https://bsky.app/profile/thanedar.house.gov/post/3n4ds44fn2c2u",
+        "access": "The complete authored original was read from the exact official-domain account linked by Thanedar's current House homepage. Native creation at 2026-12-10T21:11:16.820Z is December 10, 4:11 PM New York. Fresh House XML confirms MI-13. This restores an existing retained profile through its sourced statement, not a new person, marker or ancestry claim."
+      },
+      {
+        "url": "https://clerk.house.gov/xml/lists/MemberData.xml",
+        "access": "Fresh current House XML was read and confirms this member's office and district; the original shared source record and existing profile facts are not redated."
+      },
+      {
+        "url": "https://thanedar.house.gov/",
+        "access": "The current official House homepage was read and directly links the exact native account used for the complete original statement."
+      }
+    ],
+    "sourceIds": [
+      "dec10-thanedar-dec10-native-condolences",
+      "house-2026"
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "Only these positive sources were verified; complete account histories, private material, stories and unreviewed full media are not covered."
+    ],
+    "notes": "The timestamp is this eight-person integration checkpoint's actual compilation cutoff, not an exact time for every source visit or a response clock. Other profiles and their prior review dates are not freshened. Completed forum participation is separate from pending staffing/funding proposals; separately attributed quotations do not establish attendance or joint signatures. Earlier timelines and all profile facts/optional markers remain intact. Human review remains pending. No private-inbox access, credential retry or production submission was used.",
+    "reviewer": "Copilot-assisted actual selected public-source review; maintainer review pending",
+    "humanReviewed": false
   }
 ]

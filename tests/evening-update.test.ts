@@ -312,7 +312,12 @@ describe("partial evening response checkpoint", () => {
       expect(second.responsePersonIds).toHaveLength(17);
       expect(second.reviewIds).toHaveLength(17);
       for (const id of second.responsePersonIds!) {
-        const review = latestSearch(id, dataset.reviews)!;
+        const review = latestSearch(
+          id,
+          dataset.reviews.filter((review) =>
+            second.reviewIds!.includes(review.id),
+          ),
+        )!;
         expect(second.reviewIds).toContain(review.id);
         expect(review.checkedAt).toBe(second.cutoff);
         expect(review.humanReviewed).toBe(false);
@@ -592,7 +597,7 @@ describe("partial evening response checkpoint", () => {
           (event) => event.sharedEvidenceId === occurrence.id,
         );
         expect(new Set(participants.map((event) => event.personId))).toEqual(
-          new Set(occurrence.personIds),
+          new Set(congress.responsePersonIds),
         );
         expect(participants).toHaveLength(4);
         expect(
@@ -709,7 +714,9 @@ describe("partial evening response checkpoint", () => {
 
       it("limits the partial positive checks to the named subset without refreshing other searches or claiming human approval", () => {
         expect(congress.stage).toBe("partial-checkpoint");
-        expect(congress.responsePersonIds).toEqual(occurrence.personIds);
+        expect(occurrence.personIds).toEqual(
+          expect.arrayContaining(congress.responsePersonIds!),
+        );
         expect(congress.reviewIds).toHaveLength(4);
         expect(entries).toHaveLength(7);
         for (const event of entries) {

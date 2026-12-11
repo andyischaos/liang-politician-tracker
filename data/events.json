@@ -2175,5 +2175,248 @@
       "reviewer": "Copilot-assisted full authored caption/native clock and matching crosspost verification; maintainer review pending",
       "humanReviewed": false
     }
+  },
+  {
+    "id": "susan-zhuang-dec9-safety-townhall",
+    "personId": "susan-zhuang",
+    "date": "2026-12-09",
+    "dateBasis": "new-york",
+    "dateNote": "The official December 9 release says the meeting took place that night, and NY1 expressly reports Wednesday night's forum. No exact individual arrival or speaking time is established; article publication is not an event clock.",
+    "kind": "action",
+    "publicStatement": true,
+    "actions": [
+      "official-action",
+      "statement"
+    ],
+    "sharedEvidenceId": "brooklyn-dec9-liang-safety-townhall",
+    "title": "Hosted and spoke at the completed community-safety town hall",
+    "summary": "Zhuang hosted the December 9 Brooklyn public-safety town hall after Liang's death. Her quoted remarks urged residents and agencies to work together, look out for one another and demand action without dividing communities. The meeting occurred; this does not establish delivery of every proposed safety measure.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec10-council-dec9-forum-statements",
+      "dec10-ny1-dec9-townhall-report"
+    ],
+    "originalUrl": "https://council.nyc.gov/press/2026/12/09/3419/",
+    "review": {
+      "checkedOn": "2026-12-10",
+      "reviewer": "Copilot-assisted actual official/native/quoted-report reading; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "julie-menin-dec9-safety-townhall",
+    "personId": "julie-menin",
+    "date": "2026-12-09",
+    "dateBasis": "new-york",
+    "dateNote": "The official December 9 release says the meeting took place that night, and NY1 expressly reports Wednesday night's forum. No exact individual arrival or speaking time is established; article publication is not an event clock.",
+    "kind": "action",
+    "publicStatement": true,
+    "actions": [
+      "official-action",
+      "statement",
+      "policy"
+    ],
+    "sharedEvidenceId": "brooklyn-dec9-liang-safety-townhall",
+    "title": "Attended the safety town hall and renewed officer and funding requests",
+    "summary": "Menin attended Zhuang's December 9 safety town hall, renewed her request for 580 additional NYPD positions in the upcoming budget and committed to additional services and funding for AAPI communities dedicated in Liang's name. Attendance is documented; proposed staffing and funding are not enacted appropriations, hires or disbursements.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec10-council-dec9-forum-statements",
+      "dec10-ny1-dec9-townhall-report",
+      "dec10-abc-brooklyn-forum-report"
+    ],
+    "originalUrl": "https://council.nyc.gov/press/2026/12/09/3419/",
+    "review": {
+      "checkedOn": "2026-12-10",
+      "reviewer": "Copilot-assisted actual official/native/quoted-report reading; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "larry-he-dec9-safety-townhall",
+    "personId": "larry-he",
+    "date": "2026-12-09",
+    "dateBasis": "new-york",
+    "dateNote": "The official December 9 release says the meeting took place that night, and NY1 expressly reports Wednesday night's forum. No exact individual arrival or speaking time is established; article publication is not an event clock.",
+    "kind": "action",
+    "publicStatement": true,
+    "actions": [
+      "other",
+      "statement",
+      "policy"
+    ],
+    "sharedEvidenceId": "brooklyn-dec9-liang-safety-townhall",
+    "title": "Addressed safety concerns at the completed Brooklyn town hall",
+    "summary": "NY1's event-specific report quotes state Senator-elect Larry He discussing safety, repeat offending and taking the conversation to Albany. This records reported participation and remarks at the December 9 forum, not a seated senator's administrative action, a filed bill or enacted law.",
+    "evidence": "reported",
+    "sourceIds": [
+      "dec10-ny1-dec9-townhall-report"
+    ],
+    "originalUrl": "https://ny1.com/nyc/all-boroughs/news/2026/12/10/borough-park-town-hall-focuses-on-safety-after-jacky-liangs-death",
+    "review": {
+      "checkedOn": "2026-12-10",
+      "reviewer": "Copilot-assisted actual official/native/quoted-report reading; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "linda-lee-dec9-council-safety-statement",
+    "personId": "linda-lee",
+    "date": "2026-12-09",
+    "dateBasis": "source-date",
+    "dateNote": "This individual quotation appears in the official December 9 Council release. Exact publication and delivery clocks are not established, and the quotation does not prove forum attendance.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "policy"
+    ],
+    "sharedEvidenceId": "council-dec9-liang-safety-statements",
+    "title": "Supported safety resources and culturally accessible services",
+    "summary": "In her separately attributed December 9 Council statement, Lee supported targeted officer presence and services for AAPI immigrant communities after Liang's death. This is a public policy and funding position, not proof she attended the forum or that new staffing or spending was implemented.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec10-council-dec9-forum-statements"
+    ],
+    "originalUrl": "https://council.nyc.gov/press/2026/12/09/3419/",
+    "review": {
+      "checkedOn": "2026-12-10",
+      "reviewer": "Copilot-assisted actual official/native/quoted-report reading; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "sandra-ung-dec9-council-safety-statement",
+    "personId": "sandra-ung",
+    "date": "2026-12-09",
+    "dateBasis": "source-date",
+    "dateNote": "This individual quotation appears in the official December 9 Council release. Exact publication and delivery clocks are not established, and the quotation does not prove forum attendance.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "policy"
+    ],
+    "sharedEvidenceId": "council-dec9-liang-safety-statements",
+    "title": "Called for dialogue, safety staffing and community funding",
+    "summary": "In her individually attributed December 9 Council statement, Ung thanked Menin for meeting community members and backed additional officers and AAPI services. This records her public statement, not inferred forum attendance or completed budget action.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec10-council-dec9-forum-statements"
+    ],
+    "originalUrl": "https://council.nyc.gov/press/2026/12/09/3419/",
+    "review": {
+      "checkedOn": "2026-12-10",
+      "reviewer": "Copilot-assisted actual official/native/quoted-report reading; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "phil-wong-dec9-council-safety-statement",
+    "personId": "phil-wong",
+    "date": "2026-12-09",
+    "dateBasis": "source-date",
+    "dateNote": "This individual quotation appears in the official December 9 Council release. Exact publication and delivery clocks are not established, and the quotation does not prove forum attendance.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "policy"
+    ],
+    "sharedEvidenceId": "council-dec9-liang-safety-statements",
+    "title": "Joined a renewed request for officers and safety resources",
+    "summary": "In his individually attributed December 9 Council statement, Wong mourned Liang and joined Menin's call for additional NYPD officers and safety resources. This is a new dated statement, not a redated older response or proof staffing was enacted.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec10-council-dec9-forum-statements"
+    ],
+    "originalUrl": "https://council.nyc.gov/press/2026/12/09/3419/",
+    "review": {
+      "checkedOn": "2026-12-10",
+      "reviewer": "Copilot-assisted actual official/native/quoted-report reading; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "doris-matsui-dec8-house-moment-of-silence",
+    "personId": "doris-matsui",
+    "date": "2026-12-08",
+    "dateBasis": "new-york",
+    "dateNote": "Matsui's December 9 authored post explicitly self-reports participation and directly quotes the official CAPAC post about the already-verified December 8 House tribute. December 9 dates her publication, not the physical occurrence. No exact arrival or speaking time is assigned.",
+    "kind": "action",
+    "publicStatement": false,
+    "actions": [
+      "official-action"
+    ],
+    "sharedEvidenceId": "house-dec8-liang-moment-of-silence",
+    "title": "Self-documented participation in the House moment of silence",
+    "summary": "Matsui explicitly self-reported joining colleagues for the House moment of silence honoring Liang and directly quoted the existing official event post. This adds her independently self-attested participation to the December 8 occurrence, without inferring attendance from caucus membership or unidentified faces. No oral remarks are attributed.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec10-matsui-dec9-native-thread",
+      "congress-dec8-clerk-floor-log"
+    ],
+    "originalUrl": "https://bsky.app/profile/dorismatsui.bsky.social/post/3n4bp3mnmds2v",
+    "review": {
+      "checkedOn": "2026-12-10",
+      "reviewer": "Copilot-assisted actual official/native/quoted-report reading; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "doris-matsui-dec9-liang-thread",
+    "personId": "doris-matsui",
+    "date": "2026-12-09",
+    "dateBasis": "new-york",
+    "occurredAt": "2026-12-10T01:11:59.604Z",
+    "timeZone": "America/New_York",
+    "dateNote": "Native creation at 2026-12-10T01:11:59.604Z is December 9, 8:11:59.604 PM New York. The same-author reply one millisecond later completes one statement, not another act; her earlier House participation remains December 8.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "accountability"
+    ],
+    "title": "Called for justice and safety in an authored follow-up",
+    "summary": "In one two-part authored thread, Matsui mourned Liang, called his death a call to action, and sought justice and safety for Asian Americans in New York and nationwide. Her December 9 publication and earlier December 8 House participation retain their separate dates.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec10-matsui-dec9-native-thread"
+    ],
+    "originalUrl": "https://bsky.app/profile/dorismatsui.bsky.social/post/3n4bp3mnmds2v",
+    "additionalEvidenceUrls": [
+      "https://bsky.app/profile/dorismatsui.bsky.social/post/3n4bp3mpnrk2v"
+    ],
+    "review": {
+      "checkedOn": "2026-12-10",
+      "reviewer": "Copilot-assisted actual official/native/quoted-report reading; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "shri-thanedar-dec10-liang-condolences",
+    "personId": "shri-thanedar",
+    "date": "2026-12-10",
+    "dateBasis": "new-york",
+    "occurredAt": "2026-12-10T21:11:16.820Z",
+    "timeZone": "America/New_York",
+    "dateNote": "Native creation at 2026-12-10T21:11:16.820Z is December 10, 4:11:16.820 PM New York. This dates the documented publication, not the research check or a definitive first response.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement"
+    ],
+    "title": "Mourned Liang and expressed support for his loved ones",
+    "summary": "Thanedar expressed heartbreak over Liang's killing, recognized him as a father, husband, son and immigrant returning home from work, and offered prayers for his loved ones and Asian-American communities. This records his authored condolences, not a policy action or finding of motive.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec10-thanedar-dec10-native-condolences"
+    ],
+    "originalUrl": "https://bsky.app/profile/thanedar.house.gov/post/3n4ds44fn2c2u",
+    "review": {
+      "checkedOn": "2026-12-10",
+      "reviewer": "Copilot-assisted actual official/native/quoted-report reading; maintainer review pending",
+      "humanReviewed": false
+    }
   }
 ]

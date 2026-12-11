@@ -1147,6 +1147,57 @@
         "grace-meng"
       ],
       "note": "Coherent three-record addendum to the early seven-entry congressional checkpoint; media-inspection SHA-256 14348394fca0bd555e037e46f085faf43a8e0e4a8a1d75b984d97ded58c37dde, retrieval-manifest SHA-256 5857ce1579e12b54ed688eb58bcb09d5e0c428e4030b85ec9553ed0544ecf3e8. Complete archive images 3 and 6 were personally read and independently refetched from the actual native media; their SHA-256 values are 589b00dbe22333f2a0f12ad02e492f1f37ea7ae46cd354a9d700616c39d6d3f9 and ed25996b62d0fb25c7c92543b45dbf5adda229fbafa729b1905ff8966ba4c339. These explicitly attribute two separate statements to Duckworth and Gillibrand, not a joint document. Archive creation at 2026-12-06T22:57:01.373Z dates only the archive; original individual clocks/permalinks remain unresolved, so stable event IDs stay reported and undated without invented X URLs. Fresh Senate XML and exact official homepage account links confirm the established IL/NY senator roles without rewriting any profile facts or markers. Gillibrand is an existing retained ID restored through response eligibility, not a new person; neither senator is inferred to have attended the House tribute. Only these two gallery images were personally read for this addendum; no extra political acts are created from the five already-mapped cards. Meng's complete native caption at 2026-12-09T01:57:35.809Z is December 8, 8:57 PM New York, with matching Instagram text bundled once; it is a distinct authored followup, not enacted funding, an opened investigation, an adopted legal characterization or another floor occurrence. Attached video/audio and exact Instagram time are not established. The researcher's five sampled event-video frames identify no additional named participant and are not entire-video/audio review. Only these three selected positive checks are freshened; the named House subset and ongoing bounded national research are not a completed full-roster/nationwide review. All earlier entries, review provenance and the one admitted Ted Lieu overlay remain intact. Human review remains pending; no private access, credentials or production test submissions were used."
+    },
+    {
+      "id": "public-rescan-2026-12-10-checkpoint-1",
+      "stage": "partial-checkpoint",
+      "researchedOn": "2026-12-10",
+      "cutoff": "2026-12-11T04:30:19.743Z",
+      "packetSha256": "bc4fbd9091d242b1e2e794d73076687f962595fbff3d9d424c7fb3979d248ec1",
+      "projectionSha256": "13496b1955b1e90e8151c196ab95fb3f2360b9a1700ec2b95296b4aba83474a0",
+      "profileIds": [],
+      "eventIds": [
+        "susan-zhuang-dec9-safety-townhall",
+        "julie-menin-dec9-safety-townhall",
+        "larry-he-dec9-safety-townhall",
+        "linda-lee-dec9-council-safety-statement",
+        "sandra-ung-dec9-council-safety-statement",
+        "phil-wong-dec9-council-safety-statement",
+        "doris-matsui-dec8-house-moment-of-silence",
+        "doris-matsui-dec9-liang-thread",
+        "shri-thanedar-dec10-liang-condolences"
+      ],
+      "upgradedEventIds": [],
+      "sourceIds": [
+        "dec10-council-dec9-forum-statements",
+        "dec10-ny1-dec9-townhall-report",
+        "dec10-abc-brooklyn-forum-report",
+        "dec10-matsui-dec9-native-thread",
+        "dec10-thanedar-dec10-native-condolences",
+        "house-2026",
+        "congress-dec8-clerk-floor-log"
+      ],
+      "reviewIds": [
+        "dec10-checkpoint-1-susan-zhuang-response-review",
+        "dec10-checkpoint-1-julie-menin-response-review",
+        "dec10-checkpoint-1-larry-he-response-review",
+        "dec10-checkpoint-1-linda-lee-response-review",
+        "dec10-checkpoint-1-sandra-ung-response-review",
+        "dec10-checkpoint-1-phil-wong-response-review",
+        "dec10-checkpoint-1-doris-matsui-response-review",
+        "dec10-checkpoint-1-shri-thanedar-response-review"
+      ],
+      "responsePersonIds": [
+        "susan-zhuang",
+        "julie-menin",
+        "larry-he",
+        "linda-lee",
+        "sandra-ung",
+        "phil-wong",
+        "doris-matsui",
+        "shri-thanedar"
+      ],
+      "note": "First partial December 10 rescan checkpoint reconciled to 3374b124 and the actual unchanged public overlay; pinned full retained-roster SHA-256 8b36828ae646148acffb3c7b128e2d093cef4e7f2ca402402af1bee553209833. Nine new person-timeline entries, five canonical sources and eight positive source-review logs only, with no profile/fact/ancestry/optional-marker changes. Broader 87-profile and national research continues; this is not final full-scan completion or a global freshness update. The completed December 9 forum is one occurrence with Zhuang hosting, Menin attending/speaking and NY1 specifically quoting Senator-elect Larry He; his record uses other/statement/policy rather than administrative powers of a seated senator. Earlier announcements/reminders remain intact. Three Lee/Ung/Wong quotations share one source document but are not a unified jointly signed statement or attendance proof. Staffing and additional funding remain proposals/commitments, not hires/enacted appropriations; FY2027 $7 million is preexisting context. Matsui's explicit self-report directly quotes the specific existing CAPAC tribute post, adding one participant to the already-verified December 8 House occurrence without an oral-speech or per-person clock inference. Her distinct December 9 two-part authored thread is one statement at 8:11 PM New York, not two acts or the participation date. Thanedar's December 10 4:11 PM New York original restores his existing retained MI-13 profile automatically through response eligibility, not another person or marker. WABC's actual metadata publishes at December 10 04:48 UTC, which is December 9 23:48 New York; source metadata is recorded on that New York date, not treated as an event clock or later modification. All prior accepted entries, earliest-date behavior, shared-document history and the single Ted Lieu overlay remain intact. Human review remains pending; no private access, credentials, production test submissions, paid resources or new app sessions were used."
     }
   ],
   "sharedStatements": [
@@ -1499,9 +1550,34 @@
         "grace-meng",
         "hakeem-jeffries",
         "yvette-clarke",
-        "adriano-espaillat"
+        "adriano-espaillat",
+        "doris-matsui"
       ],
-      "note": "One House moment of silence honoring Liang, logged by the Clerk at 7:14:41 PM EST on December 8 (H8D000, unique ID 48156), not four ceremonies or an exact per-member arrival/speaking clock. The official CAPAC release expressly names these four participants: Meng led it and her complete as-delivered remarks establish speech; Jeffries, Clarke and Espaillat have participation only in these occurrence records. This is a verified named subset, not an exhaustive attendee roll. Generic caucus/delegation/bipartisan wording does not identify additional people. Event video was not reviewed."
+      "note": "One House moment of silence honoring Liang, logged by the Clerk at 7:14:41 PM EST on December 8 (H8D000, unique ID 48156), not four ceremonies or an exact per-member arrival/speaking clock. The official CAPAC release expressly names these four participants: Meng led it and her complete as-delivered remarks establish speech; Jeffries, Clarke and Espaillat have participation only in these occurrence records. This is a verified named subset, not an exhaustive attendee roll. Generic caucus/delegation/bipartisan wording does not identify additional people. Event video was not reviewed. Matsui's later authored self-report directly quotes the specific official CAPAC event post and independently establishes her participation in this same December 8 occurrence. This additional participant does not add another ceremony, individual arrival clock or verified Matsui oral speech."
+    },
+    {
+      "id": "brooklyn-dec9-liang-safety-townhall",
+      "kind": "occurrence",
+      "sourceId": "dec10-ny1-dec9-townhall-report",
+      "date": "2026-12-09",
+      "personIds": [
+        "susan-zhuang",
+        "julie-menin",
+        "larry-he"
+      ],
+      "note": "One completed December 9 Brooklyn safety town hall, not three meetings. The official Council release establishes Zhuang's hosting and Menin's attendance/remarks; NY1 specifically reports Senator-elect Larry He's participation and words. This is a named subset, not an exhaustive attendee list. Lee, Ung and Wong's separate quotations do not prove attendance. Earlier December 7 announcements and December 8 reminders remain separate historical plans. The meeting's occurrence does not establish new hires, enacted funding or delivery of every promised service."
+    },
+    {
+      "id": "council-dec9-liang-safety-statements",
+      "kind": "document",
+      "sourceId": "dec10-council-dec9-forum-statements",
+      "date": "2026-12-09",
+      "personIds": [
+        "linda-lee",
+        "sandra-ung",
+        "phil-wong"
+      ],
+      "note": "One official December 9 Council release carries three separately attributed statements by Lee, Ung and Wong. These are individual quotations in a shared source document, not a single jointly signed statement, three independent releases or proof the quoted officials attended the forum. Their policy positions do not establish enacted staffing or spending."
     }
   ]
 }

@@ -1,5 +1,90 @@
 import { expect, test } from "@playwright/test";
 
+for (const width of [390, 1280]) {
+  test(`December 10 partial rescan keeps attendance, later posts and completed forum distinct at ${width}px`, async ({
+    page,
+  }) => {
+    await page.setViewportSize({ width, height: 900 });
+    await page.route("http://127.0.0.1:8787/v1/public", (route) =>
+      route.fulfill({ json: { records: [], suppressedStarterIds: [] } }),
+    );
+    await page.goto("./");
+    const search = page.getByLabel("Search politicians or offices");
+    const card = page.locator(".politician-row");
+    const dialog = page.getByRole("dialog");
+    await search.fill("Doris Matsui");
+    await expect(card).toHaveCount(1);
+    await expect(card.locator(".response-badge")).toHaveText("Responded");
+    await expect(card.locator("time")).toHaveText("4 days after Liang’s death");
+    await card.locator("a.politician-card").click();
+    await expect(dialog.locator(".timeline-entry")).toHaveCount(2);
+    await expect(dialog.locator(".timeline-entry time")).toHaveText([
+      "Dec 8, 2026",
+      "Dec 9, 2026 · 8:11 PM EST",
+    ]);
+    await expect(
+      dialog.locator(".timeline-entry").first().locator(".statement-note"),
+    ).toHaveCount(0);
+    await expect(
+      dialog.locator(".timeline-entry").nth(1).locator(".statement-note"),
+    ).toHaveCount(1);
+    await page.keyboard.press("Escape");
+
+    await search.fill("Shri Thanedar");
+    await expect(card).toHaveCount(1);
+    await expect(card.locator(".asian-marker")).toHaveCount(0);
+    await expect(card.locator(".person-office")).toHaveText(
+      "U.S. Representative · MI-13",
+    );
+    await expect(card.locator("time")).toHaveText("6 days after Liang’s death");
+    await card.locator("a.politician-card").click();
+    await expect(dialog.locator(".timeline-entry")).toHaveCount(1);
+    await expect(dialog.locator(".timeline-entry time")).toHaveText(
+      "Dec 10, 2026 · 4:11 PM EST",
+    );
+    await page.keyboard.press("Escape");
+
+    await search.fill("Larry He");
+    await expect(card.locator("time")).toHaveText(
+      "3 days before Liang’s death",
+    );
+    await card.locator("a.politician-card").click();
+    await expect(dialog.locator(".profile-top")).toContainText("Senator-elect");
+    const forum = dialog.locator(".timeline-entry").filter({
+      has: page.getByRole("heading", {
+        name: "Addressed safety concerns at the completed Brooklyn town hall",
+        exact: true,
+      }),
+    });
+    await expect(forum).toHaveCount(1);
+    await expect(forum.locator("time")).toHaveText("Dec 9, 2026");
+    await expect(forum).toContainText(
+      "One completed December 9 Brooklyn safety town hall",
+    );
+    await expect(forum.locator(".card-action-summary")).not.toContainText(
+      "Official action",
+    );
+    await page.keyboard.press("Escape");
+
+    await search.fill("Linda Lee");
+    await card.locator("a.politician-card").click();
+    const quote = dialog.locator(".timeline-entry").filter({
+      has: page.getByRole("heading", {
+        name: "Supported safety resources and culturally accessible services",
+        exact: true,
+      }),
+    });
+    await expect(quote).toHaveCount(1);
+    await expect(quote).toContainText("three separately attributed statements");
+    await expect(quote).toContainText("not a single jointly signed statement");
+    expect(
+      await page.evaluate(
+        () => document.documentElement.scrollWidth <= innerWidth,
+      ),
+    ).toBe(true);
+  });
+}
+
 test("the NY evidence keeps source dates accessible without counting attendance as speech", async ({
   page,
 }) => {
@@ -112,7 +197,7 @@ for (const width of [390, 1280]) {
       "3 days before Liang’s death",
     );
     await page.getByRole("link", { name: "Larry He", exact: true }).click();
-    await expect(dialog.locator(".timeline-entry")).toHaveCount(4);
+    await expect(dialog.locator(".timeline-entry")).toHaveCount(5);
     await expect(dialog).toContainText(
       "Mourned Liang and demanded accountability and safety resources",
     );
@@ -163,7 +248,7 @@ for (const width of [390, 1280]) {
         query: "Susan Zhuang",
         delay: "4 days before Liang’s death",
         date: "Nov 30, 2026",
-        entries: 9,
+        entries: 10,
       },
       {
         query: "Hakeem Jeffries",
