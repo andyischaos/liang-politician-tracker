@@ -564,7 +564,7 @@
     "personId": "erin-murphy",
     "date": "2026-12-06",
     "dateBasis": "source-date",
-    "dateNote": "Actual original Instagram post metadata and rendered political-site release both display December 6. Exact timestamp/display timezone unknown. Statement's filing claim conflicts with draft's future December 9 footer; no completed filing or adoption is asserted.",
+    "dateNote": "Actual original Instagram post metadata and rendered political-site release both display December 6. Exact timestamp/display timezone unknown. Statement's filing claim conflicts with draft's future December 9 footer; no completed filing or adoption is asserted. The later December 9 adoption is now verified from the official captions; it does not establish the earlier draft's creation or filing date.",
     "kind": "statement",
     "publicStatement": true,
     "actions": [
@@ -572,19 +572,20 @@
       "accountability"
     ],
     "title": "Offered condolences and requested answers",
-    "summary": "Murphy offered condolences to Liang's family and Boston's Asian American community and requested accountability and an investigation into possible anti-Asian bias. She committed to work on language-access reporting and support. Her separately documented joint resolution remains a proposal, not an adopted action.",
+    "summary": "Murphy offered condolences to Liang's family and Boston's Asian American community and requested accountability and an investigation into possible anti-Asian bias. She committed to work on language-access reporting and support. At the December 8 check, the separate joint resolution was still an unverified proposal. The official December 9 proceeding now confirms unanimous adoption of docket 2318; that later action is recorded separately.",
     "evidence": "primary",
     "sourceIds": [
       "pass2-boston-murphy-instagram-dec6",
-      "pass2-boston-murphy-release-dec6"
+      "pass2-boston-murphy-release-dec6",
+      "dec10-boston-dec9-official-captions"
     ],
     "originalUrl": "https://www.instagram.com/erinforboston/p/Dgm152LC0E4/",
     "additionalEvidenceUrls": [
       "https://erinforboston.com/press-releases/f/councilor-erin-murphy-mourns-jacky-jie-cai-liang-and-stands-with"
     ],
     "review": {
-      "checkedOn": "2026-12-08",
-      "reviewer": "Copilot-assisted actual native caption and full rendered release reading; maintainer review pending",
+      "checkedOn": "2026-12-10",
+      "reviewer": "Copilot-assisted actual native caption and full rendered release reading; maintainer review pending Later official adoption evidence added in the scoped December 10 rescan; human review pending",
       "humanReviewed": false
     }
   },
@@ -616,24 +617,25 @@
     "id": "murphy-undated-liang-resolution-proposal",
     "personId": "erin-murphy",
     "date": null,
-    "dateNote": "Named proposer in the actual published draft. December 6 release header/filing claim conflicts with December 9 filed footer and future agenda; proposal date and completed filing unknown, not passed. Murphy's separate December 7 caption says she will bring the same resolution forward Wednesday, corroborating future status. It is her follow-up wording, not a statement attributed to Flynn or proof of the original draft's filing date or adoption.",
+    "dateNote": "Named proposer in the actual published draft. December 6 release header/filing claim conflicts with December 9 filed footer and future agenda; proposal date and completed filing unknown at the December 8 check. Murphy's separate December 7 caption says she will bring the same resolution forward Wednesday, corroborating future status. It is her follow-up wording, not a statement attributed to Flynn or proof of the original draft's filing date or adoption. The later December 9 adoption is now verified from the official captions; it does not establish the earlier draft's creation or filing date.",
     "kind": "commitment",
     "publicStatement": false,
     "actions": [
       "policy"
     ],
     "title": "Co-proposed a resolution honoring Liang",
-    "summary": "The public draft names Murphy and Ed Flynn as proposers of a resolution honoring Liang, offering condolences and supporting opposition to anti-Asian hate and better reporting and language access. Its filing timing is unresolved and adoption is not verified.",
+    "summary": "The public draft names Murphy and Ed Flynn as proposers of a resolution honoring Liang, offering condolences and supporting opposition to anti-Asian hate and better reporting and language access. The original draft's filing timing remains unresolved; adoption was not yet verified at the December 8 check. The official December 9 proceeding now confirms unanimous adoption of docket 2318; that later action is recorded separately.",
     "evidence": "primary",
     "sourceIds": [
       "pass2-boston-murphy-release-dec6",
       "pass2-boston-agenda-dec9",
-      "update-dec8-murphy-future-resolution-caption"
+      "update-dec8-murphy-future-resolution-caption",
+      "dec10-boston-dec9-official-captions"
     ],
     "originalUrl": "https://erinforboston.com/press-releases/f/councilor-erin-murphy-mourns-jacky-jie-cai-liang-and-stands-with",
     "review": {
-      "checkedOn": "2026-12-08",
-      "reviewer": "Copilot-assisted final bounded public-source review; original records and attributed evidence retained; maintainer review pending",
+      "checkedOn": "2026-12-10",
+      "reviewer": "Copilot-assisted final bounded public-source review; original records and attributed evidence retained; maintainer review pending Later official adoption evidence added in the scoped December 10 rescan; human review pending",
       "humanReviewed": false
     },
     "sharedEvidenceId": "boston-liang-murphy-flynn-proposed-resolution"
@@ -642,24 +644,25 @@
     "id": "flynn-undated-liang-resolution-proposal",
     "personId": "ed-flynn",
     "date": null,
-    "dateNote": "Named co-proposer in the same actual public draft as Murphy. Conflicting December 6 header and December 9 filed footer/future agenda leave proposal/filing date unknown. Not passed and not a Mayor Wu action. Murphy's separate December 7 caption says she will bring the same resolution forward Wednesday, corroborating future status. It is her follow-up wording, not a statement attributed to Flynn or proof of the original draft's filing date or adoption.",
+    "dateNote": "Named co-proposer in the same actual public draft as Murphy. Conflicting December 6 header and December 9 filed footer/future agenda leave proposal/filing date unknown. Adoption was not yet verified at the December 8 check, and this is not a Mayor Wu action. Murphy's separate December 7 caption says she will bring the same resolution forward Wednesday, corroborating future status. It is her follow-up wording, not a statement attributed to Flynn or proof of the original draft's filing date or adoption. The later December 9 adoption is now verified from the official captions; it does not establish the earlier draft's creation or filing date.",
     "kind": "commitment",
     "publicStatement": false,
     "actions": [
       "policy"
     ],
     "title": "Co-proposed a resolution honoring Liang",
-    "summary": "The same public draft names Flynn alongside Murphy as a proposer of a resolution honoring Liang and supporting anti-hate, reporting and language-access commitments. Its filing timing is unresolved and adoption is not verified.",
+    "summary": "The same public draft names Flynn alongside Murphy as a proposer of a resolution honoring Liang and supporting anti-hate, reporting and language-access commitments. The original draft's filing timing remains unresolved; adoption was not yet verified at the December 8 check. The official December 9 proceeding now confirms unanimous adoption of docket 2318; that later action is recorded separately.",
     "evidence": "primary",
     "sourceIds": [
       "pass2-boston-murphy-release-dec6",
       "pass2-boston-agenda-dec9",
-      "update-dec8-murphy-future-resolution-caption"
+      "update-dec8-murphy-future-resolution-caption",
+      "dec10-boston-dec9-official-captions"
     ],
     "originalUrl": "https://erinforboston.com/press-releases/f/councilor-erin-murphy-mourns-jacky-jie-cai-liang-and-stands-with",
     "review": {
-      "checkedOn": "2026-12-08",
-      "reviewer": "Copilot-assisted final bounded public-source review; original records and attributed evidence retained; maintainer review pending",
+      "checkedOn": "2026-12-10",
+      "reviewer": "Copilot-assisted final bounded public-source review; original records and attributed evidence retained; maintainer review pending Later official adoption evidence added in the scoped December 10 rescan; human review pending",
       "humanReviewed": false
     },
     "sharedEvidenceId": "boston-liang-murphy-flynn-proposed-resolution"
@@ -1189,7 +1192,7 @@
     "personId": "erin-murphy",
     "date": "2026-12-07",
     "dateBasis": "source-date",
-    "dateNote": "Actual original post displays December7 and says This Wednesday, I will bring forward the resolution. It dates this distinct follow-up publication, not the earlier draft's creation/filing or future adoption. Earlier undated proposal date remains unknown.",
+    "dateNote": "Actual original post displays December7 and says This Wednesday, I will bring forward the resolution. It dates this distinct follow-up publication, not the earlier draft's creation/filing or future adoption. Earlier undated proposal date remains unknown. The later December 9 adoption is now verified from the official captions; it does not establish the earlier draft's creation or filing date.",
     "kind": "commitment",
     "publicStatement": true,
     "actions": [
@@ -1197,15 +1200,16 @@
       "policy"
     ],
     "title": "Announced plans to bring the resolution forward Wednesday",
-    "summary": "In a distinct follow-up, Murphy said she would bring forward the Liang memorial/anti-hate resolution on Wednesday, reiterated condolences and said the statement and resolution had been translated into Chinese. Her post supports future/proposed status, not completed adoption or a verified earlier filing date. The same shared Murphy/Flynn proposal is not duplicated as a new document.",
+    "summary": "In a distinct follow-up, Murphy said she would bring forward the Liang memorial/anti-hate resolution on Wednesday, reiterated condolences and said the statement and resolution had been translated into Chinese. Her December 7 post documented future/proposed status, not completed adoption or a verified earlier filing date. The same shared Murphy/Flynn proposal is not duplicated as a new document. The official December 9 proceeding now confirms unanimous adoption of docket 2318; that later action is recorded separately.",
     "evidence": "primary",
     "sourceIds": [
-      "update-dec8-murphy-future-resolution-caption"
+      "update-dec8-murphy-future-resolution-caption",
+      "dec10-boston-dec9-official-captions"
     ],
     "originalUrl": "https://www.instagram.com/erinforboston/p/DgqoeFjoMi8/",
     "review": {
-      "checkedOn": "2026-12-08",
-      "reviewer": "Copilot-assisted actual correct-person original caption and fresh rendered underlying draft reading; maintainer review pending",
+      "checkedOn": "2026-12-10",
+      "reviewer": "Copilot-assisted actual correct-person original caption and fresh rendered underlying draft reading; maintainer review pending Later official adoption evidence added in the scoped December 10 rescan; human review pending",
       "humanReviewed": false
     }
   },
@@ -2418,5 +2422,375 @@
       "reviewer": "Copilot-assisted actual official/native/quoted-report reading; maintainer review pending",
       "humanReviewed": false
     }
+  },
+  {
+    "id": "erin-murphy-dec9-boston-liang-resolution",
+    "personId": "erin-murphy",
+    "date": "2026-12-09",
+    "dateBasis": "source-date",
+    "dateNote": "The official December 9 meeting identifies this speaker at recording positions 03:57:26–03:59:34. The same docket's adoption is recorded at 04:08:48–04:08:55. These are relative recording offsets, not an absolute speaking or voting instant.",
+    "kind": "action",
+    "publicStatement": true,
+    "actions": [
+      "official-action",
+      "statement",
+      "policy"
+    ],
+    "title": "Co-sponsored and spoke on the adopted Liang memorial resolution",
+    "summary": "Murphy co-sponsored docket 2318, honored Liang, offered condolences and urged preferred-language reporting and support for affected residents. The official proceeding records unanimous adoption of the memorial resolution; her earlier statement and undated proposal remain separate.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec10-boston-dec9-official-proceeding",
+      "dec10-boston-dec9-official-captions"
+    ],
+    "originalUrl": "https://boston.granicus.com/MediaPlayer.php?view_id=1&clip_id=10831",
+    "review": {
+      "checkedOn": "2026-12-10",
+      "reviewer": "Copilot-assisted official captions, current-office and attributed-source reading; maintainer review pending",
+      "humanReviewed": false
+    },
+    "sharedEvidenceId": "boston-dec9-liang-resolution-2318"
+  },
+  {
+    "id": "ed-flynn-dec9-boston-liang-resolution",
+    "personId": "ed-flynn",
+    "date": "2026-12-09",
+    "dateBasis": "source-date",
+    "dateNote": "The official December 9 meeting identifies this speaker at recording positions 03:59:36–04:02:06. The same docket's adoption is recorded at 04:08:48–04:08:55. These are relative recording offsets, not an absolute speaking or voting instant.",
+    "kind": "action",
+    "publicStatement": true,
+    "actions": [
+      "official-action",
+      "statement",
+      "policy"
+    ],
+    "title": "Co-sponsored and addressed the adopted Liang memorial resolution",
+    "summary": "Flynn spoke as a named co-sponsor of docket 2318, expressed solidarity and urged a city commission addressing anti-Asian violence. The memorial resolution was adopted; the commission remained a request, not an established new body.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec10-boston-dec9-official-proceeding",
+      "dec10-boston-dec9-official-captions"
+    ],
+    "originalUrl": "https://boston.granicus.com/MediaPlayer.php?view_id=1&clip_id=10831",
+    "review": {
+      "checkedOn": "2026-12-10",
+      "reviewer": "Copilot-assisted official captions, current-office and attributed-source reading; maintainer review pending",
+      "humanReviewed": false
+    },
+    "sharedEvidenceId": "boston-dec9-liang-resolution-2318"
+  },
+  {
+    "id": "miniard-culpepper-dec9-boston-liang-resolution",
+    "personId": "miniard-culpepper",
+    "date": "2026-12-09",
+    "dateBasis": "source-date",
+    "dateNote": "The official December 9 meeting identifies this speaker at recording positions 04:02:07–04:04:19. The same docket's adoption is recorded at 04:08:48–04:08:55. These are relative recording offsets, not an absolute speaking or voting instant.",
+    "kind": "action",
+    "publicStatement": true,
+    "actions": [
+      "official-action",
+      "statement",
+      "policy"
+    ],
+    "title": "Offered condolences and supported a civil-rights response",
+    "summary": "During the Liang resolution debate, Culpepper offered condolences and emphasized interconnected civil rights, accessible reporting and support for residents. The named remarks accompany the one adopted memorial resolution, not a separately implemented program.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec10-boston-dec9-official-proceeding",
+      "dec10-boston-dec9-official-captions"
+    ],
+    "originalUrl": "https://boston.granicus.com/MediaPlayer.php?view_id=1&clip_id=10831",
+    "review": {
+      "checkedOn": "2026-12-10",
+      "reviewer": "Copilot-assisted official captions, current-office and attributed-source reading; maintainer review pending",
+      "humanReviewed": false
+    },
+    "sharedEvidenceId": "boston-dec9-liang-resolution-2318"
+  },
+  {
+    "id": "ruthzee-louijeune-dec9-boston-liang-resolution",
+    "personId": "ruthzee-louijeune",
+    "date": "2026-12-09",
+    "dateBasis": "source-date",
+    "dateNote": "The official December 9 meeting identifies this speaker at recording positions 04:04:21–04:05:54. The same docket's adoption is recorded at 04:08:48–04:08:55. These are relative recording offsets, not an absolute speaking or voting instant.",
+    "kind": "action",
+    "publicStatement": true,
+    "actions": [
+      "official-action",
+      "statement",
+      "policy"
+    ],
+    "title": "Expressed solidarity and called for community safety without division",
+    "summary": "Louijeune expressed condolences and solidarity during the Liang memorial debate, recognized community fear and urged cooperation against hate and exclusion. This records her named remarks, not a new city program.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec10-boston-dec9-official-proceeding",
+      "dec10-boston-dec9-official-captions"
+    ],
+    "originalUrl": "https://boston.granicus.com/MediaPlayer.php?view_id=1&clip_id=10831",
+    "review": {
+      "checkedOn": "2026-12-10",
+      "reviewer": "Copilot-assisted official captions, current-office and attributed-source reading; maintainer review pending",
+      "humanReviewed": false
+    },
+    "sharedEvidenceId": "boston-dec9-liang-resolution-2318"
+  },
+  {
+    "id": "sharon-durkan-dec9-boston-liang-resolution",
+    "personId": "sharon-durkan",
+    "date": "2026-12-09",
+    "dateBasis": "source-date",
+    "dateNote": "The official December 9 meeting identifies this speaker at recording positions 04:05:57–04:07:37. The same docket's adoption is recorded at 04:08:48–04:08:55. These are relative recording offsets, not an absolute speaking or voting instant.",
+    "kind": "action",
+    "publicStatement": true,
+    "actions": [
+      "official-action",
+      "statement",
+      "policy"
+    ],
+    "title": "Expressed sympathy and solidarity during the memorial debate",
+    "summary": "Durkan expressed sympathy for Liang's family and solidarity with Asian American communities, discussing public-transit safety and the shared effects of violence. Her named remarks are part of the one memorial debate.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec10-boston-dec9-official-proceeding",
+      "dec10-boston-dec9-official-captions"
+    ],
+    "originalUrl": "https://boston.granicus.com/MediaPlayer.php?view_id=1&clip_id=10831",
+    "review": {
+      "checkedOn": "2026-12-10",
+      "reviewer": "Copilot-assisted official captions, current-office and attributed-source reading; maintainer review pending",
+      "humanReviewed": false
+    },
+    "sharedEvidenceId": "boston-dec9-liang-resolution-2318"
+  },
+  {
+    "id": "alan-wong-dec8-sf-liang-remarks",
+    "personId": "alan-wong",
+    "date": "2026-12-08",
+    "dateBasis": "source-date",
+    "dateNote": "The official December 8 San Francisco meeting identifies these remarks at recording positions 00:06:11–00:07:43. These are relative offsets, not an absolute speaking instant or upload time. This segment does not establish a later legislative outcome.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "accountability",
+      "policy"
+    ],
+    "title": "Proposed a Liang memorial resolution and requested support",
+    "summary": "Wong announced introduction and circulation of a proposed Liang memorial resolution, called for accountability and an evidence-based investigation, and urged support for a December 12 day of action. He explicitly said he could not attend the earlier Liang vigil. The December 8 remarks do not establish resolution adoption or future attendance.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec10-sf-dec8-official-proceeding",
+      "dec10-sf-dec8-official-captions"
+    ],
+    "originalUrl": "https://sanfrancisco.granicus.com/MediaPlayer.php?view_id=10&clip_id=53729",
+    "additionalEvidenceUrls": [
+      "https://sanfrancisco.granicus.com/videos/53729/captions.vtt"
+    ],
+    "review": {
+      "checkedOn": "2026-12-10",
+      "reviewer": "Copilot-assisted official captions, current-office and attributed-source reading; maintainer review pending",
+      "humanReviewed": false
+    },
+    "sharedEvidenceId": "sf-dec8-liang-memorial-business"
+  },
+  {
+    "id": "chyanne-chen-dec8-sf-liang-remarks",
+    "personId": "chyanne-chen",
+    "date": "2026-12-08",
+    "dateBasis": "source-date",
+    "dateNote": "The official December 8 San Francisco meeting identifies these remarks at recording positions 00:07:44–00:10:40. These are relative offsets, not an absolute speaking instant or upload time. This segment does not establish a later legislative outcome.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "accountability",
+      "policy"
+    ],
+    "title": "Delivered a memorial tribute and requested in-memoriam recognition",
+    "summary": "Chen delivered a memorial tribute, offered condolences and sought answers, accountability and practical support for Liang's family. She requested in-memoriam recognition on behalf of the full Board. The closing list was read that day, with final adjournment deferred; no separate speech is inferred for unnamed colleagues.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec10-sf-dec8-official-proceeding",
+      "dec10-sf-dec8-official-captions"
+    ],
+    "originalUrl": "https://sanfrancisco.granicus.com/MediaPlayer.php?view_id=10&clip_id=53729",
+    "additionalEvidenceUrls": [
+      "https://sanfrancisco.granicus.com/videos/53729/captions.vtt"
+    ],
+    "review": {
+      "checkedOn": "2026-12-10",
+      "reviewer": "Copilot-assisted official captions, current-office and attributed-source reading; maintainer review pending",
+      "humanReviewed": false
+    },
+    "sharedEvidenceId": "sf-dec8-liang-memorial-business"
+  },
+  {
+    "id": "bilal-mahmood-dec8-sf-liang-remarks",
+    "personId": "bilal-mahmood",
+    "date": "2026-12-08",
+    "dateBasis": "source-date",
+    "dateNote": "The official December 8 San Francisco meeting identifies these remarks at recording positions 00:18:22–00:20:19. These are relative offsets, not an absolute speaking instant or upload time. This segment does not establish a later legislative outcome.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "accountability",
+      "policy"
+    ],
+    "title": "Expressed condolences and called for prevention and transit safety",
+    "summary": "Mahmood expressed sympathy for Liang's loved ones and called for violence prevention, safe transit and resources for young people and families. His reference to a different earlier vigil does not establish Liang-vigil attendance, and the speech is not enacted spending.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec10-sf-dec8-official-proceeding",
+      "dec10-sf-dec8-official-captions"
+    ],
+    "originalUrl": "https://sanfrancisco.granicus.com/MediaPlayer.php?view_id=10&clip_id=53729",
+    "additionalEvidenceUrls": [
+      "https://sanfrancisco.granicus.com/videos/53729/captions.vtt"
+    ],
+    "review": {
+      "checkedOn": "2026-12-10",
+      "reviewer": "Copilot-assisted official captions, current-office and attributed-source reading; maintainer review pending",
+      "humanReviewed": false
+    },
+    "sharedEvidenceId": "sf-dec8-liang-memorial-business"
+  },
+  {
+    "id": "shamann-walton-dec8-sf-liang-remarks",
+    "personId": "shamann-walton",
+    "date": "2026-12-08",
+    "dateBasis": "source-date",
+    "dateNote": "The official December 8 San Francisco meeting identifies these remarks at recording positions 02:20:41–02:21:05. These are relative offsets, not an absolute speaking instant or upload time. This segment does not establish a later legislative outcome.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement"
+    ],
+    "title": "Expressed solidarity and mourned Liang in the Board meeting",
+    "summary": "In the case-specific close of his remarks, Walton expressed solidarity with the Chinese community and other communities against senseless violence and described Liang's killing as a tragedy for all.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec10-sf-dec8-official-proceeding",
+      "dec10-sf-dec8-official-captions"
+    ],
+    "originalUrl": "https://sanfrancisco.granicus.com/MediaPlayer.php?view_id=10&clip_id=53729",
+    "additionalEvidenceUrls": [
+      "https://sanfrancisco.granicus.com/videos/53729/captions.vtt"
+    ],
+    "review": {
+      "checkedOn": "2026-12-10",
+      "reviewer": "Copilot-assisted official captions, current-office and attributed-source reading; maintainer review pending",
+      "humanReviewed": false
+    },
+    "sharedEvidenceId": "sf-dec8-liang-memorial-business"
+  },
+  {
+    "id": "nancy-mace-dec8-liang-interview",
+    "personId": "nancy-mace",
+    "date": "2026-12-08",
+    "dateBasis": "source-date",
+    "dateNote": "The report expressly places its Capitol Hill interview on Tuesday, December 8. The exact interview time is unknown; neither the article's publication nor update clock is used.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "accountability",
+      "policy"
+    ],
+    "title": "Advocated harsher sentencing in a reported Capitol Hill interview",
+    "summary": "In a specifically reported Capitol Hill interview, Mace advocated capital punishment and life imprisonment for the accused. This records her reported sentencing position, not established guilt, a lawful sentencing outcome, enacted legislation or this project's endorsement. The source notes constitutional restrictions on punishment for offenses committed as a minor.",
+    "evidence": "reported",
+    "sourceIds": [
+      "dec10-mace-dec8-capitol-interview-report"
+    ],
+    "originalUrl": "https://www.tmz.com/2026/12/08/nancy-mace-wants-death-penalty-for-nyc-subway-murder/",
+    "review": {
+      "checkedOn": "2026-12-10",
+      "reviewer": "Copilot-assisted official captions, current-office and attributed-source reading; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "mamdani-dec9-aapi-safety-roundtable",
+    "personId": "zohran-kwame-mamdani",
+    "date": "2026-12-09",
+    "dateBasis": "new-york",
+    "dateNote": "The event report and mayor's own same-day thread establish the December 9 roundtable. Its exact start is unknown; his 6:29 PM New York native publication is not a meeting clock. The root and reply form one thread supporting this same occurrence.",
+    "kind": "action",
+    "publicStatement": true,
+    "actions": [
+      "official-action",
+      "statement",
+      "policy"
+    ],
+    "title": "Met with AAPI community leaders and addressed safety concerns",
+    "summary": "Mamdani met with AAPI community leaders after Liang's death and other attacks and addressed concerns about public safety. His same-day authored thread mourned Liang, described listening to community organizations and committed to quarterly meetings. This records the completed roundtable and public words, not completed future meetings or a finding of motive.",
+    "evidence": "reported",
+    "sourceIds": [
+      "dec10-mayor-dec9-roundtable-native",
+      "dec10-abc-dec9-mayor-roundtable"
+    ],
+    "originalUrl": "https://abc7ny.com/post/jacky-liang-killing-mayor-mamdani-meets-asian-community-groups/20139134/",
+    "additionalEvidenceUrls": [
+      "https://bsky.app/profile/mayor.nyc.gov/post/3n4bje2tah22u"
+    ],
+    "review": {
+      "checkedOn": "2026-12-10",
+      "reviewer": "Copilot-assisted official captions, current-office and attributed-source reading; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "stephen-t-chan-dec9-dec12-vigil-announcement",
+    "personId": "stephen-t-chan",
+    "date": "2026-12-09",
+    "dateBasis": "source-date",
+    "dateNote": "The December 10 report expressly dates the offices' announcement to Wednesday, December 9. The vigil is scheduled for December 12; no attendance or completion is inferred.",
+    "kind": "commitment",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "other"
+    ],
+    "title": "Co-announced a forthcoming candlelight remembrance",
+    "summary": "Chan's office co-announced plans for a December 12 candlelight remembrance for Liang, reported coordination with the family and expressed support for his loved ones. The announcement is documented, not a completed vigil or verified future attendance.",
+    "evidence": "reported",
+    "sourceIds": [
+      "dec10-chan-chang-dec9-vigil-announcement-report"
+    ],
+    "originalUrl": "https://www.singtaousa.com/2026/12/10/news/usa/chen-xue-li-zheng-yong-jia-memorial/",
+    "review": {
+      "checkedOn": "2026-12-10",
+      "reviewer": "Copilot-assisted official captions, current-office and attributed-source reading; maintainer review pending",
+      "humanReviewed": false
+    },
+    "sharedEvidenceId": "chan-chang-dec9-vigil-announcement"
+  },
+  {
+    "id": "lester-chang-dec9-dec12-vigil-announcement",
+    "personId": "lester-chang",
+    "date": "2026-12-09",
+    "dateBasis": "source-date",
+    "dateNote": "The December 10 report expressly dates the offices' announcement to Wednesday, December 9. The vigil is scheduled for December 12; no attendance or completion is inferred.",
+    "kind": "commitment",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "other"
+    ],
+    "title": "Co-announced a forthcoming candlelight remembrance",
+    "summary": "Chang co-announced plans for a December 12 candlelight remembrance for Liang and expressed support for the family. This records the announcement and commitment, not a completed vigil or enacted safety changes.",
+    "evidence": "reported",
+    "sourceIds": [
+      "dec10-chan-chang-dec9-vigil-announcement-report"
+    ],
+    "originalUrl": "https://www.singtaousa.com/2026/12/10/news/usa/chen-xue-li-zheng-yong-jia-memorial/",
+    "review": {
+      "checkedOn": "2026-12-10",
+      "reviewer": "Copilot-assisted official captions, current-office and attributed-source reading; maintainer review pending",
+      "humanReviewed": false
+    },
+    "sharedEvidenceId": "chan-chang-dec9-vigil-announcement"
   }
 ]

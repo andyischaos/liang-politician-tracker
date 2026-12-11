@@ -115,13 +115,16 @@ describe("completed additional response-search batch", () => {
     }
     expect(shared.note).toContain("December 6");
     expect(shared.note).toContain("December 9");
-    expect(shared.note).toContain("filing and adoption are unresolved");
+    expect(shared.note).toContain(
+      "original proposal and completed-filing dates unresolved",
+    );
+    expect(shared.note).toContain("now verifies unanimous adoption");
     expect(
       eventsFor("erin-murphy", dataset.events).map((event) => event.date),
-    ).toEqual(["2026-12-06", "2026-12-07", null]);
+    ).toEqual(["2026-12-06", "2026-12-07", "2026-12-09", null]);
     expect(
       eventsFor("ed-flynn", dataset.events).map((event) => event.date),
-    ).toEqual(["2026-12-05", "2026-12-06", null]);
+    ).toEqual(["2026-12-05", "2026-12-06", "2026-12-09", null]);
     expect(eventsFor("michelle-wu", dataset.events)).toEqual([]);
   });
 
@@ -296,20 +299,20 @@ describe("completed additional response-search batch", () => {
   });
 
   it("derives directory and distinct-speaker totals while preserving all individual display choices", () => {
-    expect(dataset.people).toHaveLength(87);
+    expect(dataset.people).toHaveLength(95);
     expect(summarize(dataset)).toMatchObject({
-      people: 71,
-      documented: 65,
-      events: 133,
+      people: 79,
+      documented: 73,
+      events: 146,
       researchIncomplete: 6,
     });
     expect(statementCounts(dataset, emptyFilters)).toEqual({
       NY: 38,
       OH: 1,
       NJ: 1,
-      CA: 8,
+      CA: 12,
       US: 1,
-      MA: 4,
+      MA: 7,
       HI: 1,
       TX: 2,
       WA: 1,
@@ -318,6 +321,7 @@ describe("completed additional response-search batch", () => {
       AZ: 1,
       IL: 1,
       MI: 1,
+      SC: 1,
     });
     expect(dataset.people.filter(hasAsianTag)).toHaveLength(28);
     expect(

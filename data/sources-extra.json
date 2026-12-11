@@ -1348,5 +1348,153 @@
     "accessedOn": "2026-12-10",
     "publishedOn": "2026-12-10",
     "note": "The complete authored original was read from the exact official-domain account linked by Thanedar's current House homepage. Native creation at 2026-12-10T21:11:16.820Z is December 10, 4:11 PM New York. Fresh House XML confirms MI-13. This restores an existing retained profile through its sourced statement, not a new person, marker or ancestry claim."
+  },
+  {
+    "id": "dec10-boston-dec9-official-proceeding",
+    "title": "Boston City Council meeting, December 9, 2026: docket 2318",
+    "publisher": "Boston City Council",
+    "url": "https://boston.granicus.com/MediaPlayer.php?view_id=1&clip_id=10831",
+    "type": "official",
+    "accessedOn": "2026-12-10",
+    "note": "The actual official player identifies the December 9 Council meeting. The entire native-caption case segment from recording positions 03:57:10 to 04:09:10 was read: docket 2318 is introduced after the separate 2317 matter, five speakers are named, and the chair declares unanimous adoption at 04:08:48–04:08:55. Docket 2309 is a separate earlier communication. These are recording offsets, not wall-clock times; no complete video/audio viewing is claimed."
+  },
+  {
+    "id": "dec10-boston-dec9-official-captions",
+    "title": "Official caption track for Boston docket 2318 deliberation and adoption",
+    "publisher": "Boston City Council",
+    "url": "https://boston.granicus.com/videos/10831/captions.vtt",
+    "type": "official",
+    "accessedOn": "2026-12-10",
+    "note": "The full official public VTT was retrieved and the complete docket 2318 segment was read. Named chair transitions identify Murphy, Flynn, Culpepper, Louijeune and Durkan; current official biographies cross-check names despite caption spelling errors. The recorded unanimous adoption establishes one memorial resolution, not creation of Flynn's requested commission or inferred votes by additional people. Recording offsets are not absolute event timestamps."
+  },
+  {
+    "id": "dec10-miniard-culpepper-official-bio",
+    "title": "Miniard Culpepper current official biography",
+    "publisher": "City of Boston",
+    "url": "https://www.boston.gov/departments/city-council/miniard-culpepper",
+    "type": "biography",
+    "accessedOn": "2026-12-10",
+    "note": "The current official biography identifies Miniard Culpepper as Boston District 7 councilor, elected in 2025 and serving from January 2026. The named chair transition corroborates speaker identity, without image recognition or ancestry inference."
+  },
+  {
+    "id": "dec10-ruthzee-louijeune-official-bio",
+    "title": "Ruthzee Louijeune current official biography",
+    "publisher": "City of Boston",
+    "url": "https://www.boston.gov/departments/city-council/ruthzee-louijeune",
+    "type": "biography",
+    "accessedOn": "2026-12-10",
+    "note": "The current official biography identifies Ruthzee Louijeune as an at-large councilor and describes her Council presidency in the past tense. Current at-large service is not current presidency; the named official-proceeding transition corroborates the speaker."
+  },
+  {
+    "id": "dec10-sharon-durkan-official-bio",
+    "title": "Sharon Durkan current official biography",
+    "publisher": "City of Boston",
+    "url": "https://www.boston.gov/departments/city-council/sharon-durkan",
+    "type": "biography",
+    "accessedOn": "2026-12-10",
+    "note": "The current official biography identifies Sharon Durkan as Boston District 8 councilor and documents her election and swearing-in. The official caption's named transition corroborates the speaker; no ancestry inference is made."
+  },
+  {
+    "id": "dec10-sf-dec8-official-proceeding",
+    "title": "San Francisco Board of Supervisors meeting, December 8, 2026: Liang remarks",
+    "publisher": "San Francisco Board of Supervisors",
+    "url": "https://sanfrancisco.granicus.com/MediaPlayer.php?view_id=10&clip_id=53729",
+    "type": "official",
+    "accessedOn": "2026-12-10",
+    "note": "The official player and actual native captions were read. The opening identifies December 8, 2026 and says legislative matters are continued to December 10. The case segments cover Wong's proposal, Chen's tribute, Mahmood's condolences through approximately 00:20:19, and Walton's case-specific close. The closing memorial list is read December 8 but expressly defers the final in-memoriam adjournment until the recessed meeting. This does not establish later adoption, extra speakers or completed vigil attendance."
+  },
+  {
+    "id": "dec10-alan-wong-current-office",
+    "title": "Alan Wong current District 4 official page",
+    "publisher": "City and County of San Francisco",
+    "url": "https://www.sf.gov/district-4-supervisor-alan-wong",
+    "type": "biography",
+    "accessedOn": "2026-12-10",
+    "note": "The actual current SF.gov page identifies Alan Wong as District 4 supervisor. Named proceedings and the official district page establish office/speaker identity despite caption spelling errors. This source is not used to infer election versus appointment, ancestry or a display marker."
+  },
+  {
+    "id": "dec10-chyanne-chen-current-office",
+    "title": "Chyanne Chen current District 11 official page",
+    "publisher": "City and County of San Francisco",
+    "url": "https://www.sf.gov/district-11-supervisor-chyanne-chen",
+    "type": "biography",
+    "accessedOn": "2026-12-10",
+    "note": "The actual current SF.gov page identifies Chyanne Chen as District 11 supervisor. The official named chair transition and current district page identify the speaker; caption misspellings do not create another official."
+  },
+  {
+    "id": "dec10-bilal-mahmood-current-office",
+    "title": "Bilal Mahmood current District 5 official page",
+    "publisher": "City and County of San Francisco",
+    "url": "https://www.sf.gov/district-5-supervisor-bilal-mahmood",
+    "type": "biography",
+    "accessedOn": "2026-12-10",
+    "note": "The actual current SF.gov page identifies Bilal Mahmood as District 5 supervisor. The named proceedings and district page identify the speaker despite caption transcription errors. Remarks about a different earlier vigil do not establish Liang-vigil attendance."
+  },
+  {
+    "id": "dec10-shamann-walton-current-office",
+    "title": "Shamann Walton current District 10 official page",
+    "publisher": "City and County of San Francisco",
+    "url": "https://www.sf.gov/district-10-supervisor-shamann-walton",
+    "type": "biography",
+    "accessedOn": "2026-12-10",
+    "note": "The actual current SF.gov page identifies Shamann Walton as District 10 supervisor. The named transition confirms the case-specific closing remarks; unrelated sports business is not used as Liang evidence."
+  },
+  {
+    "id": "dec10-mace-dec8-capitol-interview-report",
+    "title": "Nancy Mace's reported Capitol Hill interview on Liang's killing",
+    "publisher": "TMZ",
+    "url": "https://www.tmz.com/2026/12/08/nancy-mace-wants-death-penalty-for-nyc-subway-murder/",
+    "type": "reporting",
+    "accessedOn": "2026-12-10",
+    "note": "The complete actual report places its Capitol Hill interview on Tuesday, December 8 and specifically attributes Mace's sentencing views. It notes constitutional restrictions for offenses committed as a minor. The article's publication/update clocks are not interview instants; no full video review, finding of guilt, endorsement, graphic detail or minors' names are included.",
+    "publishedOn": "2026-12-08"
+  },
+  {
+    "id": "dec10-mace-current-house-office",
+    "title": "Nancy Mace official House website",
+    "publisher": "Office of Representative Nancy Mace",
+    "url": "https://mace.house.gov/",
+    "type": "biography",
+    "accessedOn": "2026-12-10",
+    "note": "The current official House homepage identifies Nancy Mace and SC-01 in office news. Fresh current House XML independently matches her actual name, bioguide M000194 and SC01. No future office or ancestry/display classification is inferred."
+  },
+  {
+    "id": "dec10-mayor-dec9-roundtable-native",
+    "title": "Mayor's authored December 9 message after the AAPI roundtable",
+    "publisher": "Office of the Mayor of New York City",
+    "url": "https://bsky.app/profile/mayor.nyc.gov/post/3n4bje2tah22u",
+    "type": "official",
+    "accessedOn": "2026-12-10",
+    "note": "The complete official-domain authored root and same-author reply were read. The root at 2026-12-09T23:29:20.453Z is December 9, 6:29 PM New York; its reply one millisecond later self-reports that day's meeting and commitment to future quarterly meetings. This is one thread supporting the same roundtable record, not another meeting or an exact meeting-start clock.",
+    "publishedOn": "2026-12-09"
+  },
+  {
+    "id": "dec10-abc-dec9-mayor-roundtable",
+    "title": "Mamdani meets Asian American community leaders after Liang's killing",
+    "publisher": "ABC7 New York / WABC",
+    "url": "https://abc7ny.com/post/jacky-liang-killing-mayor-mamdani-meets-asian-community-groups/20139134/",
+    "type": "reporting",
+    "accessedOn": "2026-12-10",
+    "note": "The complete relevant article was read and expressly reports Wednesday evening's AAPI community-leader roundtable and the mayor's attributed remarks. The meeting is distinct from the Council's Brooklyn forum. Private attendees, unrelated cases and reactions about sincerity are not made tracker facts.",
+    "publishedOn": "2026-12-09"
+  },
+  {
+    "id": "dec10-chan-chang-dec9-vigil-announcement-report",
+    "title": "Chan and Chang offices announce December 12 candlelight remembrance",
+    "publisher": "Sing Tao Daily US; Zhang Zhiming",
+    "url": "https://www.singtaousa.com/2026/12/10/news/usa/chen-xue-li-zheng-yong-jia-memorial/",
+    "type": "reporting",
+    "accessedOn": "2026-12-10",
+    "note": "The full Chinese report explicitly dates the two offices' announcement to Wednesday, December 9 and schedules the remembrance for December 12 at 4 PM. It quotes Chan's office spokesperson and Chang individually and reports family coordination. This supports an announced plan, not completed attendance, delivery of services or a verified future outcome.",
+    "publishedOn": "2026-12-10"
+  },
+  {
+    "id": "dec10-sf-dec8-official-captions",
+    "title": "Official San Francisco December 8 caption track: Liang memorial remarks",
+    "publisher": "San Francisco Board of Supervisors",
+    "url": "https://sanfrancisco.granicus.com/videos/53729/captions.vtt",
+    "type": "official",
+    "note": "The actual public caption track was retrieved. Named case segments and surrounding transitions were read, including the complete Mahmood case remarks through 00:20:19, the chair's continued-legislation explanation and the closing memorial-list qualification. Caption errors are disclosed; recording offsets are not wall-clock times and this is not full footage/audio review.",
+    "accessedOn": "2026-12-10"
   }
 ]

@@ -6213,5 +6213,522 @@
     "notes": "The timestamp is this eight-person integration checkpoint's actual compilation cutoff, not an exact time for every source visit or a response clock. Other profiles and their prior review dates are not freshened. Completed forum participation is separate from pending staffing/funding proposals; separately attributed quotations do not establish attendance or joint signatures. Earlier timelines and all profile facts/optional markers remain intact. Human review remains pending. No private-inbox access, credential retry or production submission was used.",
     "reviewer": "Copilot-assisted actual selected public-source review; maintainer review pending",
     "humanReviewed": false
+  },
+  {
+    "id": "dec10-checkpoint-2-erin-murphy-response-review",
+    "personId": "erin-murphy",
+    "checkedOn": "2026-12-10",
+    "checkedAt": "2026-12-11T04:51:05.933Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-10",
+    "scope": "Second partial December 10 rescan checkpoint: the listed exact official proceedings/caption case segments, current-office biographies and specific originals or reports were read for this resolved person. This is not completion of the 87-profile rescan, national discovery or full account/media histories.",
+    "queries": [],
+    "discovery": "Followed the reviewed exact evidence leads; read case-specific official caption segments with named transitions or full relevant attributed text. Current offices are corroborated separately from response identity and unsupported demographic inference.",
+    "checkedUrls": [
+      "https://boston.granicus.com/MediaPlayer.php?view_id=1&clip_id=10831",
+      "https://boston.granicus.com/videos/10831/captions.vtt"
+    ],
+    "visits": [
+      {
+        "url": "https://boston.granicus.com/MediaPlayer.php?view_id=1&clip_id=10831",
+        "access": "The actual official player identifies the December 9 Council meeting. The entire native-caption case segment from recording positions 03:57:10 to 04:09:10 was read: docket 2318 is introduced after the separate 2317 matter, five speakers are named, and the chair declares unanimous adoption at 04:08:48–04:08:55. Docket 2309 is a separate earlier communication. These are recording offsets, not wall-clock times; no complete video/audio viewing is claimed."
+      },
+      {
+        "url": "https://boston.granicus.com/videos/10831/captions.vtt",
+        "access": "The full official public VTT was retrieved and the complete docket 2318 segment was read. Named chair transitions identify Murphy, Flynn, Culpepper, Louijeune and Durkan; current official biographies cross-check names despite caption spelling errors. The recorded unanimous adoption establishes one memorial resolution, not creation of Flynn's requested commission or inferred votes by additional people. Recording offsets are not absolute event timestamps."
+      }
+    ],
+    "sourceIds": [
+      "dec10-boston-dec9-official-proceeding",
+      "dec10-boston-dec9-official-captions"
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "Official caption segments are not full audio/video viewing and contain transcription errors; speaker names are cross-checked against current offices.",
+      "Unreviewed later proceedings, full social histories and future events are not covered. Relative recording positions and publication clocks are not individual wall-clock event times."
+    ],
+    "notes": "The timestamp is this selected-source compilation cutoff, not every request or response instant. Earlier checks and timelines are preserved. Boston adoption is verified, but a new commission is not; San Francisco proposals are date-qualified without assumed later adoption; the December 12 vigil remains future. No private-inbox access, credential retry or production submission was used.",
+    "reviewer": "Copilot-assisted actual official-caption/current-office and attributed-source review; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec10-checkpoint-2-ed-flynn-response-review",
+    "personId": "ed-flynn",
+    "checkedOn": "2026-12-10",
+    "checkedAt": "2026-12-11T04:51:05.933Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-10",
+    "scope": "Second partial December 10 rescan checkpoint: the listed exact official proceedings/caption case segments, current-office biographies and specific originals or reports were read for this resolved person. This is not completion of the 87-profile rescan, national discovery or full account/media histories.",
+    "queries": [],
+    "discovery": "Followed the reviewed exact evidence leads; read case-specific official caption segments with named transitions or full relevant attributed text. Current offices are corroborated separately from response identity and unsupported demographic inference.",
+    "checkedUrls": [
+      "https://boston.granicus.com/MediaPlayer.php?view_id=1&clip_id=10831",
+      "https://boston.granicus.com/videos/10831/captions.vtt"
+    ],
+    "visits": [
+      {
+        "url": "https://boston.granicus.com/MediaPlayer.php?view_id=1&clip_id=10831",
+        "access": "The actual official player identifies the December 9 Council meeting. The entire native-caption case segment from recording positions 03:57:10 to 04:09:10 was read: docket 2318 is introduced after the separate 2317 matter, five speakers are named, and the chair declares unanimous adoption at 04:08:48–04:08:55. Docket 2309 is a separate earlier communication. These are recording offsets, not wall-clock times; no complete video/audio viewing is claimed."
+      },
+      {
+        "url": "https://boston.granicus.com/videos/10831/captions.vtt",
+        "access": "The full official public VTT was retrieved and the complete docket 2318 segment was read. Named chair transitions identify Murphy, Flynn, Culpepper, Louijeune and Durkan; current official biographies cross-check names despite caption spelling errors. The recorded unanimous adoption establishes one memorial resolution, not creation of Flynn's requested commission or inferred votes by additional people. Recording offsets are not absolute event timestamps."
+      }
+    ],
+    "sourceIds": [
+      "dec10-boston-dec9-official-proceeding",
+      "dec10-boston-dec9-official-captions"
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "Official caption segments are not full audio/video viewing and contain transcription errors; speaker names are cross-checked against current offices.",
+      "Unreviewed later proceedings, full social histories and future events are not covered. Relative recording positions and publication clocks are not individual wall-clock event times."
+    ],
+    "notes": "The timestamp is this selected-source compilation cutoff, not every request or response instant. Earlier checks and timelines are preserved. Boston adoption is verified, but a new commission is not; San Francisco proposals are date-qualified without assumed later adoption; the December 12 vigil remains future. No private-inbox access, credential retry or production submission was used.",
+    "reviewer": "Copilot-assisted actual official-caption/current-office and attributed-source review; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec10-checkpoint-2-miniard-culpepper-response-review",
+    "personId": "miniard-culpepper",
+    "checkedOn": "2026-12-10",
+    "checkedAt": "2026-12-11T04:51:05.933Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-10",
+    "scope": "Second partial December 10 rescan checkpoint: the listed exact official proceedings/caption case segments, current-office biographies and specific originals or reports were read for this resolved person. This is not completion of the 87-profile rescan, national discovery or full account/media histories.",
+    "queries": [],
+    "discovery": "Followed the reviewed exact evidence leads; read case-specific official caption segments with named transitions or full relevant attributed text. Current offices are corroborated separately from response identity and unsupported demographic inference.",
+    "checkedUrls": [
+      "https://boston.granicus.com/MediaPlayer.php?view_id=1&clip_id=10831",
+      "https://boston.granicus.com/videos/10831/captions.vtt",
+      "https://www.boston.gov/departments/city-council/miniard-culpepper"
+    ],
+    "visits": [
+      {
+        "url": "https://boston.granicus.com/MediaPlayer.php?view_id=1&clip_id=10831",
+        "access": "The actual official player identifies the December 9 Council meeting. The entire native-caption case segment from recording positions 03:57:10 to 04:09:10 was read: docket 2318 is introduced after the separate 2317 matter, five speakers are named, and the chair declares unanimous adoption at 04:08:48–04:08:55. Docket 2309 is a separate earlier communication. These are recording offsets, not wall-clock times; no complete video/audio viewing is claimed."
+      },
+      {
+        "url": "https://boston.granicus.com/videos/10831/captions.vtt",
+        "access": "The full official public VTT was retrieved and the complete docket 2318 segment was read. Named chair transitions identify Murphy, Flynn, Culpepper, Louijeune and Durkan; current official biographies cross-check names despite caption spelling errors. The recorded unanimous adoption establishes one memorial resolution, not creation of Flynn's requested commission or inferred votes by additional people. Recording offsets are not absolute event timestamps."
+      },
+      {
+        "url": "https://www.boston.gov/departments/city-council/miniard-culpepper",
+        "access": "The current official biography identifies Miniard Culpepper as Boston District 7 councilor, elected in 2025 and serving from January 2026. The named chair transition corroborates speaker identity, without image recognition or ancestry inference."
+      }
+    ],
+    "sourceIds": [
+      "dec10-boston-dec9-official-proceeding",
+      "dec10-boston-dec9-official-captions",
+      "dec10-miniard-culpepper-official-bio"
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "Official caption segments are not full audio/video viewing and contain transcription errors; speaker names are cross-checked against current offices.",
+      "Unreviewed later proceedings, full social histories and future events are not covered. Relative recording positions and publication clocks are not individual wall-clock event times."
+    ],
+    "notes": "The timestamp is this selected-source compilation cutoff, not every request or response instant. Earlier checks and timelines are preserved. Boston adoption is verified, but a new commission is not; San Francisco proposals are date-qualified without assumed later adoption; the December 12 vigil remains future. No private-inbox access, credential retry or production submission was used.",
+    "reviewer": "Copilot-assisted actual official-caption/current-office and attributed-source review; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec10-checkpoint-2-ruthzee-louijeune-response-review",
+    "personId": "ruthzee-louijeune",
+    "checkedOn": "2026-12-10",
+    "checkedAt": "2026-12-11T04:51:05.933Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-10",
+    "scope": "Second partial December 10 rescan checkpoint: the listed exact official proceedings/caption case segments, current-office biographies and specific originals or reports were read for this resolved person. This is not completion of the 87-profile rescan, national discovery or full account/media histories.",
+    "queries": [],
+    "discovery": "Followed the reviewed exact evidence leads; read case-specific official caption segments with named transitions or full relevant attributed text. Current offices are corroborated separately from response identity and unsupported demographic inference.",
+    "checkedUrls": [
+      "https://boston.granicus.com/MediaPlayer.php?view_id=1&clip_id=10831",
+      "https://boston.granicus.com/videos/10831/captions.vtt",
+      "https://www.boston.gov/departments/city-council/ruthzee-louijeune"
+    ],
+    "visits": [
+      {
+        "url": "https://boston.granicus.com/MediaPlayer.php?view_id=1&clip_id=10831",
+        "access": "The actual official player identifies the December 9 Council meeting. The entire native-caption case segment from recording positions 03:57:10 to 04:09:10 was read: docket 2318 is introduced after the separate 2317 matter, five speakers are named, and the chair declares unanimous adoption at 04:08:48–04:08:55. Docket 2309 is a separate earlier communication. These are recording offsets, not wall-clock times; no complete video/audio viewing is claimed."
+      },
+      {
+        "url": "https://boston.granicus.com/videos/10831/captions.vtt",
+        "access": "The full official public VTT was retrieved and the complete docket 2318 segment was read. Named chair transitions identify Murphy, Flynn, Culpepper, Louijeune and Durkan; current official biographies cross-check names despite caption spelling errors. The recorded unanimous adoption establishes one memorial resolution, not creation of Flynn's requested commission or inferred votes by additional people. Recording offsets are not absolute event timestamps."
+      },
+      {
+        "url": "https://www.boston.gov/departments/city-council/ruthzee-louijeune",
+        "access": "The current official biography identifies Ruthzee Louijeune as an at-large councilor and describes her Council presidency in the past tense. Current at-large service is not current presidency; the named official-proceeding transition corroborates the speaker."
+      }
+    ],
+    "sourceIds": [
+      "dec10-boston-dec9-official-proceeding",
+      "dec10-boston-dec9-official-captions",
+      "dec10-ruthzee-louijeune-official-bio"
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "Official caption segments are not full audio/video viewing and contain transcription errors; speaker names are cross-checked against current offices.",
+      "Unreviewed later proceedings, full social histories and future events are not covered. Relative recording positions and publication clocks are not individual wall-clock event times."
+    ],
+    "notes": "The timestamp is this selected-source compilation cutoff, not every request or response instant. Earlier checks and timelines are preserved. Boston adoption is verified, but a new commission is not; San Francisco proposals are date-qualified without assumed later adoption; the December 12 vigil remains future. No private-inbox access, credential retry or production submission was used.",
+    "reviewer": "Copilot-assisted actual official-caption/current-office and attributed-source review; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec10-checkpoint-2-sharon-durkan-response-review",
+    "personId": "sharon-durkan",
+    "checkedOn": "2026-12-10",
+    "checkedAt": "2026-12-11T04:51:05.933Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-10",
+    "scope": "Second partial December 10 rescan checkpoint: the listed exact official proceedings/caption case segments, current-office biographies and specific originals or reports were read for this resolved person. This is not completion of the 87-profile rescan, national discovery or full account/media histories.",
+    "queries": [],
+    "discovery": "Followed the reviewed exact evidence leads; read case-specific official caption segments with named transitions or full relevant attributed text. Current offices are corroborated separately from response identity and unsupported demographic inference.",
+    "checkedUrls": [
+      "https://boston.granicus.com/MediaPlayer.php?view_id=1&clip_id=10831",
+      "https://boston.granicus.com/videos/10831/captions.vtt",
+      "https://www.boston.gov/departments/city-council/sharon-durkan"
+    ],
+    "visits": [
+      {
+        "url": "https://boston.granicus.com/MediaPlayer.php?view_id=1&clip_id=10831",
+        "access": "The actual official player identifies the December 9 Council meeting. The entire native-caption case segment from recording positions 03:57:10 to 04:09:10 was read: docket 2318 is introduced after the separate 2317 matter, five speakers are named, and the chair declares unanimous adoption at 04:08:48–04:08:55. Docket 2309 is a separate earlier communication. These are recording offsets, not wall-clock times; no complete video/audio viewing is claimed."
+      },
+      {
+        "url": "https://boston.granicus.com/videos/10831/captions.vtt",
+        "access": "The full official public VTT was retrieved and the complete docket 2318 segment was read. Named chair transitions identify Murphy, Flynn, Culpepper, Louijeune and Durkan; current official biographies cross-check names despite caption spelling errors. The recorded unanimous adoption establishes one memorial resolution, not creation of Flynn's requested commission or inferred votes by additional people. Recording offsets are not absolute event timestamps."
+      },
+      {
+        "url": "https://www.boston.gov/departments/city-council/sharon-durkan",
+        "access": "The current official biography identifies Sharon Durkan as Boston District 8 councilor and documents her election and swearing-in. The official caption's named transition corroborates the speaker; no ancestry inference is made."
+      }
+    ],
+    "sourceIds": [
+      "dec10-boston-dec9-official-proceeding",
+      "dec10-boston-dec9-official-captions",
+      "dec10-sharon-durkan-official-bio"
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "Official caption segments are not full audio/video viewing and contain transcription errors; speaker names are cross-checked against current offices.",
+      "Unreviewed later proceedings, full social histories and future events are not covered. Relative recording positions and publication clocks are not individual wall-clock event times."
+    ],
+    "notes": "The timestamp is this selected-source compilation cutoff, not every request or response instant. Earlier checks and timelines are preserved. Boston adoption is verified, but a new commission is not; San Francisco proposals are date-qualified without assumed later adoption; the December 12 vigil remains future. No private-inbox access, credential retry or production submission was used.",
+    "reviewer": "Copilot-assisted actual official-caption/current-office and attributed-source review; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec10-checkpoint-2-alan-wong-response-review",
+    "personId": "alan-wong",
+    "checkedOn": "2026-12-10",
+    "checkedAt": "2026-12-11T04:51:05.933Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-10",
+    "scope": "Second partial December 10 rescan checkpoint: the listed exact official proceedings/caption case segments, current-office biographies and specific originals or reports were read for this resolved person. This is not completion of the 87-profile rescan, national discovery or full account/media histories.",
+    "queries": [],
+    "discovery": "Followed the reviewed exact evidence leads; read case-specific official caption segments with named transitions or full relevant attributed text. Current offices are corroborated separately from response identity and unsupported demographic inference.",
+    "checkedUrls": [
+      "https://sanfrancisco.granicus.com/MediaPlayer.php?view_id=10&clip_id=53729",
+      "https://sanfrancisco.granicus.com/videos/53729/captions.vtt",
+      "https://www.sf.gov/district-4-supervisor-alan-wong"
+    ],
+    "visits": [
+      {
+        "url": "https://sanfrancisco.granicus.com/MediaPlayer.php?view_id=10&clip_id=53729",
+        "access": "The official player and actual native captions were read. The opening identifies December 8, 2026 and says legislative matters are continued to December 10. The case segments cover Wong's proposal, Chen's tribute, Mahmood's condolences through approximately 00:20:19, and Walton's case-specific close. The closing memorial list is read December 8 but expressly defers the final in-memoriam adjournment until the recessed meeting. This does not establish later adoption, extra speakers or completed vigil attendance."
+      },
+      {
+        "url": "https://sanfrancisco.granicus.com/videos/53729/captions.vtt",
+        "access": "The actual public caption track was retrieved. Named case segments and surrounding transitions were read, including the complete Mahmood case remarks through 00:20:19, the chair's continued-legislation explanation and the closing memorial-list qualification. Caption errors are disclosed; recording offsets are not wall-clock times and this is not full footage/audio review."
+      },
+      {
+        "url": "https://www.sf.gov/district-4-supervisor-alan-wong",
+        "access": "The actual current SF.gov page identifies Alan Wong as District 4 supervisor. Named proceedings and the official district page establish office/speaker identity despite caption spelling errors. This source is not used to infer election versus appointment, ancestry or a display marker."
+      }
+    ],
+    "sourceIds": [
+      "dec10-sf-dec8-official-proceeding",
+      "dec10-sf-dec8-official-captions",
+      "dec10-alan-wong-current-office"
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "Official caption segments are not full audio/video viewing and contain transcription errors; speaker names are cross-checked against current offices.",
+      "Unreviewed later proceedings, full social histories and future events are not covered. Relative recording positions and publication clocks are not individual wall-clock event times."
+    ],
+    "notes": "The timestamp is this selected-source compilation cutoff, not every request or response instant. Earlier checks and timelines are preserved. Boston adoption is verified, but a new commission is not; San Francisco proposals are date-qualified without assumed later adoption; the December 12 vigil remains future. No private-inbox access, credential retry or production submission was used.",
+    "reviewer": "Copilot-assisted actual official-caption/current-office and attributed-source review; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec10-checkpoint-2-chyanne-chen-response-review",
+    "personId": "chyanne-chen",
+    "checkedOn": "2026-12-10",
+    "checkedAt": "2026-12-11T04:51:05.933Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-10",
+    "scope": "Second partial December 10 rescan checkpoint: the listed exact official proceedings/caption case segments, current-office biographies and specific originals or reports were read for this resolved person. This is not completion of the 87-profile rescan, national discovery or full account/media histories.",
+    "queries": [],
+    "discovery": "Followed the reviewed exact evidence leads; read case-specific official caption segments with named transitions or full relevant attributed text. Current offices are corroborated separately from response identity and unsupported demographic inference.",
+    "checkedUrls": [
+      "https://sanfrancisco.granicus.com/MediaPlayer.php?view_id=10&clip_id=53729",
+      "https://sanfrancisco.granicus.com/videos/53729/captions.vtt",
+      "https://www.sf.gov/district-11-supervisor-chyanne-chen"
+    ],
+    "visits": [
+      {
+        "url": "https://sanfrancisco.granicus.com/MediaPlayer.php?view_id=10&clip_id=53729",
+        "access": "The official player and actual native captions were read. The opening identifies December 8, 2026 and says legislative matters are continued to December 10. The case segments cover Wong's proposal, Chen's tribute, Mahmood's condolences through approximately 00:20:19, and Walton's case-specific close. The closing memorial list is read December 8 but expressly defers the final in-memoriam adjournment until the recessed meeting. This does not establish later adoption, extra speakers or completed vigil attendance."
+      },
+      {
+        "url": "https://sanfrancisco.granicus.com/videos/53729/captions.vtt",
+        "access": "The actual public caption track was retrieved. Named case segments and surrounding transitions were read, including the complete Mahmood case remarks through 00:20:19, the chair's continued-legislation explanation and the closing memorial-list qualification. Caption errors are disclosed; recording offsets are not wall-clock times and this is not full footage/audio review."
+      },
+      {
+        "url": "https://www.sf.gov/district-11-supervisor-chyanne-chen",
+        "access": "The actual current SF.gov page identifies Chyanne Chen as District 11 supervisor. The official named chair transition and current district page identify the speaker; caption misspellings do not create another official."
+      }
+    ],
+    "sourceIds": [
+      "dec10-sf-dec8-official-proceeding",
+      "dec10-sf-dec8-official-captions",
+      "dec10-chyanne-chen-current-office"
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "Official caption segments are not full audio/video viewing and contain transcription errors; speaker names are cross-checked against current offices.",
+      "Unreviewed later proceedings, full social histories and future events are not covered. Relative recording positions and publication clocks are not individual wall-clock event times."
+    ],
+    "notes": "The timestamp is this selected-source compilation cutoff, not every request or response instant. Earlier checks and timelines are preserved. Boston adoption is verified, but a new commission is not; San Francisco proposals are date-qualified without assumed later adoption; the December 12 vigil remains future. No private-inbox access, credential retry or production submission was used.",
+    "reviewer": "Copilot-assisted actual official-caption/current-office and attributed-source review; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec10-checkpoint-2-bilal-mahmood-response-review",
+    "personId": "bilal-mahmood",
+    "checkedOn": "2026-12-10",
+    "checkedAt": "2026-12-11T04:51:05.933Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-10",
+    "scope": "Second partial December 10 rescan checkpoint: the listed exact official proceedings/caption case segments, current-office biographies and specific originals or reports were read for this resolved person. This is not completion of the 87-profile rescan, national discovery or full account/media histories.",
+    "queries": [],
+    "discovery": "Followed the reviewed exact evidence leads; read case-specific official caption segments with named transitions or full relevant attributed text. Current offices are corroborated separately from response identity and unsupported demographic inference.",
+    "checkedUrls": [
+      "https://sanfrancisco.granicus.com/MediaPlayer.php?view_id=10&clip_id=53729",
+      "https://sanfrancisco.granicus.com/videos/53729/captions.vtt",
+      "https://www.sf.gov/district-5-supervisor-bilal-mahmood"
+    ],
+    "visits": [
+      {
+        "url": "https://sanfrancisco.granicus.com/MediaPlayer.php?view_id=10&clip_id=53729",
+        "access": "The official player and actual native captions were read. The opening identifies December 8, 2026 and says legislative matters are continued to December 10. The case segments cover Wong's proposal, Chen's tribute, Mahmood's condolences through approximately 00:20:19, and Walton's case-specific close. The closing memorial list is read December 8 but expressly defers the final in-memoriam adjournment until the recessed meeting. This does not establish later adoption, extra speakers or completed vigil attendance."
+      },
+      {
+        "url": "https://sanfrancisco.granicus.com/videos/53729/captions.vtt",
+        "access": "The actual public caption track was retrieved. Named case segments and surrounding transitions were read, including the complete Mahmood case remarks through 00:20:19, the chair's continued-legislation explanation and the closing memorial-list qualification. Caption errors are disclosed; recording offsets are not wall-clock times and this is not full footage/audio review."
+      },
+      {
+        "url": "https://www.sf.gov/district-5-supervisor-bilal-mahmood",
+        "access": "The actual current SF.gov page identifies Bilal Mahmood as District 5 supervisor. The named proceedings and district page identify the speaker despite caption transcription errors. Remarks about a different earlier vigil do not establish Liang-vigil attendance."
+      }
+    ],
+    "sourceIds": [
+      "dec10-sf-dec8-official-proceeding",
+      "dec10-sf-dec8-official-captions",
+      "dec10-bilal-mahmood-current-office"
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "Official caption segments are not full audio/video viewing and contain transcription errors; speaker names are cross-checked against current offices.",
+      "Unreviewed later proceedings, full social histories and future events are not covered. Relative recording positions and publication clocks are not individual wall-clock event times."
+    ],
+    "notes": "The timestamp is this selected-source compilation cutoff, not every request or response instant. Earlier checks and timelines are preserved. Boston adoption is verified, but a new commission is not; San Francisco proposals are date-qualified without assumed later adoption; the December 12 vigil remains future. No private-inbox access, credential retry or production submission was used.",
+    "reviewer": "Copilot-assisted actual official-caption/current-office and attributed-source review; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec10-checkpoint-2-shamann-walton-response-review",
+    "personId": "shamann-walton",
+    "checkedOn": "2026-12-10",
+    "checkedAt": "2026-12-11T04:51:05.933Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-10",
+    "scope": "Second partial December 10 rescan checkpoint: the listed exact official proceedings/caption case segments, current-office biographies and specific originals or reports were read for this resolved person. This is not completion of the 87-profile rescan, national discovery or full account/media histories.",
+    "queries": [],
+    "discovery": "Followed the reviewed exact evidence leads; read case-specific official caption segments with named transitions or full relevant attributed text. Current offices are corroborated separately from response identity and unsupported demographic inference.",
+    "checkedUrls": [
+      "https://sanfrancisco.granicus.com/MediaPlayer.php?view_id=10&clip_id=53729",
+      "https://sanfrancisco.granicus.com/videos/53729/captions.vtt",
+      "https://www.sf.gov/district-10-supervisor-shamann-walton"
+    ],
+    "visits": [
+      {
+        "url": "https://sanfrancisco.granicus.com/MediaPlayer.php?view_id=10&clip_id=53729",
+        "access": "The official player and actual native captions were read. The opening identifies December 8, 2026 and says legislative matters are continued to December 10. The case segments cover Wong's proposal, Chen's tribute, Mahmood's condolences through approximately 00:20:19, and Walton's case-specific close. The closing memorial list is read December 8 but expressly defers the final in-memoriam adjournment until the recessed meeting. This does not establish later adoption, extra speakers or completed vigil attendance."
+      },
+      {
+        "url": "https://sanfrancisco.granicus.com/videos/53729/captions.vtt",
+        "access": "The actual public caption track was retrieved. Named case segments and surrounding transitions were read, including the complete Mahmood case remarks through 00:20:19, the chair's continued-legislation explanation and the closing memorial-list qualification. Caption errors are disclosed; recording offsets are not wall-clock times and this is not full footage/audio review."
+      },
+      {
+        "url": "https://www.sf.gov/district-10-supervisor-shamann-walton",
+        "access": "The actual current SF.gov page identifies Shamann Walton as District 10 supervisor. The named transition confirms the case-specific closing remarks; unrelated sports business is not used as Liang evidence."
+      }
+    ],
+    "sourceIds": [
+      "dec10-sf-dec8-official-proceeding",
+      "dec10-sf-dec8-official-captions",
+      "dec10-shamann-walton-current-office"
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "Official caption segments are not full audio/video viewing and contain transcription errors; speaker names are cross-checked against current offices.",
+      "Unreviewed later proceedings, full social histories and future events are not covered. Relative recording positions and publication clocks are not individual wall-clock event times."
+    ],
+    "notes": "The timestamp is this selected-source compilation cutoff, not every request or response instant. Earlier checks and timelines are preserved. Boston adoption is verified, but a new commission is not; San Francisco proposals are date-qualified without assumed later adoption; the December 12 vigil remains future. No private-inbox access, credential retry or production submission was used.",
+    "reviewer": "Copilot-assisted actual official-caption/current-office and attributed-source review; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec10-checkpoint-2-nancy-mace-response-review",
+    "personId": "nancy-mace",
+    "checkedOn": "2026-12-10",
+    "checkedAt": "2026-12-11T04:51:05.933Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-10",
+    "scope": "Second partial December 10 rescan checkpoint: the listed exact official proceedings/caption case segments, current-office biographies and specific originals or reports were read for this resolved person. This is not completion of the 87-profile rescan, national discovery or full account/media histories.",
+    "queries": [],
+    "discovery": "Followed the reviewed exact evidence leads; read case-specific official caption segments with named transitions or full relevant attributed text. Current offices are corroborated separately from response identity and unsupported demographic inference.",
+    "checkedUrls": [
+      "https://www.tmz.com/2026/12/08/nancy-mace-wants-death-penalty-for-nyc-subway-murder/",
+      "https://mace.house.gov/",
+      "https://clerk.house.gov/xml/lists/MemberData.xml"
+    ],
+    "visits": [
+      {
+        "url": "https://www.tmz.com/2026/12/08/nancy-mace-wants-death-penalty-for-nyc-subway-murder/",
+        "access": "The complete actual report places its Capitol Hill interview on Tuesday, December 8 and specifically attributes Mace's sentencing views. It notes constitutional restrictions for offenses committed as a minor. The article's publication/update clocks are not interview instants; no full video review, finding of guilt, endorsement, graphic detail or minors' names are included."
+      },
+      {
+        "url": "https://mace.house.gov/",
+        "access": "The current official House homepage identifies Nancy Mace and SC-01 in office news. Fresh current House XML independently matches her actual name, bioguide M000194 and SC01. No future office or ancestry/display classification is inferred."
+      },
+      {
+        "url": "https://clerk.house.gov/xml/lists/MemberData.xml",
+        "access": "Fresh actual House XML confirms the current SC-01 office; the shared historical source metadata remains unchanged."
+      }
+    ],
+    "sourceIds": [
+      "dec10-mace-dec8-capitol-interview-report",
+      "dec10-mace-current-house-office",
+      "house-2026"
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "Official caption segments are not full audio/video viewing and contain transcription errors; speaker names are cross-checked against current offices.",
+      "Unreviewed later proceedings, full social histories and future events are not covered. Relative recording positions and publication clocks are not individual wall-clock event times."
+    ],
+    "notes": "The timestamp is this selected-source compilation cutoff, not every request or response instant. Earlier checks and timelines are preserved. Boston adoption is verified, but a new commission is not; San Francisco proposals are date-qualified without assumed later adoption; the December 12 vigil remains future. No private-inbox access, credential retry or production submission was used.",
+    "reviewer": "Copilot-assisted actual official-caption/current-office and attributed-source review; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec10-checkpoint-2-zohran-kwame-mamdani-response-review",
+    "personId": "zohran-kwame-mamdani",
+    "checkedOn": "2026-12-10",
+    "checkedAt": "2026-12-11T04:51:05.933Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-10",
+    "scope": "Second partial December 10 rescan checkpoint: the listed exact official proceedings/caption case segments, current-office biographies and specific originals or reports were read for this resolved person. This is not completion of the 87-profile rescan, national discovery or full account/media histories.",
+    "queries": [],
+    "discovery": "Followed the reviewed exact evidence leads; read case-specific official caption segments with named transitions or full relevant attributed text. Current offices are corroborated separately from response identity and unsupported demographic inference.",
+    "checkedUrls": [
+      "https://bsky.app/profile/mayor.nyc.gov/post/3n4bje2tah22u",
+      "https://abc7ny.com/post/jacky-liang-killing-mayor-mamdani-meets-asian-community-groups/20139134/"
+    ],
+    "visits": [
+      {
+        "url": "https://bsky.app/profile/mayor.nyc.gov/post/3n4bje2tah22u",
+        "access": "The complete official-domain authored root and same-author reply were read. The root at 2026-12-09T23:29:20.453Z is December 9, 6:29 PM New York; its reply one millisecond later self-reports that day's meeting and commitment to future quarterly meetings. This is one thread supporting the same roundtable record, not another meeting or an exact meeting-start clock."
+      },
+      {
+        "url": "https://abc7ny.com/post/jacky-liang-killing-mayor-mamdani-meets-asian-community-groups/20139134/",
+        "access": "The complete relevant article was read and expressly reports Wednesday evening's AAPI community-leader roundtable and the mayor's attributed remarks. The meeting is distinct from the Council's Brooklyn forum. Private attendees, unrelated cases and reactions about sincerity are not made tracker facts."
+      }
+    ],
+    "sourceIds": [
+      "dec10-mayor-dec9-roundtable-native",
+      "dec10-abc-dec9-mayor-roundtable"
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "Official caption segments are not full audio/video viewing and contain transcription errors; speaker names are cross-checked against current offices.",
+      "Unreviewed later proceedings, full social histories and future events are not covered. Relative recording positions and publication clocks are not individual wall-clock event times."
+    ],
+    "notes": "The timestamp is this selected-source compilation cutoff, not every request or response instant. Earlier checks and timelines are preserved. Boston adoption is verified, but a new commission is not; San Francisco proposals are date-qualified without assumed later adoption; the December 12 vigil remains future. No private-inbox access, credential retry or production submission was used.",
+    "reviewer": "Copilot-assisted actual official-caption/current-office and attributed-source review; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec10-checkpoint-2-stephen-t-chan-response-review",
+    "personId": "stephen-t-chan",
+    "checkedOn": "2026-12-10",
+    "checkedAt": "2026-12-11T04:51:05.933Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-10",
+    "scope": "Second partial December 10 rescan checkpoint: the listed exact official proceedings/caption case segments, current-office biographies and specific originals or reports were read for this resolved person. This is not completion of the 87-profile rescan, national discovery or full account/media histories.",
+    "queries": [],
+    "discovery": "Followed the reviewed exact evidence leads; read case-specific official caption segments with named transitions or full relevant attributed text. Current offices are corroborated separately from response identity and unsupported demographic inference.",
+    "checkedUrls": [
+      "https://www.singtaousa.com/2026/12/10/news/usa/chen-xue-li-zheng-yong-jia-memorial/"
+    ],
+    "visits": [
+      {
+        "url": "https://www.singtaousa.com/2026/12/10/news/usa/chen-xue-li-zheng-yong-jia-memorial/",
+        "access": "The full Chinese report explicitly dates the two offices' announcement to Wednesday, December 9 and schedules the remembrance for December 12 at 4 PM. It quotes Chan's office spokesperson and Chang individually and reports family coordination. This supports an announced plan, not completed attendance, delivery of services or a verified future outcome."
+      }
+    ],
+    "sourceIds": [
+      "dec10-chan-chang-dec9-vigil-announcement-report"
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "Official caption segments are not full audio/video viewing and contain transcription errors; speaker names are cross-checked against current offices.",
+      "Unreviewed later proceedings, full social histories and future events are not covered. Relative recording positions and publication clocks are not individual wall-clock event times."
+    ],
+    "notes": "The timestamp is this selected-source compilation cutoff, not every request or response instant. Earlier checks and timelines are preserved. Boston adoption is verified, but a new commission is not; San Francisco proposals are date-qualified without assumed later adoption; the December 12 vigil remains future. No private-inbox access, credential retry or production submission was used.",
+    "reviewer": "Copilot-assisted actual official-caption/current-office and attributed-source review; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec10-checkpoint-2-lester-chang-response-review",
+    "personId": "lester-chang",
+    "checkedOn": "2026-12-10",
+    "checkedAt": "2026-12-11T04:51:05.933Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-10",
+    "scope": "Second partial December 10 rescan checkpoint: the listed exact official proceedings/caption case segments, current-office biographies and specific originals or reports were read for this resolved person. This is not completion of the 87-profile rescan, national discovery or full account/media histories.",
+    "queries": [],
+    "discovery": "Followed the reviewed exact evidence leads; read case-specific official caption segments with named transitions or full relevant attributed text. Current offices are corroborated separately from response identity and unsupported demographic inference.",
+    "checkedUrls": [
+      "https://www.singtaousa.com/2026/12/10/news/usa/chen-xue-li-zheng-yong-jia-memorial/"
+    ],
+    "visits": [
+      {
+        "url": "https://www.singtaousa.com/2026/12/10/news/usa/chen-xue-li-zheng-yong-jia-memorial/",
+        "access": "The full Chinese report explicitly dates the two offices' announcement to Wednesday, December 9 and schedules the remembrance for December 12 at 4 PM. It quotes Chan's office spokesperson and Chang individually and reports family coordination. This supports an announced plan, not completed attendance, delivery of services or a verified future outcome."
+      }
+    ],
+    "sourceIds": [
+      "dec10-chan-chang-dec9-vigil-announcement-report"
+    ],
+    "outcome": "response-found",
+    "accessGaps": [
+      "Official caption segments are not full audio/video viewing and contain transcription errors; speaker names are cross-checked against current offices.",
+      "Unreviewed later proceedings, full social histories and future events are not covered. Relative recording positions and publication clocks are not individual wall-clock event times."
+    ],
+    "notes": "The timestamp is this selected-source compilation cutoff, not every request or response instant. Earlier checks and timelines are preserved. Boston adoption is verified, but a new commission is not; San Francisco proposals are date-qualified without assumed later adoption; the December 12 vigil remains future. No private-inbox access, credential retry or production submission was used.",
+    "reviewer": "Copilot-assisted actual official-caption/current-office and attributed-source review; maintainer review pending",
+    "humanReviewed": false
   }
 ]

@@ -1,5 +1,63 @@
 import { expect, test } from "@playwright/test";
 
+for (const width of [390, 1280]) {
+  test(`second December 10 checkpoint keeps Boston adoption and SF proposals distinct at ${width}px`, async ({
+    page,
+  }) => {
+    await page.setViewportSize({ width, height: 900 });
+    await page.route("http://127.0.0.1:8787/v1/public", (route) =>
+      route.fulfill({ json: { records: [], suppressedStarterIds: [] } }),
+    );
+    await page.goto("./#person=miniard-culpepper");
+    const dialog = page.getByRole("dialog");
+    await expect(dialog.locator("#profile-name")).toHaveText(
+      "Miniard Culpepper",
+    );
+    await expect(dialog.locator("#profile-name .asian-marker")).toHaveCount(0);
+    await expect(dialog.locator(".timeline-entry")).toHaveCount(1);
+    await expect(dialog.locator(".timeline-entry time")).toHaveText(
+      "Dec 9, 2026",
+    );
+    await expect(dialog).toContainText("One December 9");
+    await expect(dialog).toContainText("unanimous adoption");
+    await expect(dialog).toContainText("not wall-clock times");
+    await page.keyboard.press("Escape");
+    const search = page.getByLabel("Search politicians or offices");
+    await search.fill("Alan Wong");
+    const card = page.locator(".politician-row");
+    await expect(card).toHaveCount(1);
+    await expect(card.locator(".asian-marker")).toHaveCount(0);
+    await expect(card.locator("time")).toHaveText("4 days after Liang’s death");
+    await card.locator("a.politician-card").click();
+    await expect(dialog.locator(".timeline-entry")).toHaveCount(1);
+    await expect(dialog).toContainText(
+      "could not attend the earlier Liang vigil",
+    );
+    await expect(dialog).toContainText("do not establish resolution adoption");
+    await expect(
+      dialog.locator('.timeline-entry a[href$="53729/captions.vtt"]').first(),
+    ).toBeVisible();
+    await page.keyboard.press("Escape");
+    await search.fill("Erin J. Murphy");
+    await expect(card.locator("time")).toHaveText("2 days after Liang’s death");
+    await card.locator("a.politician-card").click();
+    await expect(dialog.locator(".timeline-entry")).toHaveCount(4);
+    const proposal = dialog.locator(".timeline-entry").filter({
+      has: page.getByRole("heading", {
+        name: "Co-proposed a resolution honoring Liang",
+        exact: true,
+      }),
+    });
+    await expect(proposal.locator(".event-date")).toHaveText("Date unknown");
+    await expect(proposal).toContainText("now confirms unanimous adoption");
+    expect(
+      await page.evaluate(
+        () => document.documentElement.scrollWidth <= innerWidth,
+      ),
+    ).toBe(true);
+  });
+}
+
 test.beforeEach(async ({ page }) => {
   await page.route("http://127.0.0.1:8787/v1/public", (route) =>
     route.fulfill({
@@ -112,7 +170,7 @@ for (const width of [390, 1280]) {
       .getByRole("link", { name: "Erin J. Murphy", exact: true })
       .click();
     const dialog = page.getByRole("dialog");
-    await expect(dialog.locator(".timeline-entry")).toHaveCount(3);
+    await expect(dialog.locator(".timeline-entry")).toHaveCount(4);
     const proposal = dialog.locator(".timeline-entry").filter({
       has: page.getByRole("heading", {
         name: "Co-proposed a resolution honoring Liang",
@@ -125,7 +183,10 @@ for (const width of [390, 1280]) {
     await expect(proposal).toContainText(
       "One joint draft names Murphy and Flynn",
     );
-    await expect(proposal).toContainText("filing and adoption are unresolved");
+    await expect(proposal).toContainText(
+      "original proposal and completed-filing dates unresolved",
+    );
+    await expect(proposal).toContainText("now verifies unanimous adoption");
     await expect(proposal.locator(".statement-note")).toHaveCount(0);
     await page.keyboard.press("Escape");
 
@@ -141,7 +202,7 @@ for (const width of [390, 1280]) {
     await search.fill("");
     await expect(
       page.getByRole("button", {
-        name: "Select Massachusetts, 4 politicians with a sourced public statement",
+        name: "Select Massachusetts, 7 politicians with a sourced public statement",
         exact: true,
       }),
     ).toHaveCount(1);

@@ -48,6 +48,147 @@ describe("first partial December 10 rescan checkpoint", () => {
       events: prior.events + 9,
       researchIncomplete: prior.researchIncomplete - 1,
     });
+  });
+
+  describe("second partial December 10 rescan checkpoint", () => {
+    const second = dataset.meta.researchBatches!.find(
+      (item) => item.id === "public-rescan-2026-12-10-checkpoint-2",
+    )!;
+    const additions = dataset.events.filter((event) =>
+      second.eventIds.includes(event.id),
+    );
+    const byId = (id: string) =>
+      dataset.events.find((event) => event.id === id)!;
+
+    it("adds thirteen distinct records and eight untagged current profiles without repeating the first checkpoint", () => {
+      expect(integrityErrors(dataset)).toEqual([]);
+      expect(second.stage).toBe("partial-checkpoint");
+      expect(second.eventIds).toHaveLength(13);
+      expect(second.profileIds).toHaveLength(8);
+      expect(second.reviewIds).toHaveLength(13);
+      expect(second.upgradedEventIds).toHaveLength(4);
+      expect(second.eventIds.some((id) => batch.eventIds.includes(id))).toBe(
+        false,
+      );
+      for (const id of second.profileIds) {
+        const person = dataset.people.find((person) => person.id === id)!;
+        expect(person.identity).toMatchObject({
+          category: "unverified",
+          sourceIds: [],
+        });
+        expect(person.showAsianTag).toBeUndefined();
+        expect(person.offices[0].status).toBe("current");
+      }
+      for (const id of second.eventIds)
+        expect(dataset.events.filter((event) => event.id === id)).toHaveLength(
+          1,
+        );
+      expect(
+        additions.filter((event) => event.evidence === "primary"),
+      ).toHaveLength(9);
+      expect(
+        additions.filter((event) => event.evidence === "reported"),
+      ).toHaveLength(4);
+      expect(additions.every((event) => event.occurredAt === undefined)).toBe(
+        true,
+      );
+      expect(new Set(dataset.sources.map((source) => source.url)).size).toBe(
+        dataset.sources.length,
+      );
+    });
+
+    it("records one adopted Boston resolution while keeping historical proposal dates unknown and the commission a request", () => {
+      const shared = dataset.meta.sharedEvidence!.find(
+        (item) => item.id === "boston-dec9-liang-resolution-2318",
+      )!;
+      expect(
+        additions.filter((event) => event.sharedEvidenceId === shared.id),
+      ).toHaveLength(5);
+      expect(shared.note).toContain("One December 9");
+      expect(shared.note).toContain("04:08:48–04:08:55");
+      expect(shared.note).toContain("not wall-clock times");
+      for (const id of [
+        "murphy-undated-liang-resolution-proposal",
+        "flynn-undated-liang-resolution-proposal",
+      ]) {
+        expect(byId(id).date).toBeNull();
+        expect(byId(id).kind).toBe("commitment");
+        expect(byId(id).summary).toContain("now confirms unanimous adoption");
+      }
+      expect(byId("ed-flynn-dec9-boston-liang-resolution").summary).toContain(
+        "commission remained a request",
+      );
+      expect(
+        earliestDocumentedResponse("erin-murphy", dataset.events)!.date,
+      ).toBe("2026-12-06");
+      expect(earliestDocumentedResponse("ed-flynn", dataset.events)!.date).toBe(
+        "2026-12-05",
+      );
+      expect(
+        dataset.people.find((person) => person.id === "ruthzee-louijeune")!
+          .offices[0].title,
+      ).toBe("Boston City Councilor · At-Large");
+    });
+
+    it("uses actual SF captions for four named speeches without claiming passage, a completed memorial adjournment or vigil attendance", () => {
+      const shared = dataset.meta.sharedEvidence!.find(
+        (item) => item.id === "sf-dec8-liang-memorial-business",
+      )!;
+      const speeches = additions.filter(
+        (event) => event.sharedEvidenceId === shared.id,
+      );
+      expect(speeches).toHaveLength(4);
+      for (const speech of speeches) {
+        expect(speech.sourceIds).toContain("dec10-sf-dec8-official-captions");
+        expect(speech.date).toBe("2026-12-08");
+        expect(speech.occurredAt).toBeUndefined();
+        expect(speech.publicStatement).toBe(true);
+      }
+      expect(byId("alan-wong-dec8-sf-liang-remarks").summary).toContain(
+        "could not attend",
+      );
+      expect(byId("alan-wong-dec8-sf-liang-remarks").summary).toContain(
+        "do not establish resolution adoption",
+      );
+      expect(byId("chyanne-chen-dec8-sf-liang-remarks").summary).toContain(
+        "final adjournment deferred",
+      );
+      expect(byId("bilal-mahmood-dec8-sf-liang-remarks").dateNote).toContain(
+        "00:20:19",
+      );
+      expect(byId("bilal-mahmood-dec8-sf-liang-remarks").summary).toContain(
+        "different earlier vigil",
+      );
+    });
+
+    it("distinguishes the reported roundtable, future shared vigil and attributed sentencing commentary", () => {
+      const roundtable = byId("mamdani-dec9-aapi-safety-roundtable");
+      expect(roundtable).toMatchObject({
+        date: "2026-12-09",
+        kind: "action",
+        evidence: "reported",
+      });
+      expect(roundtable.occurredAt).toBeUndefined();
+      expect(roundtable.sharedEvidenceId).toBeUndefined();
+      const vigil = additions.filter(
+        (event) =>
+          event.sharedEvidenceId === "chan-chang-dec9-vigil-announcement",
+      );
+      expect(vigil).toHaveLength(2);
+      for (const event of vigil) {
+        expect(event.kind).toBe("commitment");
+        expect(event.date).toBe("2026-12-09");
+        expect(event.summary).toContain("not a completed vigil");
+      }
+      const mace = byId("nancy-mace-dec8-liang-interview");
+      expect(mace.evidence).toBe("reported");
+      expect(mace.date).toBe("2026-12-08");
+      expect(mace.summary).toContain("constitutional restrictions");
+      expect(mace.occurredAt).toBeUndefined();
+    });
+  });
+
+  it("preserves existing profile flags and the first checkpoint's scoped reviews", () => {
     expect(dataset.people).toEqual(before.people);
     expect(dataset.people.filter(hasAsianTag)).toEqual(
       before.people.filter(hasAsianTag),

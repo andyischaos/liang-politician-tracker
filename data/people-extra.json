@@ -1072,5 +1072,206 @@
     ],
     "inclusion": "Current federal representative documented by the official event-specific release as joining the House tribute to Liang and co-issuing a public joint statement.",
     "website": "https://espaillat.house.gov/"
+  },
+  {
+    "id": "miniard-culpepper",
+    "name": "Miniard Culpepper",
+    "website": "https://www.boston.gov/departments/city-council/miniard-culpepper",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified",
+      "sourceIds": [],
+      "note": "Specific ancestry is not established by this response-focused review."
+    },
+    "offices": [
+      {
+        "title": "Boston City Councilor · District 7",
+        "region": "MA",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-10",
+        "sourceIds": [
+          "dec10-miniard-culpepper-official-bio"
+        ],
+        "note": "The current official Boston biography confirms this district and Council office; the named proceeding transition corroborates the speaker."
+      }
+    ],
+    "inclusion": "Current Boston councilor with named remarks during the adopted Liang memorial resolution."
+  },
+  {
+    "id": "ruthzee-louijeune",
+    "name": "Ruthzee Louijeune",
+    "website": "https://www.boston.gov/departments/city-council/ruthzee-louijeune",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified",
+      "sourceIds": [],
+      "note": "Specific ancestry is not established by this response-focused review."
+    },
+    "offices": [
+      {
+        "title": "Boston City Councilor · At-Large",
+        "region": "MA",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-10",
+        "sourceIds": [
+          "dec10-ruthzee-louijeune-official-bio"
+        ],
+        "note": "The current official biography confirms at-large Council service; its presidency reference is historical, not her current title."
+      }
+    ],
+    "inclusion": "Current Boston councilor with named remarks during the adopted Liang memorial resolution."
+  },
+  {
+    "id": "sharon-durkan",
+    "name": "Sharon Durkan",
+    "website": "https://www.boston.gov/departments/city-council/sharon-durkan",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified",
+      "sourceIds": [],
+      "note": "Specific ancestry is not established by this response-focused review."
+    },
+    "offices": [
+      {
+        "title": "Boston City Councilor · District 8",
+        "region": "MA",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-10",
+        "sourceIds": [
+          "dec10-sharon-durkan-official-bio"
+        ],
+        "note": "The current official Boston biography confirms this district and Council office; the named proceeding transition corroborates the speaker."
+      }
+    ],
+    "inclusion": "Current Boston councilor with named remarks during the adopted Liang memorial resolution."
+  },
+  {
+    "id": "alan-wong",
+    "name": "Alan Wong",
+    "website": "https://www.sf.gov/district-4-supervisor-alan-wong",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified",
+      "sourceIds": [],
+      "note": "Specific ancestry is not established by this response-focused review."
+    },
+    "offices": [
+      {
+        "title": "San Francisco Supervisor · District 4",
+        "region": "CA",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-10",
+        "sourceIds": [
+          "dec10-alan-wong-current-office"
+        ],
+        "note": "The current official district page confirms this office; the named proceeding transition corroborates the speaker. Election versus appointment is not inferred."
+      }
+    ],
+    "inclusion": "Current San Francisco supervisor with named case-specific remarks in the official Board proceeding."
+  },
+  {
+    "id": "chyanne-chen",
+    "name": "Chyanne Chen",
+    "website": "https://www.sf.gov/district-11-supervisor-chyanne-chen",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified",
+      "sourceIds": [],
+      "note": "Specific ancestry is not established by this response-focused review."
+    },
+    "offices": [
+      {
+        "title": "San Francisco Supervisor · District 11",
+        "region": "CA",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-10",
+        "sourceIds": [
+          "dec10-chyanne-chen-current-office"
+        ],
+        "note": "The current official district page confirms this office; the named proceeding transition corroborates the speaker. Election versus appointment is not inferred."
+      }
+    ],
+    "inclusion": "Current San Francisco supervisor with named case-specific remarks in the official Board proceeding."
+  },
+  {
+    "id": "bilal-mahmood",
+    "name": "Bilal Mahmood",
+    "website": "https://www.sf.gov/district-5-supervisor-bilal-mahmood",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified",
+      "sourceIds": [],
+      "note": "Specific ancestry is not established by this response-focused review."
+    },
+    "offices": [
+      {
+        "title": "San Francisco Supervisor · District 5",
+        "region": "CA",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-10",
+        "sourceIds": [
+          "dec10-bilal-mahmood-current-office"
+        ],
+        "note": "The current official district page confirms this office; the named proceeding transition corroborates the speaker. Election versus appointment is not inferred."
+      }
+    ],
+    "inclusion": "Current San Francisco supervisor with named case-specific remarks in the official Board proceeding."
+  },
+  {
+    "id": "shamann-walton",
+    "name": "Shamann Walton",
+    "website": "https://www.sf.gov/district-10-supervisor-shamann-walton",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified",
+      "sourceIds": [],
+      "note": "Specific ancestry is not established by this response-focused review."
+    },
+    "offices": [
+      {
+        "title": "San Francisco Supervisor · District 10",
+        "region": "CA",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-10",
+        "sourceIds": [
+          "dec10-shamann-walton-current-office"
+        ],
+        "note": "The current official district page confirms this office; the named proceeding transition corroborates the speaker. Election versus appointment is not inferred."
+      }
+    ],
+    "inclusion": "Current San Francisco supervisor with named case-specific remarks in the official Board proceeding."
+  },
+  {
+    "id": "nancy-mace",
+    "name": "Nancy Mace",
+    "website": "https://mace.house.gov/",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified",
+      "sourceIds": [],
+      "note": "Specific ancestry is not established by this response-focused review."
+    },
+    "offices": [
+      {
+        "title": "U.S. Representative · SC-01",
+        "region": "SC",
+        "level": "federal",
+        "status": "current",
+        "asOf": "2026-12-10",
+        "sourceIds": [
+          "dec10-mace-current-house-office",
+          "house-2026"
+        ],
+        "note": "The current official House website and freshly read House XML confirm SC-01 representation."
+      }
+    ],
+    "inclusion": "Current South Carolina representative with specifically reported case-related public commentary."
   }
 ]

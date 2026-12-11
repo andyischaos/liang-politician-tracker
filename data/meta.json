@@ -1198,6 +1198,94 @@
         "shri-thanedar"
       ],
       "note": "First partial December 10 rescan checkpoint reconciled to 3374b124 and the actual unchanged public overlay; pinned full retained-roster SHA-256 8b36828ae646148acffb3c7b128e2d093cef4e7f2ca402402af1bee553209833. Nine new person-timeline entries, five canonical sources and eight positive source-review logs only, with no profile/fact/ancestry/optional-marker changes. Broader 87-profile and national research continues; this is not final full-scan completion or a global freshness update. The completed December 9 forum is one occurrence with Zhuang hosting, Menin attending/speaking and NY1 specifically quoting Senator-elect Larry He; his record uses other/statement/policy rather than administrative powers of a seated senator. Earlier announcements/reminders remain intact. Three Lee/Ung/Wong quotations share one source document but are not a unified jointly signed statement or attendance proof. Staffing and additional funding remain proposals/commitments, not hires/enacted appropriations; FY2027 $7 million is preexisting context. Matsui's explicit self-report directly quotes the specific existing CAPAC tribute post, adding one participant to the already-verified December 8 House occurrence without an oral-speech or per-person clock inference. Her distinct December 9 two-part authored thread is one statement at 8:11 PM New York, not two acts or the participation date. Thanedar's December 10 4:11 PM New York original restores his existing retained MI-13 profile automatically through response eligibility, not another person or marker. WABC's actual metadata publishes at December 10 04:48 UTC, which is December 9 23:48 New York; source metadata is recorded on that New York date, not treated as an event clock or later modification. All prior accepted entries, earliest-date behavior, shared-document history and the single Ted Lieu overlay remain intact. Human review remains pending; no private access, credentials, production test submissions, paid resources or new app sessions were used."
+    },
+    {
+      "id": "public-rescan-2026-12-10-checkpoint-2",
+      "stage": "partial-checkpoint",
+      "researchedOn": "2026-12-10",
+      "cutoff": "2026-12-11T04:51:05.933Z",
+      "packetSha256": "c06bffc8503da0959c533a478746e04a823d4c256bb332e2d53b897c977460f8",
+      "profileIds": [
+        "miniard-culpepper",
+        "ruthzee-louijeune",
+        "sharon-durkan",
+        "alan-wong",
+        "chyanne-chen",
+        "bilal-mahmood",
+        "shamann-walton",
+        "nancy-mace"
+      ],
+      "eventIds": [
+        "erin-murphy-dec9-boston-liang-resolution",
+        "ed-flynn-dec9-boston-liang-resolution",
+        "miniard-culpepper-dec9-boston-liang-resolution",
+        "ruthzee-louijeune-dec9-boston-liang-resolution",
+        "sharon-durkan-dec9-boston-liang-resolution",
+        "alan-wong-dec8-sf-liang-remarks",
+        "chyanne-chen-dec8-sf-liang-remarks",
+        "bilal-mahmood-dec8-sf-liang-remarks",
+        "shamann-walton-dec8-sf-liang-remarks",
+        "nancy-mace-dec8-liang-interview",
+        "mamdani-dec9-aapi-safety-roundtable",
+        "stephen-t-chan-dec9-dec12-vigil-announcement",
+        "lester-chang-dec9-dec12-vigil-announcement"
+      ],
+      "upgradedEventIds": [
+        "murphy-dec6-public-statement",
+        "murphy-undated-liang-resolution-proposal",
+        "flynn-undated-liang-resolution-proposal",
+        "murphy-dec7-resolution-followup"
+      ],
+      "sourceIds": [
+        "dec10-boston-dec9-official-proceeding",
+        "dec10-boston-dec9-official-captions",
+        "dec10-miniard-culpepper-official-bio",
+        "dec10-ruthzee-louijeune-official-bio",
+        "dec10-sharon-durkan-official-bio",
+        "dec10-sf-dec8-official-proceeding",
+        "dec10-alan-wong-current-office",
+        "dec10-chyanne-chen-current-office",
+        "dec10-bilal-mahmood-current-office",
+        "dec10-shamann-walton-current-office",
+        "dec10-mace-dec8-capitol-interview-report",
+        "dec10-mace-current-house-office",
+        "dec10-mayor-dec9-roundtable-native",
+        "dec10-abc-dec9-mayor-roundtable",
+        "dec10-chan-chang-dec9-vigil-announcement-report",
+        "dec10-sf-dec8-official-captions",
+        "house-2026"
+      ],
+      "reviewIds": [
+        "dec10-checkpoint-2-erin-murphy-response-review",
+        "dec10-checkpoint-2-ed-flynn-response-review",
+        "dec10-checkpoint-2-miniard-culpepper-response-review",
+        "dec10-checkpoint-2-ruthzee-louijeune-response-review",
+        "dec10-checkpoint-2-sharon-durkan-response-review",
+        "dec10-checkpoint-2-alan-wong-response-review",
+        "dec10-checkpoint-2-chyanne-chen-response-review",
+        "dec10-checkpoint-2-bilal-mahmood-response-review",
+        "dec10-checkpoint-2-shamann-walton-response-review",
+        "dec10-checkpoint-2-nancy-mace-response-review",
+        "dec10-checkpoint-2-zohran-kwame-mamdani-response-review",
+        "dec10-checkpoint-2-stephen-t-chan-response-review",
+        "dec10-checkpoint-2-lester-chang-response-review"
+      ],
+      "responsePersonIds": [
+        "erin-murphy",
+        "ed-flynn",
+        "miniard-culpepper",
+        "ruthzee-louijeune",
+        "sharon-durkan",
+        "alan-wong",
+        "chyanne-chen",
+        "bilal-mahmood",
+        "shamann-walton",
+        "nancy-mace",
+        "zohran-kwame-mamdani",
+        "stephen-t-chan",
+        "lester-chang"
+      ],
+      "note": "Second partial December 10 checkpoint adds thirteen records beyond the first nine, not twenty-two more. Eight current profiles have unverified ancestry and unset optional markers. Sixteen canonical sources include the independently read official SF VTT omitted from the fifteen-source proposal. Boston's actual entire 2318 case-caption segment establishes five named speakers and one unanimously adopted memorial resolution, distinct from 2317 and 2309; four older proposal/followup records and their shared note gain date-qualified adoption provenance without inventing their earlier draft date or creating Flynn's requested commission. SF's four named speeches are one meeting's memorial/proposal business, not passage, attendance by every supervisor or vigil participation. Mahmood's case-specific segment actually continues to approximately 00:20:19, and the closing list expressly defers final in-memoriam adjournment to the recessed meeting. Relative recording offsets never become absolute event instants. Mace's interview remains neutral attributed reporting with constitutional limitations, not full video transcription, lawful sentencing, guilt or endorsement. The mayor's one reported completed roundtable is separate from the Council forum; its own two-part thread supports the same record, with no meeting-start instant or unnecessary singleton shared group. Chan/Chang's shared December 9 announcement concerns a future December 12 vigil. No earlier profile facts, flags, first-response dates or public admissions are removed; the earlier nine records and single Ted Lieu overlay remain once. This remains a selected positive-evidence checkpoint, not the final full-roster/national rescan. Human review remains pending; no private access, credentials, production submissions, paid resources or new app sessions were used."
     }
   ],
   "sharedStatements": [
@@ -1484,7 +1572,7 @@
         "erin-murphy",
         "ed-flynn"
       ],
-      "note": "One joint draft names Murphy and Flynn as proposers. The December 6 release header and filing claim conflict with the draft's December 9 filed footer and future agenda. The proposal date, completed filing and adoption are unresolved. The earlier adopted September resolution is a different item; this is not an action by Mayor Wu."
+      "note": "One joint draft names Murphy and Flynn as proposers. At the December 8 check, its December 6 release/filing claim conflicted with the draft's December 9 footer and then-future agenda, leaving the original proposal and completed-filing dates unresolved. The official December 9 proceeding now verifies unanimous adoption of docket 2318; that later action has its own occurrence and dated records. The historical proposal date remains unknown. The earlier September resolution is a different item, and neither adoption nor Flynn's request establishes creation of a new commission or action by Mayor Wu."
     },
     {
       "id": "chan-chang-dec5-station-appearance",
@@ -1578,6 +1666,44 @@
         "phil-wong"
       ],
       "note": "One official December 9 Council release carries three separately attributed statements by Lee, Ung and Wong. These are individual quotations in a shared source document, not a single jointly signed statement, three independent releases or proof the quoted officials attended the forum. Their policy positions do not establish enacted staffing or spending."
+    },
+    {
+      "id": "boston-dec9-liang-resolution-2318",
+      "kind": "occurrence",
+      "sourceId": "dec10-boston-dec9-official-captions",
+      "date": "2026-12-09",
+      "personIds": [
+        "erin-murphy",
+        "ed-flynn",
+        "miniard-culpepper",
+        "ruthzee-louijeune",
+        "sharon-durkan"
+      ],
+      "note": "One December 9 Council proceeding on memorial docket 2318, not five resolutions. The captions name these five speakers and record unanimous adoption at relative positions 04:08:48–04:08:55 after the separate 2317 matter. Recording offsets are not wall-clock times. No extra individual vote or speaker is inferred from unanimity. The earlier undated draft remains historical; Flynn's requested commission is not thereby created."
+    },
+    {
+      "id": "sf-dec8-liang-memorial-business",
+      "kind": "occurrence",
+      "sourceId": "dec10-sf-dec8-official-captions",
+      "date": "2026-12-08",
+      "personIds": [
+        "alan-wong",
+        "chyanne-chen",
+        "bilal-mahmood",
+        "shamann-walton"
+      ],
+      "note": "One December 8 Board meeting with four separately named case-specific speakers, not four meetings or speeches by every supervisor. Wong announced introduction/circulation of a proposal; this segment does not establish adoption. Chen requested recognition on behalf of the Board; the closing list expressly deferred final memorial adjournment to the recessed meeting. Wong denied attending the earlier Liang vigil, and Mahmood's different earlier vigil is not Liang attendance. Caption offsets are relative, and no later legislative outcome is assumed."
+    },
+    {
+      "id": "chan-chang-dec9-vigil-announcement",
+      "kind": "document",
+      "sourceId": "dec10-chan-chang-dec9-vigil-announcement-report",
+      "date": "2026-12-09",
+      "personIds": [
+        "stephen-t-chan",
+        "lester-chang"
+      ],
+      "note": "One reported December 9 co-announcement by the two offices for a December 12 candlelight remembrance. The two attributed records are not two vigils or evidence the future event occurred. Reported family coordination and public words are separate from completed future attendance or safety measures."
     }
   ]
 }
