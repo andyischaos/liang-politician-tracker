@@ -652,7 +652,13 @@ test("the two requested Wu profiles retain their markers with the current source
     await page.getByRole("link", { name, exact: true }).click();
     await expect(
       page.getByRole("dialog").locator(".timeline-entry"),
-    ).toHaveCount(responded ? 2 : 0);
+    ).toHaveCount(
+      starterEvents.filter(
+        (event) =>
+          event.personId ===
+          starterPeople.find((person) => person.name === name)!.id,
+      ).length,
+    );
     if (!responded)
       await expect(page.getByRole("dialog")).toContainText(
         "This is not a finding of silence",
