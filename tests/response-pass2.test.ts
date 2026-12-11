@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { dataset } from "../src/lib/dataset";
 import { integrityErrors } from "../src/lib/integrity";
+import { reviewsThrough } from "./research-fixtures";
 import {
   earliestDocumentedResponse,
   responseCardStatus,
@@ -23,11 +24,8 @@ const reviewIds = new Set(batch.reviewIds);
 const before = {
   ...dataset,
   events: dataset.events.filter((event) => !eventIds.has(event.id)),
-  reviews: dataset.reviews.filter(
-    (review) =>
-      !reviewIds.has(review.id) &&
-      (!review.checkedAt ||
-        Date.parse(review.checkedAt) <= Date.parse(batch.cutoff!)),
+  reviews: reviewsThrough(batch.cutoff!).filter(
+    (review) => !reviewIds.has(review.id),
   ),
 };
 
@@ -161,7 +159,7 @@ describe("partial additional response-search checkpoint", () => {
       ),
     ).toBe(true);
     expect(latestSearch("aisha-wahab", dataset.reviews)!.checkedOn).toBe(
-      "2026-12-07",
+      "2026-12-11",
     );
     const noScope = {
       ...dataset,

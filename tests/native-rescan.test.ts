@@ -96,7 +96,12 @@ describe("third partial native rescan checkpoint", () => {
       "not confirmation of an opened case",
     );
     for (const id of batch.responsePersonIds!) {
-      const review = latestSearch(id, dataset.reviews)!;
+      const review = latestSearch(
+        id,
+        dataset.reviews.filter((review) =>
+          batch.reviewIds!.includes(review.id),
+        ),
+      )!;
       expect(batch.reviewIds).toContain(review.id);
       expect(review.checkedAt).toBe(batch.cutoff);
       expect(review.humanReviewed).toBe(false);

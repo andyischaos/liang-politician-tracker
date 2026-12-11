@@ -1273,5 +1273,276 @@
       }
     ],
     "inclusion": "Current South Carolina representative with specifically reported case-related public commentary."
+  },
+  {
+    "id": "brad-hoylman-sigal",
+    "name": "Brad Hoylman-Sigal",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified",
+      "sourceIds": [],
+      "note": "Specific ancestry is not established by this response-focused review."
+    },
+    "offices": [
+      {
+        "title": "Manhattan Borough President",
+        "region": "NY",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-11",
+        "sourceIds": [
+          "dec10-brad-hoylman-sigal-current-office"
+        ],
+        "note": "The current official government page confirms this office and jurisdiction.",
+        "seniorRole": "borough-president"
+      }
+    ],
+    "inclusion": "Current New York public official expressly named in the organizer's memorial-march account.",
+    "website": "https://www.manhattanbp.nyc.gov/about-mbpo/"
+  },
+  {
+    "id": "carl-wilson",
+    "name": "Carl Wilson",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified",
+      "sourceIds": [],
+      "note": "Specific ancestry is not established by this response-focused review."
+    },
+    "offices": [
+      {
+        "title": "New York City Council Member · District 3",
+        "region": "NY",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-11",
+        "sourceIds": [
+          "dec10-carl-wilson-current-office"
+        ],
+        "note": "The current official government page confirms this office and jurisdiction."
+      }
+    ],
+    "inclusion": "Current New York public official expressly named in the organizer's memorial-march account.",
+    "website": "https://council.nyc.gov/district-3/"
+  },
+  {
+    "id": "selvena-brooks-powers",
+    "name": "Selvena N. Brooks-Powers",
+    "aliases": [
+      "Selvena Brooks-Powers"
+    ],
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified",
+      "sourceIds": [],
+      "note": "Specific ancestry is not established by this response-focused review."
+    },
+    "offices": [
+      {
+        "title": "New York City Council Member · District 31",
+        "region": "NY",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-11",
+        "sourceIds": [
+          "dec10-selvena-brooks-powers-current-office"
+        ],
+        "note": "The current official government page confirms this office and jurisdiction."
+      }
+    ],
+    "inclusion": "Current New York public official expressly named in the organizer's memorial-march account.",
+    "website": "https://council.nyc.gov/selvena-brooks-powers/"
+  },
+  {
+    "id": "rita-joseph",
+    "name": "Rita C. Joseph",
+    "aliases": [
+      "Rita Joseph"
+    ],
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified",
+      "sourceIds": [],
+      "note": "Specific ancestry is not established by this response-focused review."
+    },
+    "offices": [
+      {
+        "title": "New York City Council Member · District 40",
+        "region": "NY",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-11",
+        "sourceIds": [
+          "dec10-rita-joseph-current-office"
+        ],
+        "note": "The current official government page confirms this office and jurisdiction."
+      }
+    ],
+    "inclusion": "Current New York public official expressly named in the organizer's memorial-march account.",
+    "website": "https://council.nyc.gov/rita-joseph/"
+  },
+  {
+    "id": "christopher-marte",
+    "name": "Christopher Marte",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified",
+      "sourceIds": [],
+      "note": "Specific ancestry is not established by this response-focused review."
+    },
+    "offices": [
+      {
+        "title": "New York City Council Member · District 1",
+        "region": "NY",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-11",
+        "sourceIds": [
+          "dec10-christopher-marte-current-office"
+        ],
+        "note": "The current official government page confirms this office and jurisdiction."
+      }
+    ],
+    "inclusion": "Current New York public official expressly named in the organizer's memorial-march account.",
+    "website": "https://council.nyc.gov/christopher-marte/"
+  },
+  {
+    "id": "joyce-xiaoqiong-xie",
+    "name": "Joyce Xiaoqiong Xie",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified",
+      "sourceIds": [],
+      "note": "Specific ancestry is not established by this response-focused review."
+    },
+    "offices": [
+      {
+        "title": "New York State Assemblymember-elect · District 49",
+        "region": "NY",
+        "level": "state",
+        "status": "elected",
+        "asOf": "2026-12-11",
+        "sourceIds": [
+          "dec10-joyce-xiaoqiong-xie-certified-election"
+        ],
+        "note": "The official certified return identifies the winning candidate for Assembly District 49. This is an incoming office, not incumbency; no term-start date is inferred."
+      }
+    ],
+    "inclusion": "Incoming Assembly member with sourced case-related participation or a written statement.",
+    "aliases": [
+      "Joyce Xie"
+    ]
+  },
+  {
+    "id": "brian-romero",
+    "name": "Brian Romero",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified",
+      "sourceIds": [],
+      "note": "Specific ancestry is not established by this response-focused review."
+    },
+    "offices": [
+      {
+        "title": "New York State Assemblymember-elect · District 34",
+        "region": "NY",
+        "level": "state",
+        "status": "elected",
+        "asOf": "2026-12-11",
+        "sourceIds": [
+          "dec10-brian-romero-certified-election"
+        ],
+        "note": "The official certified return identifies the winning candidate for Assembly District 34. This is an incoming office, not incumbency; no term-start date is inferred."
+      }
+    ],
+    "inclusion": "Incoming Assembly member with sourced case-related participation or a written statement."
+  },
+  {
+    "id": "patrick-martinez",
+    "name": "Patrick Martinez",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified",
+      "sourceIds": [],
+      "note": "Specific ancestry is not established by this response-focused review."
+    },
+    "offices": [
+      {
+        "title": "New York State Assemblymember-elect · District 30",
+        "region": "NY",
+        "level": "state",
+        "status": "elected",
+        "asOf": "2026-12-11",
+        "sourceIds": [
+          "dec10-patrick-martinez-certified-election"
+        ],
+        "note": "The official certified return identifies the winning candidate for Assembly District 30. This is an incoming office, not incumbency; no term-start date is inferred."
+      }
+    ],
+    "inclusion": "Incoming Assembly member with sourced case-related participation or a written statement."
+  },
+  {
+    "id": "chris-mccreight",
+    "name": "Chris McCreight",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified",
+      "sourceIds": [],
+      "note": "Specific ancestry is not established by this response-focused review."
+    },
+    "offices": [
+      {
+        "title": "New York State Assemblymember-elect · District 46",
+        "region": "NY",
+        "level": "state",
+        "status": "elected",
+        "asOf": "2026-12-11",
+        "sourceIds": [
+          "dec10-chris-mccreight-certified-election"
+        ],
+        "note": "The official certified return identifies the winning candidate for Assembly District 46. This is an incoming office, not incumbency; no term-start date is inferred."
+      }
+    ],
+    "inclusion": "Incoming Assembly member with sourced case-related participation or a written statement."
+  },
+  {
+    "id": "scott-wiener",
+    "name": "Scott Wiener",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified",
+      "sourceIds": [],
+      "note": "Specific ancestry is not established by this response-focused review."
+    },
+    "offices": [
+      {
+        "title": "California State Senator · District 11",
+        "region": "CA",
+        "level": "state",
+        "status": "current",
+        "asOf": "2026-12-11",
+        "sourceIds": [
+          "dec10-scott-wiener-current-senate"
+        ],
+        "note": "The current California Senate directory confirms District 11 service."
+      },
+      {
+        "title": "U.S. Representative-elect · California",
+        "region": "CA",
+        "level": "federal",
+        "status": "elected",
+        "asOf": "2026-12-11",
+        "sourceIds": [
+          "dec10-sf-dec5-vigil-specific-report",
+          "house-2026"
+        ],
+        "note": "The Chronicle explicitly identifies him as recently elected to the House. Fresh House XML confirms he is not already seated; no congressional district or start date is inferred."
+      }
+    ],
+    "inclusion": "Current California state senator with specifically reported remarks at the Liang vigil.",
+    "website": "https://sd11.senate.ca.gov/",
+    "aliases": [
+      "Scott D. Wiener"
+    ]
   }
 ]

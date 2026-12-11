@@ -1666,5 +1666,164 @@
     "accessedOn": "2026-12-11",
     "publishedOn": "2026-12-10",
     "note": "The complete authored native heading and explicit article:published_time were independently read. Publication 2026-12-10T21:11:51.000Z converts to 2026-12-10 in New York; no instant is decoded from a post ID or borrowed from quoted content. Only the politician's attributed position is summarized; quoted authors, replies, offensive language, juvenile identities, graphic details and unverified allegations are not made tracker facts. Its full text matches the existing Bluesky message. This X copy is 34.180 seconds later, so the earlier established Bluesky instant is retained."
+  },
+  {
+    "id": "dec10-brad-hoylman-sigal-current-office",
+    "title": "Brad Hoylman-Sigal current official office",
+    "publisher": "City of New York",
+    "url": "https://www.manhattanbp.nyc.gov/about-mbpo/",
+    "type": "biography",
+    "accessedOn": "2026-12-11",
+    "note": "The current official Borough President biography identifies Brad Hoylman-Sigal as Manhattan's 29th Borough President and describes Senate service in the past tense. Only the current public office is used here."
+  },
+  {
+    "id": "dec10-carl-wilson-current-office",
+    "title": "Carl Wilson current official office",
+    "publisher": "City of New York",
+    "url": "https://council.nyc.gov/district-3/",
+    "type": "biography",
+    "accessedOn": "2026-12-11",
+    "note": "The current official District 3 page identifies Carl Wilson as its Council member and says he became the member in April 2026. A prior member or staff role is not substituted."
+  },
+  {
+    "id": "dec10-selvena-brooks-powers-current-office",
+    "title": "Selvena N. Brooks-Powers current official office",
+    "publisher": "City of New York",
+    "url": "https://council.nyc.gov/selvena-brooks-powers/",
+    "type": "biography",
+    "accessedOn": "2026-12-11",
+    "note": "The current official Council biography identifies Selvena N. Brooks-Powers as District 31 representative. Office and response are verified separately from ancestry."
+  },
+  {
+    "id": "dec10-rita-joseph-current-office",
+    "title": "Rita C. Joseph current official office",
+    "publisher": "City of New York",
+    "url": "https://council.nyc.gov/rita-joseph/",
+    "type": "biography",
+    "accessedOn": "2026-12-11",
+    "note": "The current official Council biography identifies Rita C. Joseph as District 40 representative. No demographic or display-marker inference is made."
+  },
+  {
+    "id": "dec10-christopher-marte-current-office",
+    "title": "Christopher Marte current official office",
+    "publisher": "City of New York",
+    "url": "https://council.nyc.gov/christopher-marte/",
+    "type": "biography",
+    "accessedOn": "2026-12-11",
+    "note": "The current official Council biography identifies Christopher Marte as District 1 representative and describes current Lower Manhattan service."
+  },
+  {
+    "id": "dec10-joyce-xiaoqiong-xie-certified-election",
+    "title": "Joyce Xiaoqiong Xie certified 2026 Assembly election returns",
+    "publisher": "Board of Elections in the City of New York",
+    "url": "https://www.vote.nyc/sites/default/files/pdf/election_results/2026/20261103General%20Election/00301900049Kings%20Member%20of%20the%20Assembly%2049th%20Assembly%20District%20Recap.csv",
+    "type": "official",
+    "accessedOn": "2026-12-11",
+    "note": "The original official CSV was retrieved and parsed with quoted multiline fields. Joyce Xiaoqiong Xie won District 49 with 8241 votes across ballot lines. All candidate lines sum to 15442; duplicate Total-for rows and ballot counters are excluded. The statement certifies December 1, 2026, which is not an upload, source-publication or term-start date. Status is elected, not seated."
+  },
+  {
+    "id": "dec10-brian-romero-certified-election",
+    "title": "Brian Romero certified 2026 Assembly election returns",
+    "publisher": "Board of Elections in the City of New York",
+    "url": "https://www.vote.nyc/sites/default/files/pdf/election_results/2026/20261103General%20Election/00401900034Queens%20Member%20of%20the%20Assembly%2034th%20Assembly%20District%20Recap.csv",
+    "type": "official",
+    "accessedOn": "2026-12-11",
+    "note": "The original official CSV was retrieved and parsed with quoted multiline fields. Brian Romero won District 34 with 22379 votes across ballot lines. All candidate lines sum to 22698; duplicate Total-for rows and ballot counters are excluded. The statement certifies December 1, 2026, which is not an upload, source-publication or term-start date. Status is elected, not seated."
+  },
+  {
+    "id": "dec10-patrick-martinez-certified-election",
+    "title": "Patrick Martinez certified 2026 Assembly election returns",
+    "publisher": "Board of Elections in the City of New York",
+    "url": "https://www.vote.nyc/sites/default/files/pdf/election_results/2026/20261103General%20Election/00401900030Queens%20Member%20of%20the%20Assembly%2030th%20Assembly%20District%20Recap.csv",
+    "type": "official",
+    "accessedOn": "2026-12-11",
+    "note": "The original official CSV was retrieved and parsed with quoted multiline fields. Patrick Martinez won District 30 with 16044 votes across ballot lines. All candidate lines sum to 22629; duplicate Total-for rows and ballot counters are excluded. The statement certifies December 1, 2026, which is not an upload, source-publication or term-start date. Status is elected, not seated."
+  },
+  {
+    "id": "dec10-chris-mccreight-certified-election",
+    "title": "Chris McCreight certified 2026 Assembly election returns",
+    "publisher": "Board of Elections in the City of New York",
+    "url": "https://www.vote.nyc/sites/default/files/pdf/election_results/2026/20261103General%20Election/00301900046Kings%20Member%20of%20the%20Assembly%2046th%20Assembly%20District%20Recap.csv",
+    "type": "official",
+    "accessedOn": "2026-12-11",
+    "note": "The original official CSV was retrieved and parsed with quoted multiline fields. Chris McCreight won District 46 with 17863 votes across ballot lines. All candidate lines sum to 31983; duplicate Total-for rows and ballot counters are excluded. The statement certifies December 1, 2026, which is not an upload, source-publication or term-start date. Status is elected, not seated."
+  },
+  {
+    "id": "dec10-sf-dec5-vigil-specific-report",
+    "title": "Justice for Jacky: San Francisco vigil memorializes Liang",
+    "publisher": "San Francisco Chronicle, Abigail Vân Neely; licensed Yahoo republication",
+    "url": "https://www.yahoo.com/news/us/articles/retraumatizing-san-francisco-honors-nyc-042642896.html",
+    "type": "reporting",
+    "accessedOn": "2026-12-11",
+    "note": "The full licensed Chronicle article was read on Yahoo. It expressly describes Saturday evening's December 5 Liang vigil at San Francisco City Hall and names Mahmood, Chen and Wiener as speakers. Its December 6 04:26 UTC update is December 5 in New York, not a later vigil date or exact speech clock. Mahmood's motive characterization remains attributed opinion; discussion of a separate Vicha remembrance, unrelated cases and graphic/private details is not transferred. The article explicitly calls Wiener a state senator recently elected to the House. Original first-publication time remains unknown."
+  },
+  {
+    "id": "dec10-scott-wiener-current-senate",
+    "title": "Scott D. Wiener in current California Senate membership",
+    "publisher": "California State Senate",
+    "url": "https://www.senate.ca.gov/senators",
+    "type": "registry",
+    "accessedOn": "2026-12-11",
+    "note": "The actual current California Senate directory identifies Scott D. Wiener, District 11, and links his official district office. Fresh House XML does not list him as seated; incoming House status is separately attributed to the explicit Chronicle report, without guessing a congressional district or term start."
+  },
+  {
+    "id": "dec10-zhuang-he-xie-joint-original",
+    "title": "Joint statement from Zhuang, He and Xie on lasting safety measures",
+    "publisher": "Council Member Susan Zhuang; named coauthors Larry He and Joyce Xie",
+    "url": "https://x.com/susanzhuangnyc/status/2130398216885612579",
+    "type": "official",
+    "accessedOn": "2026-12-11",
+    "note": "The complete original explicitly names Zhuang, Senator-elect Larry He and Assemblymember-elect Joyce Xie as coauthors of one written statement. Native article:published_time is 2026-12-08T20:24:50Z, or December 8, 3:24:50 PM New York. Its requests for lasting staffing, reforms and resources are not enactment or three oral speeches.",
+    "publishedOn": "2026-12-08"
+  },
+  {
+    "id": "dec10-trump-fbi-case-report",
+    "title": "Trump discusses Liang while signing a national crime directive",
+    "publisher": "AlJazeera; Evan Semones",
+    "url": "https://www.aljazeera.com/news/2026/12/10/trump-signs-new-us-crime-orders-after-fatal-beating-of-chinese-immigrant",
+    "type": "reporting",
+    "accessedOn": "2026-12-11",
+    "note": "The full specific report connects the December 10 FBI National Academy appearance to Trump's remarks about Liang and the signed general crime order. It is attributed reporting, not a complete primary speech transcript or proof of a case opening, guilt, motive or completed task force. Dehumanizing remarks, juvenile details and unrelated crime statistics are excluded.",
+    "publishedOn": "2026-12-10"
+  },
+  {
+    "id": "dec10-trump-signed-crime-compact",
+    "title": "Establishing the National Compact to Defeat Violent Crime",
+    "publisher": "The White House",
+    "url": "https://www.whitehouse.gov/presidential-actions/2026/12/establishing-the-national-compact-to-defeat-violent-crime/",
+    "type": "official",
+    "accessedOn": "2026-12-11",
+    "note": "The full signed December 10 order was read. It directs the Attorney General to establish a federal-state arrangement and develop model state legislation within 45 days, subject to legal and appropriations limits. Signing is a completed act; New York enactment, a Liang investigation, implementation and an exclusive causal link to this case are not established.",
+    "publishedOn": "2026-12-10"
+  },
+  {
+    "id": "dec10-boston-dec12-organizer-announcement",
+    "title": "National Jacky Liang Day organizer announcement for BostonCommon",
+    "publisher": "New England Chinese American Alliance",
+    "url": "https://necaa.net/2026/12/more-than-50-great-boston-organizations-and-public-offices-unite-for-national-jacky-liang-day-at-boston-common/",
+    "type": "official",
+    "accessedOn": "2026-12-11",
+    "note": "The complete December 10 organizer announcement expressly lists the offices of Mayor Michelle Wu and Councilor Ed Flynn as initiating offices and separately says Wu will attend December 12. This is organizer-reported planned involvement, not direct government confirmation, a personal authored statement, completed attendance or delivered remarks. Private organizations' names and contacts are not copied.",
+    "publishedOn": "2026-12-10"
+  },
+  {
+    "id": "dec10-wong-dec4-primary-release",
+    "title": "Enough Is Enough: Phil Wong's dated separate statement",
+    "publisher": "Office of Council Member Phil Wong; public ConstantContact archive",
+    "url": "https://myemail.constantcontact.com/-ENOUGH-IS-ENOUGH---COUNCIL-MEMBER-PHIL-WONG-DEMANDS-ACTION-FOLLOWING-DEADLY-SUBWAY-ATTACK.html?soid=1142294653081&aid=SjT1xI6hkcI",
+    "type": "official",
+    "accessedOn": "2026-12-11",
+    "note": "The complete office-distributed release visibly says Friday, December 4, 2026 and attributes the same statement previously reported. Its government media-contact identity matches the current official Council page; no nonexistent direct newsletter link is claimed. The exact publication clock is unknown. The source resolves the existing statement's date/evidence in place; contact details are not copied.",
+    "publishedOn": "2026-12-04"
+  },
+  {
+    "id": "dec10-amsterdamnews-deployment-corroboration",
+    "title": "Law-enforcement presence after Liang's death",
+    "publisher": "New York Amsterdam News",
+    "url": "https://amsterdamnews.com/news/2026/12/10/law-enforcement-presence-ramped-up-after-death-of-chinese-chef/",
+    "type": "reporting",
+    "accessedOn": "2026-12-11",
+    "note": "The full relevant report corroborates officials' Tuesday announcement of 100 additional daily NYPD officers and 35 additional Guard stations, while preserving contingent further training and uncertain duration. It does not create another deployment or prove all implementation details. Its separate March-date wording is not used to redate the established December 5 rally.",
+    "publishedOn": "2026-12-10"
   }
 ]

@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { dataset } from "../src/lib/dataset";
 import { integrityErrors } from "../src/lib/integrity";
+import { reviewsThrough } from "./research-fixtures";
 import {
   earliestDocumentedResponse,
   responseCardStatus,
@@ -25,11 +26,8 @@ const additions = dataset.events.filter((event) => ids.has(event.id));
 const before = {
   ...dataset,
   events: dataset.events.filter((event) => !ids.has(event.id)),
-  reviews: dataset.reviews.filter(
-    (review) =>
-      !batch.reviewIds!.includes(review.id) &&
-      (!review.checkedAt ||
-        Date.parse(review.checkedAt) <= Date.parse(batch.cutoff!)),
+  reviews: reviewsThrough(batch.cutoff!).filter(
+    (review) => !batch.reviewIds!.includes(review.id),
   ),
 };
 const event = (id: string) => additions.find((item) => item.id === id)!;
@@ -210,7 +208,7 @@ describe("first partial December 10 rescan checkpoint", () => {
       expect(review.scope).toContain("not a completed full-roster");
     }
     for (const id of ["michelle-wu", "marilyn-strickland", "young-kim"])
-      expect(latestSearch(id, dataset.reviews)).toEqual(
+      expect(latestSearch(id, reviewsThrough(batch.cutoff!))).toEqual(
         latestSearch(id, before.reviews),
       );
     expect(dataset.meta.xAudit!.personIds).toHaveLength(68);

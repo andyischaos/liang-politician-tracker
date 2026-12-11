@@ -153,7 +153,7 @@
     "personId": "john-liu",
     "date": "2026-12-05",
     "dateBasis": "new-york",
-    "dateNote": "World Journal, published December 6, explicitly identifies the New York rally as December 5. No individual arrival or speaking time is supplied. AABANY's participant-organization report additionally corroborates December 5 attendance only; existing sources remain the basis for any separately documented speech or organizing role.",
+    "dateNote": "World Journal, published December 6, explicitly identifies the New York rally as December 5. No individual arrival or speaking time is supplied. AABANY's participant-organization report additionally corroborates December 5 attendance only; existing sources remain the basis for any separately documented speech or organizing role. The organizer's later explicit acknowledgment corroborates participation in this same December 5 occurrence, not an additional speech or another rally.",
     "kind": "action",
     "publicStatement": false,
     "actions": [
@@ -164,20 +164,22 @@
     "evidence": "reported",
     "sourceIds": [
       "worldjournal-rally-dec6",
-      "update-dec8-aabany-rally-report"
+      "update-dec8-aabany-rally-report",
+      "dec10-zhuang-organizer-thanks"
     ],
     "review": {
-      "checkedOn": "2026-12-08",
-      "reviewer": "Copilot-assisted participating-organization corroboration; earlier sources and participation categories retained; maintainer review pending",
+      "checkedOn": "2026-12-11",
+      "reviewer": "Copilot-assisted additional named-organizer or primary-document corroboration; earlier sources retained; maintainer review pending",
       "humanReviewed": false
-    }
+    },
+    "sharedEvidenceId": "liang-dec5-brooklyn-march-new-actor-mappings"
   },
   {
     "id": "levine-dec5-rally-attendance",
     "personId": "mark-levine",
     "date": "2026-12-05",
     "dateBasis": "new-york",
-    "dateNote": "World Journal explicitly dates the New York rally December 5; the article was published the following morning. No individual arrival or speaking time is established. The separately read official-linked native caption was published December 5 and supports his own written public remarks. Its timestamp is not an arrival or podium-speaking time; the existing reported attendance date remains unchanged.",
+    "dateNote": "World Journal explicitly dates the New York rally December 5; the article was published the following morning. No individual arrival or speaking time is established. The separately read official-linked native caption was published December 5 and supports his own written public remarks. Its timestamp is not an arrival or podium-speaking time; the existing reported attendance date remains unchanged. The organizer's later explicit acknowledgment corroborates participation in this same December 5 occurrence, not an additional speech or another rally.",
     "kind": "action",
     "publicStatement": true,
     "actions": [
@@ -189,21 +191,24 @@
     "evidence": "reported",
     "sourceIds": [
       "worldjournal-rally-dec6",
-      "update-dec8-levine-rally-recap"
+      "update-dec8-levine-rally-recap",
+      "dec10-zhuang-organizer-thanks",
+      "update-dec8-aabany-rally-report"
     ],
     "review": {
-      "checkedOn": "2026-12-08",
-      "reviewer": "Copilot-assisted final bounded public-source review; original records and attributed evidence retained; maintainer review pending",
+      "checkedOn": "2026-12-11",
+      "reviewer": "Copilot-assisted additional named-organizer or primary-document corroboration; earlier sources retained; maintainer review pending",
       "humanReviewed": false
     },
-    "originalUrl": "https://bsky.app/profile/nyccomptroller.bsky.social/post/3n3x5qfevs52r"
+    "originalUrl": "https://bsky.app/profile/nyccomptroller.bsky.social/post/3n3x5qfevs52r",
+    "sharedEvidenceId": "liang-dec5-brooklyn-march-new-actor-mappings"
   },
   {
     "id": "williams-dec5-rally-attendance",
     "personId": "jumaane-williams",
     "date": "2026-12-05",
     "dateBasis": "new-york",
-    "dateNote": "World Journal explicitly identifies the New York rally as December 5. The article does not establish an individual speaking time. AABANY's participant-organization report additionally corroborates December 5 attendance only; existing sources remain the basis for any separately documented speech or organizing role.",
+    "dateNote": "World Journal explicitly identifies the New York rally as December 5. The article does not establish an individual speaking time. AABANY's participant-organization report additionally corroborates December 5 attendance only; existing sources remain the basis for any separately documented speech or organizing role. The organizer's later explicit acknowledgment corroborates participation in this same December 5 occurrence, not an additional speech or another rally.",
     "kind": "action",
     "publicStatement": false,
     "actions": [
@@ -214,20 +219,22 @@
     "evidence": "reported",
     "sourceIds": [
       "worldjournal-rally-dec6",
-      "update-dec8-aabany-rally-report"
+      "update-dec8-aabany-rally-report",
+      "dec10-zhuang-organizer-thanks"
     ],
     "review": {
-      "checkedOn": "2026-12-08",
-      "reviewer": "Copilot-assisted participating-organization corroboration; earlier sources and participation categories retained; maintainer review pending",
+      "checkedOn": "2026-12-11",
+      "reviewer": "Copilot-assisted additional named-organizer or primary-document corroboration; earlier sources retained; maintainer review pending",
       "humanReviewed": false
-    }
+    },
+    "sharedEvidenceId": "liang-dec5-brooklyn-march-new-actor-mappings"
   },
   {
     "id": "colton-dec5-rally-organizing",
     "personId": "william-colton",
     "date": "2026-12-05",
     "dateBasis": "new-york",
-    "dateNote": "World Journal identifies the December 5 rally and its organizers. This is the event date, not a known start date for organizing work or an exact speaking time.",
+    "dateNote": "World Journal identifies the December 5 rally and its organizers. This is the event date, not a known start date for organizing work or an exact speaking time. The organizer's later explicit acknowledgment corroborates participation in this same December 5 occurrence, not an additional speech or another rally.",
     "kind": "action",
     "publicStatement": false,
     "actions": [
@@ -237,20 +244,23 @@
     "summary": "World Journal identified Assemblymember William Colton as a co-organizer of the December 5 memorial rally and march alongside Susan Zhuang and other local figures. No particular speech is attributed here, and generic attendance is not added as a duplicate event.",
     "evidence": "reported",
     "sourceIds": [
-      "worldjournal-rally-dec6"
+      "worldjournal-rally-dec6",
+      "dec10-zhuang-organizer-thanks",
+      "update-dec8-aabany-rally-report"
     ],
     "review": {
-      "checkedOn": "2026-12-07",
-      "reviewer": "Copilot-assisted NY research checkpoint; report and official member directory re-read",
+      "checkedOn": "2026-12-11",
+      "reviewer": "Copilot-assisted additional named-organizer or primary-document corroboration; earlier sources retained; maintainer review pending",
       "humanReviewed": false
-    }
+    },
+    "sharedEvidenceId": "liang-dec5-brooklyn-march-new-actor-mappings"
   },
   {
     "id": "meng-dec5-rally-speech",
     "personId": "grace-meng",
     "date": "2026-12-05",
     "dateBasis": "new-york",
-    "dateNote": "World Journal and Sing Tao explicitly date the New York rally December 5. Original X text says Today, but its extraction did not expose a timestamp. No rally start time is assigned to Meng's individual remarks. AABANY's participant-organization report additionally corroborates December 5 attendance only; existing sources remain the basis for any separately documented speech or organizing role.",
+    "dateNote": "World Journal and Sing Tao explicitly date the New York rally December 5. Original X text says Today, but its extraction did not expose a timestamp. No rally start time is assigned to Meng's individual remarks. AABANY's participant-organization report additionally corroborates December 5 attendance only; existing sources remain the basis for any separately documented speech or organizing role. The organizer's later explicit acknowledgment corroborates participation in this same December 5 occurrence, not an additional speech or another rally.",
     "kind": "statement",
     "publicStatement": true,
     "actions": [
@@ -264,14 +274,16 @@
       "ny-meng-x-dec5",
       "worldjournal-rally-dec6",
       "singtao-rally-dec6",
-      "update-dec8-aabany-rally-report"
+      "update-dec8-aabany-rally-report",
+      "dec10-zhuang-organizer-thanks"
     ],
     "originalUrl": "https://x.com/RepGraceMeng/status/2129326704438980941",
     "review": {
-      "checkedOn": "2026-12-08",
-      "reviewer": "Copilot-assisted participating-organization corroboration; earlier sources and participation categories retained; maintainer review pending",
+      "checkedOn": "2026-12-11",
+      "reviewer": "Copilot-assisted additional named-organizer or primary-document corroboration; earlier sources retained; maintainer review pending",
       "humanReviewed": false
-    }
+    },
+    "sharedEvidenceId": "liang-dec5-brooklyn-march-new-actor-mappings"
   },
   {
     "id": "chu-dec7-primary-statement",
@@ -571,7 +583,7 @@
     "id": "grace-lee-dec5-march",
     "personId": "grace-lee",
     "date": "2026-12-05",
-    "dateNote": "Instagram displays December 5 and the original caption says she joined that day's Brooklyn Bridge march. The New York memorial march is independently dated December 5.",
+    "dateNote": "Instagram displays December 5 and the original caption says she joined that day's Brooklyn Bridge march. The New York memorial march is independently dated December 5. The organizer's later explicit acknowledgment corroborates participation in this same December 5 occurrence, not an additional speech or another rally.",
     "kind": "action",
     "publicStatement": true,
     "actions": [
@@ -584,15 +596,18 @@
     "evidence": "primary",
     "sourceIds": [
       "ny-grace-lee-instagram-march-dec5",
-      "worldjournal-rally-dec6"
+      "worldjournal-rally-dec6",
+      "dec10-zhuang-organizer-thanks",
+      "update-dec8-aabany-rally-report"
     ],
     "review": {
-      "checkedOn": "2026-12-07",
-      "reviewer": "Copilot-assisted completed bounded New York source review; maintainer human review pending",
+      "checkedOn": "2026-12-11",
+      "reviewer": "Copilot-assisted additional named-organizer or primary-document corroboration; earlier sources retained; maintainer review pending",
       "humanReviewed": false
     },
     "dateBasis": "new-york",
-    "originalUrl": "https://www.instagram.com/amgracelee/p/DgmAc4tCFfT/"
+    "originalUrl": "https://www.instagram.com/amgracelee/p/DgmAc4tCFfT/",
+    "sharedEvidenceId": "liang-dec5-brooklyn-march-new-actor-mappings"
   },
   {
     "id": "scarcella-spanton-dec7-statement",
@@ -823,7 +838,7 @@
     "id": "larry-he-dec5-rally-organizing",
     "personId": "larry-he",
     "date": "2026-12-05",
-    "dateNote": "World Journal names He as a co-organizer of the December 5 march. When organizing work began is unknown. AABANY's participant-organization report additionally corroborates December 5 attendance only; existing sources remain the basis for any separately documented speech or organizing role.",
+    "dateNote": "World Journal names He as a co-organizer of the December 5 march. When organizing work began is unknown. AABANY's participant-organization report additionally corroborates December 5 attendance only; existing sources remain the basis for any separately documented speech or organizing role. The organizer's later explicit acknowledgment corroborates participation in this same December 5 occurrence, not an additional speech or another rally.",
     "kind": "action",
     "publicStatement": false,
     "actions": [
@@ -834,14 +849,16 @@
     "evidence": "reported",
     "sourceIds": [
       "worldjournal-rally-dec6",
-      "update-dec8-aabany-rally-report"
+      "update-dec8-aabany-rally-report",
+      "dec10-zhuang-organizer-thanks"
     ],
     "review": {
-      "checkedOn": "2026-12-08",
-      "reviewer": "Copilot-assisted participating-organization corroboration; earlier sources and participation categories retained; maintainer review pending",
+      "checkedOn": "2026-12-11",
+      "reviewer": "Copilot-assisted additional named-organizer or primary-document corroboration; earlier sources retained; maintainer review pending",
       "humanReviewed": false
     },
-    "dateBasis": "new-york"
+    "dateBasis": "new-york",
+    "sharedEvidenceId": "liang-dec5-brooklyn-march-new-actor-mappings"
   },
   {
     "id": "paladino-dec5-public-safety-post",
@@ -874,7 +891,7 @@
     "id": "wong-dec5-march",
     "personId": "phil-wong",
     "date": "2026-12-05",
-    "dateNote": "Original Instagram displays December 5 and says he marched for Jacky 'today'; independent coverage dates the New York march December 5.",
+    "dateNote": "Original Instagram displays December 5 and says he marched for Jacky 'today'; independent coverage dates the New York march December 5. The organizer's later explicit acknowledgment corroborates participation in this same December 5 occurrence, not an additional speech or another rally.",
     "kind": "action",
     "publicStatement": true,
     "actions": [
@@ -886,15 +903,18 @@
     "evidence": "primary",
     "sourceIds": [
       "nyc-wong-instagram-march-dec5",
-      "worldjournal-rally-dec6"
+      "worldjournal-rally-dec6",
+      "dec10-zhuang-organizer-thanks",
+      "update-dec8-aabany-rally-report"
     ],
     "review": {
-      "checkedOn": "2026-12-07",
-      "reviewer": "Copilot-assisted completed bounded New York source review; maintainer human review pending",
+      "checkedOn": "2026-12-11",
+      "reviewer": "Copilot-assisted additional named-organizer or primary-document corroboration; earlier sources retained; maintainer review pending",
       "humanReviewed": false
     },
     "dateBasis": "new-york",
-    "originalUrl": "https://www.instagram.com/philwongnyc/p/DglXmCSGIbn/"
+    "originalUrl": "https://www.instagram.com/philwongnyc/p/DglXmCSGIbn/",
+    "sharedEvidenceId": "liang-dec5-brooklyn-march-new-actor-mappings"
   },
   {
     "id": "reynoso-reported-condolences-date-unresolved",
@@ -922,23 +942,26 @@
   {
     "id": "wong-reported-enforcement-statement-date-unresolved",
     "personId": "phil-wong",
-    "date": null,
-    "dateNote": "Actual article read. It distinguishes this from the joint statement but does not link the original separate statement or specify its own date. The December 5 article publication time is not a statement timestamp.",
+    "date": "2026-12-04",
+    "dateNote": "The complete office-distributed release visibly says Friday, December 4, 2026 and matches the previously reported words. Its media-contact identity matches the official office page. Exact publication time is unknown; the newspaper's December 5 publication is not used as the statement date.",
     "kind": "statement",
     "publicStatement": true,
     "actions": [
       "statement"
     ],
     "title": "Called for more officers, stronger laws and consequences for violence",
-    "summary": "The New York Post quoted a separate Wong statement calling for more police, stronger laws and serious consequences for violent offenses regardless of offenders' ages.",
-    "evidence": "reported",
+    "summary": "In a separately issued office statement, Wong mourned Liang and called for more officers, stronger laws and consequences for violent offenses. The dated original resolves the earlier reported quotation in place; it is not another statement or an enacted legal change.",
+    "evidence": "primary",
     "sourceIds": [
-      "nypost-council-response-dec5"
+      "nypost-council-response-dec5",
+      "dec10-wong-dec4-primary-release"
     ],
     "review": {
-      "checkedOn": "2026-12-07",
-      "reviewer": "Copilot-assisted completed bounded New York source review; maintainer human review pending",
+      "checkedOn": "2026-12-11",
+      "reviewer": "Copilot-assisted additional named-organizer or primary-document corroboration; earlier sources retained; maintainer review pending",
       "humanReviewed": false
-    }
+    },
+    "dateBasis": "source-date",
+    "originalUrl": "https://myemail.constantcontact.com/-ENOUGH-IS-ENOUGH---COUNCIL-MEMBER-PHIL-WONG-DEMANDS-ACTION-FOLLOWING-DEADLY-SUBWAY-ATTACK.html?soid=1142294653081&aid=SjT1xI6hkcI"
   }
 ]

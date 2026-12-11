@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { dataset } from "../src/lib/dataset";
 import { integrityErrors } from "../src/lib/integrity";
+import { reviewsThrough } from "./research-fixtures";
 import {
   earliestDocumentedResponse,
   responseCardStatus,
@@ -28,11 +29,8 @@ const before = {
   ...dataset,
   people: dataset.people.filter((person) => !profileIds.has(person.id)),
   events: dataset.events.filter((event) => !eventIds.has(event.id)),
-  reviews: dataset.reviews.filter(
-    (review) =>
-      !reviewIds.has(review.id) &&
-      (!review.checkedAt ||
-        Date.parse(review.checkedAt) <= Date.parse(batch.cutoff!)),
+  reviews: reviewsThrough(batch.cutoff!).filter(
+    (review) => !reviewIds.has(review.id),
   ),
 };
 
@@ -310,7 +308,12 @@ describe("partial evening response checkpoint", () => {
         dataset.events.some((event) => event.id.includes("don-lemon")),
       ).toBe(false);
       expect(event("murphy-undated-liang-resolution-proposal").date).toBeNull();
-      expect(eventsFor("michelle-wu", dataset.events)).toEqual([]);
+      expect(
+        eventsFor("michelle-wu", dataset.events).filter(
+          (event) =>
+            event.sharedEvidenceId === "boston-dec9-liang-resolution-2318",
+        ),
+      ).toEqual([]);
     });
 
     it("scopes partial check dates to the17 resolved people without changing missing-response checks or individual markers", () => {
@@ -329,14 +332,7 @@ describe("partial evening response checkpoint", () => {
       }
       expect(second.responsePersonIds).not.toContain("tammy-duckworth");
       expect(
-        latestSearch(
-          "tammy-duckworth",
-          dataset.reviews.filter(
-            (review) =>
-              !review.checkedAt ||
-              Date.parse(review.checkedAt) <= Date.parse(second.cutoff!),
-          ),
-        )!.id,
+        latestSearch("tammy-duckworth", reviewsThrough(second.cutoff!))!.id,
       ).toBe("public-update-final-tammy-duckworth-2026-12-08");
       expect(dataset.people.filter(hasAsianTag)).toHaveLength(28);
       expect(
@@ -362,11 +358,8 @@ describe("partial evening response checkpoint", () => {
         events: dataset.events.filter(
           (event) => !national.eventIds.includes(event.id),
         ),
-        reviews: dataset.reviews.filter(
-          (review) =>
-            !national.reviewIds!.includes(review.id) &&
-            (!review.checkedAt ||
-              Date.parse(review.checkedAt) <= Date.parse(national.cutoff!)),
+        reviews: reviewsThrough(national.cutoff!).filter(
+          (review) => !national.reviewIds!.includes(review.id),
         ),
       };
       const event = (personId: string) =>
@@ -410,16 +403,9 @@ describe("partial evening response checkpoint", () => {
           "michelle-wu",
           "marilyn-strickland",
         ])
-          expect(
-            latestSearch(
-              id,
-              dataset.reviews.filter(
-                (review) =>
-                  !review.checkedAt ||
-                  Date.parse(review.checkedAt) <= Date.parse(national.cutoff!),
-              ),
-            ),
-          ).toEqual(latestSearch(id, previous.reviews));
+          expect(latestSearch(id, reviewsThrough(national.cutoff!))).toEqual(
+            latestSearch(id, previous.reviews),
+          );
         expect(dataset.people.filter(hasAsianTag)).toHaveLength(
           previous.people.filter(hasAsianTag).length + 1,
         );
@@ -759,8 +745,8 @@ describe("partial evening response checkpoint", () => {
           "michelle-wu",
           "marilyn-strickland",
         ])
-          expect(latestSearch(id, dataset.reviews)).toEqual(
-            latestSearch(id, before.reviews),
+          expect(latestSearch(id, reviewsThrough(congress.cutoff!))).toEqual(
+            latestSearch(id, reviewsThrough(congress.cutoff!, before.reviews)),
           );
         expect(dataset.meta.xAudit!.personIds).toHaveLength(68);
         expect(
@@ -883,7 +869,7 @@ describe("partial evening response checkpoint", () => {
       expect(review.accessGaps!.length).toBeGreaterThan(0);
     }
     for (const id of ["michelle-wu", "marilyn-strickland"])
-      expect(latestSearch(id, dataset.reviews)).toEqual(
+      expect(latestSearch(id, reviewsThrough(batch.cutoff!))).toEqual(
         latestSearch(id, before.reviews),
       );
     expect(
@@ -1097,8 +1083,8 @@ describe("attributed senator statements and Meng's authored followup", () => {
       )!.outcome,
     ).toBe("research-incomplete");
     for (const id of ["michelle-wu", "marilyn-strickland"])
-      expect(latestSearch(id, dataset.reviews)).toEqual(
-        latestSearch(id, before.reviews),
+      expect(latestSearch(id, reviewsThrough(addendum.cutoff!))).toEqual(
+        latestSearch(id, reviewsThrough(addendum.cutoff!, before.reviews)),
       );
     for (const id of addendum.eventIds)
       expect(dataset.events.filter((event) => event.id === id)).toHaveLength(1);

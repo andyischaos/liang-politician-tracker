@@ -475,7 +475,7 @@ test("politician cards show optional name markers, structured actions and fixed 
   await search.fill("Donald Trump");
   card = page.locator(".politician-row");
   await expect(card.locator(".asian-marker, .descent-tag")).toHaveCount(0);
-  await expect(card).toContainText("Official action (announced)");
+  await expect(card).toContainText("Official action");
   await expect(card).toContainText("2 days after Liang’s death");
   expect(
     await card.locator("time").evaluate((time) => getComputedStyle(time).color),
@@ -542,9 +542,11 @@ test("final New York evidence keeps unknown dates, precise local times and incom
   ).toHaveText("Dec 4, 2026 · 8:29 PM EST");
   await page.keyboard.press("Escape");
 
-  await search.fill("Michelle Wu");
+  await search.fill("Marilyn Strickland");
   await expect(card).toContainText("Research incomplete");
-  await page.getByRole("link", { name: "Michelle Wu", exact: true }).click();
+  await page
+    .getByRole("link", { name: "Marilyn Strickland", exact: true })
+    .click();
   await expect(page.getByRole("dialog")).toContainText(
     "This is not a finding of silence",
   );
@@ -564,7 +566,7 @@ test("final New York evidence keeps unknown dates, precise local times and incom
       .locator('path[aria-label^="Select New York"]'),
   ).toHaveAttribute(
     "aria-label",
-    "Select New York, 40 politicians with a sourced public statement",
+    "Select New York, 42 politicians with a sourced public statement",
   );
   expect(await page.locator(".politician-row h3").allTextContents()).toEqual(
     expect.arrayContaining([
@@ -629,13 +631,19 @@ test("the two requested Wu profiles retain their markers with the current source
   await page.goto("./");
   const search = page.getByLabel("Search politicians or offices");
   await page.getByRole("button", { name: "Asian only", exact: true }).click();
-  for (const { name, office, responded } of [
+  for (const { name, office, responded, delay } of [
     {
       name: "Gene Wu",
       office: "Texas State Representative · District 137",
       responded: true,
+      delay: "3 days after Liang’s death",
     },
-    { name: "Michelle Wu", office: "Mayor of Boston", responded: false },
+    {
+      name: "Michelle Wu",
+      office: "Mayor of Boston",
+      responded: true,
+      delay: "6 days after Liang’s death",
+    },
   ]) {
     await search.fill(name);
     const card = page.locator(".politician-row");
@@ -645,9 +653,7 @@ test("the two requested Wu profiles retain their markers with the current source
     await expect(card.locator(".response-badge")).toHaveText(
       responded ? "Responded" : "No response recorded",
     );
-    await expect(card.locator(".card-response-timing")).toHaveText(
-      responded ? "3 days after Liang’s death" : "Research incomplete",
-    );
+    await expect(card.locator(".card-response-timing")).toHaveText(delay);
     await expect(card.locator("time")).toHaveCount(responded ? 1 : 0);
     await page.getByRole("link", { name, exact: true }).click();
     await expect(

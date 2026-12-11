@@ -1,6 +1,68 @@
 import { expect, test } from "@playwright/test";
 
 for (const width of [390, 1280]) {
+  test(`final rescan keeps earlier SF evidence, released holds and reported future roles distinct at ${width}px`, async ({
+    page,
+  }) => {
+    await page.setViewportSize({ width, height: 900 });
+    await page.route("http://127.0.0.1:8787/v1/public", (route) =>
+      route.fulfill({ json: { records: [], suppressedStarterIds: [] } }),
+    );
+    await page.goto("./");
+    const search = page.getByLabel("Search politicians or offices");
+    const card = page.locator(".politician-row");
+    const dialog = page.getByRole("dialog");
+    await search.fill("Chyanne Chen");
+    await expect(card.locator("time")).toHaveText("1 day after Liang’s death");
+    await expect(card.locator(".card-response-timing")).toHaveClass(
+      /timing-middle/,
+    );
+    await card.locator("a.politician-card").click();
+    await expect(dialog.locator(".timeline-entry time")).toHaveText([
+      "Dec 5, 2026",
+      "Dec 8, 2026",
+    ]);
+    await page.keyboard.press("Escape");
+    await search.fill("Joyce Xie");
+    await expect(card).toHaveCount(1);
+    await expect(card.locator(".person-office")).toContainText(
+      "Assemblymember-elect",
+    );
+    await expect(card.locator(".asian-marker")).toHaveCount(0);
+    await card.locator("a.politician-card").click();
+    await expect(dialog.locator(".timeline-entry")).toHaveCount(2);
+    await expect(dialog.locator(".timeline-entry .statement-note")).toHaveCount(
+      1,
+    );
+    await expect(dialog.locator(".timeline-entry time")).toHaveText([
+      "Dec 5, 2026",
+      "Dec 8, 2026 · 3:24 PM EST",
+    ]);
+    await page.keyboard.press("Escape");
+    await search.fill("Michelle Wu");
+    await expect(card.locator(".response-badge")).toHaveText("Responded");
+    await expect(card.locator("time")).toHaveText("6 days after Liang’s death");
+    await expect(
+      page
+        .getByTestId("state-map")
+        .locator('path[aria-label^="Select Massachusetts,"]'),
+    ).toHaveAttribute("data-statement-count", "0");
+    await card.locator("a.politician-card").click();
+    await expect(dialog.locator(".timeline-entry")).toHaveCount(1);
+    await expect(dialog.locator(".timeline-entry .statement-note")).toHaveCount(
+      0,
+    );
+    await expect(dialog).toContainText("organizer-reported future role");
+    await expect(dialog).toContainText("not direct government confirmation");
+    expect(
+      await page.evaluate(
+        () => document.documentElement.scrollWidth <= innerWidth,
+      ),
+    ).toBe(true);
+  });
+}
+
+for (const width of [390, 1280]) {
   test(`third rescan restores local officials and enriches copies without duplicate events at ${width}px`, async ({
     page,
   }) => {
@@ -258,7 +320,7 @@ for (const width of [390, 1280]) {
       "3 days before Liang’s death",
     );
     await page.getByRole("link", { name: "Larry He", exact: true }).click();
-    await expect(dialog.locator(".timeline-entry")).toHaveCount(5);
+    await expect(dialog.locator(".timeline-entry")).toHaveCount(6);
     await expect(dialog).toContainText(
       "Mourned Liang and demanded accountability and safety resources",
     );
@@ -309,7 +371,7 @@ for (const width of [390, 1280]) {
         query: "Susan Zhuang",
         delay: "4 days before Liang’s death",
         date: "Nov 30, 2026",
-        entries: 12,
+        entries: 13,
       },
       {
         query: "Hakeem Jeffries",

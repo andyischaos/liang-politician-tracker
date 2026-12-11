@@ -69,6 +69,8 @@ describe("sourced starter data", () => {
         "inna-vernikov",
         "vickie-paladino",
         "susan-zhuang",
+        "larry-he",
+        "joyce-xiaoqiong-xie",
       ]),
     );
   });
@@ -330,10 +332,10 @@ describe("individual display flags and public membership", () => {
 describe("map and GitHub fallback", () => {
   it("counts distinct politicians with sourced statements, not posts, actions or all profiles", () => {
     const counts = statementCounts(dataset, emptyFilters);
-    expect(counts.NY).toBe(40);
+    expect(counts.NY).toBe(42);
     expect(counts.NJ).toBe(1);
     expect(counts.US).toBe(1);
-    expect(counts.CA).toBe(12);
+    expect(counts.CA).toBe(13);
     expect(counts.HI).toBe(1);
     expect(
       statementCounts(dataset, { ...emptyFilters, query: "Mamdani" }).NY,

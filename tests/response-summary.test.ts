@@ -109,7 +109,7 @@ describe("per-politician card summaries", () => {
       responseActionSummary("donald-trump", dataset.events).find(
         (action) => action.id === "official-action",
       )?.commitmentOnly,
-    ).toBe(true);
+    ).toBe(false);
   });
   it("never converts missing research into a claim of never responding", () => {
     const missing = responseCardStatus("marilyn-strickland", dataset);

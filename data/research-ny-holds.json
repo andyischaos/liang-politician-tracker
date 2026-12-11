@@ -1,8 +1,8 @@
 {
-  "status": "held-not-active-profiles-or-response-entries",
+  "status": "historical-held-evidence-with-subsequent-resolutions",
   "cutoff": "2026-12-08T03:16:47Z",
   "packetSha256": "a54bff594b99683ec30e5d22df7995bc094d7a87b7ca69861b61357e22381915",
-  "note": "Public research provenance only, not visitor or moderation data. These two reported successors and associated evidence/search logs are held until official election status is independently verified. They are not active profiles, map records, current-office claims or negative-response findings.",
+  "note": "The profiles, reactions and search logs below preserve the original December 7/8 held-state provenance unchanged. The later resolutions appended here are current; these are no longer active profile holds. This is public research history, not visitor or moderation data.",
   "profiles": [
     {
       "id": "joyce-xiaoqiong-xie",
@@ -143,6 +143,62 @@
       "accessGaps": [
         "Direct post found through reporting; no exhaustive account timeline. Current official election certification not independently read, so profile is held and not labeled incumbent."
       ]
+    }
+  ],
+  "originalStatus": "held-not-active-profiles-or-response-entries",
+  "originalNote": "Public research provenance only, not visitor or moderation data. These two reported successors and associated evidence/search logs are held until official election status is independently verified. They are not active profiles, map records, current-office claims or negative-response findings.",
+  "resolutionCutoff": "2026-12-11T06:07:26.140Z",
+  "resolutions": [
+    {
+      "personId": "joyce-xiaoqiong-xie",
+      "resolvedOn": "2026-12-11",
+      "checkedAt": "2026-12-11T06:07:26.140Z",
+      "disposition": "admitted-as-elected-not-seated",
+      "verificationSourceIds": [
+        "dec10-joyce-xiaoqiong-xie-certified-election"
+      ],
+      "admittedHistoricalEventIds": [
+        "joyce-xie-dec5-rally-organizing"
+      ],
+      "priorActiveHold": {
+        "id": "joyce-xiaoqiong-xie",
+        "name": "Joyce Xiaoqiong Xie",
+        "reportedOffice": "New York State Assembly member-elect",
+        "reason": "World Journal names her as a member-elect and march co-organizer. The official NYC election-results page exposed empty contest tables, so an official result and district were not independently read. Do not publish as an incumbent or treat the district lead as verified from that article.",
+        "sourceIds": [
+          "worldjournal-rally-dec6"
+        ],
+        "eventIds": [
+          "joyce-xie-dec5-rally-organizing"
+        ]
+      },
+      "note": "The newly read official certified return resolves the earlier office-status gap. Historical reaction IDs and original source/search records are retained; this does not assert an incumbent office or a newly discovered rally."
+    },
+    {
+      "personId": "chris-mccreight",
+      "resolvedOn": "2026-12-11",
+      "checkedAt": "2026-12-11T06:07:26.140Z",
+      "disposition": "admitted-as-elected-not-seated",
+      "verificationSourceIds": [
+        "dec10-chris-mccreight-certified-election"
+      ],
+      "admittedHistoricalEventIds": [
+        "mccreight-dec5-march"
+      ],
+      "priorActiveHold": {
+        "id": "chris-mccreight",
+        "name": "Chris McCreight",
+        "reportedOffice": "New York State Assembly member-elect - District 46",
+        "reason": "Nexstar/PIX11 explicitly identifies member-elect for District 46 and links his original post. A current official election certification was not independently read. Keep separate from incumbent Alec Brook-Krasny until the new term.",
+        "sourceIds": [
+          "nexstar-accountability-dec5",
+          "mccreight-x-march-dec5"
+        ],
+        "eventIds": [
+          "mccreight-dec5-march"
+        ]
+      },
+      "note": "The newly read official certified return resolves the earlier office-status gap. Historical reaction IDs and original source/search records are retained; this does not assert an incumbent office or a newly discovered rally."
     }
   ]
 }

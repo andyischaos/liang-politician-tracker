@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { dataset } from "../src/lib/dataset";
 import { integrityErrors } from "../src/lib/integrity";
+import { reviewsThrough } from "./research-fixtures";
 import {
   earliestDocumentedResponse,
   responseCardStatus,
@@ -124,8 +125,13 @@ describe("completed additional response-search batch", () => {
     ).toEqual(["2026-12-06", "2026-12-07", "2026-12-09", null]);
     expect(
       eventsFor("ed-flynn", dataset.events).map((event) => event.date),
-    ).toEqual(["2026-12-05", "2026-12-06", "2026-12-09", null]);
-    expect(eventsFor("michelle-wu", dataset.events)).toEqual([]);
+    ).toEqual(["2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", null]);
+    expect(
+      eventsFor("michelle-wu", dataset.events).filter(
+        (event) =>
+          event.sharedEvidenceId === "boston-dec9-liang-resolution-2318",
+      ),
+    ).toEqual([]);
   });
 
   it("attributes one station occurrence to both participants without turning it into speech, a march or a family meeting", () => {
@@ -247,9 +253,9 @@ describe("completed additional response-search batch", () => {
     expect(
       dataset.reviews.some((review) => review.outcome === "no-response-found"),
     ).toBe(false);
-    expect(latestSearch("aisha-wahab", dataset.reviews)!.checkedOn).toBe(
-      "2026-12-07",
-    );
+    expect(
+      latestSearch("aisha-wahab", reviewsThrough(batch.cutoff!))!.checkedOn,
+    ).toBe("2026-12-07");
     expect(batch.heldProfileIds).toHaveLength(8);
     for (const id of batch.heldProfileIds!) {
       expect(dataset.people.some((person) => person.id === id)).toBe(false);
@@ -299,18 +305,18 @@ describe("completed additional response-search batch", () => {
   });
 
   it("derives directory and distinct-speaker totals while preserving all individual display choices", () => {
-    expect(dataset.people).toHaveLength(95);
+    expect(dataset.people).toHaveLength(105);
     expect(summarize(dataset)).toMatchObject({
-      people: 81,
-      documented: 75,
-      events: 159,
-      researchIncomplete: 6,
+      people: 91,
+      documented: 86,
+      events: 182,
+      researchIncomplete: 5,
     });
     expect(statementCounts(dataset, emptyFilters)).toEqual({
-      NY: 40,
+      NY: 42,
       OH: 1,
       NJ: 1,
-      CA: 12,
+      CA: 13,
       US: 1,
       MA: 7,
       HI: 1,
@@ -334,7 +340,7 @@ describe("completed additional response-search batch", () => {
         },
         dataset,
       ),
-    ).toHaveLength(22);
+    ).toHaveLength(23);
     expect(
       hasAsianTag(dataset.people.find((person) => person.id === "chi-osse")!),
     ).toBe(false);

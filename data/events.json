@@ -265,13 +265,15 @@
       "gothamist-rally",
       "ap-march-dec5",
       "worldjournal-rally-dec6",
-      "update-dec8-aabany-rally-report"
+      "update-dec8-aabany-rally-report",
+      "dec10-zhuang-organizer-thanks"
     ],
     "review": {
-      "checkedOn": "2026-12-08",
-      "reviewer": "Copilot-assisted participating-organization corroboration; earlier sources and participation categories retained; maintainer review pending",
+      "checkedOn": "2026-12-11",
+      "reviewer": "Copilot-assisted same-occurrence and complete named-organizer corroboration; earlier sources and remarks retained; maintainer review pending",
       "humanReviewed": false
-    }
+    },
+    "sharedEvidenceId": "liang-dec5-brooklyn-march-new-actor-mappings"
   },
   {
     "id": "menin-dec5-rally",
@@ -281,20 +283,22 @@
     "dateBasis": "new-york",
     "personId": "julie-menin",
     "date": "2026-12-05",
-    "dateNote": "Gothamist's same-day report identifies the Saturday rally. AABANY's participant-organization report additionally corroborates December 5 attendance only; existing sources remain the basis for any separately documented speech or organizing role.",
+    "dateNote": "Gothamist's same-day report identifies the Saturday rally. AABANY's participant-organization report additionally corroborates December 5 attendance only; existing sources remain the basis for any separately documented speech or organizing role. The organizer's later explicit acknowledgment corroborates participation in this same December 5 occurrence, not an additional speech or another rally.",
     "kind": "action",
     "title": "Attended the memorial rally",
     "summary": "Gothamist named Speaker Menin among the elected officials attending the Cadman Plaza rally. The article does not establish the content of any speech by her.",
     "evidence": "reported",
     "sourceIds": [
       "gothamist-rally",
-      "update-dec8-aabany-rally-report"
+      "update-dec8-aabany-rally-report",
+      "dec10-zhuang-organizer-thanks"
     ],
     "review": {
-      "checkedOn": "2026-12-08",
-      "reviewer": "Copilot-assisted participating-organization corroboration; earlier sources and participation categories retained; maintainer review pending",
+      "checkedOn": "2026-12-11",
+      "reviewer": "Copilot-assisted additional named-organizer or primary-document corroboration; earlier sources retained; maintainer review pending",
       "humanReviewed": false
-    }
+    },
+    "sharedEvidenceId": "liang-dec5-brooklyn-march-new-actor-mappings"
   },
   {
     "id": "mamdani-dec6-visas",
@@ -1441,14 +1445,15 @@
     "evidence": "primary",
     "sourceIds": [
       "evening-mayor-dec8-officers-statement",
-      "evening-fox5-dec8-subway-deployment"
+      "evening-fox5-dec8-subway-deployment",
+      "dec10-amsterdamnews-deployment-corroboration"
     ],
     "originalUrl": "https://bsky.app/profile/mayor.nyc.gov/post/3n46dagmpdc2j",
     "occurredAt": "2026-12-08T17:01:56.935Z",
     "timeZone": "America/New_York",
     "review": {
-      "checkedOn": "2026-12-08",
-      "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+      "checkedOn": "2026-12-11",
+      "reviewer": "Copilot-assisted additional named-organizer or primary-document corroboration; earlier sources retained; maintainer review pending",
       "humanReviewed": false
     }
   },
@@ -1495,13 +1500,14 @@
     "evidence": "primary",
     "sourceIds": [
       "evening-hochul-dec8-transcript",
-      "evening-fox5-dec8-subway-deployment"
+      "evening-fox5-dec8-subway-deployment",
+      "dec10-amsterdamnews-deployment-corroboration"
     ],
     "originalUrl": "https://www.governor.ny.gov/news/video-audio-photos-rush-transcript-governor-hochul-makes-subway-safety-announcement",
     "timeZone": "America/New_York",
     "review": {
-      "checkedOn": "2026-12-08",
-      "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+      "checkedOn": "2026-12-11",
+      "reviewer": "Copilot-assisted additional named-organizer or primary-document corroboration; earlier sources retained; maintainer review pending",
       "humanReviewed": false
     }
   },
@@ -1664,7 +1670,7 @@
     "personId": "brad-lander",
     "date": "2026-12-05",
     "dateBasis": "new-york",
-    "dateNote": "Actual three-part native self-thread begins17:05:23.168NewYork. Selfreplies within milliseconds are one statement; its timestamp is not the rallystart. AABANY independently places his attendanceDec5.",
+    "dateNote": "Actual three-part native self-thread begins17:05:23.168NewYork. Selfreplies within milliseconds are one statement; its timestamp is not the rallystart. AABANY independently places his attendanceDec5. The organizer's later explicit acknowledgment corroborates participation in this same December 5 occurrence, not an additional speech or another rally.",
     "kind": "statement",
     "publicStatement": true,
     "actions": [
@@ -1676,15 +1682,16 @@
     "evidence": "primary",
     "sourceIds": [
       "evening-lander-dec5-native-thread",
-      "update-dec8-aabany-rally-report"
+      "update-dec8-aabany-rally-report",
+      "dec10-zhuang-organizer-thanks"
     ],
     "originalUrl": "https://bsky.app/profile/bradlander.bsky.social/post/3n3xcsb2slc2i",
     "occurredAt": "2026-12-05T22:05:23.168Z",
     "timeZone": "America/New_York",
     "sharedEvidenceId": "liang-dec5-brooklyn-march-new-actor-mappings",
     "review": {
-      "checkedOn": "2026-12-08",
-      "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+      "checkedOn": "2026-12-11",
+      "reviewer": "Copilot-assisted additional named-organizer or primary-document corroboration; earlier sources retained; maintainer review pending",
       "humanReviewed": false
     }
   },
@@ -1716,7 +1723,7 @@
     "personId": "mercedes-narcisse",
     "date": "2026-12-05",
     "dateBasis": "source-date",
-    "dateNote": "Actual nativeprofile and original caption identifyDec5: marchedtoday and Liang diedyesterday. Independent AABANY report explicitly places her participationSaturdayDec5. Exact post/displaytimezone unknown; no timestamp invented.",
+    "dateNote": "Actual nativeprofile and original caption identifyDec5: marchedtoday and Liang diedyesterday. Independent AABANY report explicitly places her participationSaturdayDec5. Exact post/displaytimezone unknown; no timestamp invented. The organizer's later explicit acknowledgment corroborates participation in this same December 5 occurrence, not an additional speech or another rally.",
     "kind": "statement",
     "publicStatement": true,
     "actions": [
@@ -1729,13 +1736,14 @@
     "evidence": "primary",
     "sourceIds": [
       "evening-narcisse-dec5-march-post",
-      "update-dec8-aabany-rally-report"
+      "update-dec8-aabany-rally-report",
+      "dec10-zhuang-organizer-thanks"
     ],
     "originalUrl": "https://www.instagram.com/mercedesnarcisse/p/DglXG6xEdB4/",
     "sharedEvidenceId": "liang-dec5-brooklyn-march-new-actor-mappings",
     "review": {
-      "checkedOn": "2026-12-08",
-      "reviewer": "Copilot-assisted actual public-source reading; maintainer review pending",
+      "checkedOn": "2026-12-11",
+      "reviewer": "Copilot-assisted additional named-organizer or primary-document corroboration; earlier sources retained; maintainer review pending",
       "humanReviewed": false
     }
   },
@@ -3162,5 +3170,627 @@
       "reviewer": "Copilot-assisted full original text and explicit native publication metadata reading; maintainer review pending",
       "humanReviewed": false
     }
+  },
+  {
+    "id": "letitia-james-dec5-organizer-confirmed-rally",
+    "personId": "letitia-james",
+    "date": "2026-12-05",
+    "dateBasis": "new-york",
+    "dateNote": "The organizer's December 10 acknowledgment explicitly refers to the previous Saturday's already-established December 5 event. That publication is not an arrival or speaking clock. The common occurrence report does not imply it independently names every participant.",
+    "kind": "action",
+    "publicStatement": false,
+    "actions": [
+      "rally"
+    ],
+    "title": "Named by the organizer among memorial-march participants",
+    "summary": "Organizer Zhuang explicitly names Letitia James among the officials who showed up and stood in solidarity at the December 5 memorial rally and march. This establishes attributed participation, not a podium speech or authorship of her later acknowledgment.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec10-zhuang-organizer-thanks",
+      "update-dec8-aabany-rally-report"
+    ],
+    "originalUrl": "https://x.com/susanzhuangnyc/status/2130921737562800179",
+    "review": {
+      "checkedOn": "2026-12-11",
+      "reviewer": "Copilot-assisted named-source, certified-election and original-document review; maintainer review pending",
+      "humanReviewed": false
+    },
+    "sharedEvidenceId": "liang-dec5-brooklyn-march-new-actor-mappings"
+  },
+  {
+    "id": "brad-hoylman-sigal-dec5-organizer-confirmed-rally",
+    "personId": "brad-hoylman-sigal",
+    "date": "2026-12-05",
+    "dateBasis": "new-york",
+    "dateNote": "The organizer's December 10 acknowledgment explicitly refers to the previous Saturday's already-established December 5 event. That publication is not an arrival or speaking clock. The common occurrence report does not imply it independently names every participant.",
+    "kind": "action",
+    "publicStatement": false,
+    "actions": [
+      "rally"
+    ],
+    "title": "Named by the organizer among memorial-march participants",
+    "summary": "Organizer Zhuang explicitly names Brad Hoylman-Sigal among the officials who showed up and stood in solidarity at the December 5 memorial rally and march. This establishes attributed participation, not a podium speech or authorship of her later acknowledgment.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec10-zhuang-organizer-thanks",
+      "update-dec8-aabany-rally-report"
+    ],
+    "originalUrl": "https://x.com/susanzhuangnyc/status/2130921737562800179",
+    "review": {
+      "checkedOn": "2026-12-11",
+      "reviewer": "Copilot-assisted named-source, certified-election and original-document review; maintainer review pending",
+      "humanReviewed": false
+    },
+    "sharedEvidenceId": "liang-dec5-brooklyn-march-new-actor-mappings"
+  },
+  {
+    "id": "marcela-mitaynes-dec5-organizer-confirmed-rally",
+    "personId": "marcela-mitaynes",
+    "date": "2026-12-05",
+    "dateBasis": "new-york",
+    "dateNote": "The organizer's December 10 acknowledgment explicitly refers to the previous Saturday's already-established December 5 event. That publication is not an arrival or speaking clock. The common occurrence report does not imply it independently names every participant.",
+    "kind": "action",
+    "publicStatement": false,
+    "actions": [
+      "rally"
+    ],
+    "title": "Named by the organizer among memorial-march participants",
+    "summary": "Organizer Zhuang explicitly names Marcela Mitaynes among the officials who showed up and stood in solidarity at the December 5 memorial rally and march. This establishes attributed participation, not a podium speech or authorship of her later acknowledgment.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec10-zhuang-organizer-thanks",
+      "update-dec8-aabany-rally-report"
+    ],
+    "originalUrl": "https://x.com/susanzhuangnyc/status/2130921737562800179",
+    "review": {
+      "checkedOn": "2026-12-11",
+      "reviewer": "Copilot-assisted named-source, certified-election and original-document review; maintainer review pending",
+      "humanReviewed": false
+    },
+    "sharedEvidenceId": "liang-dec5-brooklyn-march-new-actor-mappings"
+  },
+  {
+    "id": "brian-romero-dec5-organizer-confirmed-rally",
+    "personId": "brian-romero",
+    "date": "2026-12-05",
+    "dateBasis": "new-york",
+    "dateNote": "The organizer's December 10 acknowledgment explicitly refers to the previous Saturday's already-established December 5 event. That publication is not an arrival or speaking clock. The common occurrence report does not imply it independently names every participant.",
+    "kind": "action",
+    "publicStatement": false,
+    "actions": [
+      "rally"
+    ],
+    "title": "Named by the organizer among memorial-march participants",
+    "summary": "Organizer Zhuang explicitly names Brian Romero among the officials who showed up and stood in solidarity at the December 5 memorial rally and march. This establishes attributed participation, not a podium speech or authorship of her later acknowledgment.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec10-zhuang-organizer-thanks",
+      "update-dec8-aabany-rally-report"
+    ],
+    "originalUrl": "https://x.com/susanzhuangnyc/status/2130921737562800179",
+    "review": {
+      "checkedOn": "2026-12-11",
+      "reviewer": "Copilot-assisted named-source, certified-election and original-document review; maintainer review pending",
+      "humanReviewed": false
+    },
+    "sharedEvidenceId": "liang-dec5-brooklyn-march-new-actor-mappings"
+  },
+  {
+    "id": "patrick-martinez-dec5-organizer-confirmed-rally",
+    "personId": "patrick-martinez",
+    "date": "2026-12-05",
+    "dateBasis": "new-york",
+    "dateNote": "The organizer's December 10 acknowledgment explicitly refers to the previous Saturday's already-established December 5 event. That publication is not an arrival or speaking clock. The common occurrence report does not imply it independently names every participant.",
+    "kind": "action",
+    "publicStatement": false,
+    "actions": [
+      "rally"
+    ],
+    "title": "Named by the organizer among memorial-march participants",
+    "summary": "Organizer Zhuang explicitly names Patrick Martinez among the officials who showed up and stood in solidarity at the December 5 memorial rally and march. This establishes attributed participation, not a podium speech or authorship of her later acknowledgment.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec10-zhuang-organizer-thanks",
+      "update-dec8-aabany-rally-report"
+    ],
+    "originalUrl": "https://x.com/susanzhuangnyc/status/2130921737562800179",
+    "review": {
+      "checkedOn": "2026-12-11",
+      "reviewer": "Copilot-assisted named-source, certified-election and original-document review; maintainer review pending",
+      "humanReviewed": false
+    },
+    "sharedEvidenceId": "liang-dec5-brooklyn-march-new-actor-mappings"
+  },
+  {
+    "id": "joyce-xie-dec5-rally-organizing",
+    "personId": "joyce-xiaoqiong-xie",
+    "date": "2026-12-05",
+    "dateBasis": "new-york",
+    "dateNote": "The organizer's December 10 acknowledgment explicitly refers to the previous Saturday's already-established December 5 event. That publication is not an arrival or speaking clock. The common occurrence report does not imply it independently names every participant.",
+    "kind": "action",
+    "publicStatement": false,
+    "actions": [
+      "rally"
+    ],
+    "title": "Co-organized and participated in the memorial march",
+    "summary": "World Journal identifies Xie as a co-organizer of the December 5 memorial march, and the organizer's later account also names her as a participant. Her Assembly role is member-elect, and no speech is inferred.",
+    "evidence": "reported",
+    "sourceIds": [
+      "worldjournal-rally-dec6",
+      "dec10-zhuang-organizer-thanks",
+      "update-dec8-aabany-rally-report"
+    ],
+    "originalUrl": "https://x.com/susanzhuangnyc/status/2130921737562800179",
+    "review": {
+      "checkedOn": "2026-12-11",
+      "reviewer": "Copilot-assisted named-source, certified-election and original-document review; maintainer review pending",
+      "humanReviewed": false
+    },
+    "sharedEvidenceId": "liang-dec5-brooklyn-march-new-actor-mappings"
+  },
+  {
+    "id": "selvena-brooks-powers-dec5-organizer-confirmed-rally",
+    "personId": "selvena-brooks-powers",
+    "date": "2026-12-05",
+    "dateBasis": "new-york",
+    "dateNote": "The organizer's December 10 acknowledgment explicitly refers to the previous Saturday's already-established December 5 event. That publication is not an arrival or speaking clock. The common occurrence report does not imply it independently names every participant.",
+    "kind": "action",
+    "publicStatement": false,
+    "actions": [
+      "rally"
+    ],
+    "title": "Named by the organizer among memorial-march participants",
+    "summary": "Organizer Zhuang explicitly names Selvena N. Brooks-Powers among the officials who showed up and stood in solidarity at the December 5 memorial rally and march. This establishes attributed participation, not a podium speech or authorship of her later acknowledgment.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec10-zhuang-organizer-thanks",
+      "update-dec8-aabany-rally-report"
+    ],
+    "originalUrl": "https://x.com/susanzhuangnyc/status/2130921737562800179",
+    "review": {
+      "checkedOn": "2026-12-11",
+      "reviewer": "Copilot-assisted named-source, certified-election and original-document review; maintainer review pending",
+      "humanReviewed": false
+    },
+    "sharedEvidenceId": "liang-dec5-brooklyn-march-new-actor-mappings"
+  },
+  {
+    "id": "rita-joseph-dec5-organizer-confirmed-rally",
+    "personId": "rita-joseph",
+    "date": "2026-12-05",
+    "dateBasis": "new-york",
+    "dateNote": "The organizer's December 10 acknowledgment explicitly refers to the previous Saturday's already-established December 5 event. That publication is not an arrival or speaking clock. The common occurrence report does not imply it independently names every participant.",
+    "kind": "action",
+    "publicStatement": false,
+    "actions": [
+      "rally"
+    ],
+    "title": "Named by the organizer among memorial-march participants",
+    "summary": "Organizer Zhuang explicitly names Rita C. Joseph among the officials who showed up and stood in solidarity at the December 5 memorial rally and march. This establishes attributed participation, not a podium speech or authorship of her later acknowledgment.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec10-zhuang-organizer-thanks",
+      "update-dec8-aabany-rally-report"
+    ],
+    "originalUrl": "https://x.com/susanzhuangnyc/status/2130921737562800179",
+    "review": {
+      "checkedOn": "2026-12-11",
+      "reviewer": "Copilot-assisted named-source, certified-election and original-document review; maintainer review pending",
+      "humanReviewed": false
+    },
+    "sharedEvidenceId": "liang-dec5-brooklyn-march-new-actor-mappings"
+  },
+  {
+    "id": "linda-lee-dec5-organizer-confirmed-rally",
+    "personId": "linda-lee",
+    "date": "2026-12-05",
+    "dateBasis": "new-york",
+    "dateNote": "The organizer's December 10 acknowledgment explicitly refers to the previous Saturday's already-established December 5 event. That publication is not an arrival or speaking clock. The common occurrence report does not imply it independently names every participant.",
+    "kind": "action",
+    "publicStatement": false,
+    "actions": [
+      "rally"
+    ],
+    "title": "Named by the organizer among memorial-march participants",
+    "summary": "Organizer Zhuang explicitly names Linda Lee among the officials who showed up and stood in solidarity at the December 5 memorial rally and march. This establishes attributed participation, not a podium speech or authorship of her later acknowledgment.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec10-zhuang-organizer-thanks",
+      "update-dec8-aabany-rally-report"
+    ],
+    "originalUrl": "https://x.com/susanzhuangnyc/status/2130921737562800179",
+    "review": {
+      "checkedOn": "2026-12-11",
+      "reviewer": "Copilot-assisted named-source, certified-election and original-document review; maintainer review pending",
+      "humanReviewed": false
+    },
+    "sharedEvidenceId": "liang-dec5-brooklyn-march-new-actor-mappings"
+  },
+  {
+    "id": "christopher-marte-dec5-organizer-confirmed-rally",
+    "personId": "christopher-marte",
+    "date": "2026-12-05",
+    "dateBasis": "new-york",
+    "dateNote": "The organizer's December 10 acknowledgment explicitly refers to the previous Saturday's already-established December 5 event. That publication is not an arrival or speaking clock. The common occurrence report does not imply it independently names every participant.",
+    "kind": "action",
+    "publicStatement": false,
+    "actions": [
+      "rally"
+    ],
+    "title": "Named by the organizer among memorial-march participants",
+    "summary": "Organizer Zhuang explicitly names Christopher Marte among the officials who showed up and stood in solidarity at the December 5 memorial rally and march. This establishes attributed participation, not a podium speech or authorship of her later acknowledgment.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec10-zhuang-organizer-thanks",
+      "update-dec8-aabany-rally-report"
+    ],
+    "originalUrl": "https://x.com/susanzhuangnyc/status/2130921737562800179",
+    "review": {
+      "checkedOn": "2026-12-11",
+      "reviewer": "Copilot-assisted named-source, certified-election and original-document review; maintainer review pending",
+      "humanReviewed": false
+    },
+    "sharedEvidenceId": "liang-dec5-brooklyn-march-new-actor-mappings"
+  },
+  {
+    "id": "sandra-ung-dec5-organizer-confirmed-rally",
+    "personId": "sandra-ung",
+    "date": "2026-12-05",
+    "dateBasis": "new-york",
+    "dateNote": "The organizer's December 10 acknowledgment explicitly refers to the previous Saturday's already-established December 5 event. That publication is not an arrival or speaking clock. The common occurrence report does not imply it independently names every participant.",
+    "kind": "action",
+    "publicStatement": false,
+    "actions": [
+      "rally"
+    ],
+    "title": "Named by the organizer among memorial-march participants",
+    "summary": "Organizer Zhuang explicitly names Sandra Ung among the officials who showed up and stood in solidarity at the December 5 memorial rally and march. This establishes attributed participation, not a podium speech or authorship of her later acknowledgment.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec10-zhuang-organizer-thanks",
+      "update-dec8-aabany-rally-report"
+    ],
+    "originalUrl": "https://x.com/susanzhuangnyc/status/2130921737562800179",
+    "review": {
+      "checkedOn": "2026-12-11",
+      "reviewer": "Copilot-assisted named-source, certified-election and original-document review; maintainer review pending",
+      "humanReviewed": false
+    },
+    "sharedEvidenceId": "liang-dec5-brooklyn-march-new-actor-mappings"
+  },
+  {
+    "id": "carl-wilson-dec5-organizer-confirmed-rally",
+    "personId": "carl-wilson",
+    "date": "2026-12-05",
+    "dateBasis": "new-york",
+    "dateNote": "The organizer's December 10 acknowledgment explicitly refers to the previous Saturday's already-established December 5 event. That publication is not an arrival or speaking clock. The common occurrence report does not imply it independently names every participant.",
+    "kind": "action",
+    "publicStatement": false,
+    "actions": [
+      "rally"
+    ],
+    "title": "Named by the organizer among memorial-march participants",
+    "summary": "Organizer Zhuang explicitly names Carl Wilson among the officials who showed up and stood in solidarity at the December 5 memorial rally and march. This establishes attributed participation, not a podium speech or authorship of her later acknowledgment.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec10-zhuang-organizer-thanks",
+      "update-dec8-aabany-rally-report"
+    ],
+    "originalUrl": "https://x.com/susanzhuangnyc/status/2130921737562800179",
+    "review": {
+      "checkedOn": "2026-12-11",
+      "reviewer": "Copilot-assisted named-source, certified-election and original-document review; maintainer review pending",
+      "humanReviewed": false
+    },
+    "sharedEvidenceId": "liang-dec5-brooklyn-march-new-actor-mappings"
+  },
+  {
+    "id": "julie-won-dec5-organizer-confirmed-rally",
+    "personId": "julie-won",
+    "date": "2026-12-05",
+    "dateBasis": "new-york",
+    "dateNote": "The organizer's December 10 acknowledgment explicitly refers to the previous Saturday's already-established December 5 event. That publication is not an arrival or speaking clock. The common occurrence report does not imply it independently names every participant.",
+    "kind": "action",
+    "publicStatement": false,
+    "actions": [
+      "rally"
+    ],
+    "title": "Named by the organizer among memorial-march participants",
+    "summary": "Organizer Zhuang explicitly names Julie Won among the officials who showed up and stood in solidarity at the December 5 memorial rally and march. This establishes attributed participation, not a podium speech or authorship of her later acknowledgment.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec10-zhuang-organizer-thanks",
+      "update-dec8-aabany-rally-report"
+    ],
+    "originalUrl": "https://x.com/susanzhuangnyc/status/2130921737562800179",
+    "review": {
+      "checkedOn": "2026-12-11",
+      "reviewer": "Copilot-assisted named-source, certified-election and original-document review; maintainer review pending",
+      "humanReviewed": false
+    },
+    "sharedEvidenceId": "liang-dec5-brooklyn-march-new-actor-mappings"
+  },
+  {
+    "id": "mccreight-dec5-march",
+    "personId": "chris-mccreight",
+    "date": "2026-12-05",
+    "dateBasis": "new-york",
+    "dateNote": "The original post says he marched that day, corroborated by the December 5 event reporting. Exact participation time is unknown. The common occurrence report establishes the same rally; his own post supports individual participation and words.",
+    "kind": "action",
+    "publicStatement": true,
+    "actions": [
+      "rally",
+      "statement",
+      "accountability"
+    ],
+    "title": "Documented marching and called for justice in his own post",
+    "summary": "McCreight said he marched across the Brooklyn Bridge calling for justice for Liang and affirmed Asian Americans' right to feel safe. His certified incoming Assembly role does not replace the incumbent before handover.",
+    "evidence": "primary",
+    "sourceIds": [
+      "mccreight-x-march-dec5",
+      "update-dec8-aabany-rally-report",
+      "nexstar-accountability-dec5"
+    ],
+    "originalUrl": "https://x.com/chrismccreight/status/2129325713299841211",
+    "review": {
+      "checkedOn": "2026-12-11",
+      "reviewer": "Copilot-assisted named-source, certified-election and original-document review; maintainer review pending",
+      "humanReviewed": false
+    },
+    "sharedEvidenceId": "liang-dec5-brooklyn-march-new-actor-mappings"
+  },
+  {
+    "id": "zhuang-dec8-joint-safety-statement",
+    "personId": "susan-zhuang",
+    "date": "2026-12-08",
+    "dateBasis": "new-york",
+    "occurredAt": "2026-12-08T20:24:50.000Z",
+    "timeZone": "America/New_York",
+    "dateNote": "Explicit native publication metadata dates this one three-coauthor document to December 8 at 20:24:50 UTC, or 3:24:50 PM New York. It is one source-publication instant, not three oral-speaking times.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "policy",
+      "accountability"
+    ],
+    "sharedStatementId": "zhuang-he-xie-dec8-joint-safety-statement",
+    "title": "Coauthored a call for lasting safety and accountability measures",
+    "summary": "Co-issued one joint written statement welcoming announced deployments while requesting lasting staffing, legal reforms, accountability and community resources. The statement is not completed hiring, enacted legislation or an individual oral speech.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec10-zhuang-he-xie-joint-original"
+    ],
+    "originalUrl": "https://x.com/susanzhuangnyc/status/2130398216885612579",
+    "review": {
+      "checkedOn": "2026-12-11",
+      "reviewer": "Copilot-assisted named-source, certified-election and original-document review; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "larry-he-dec8-joint-safety-statement",
+    "personId": "larry-he",
+    "date": "2026-12-08",
+    "dateBasis": "new-york",
+    "occurredAt": "2026-12-08T20:24:50.000Z",
+    "timeZone": "America/New_York",
+    "dateNote": "Explicit native publication metadata dates this one three-coauthor document to December 8 at 20:24:50 UTC, or 3:24:50 PM New York. It is one source-publication instant, not three oral-speaking times.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "policy",
+      "accountability"
+    ],
+    "sharedStatementId": "zhuang-he-xie-dec8-joint-safety-statement",
+    "title": "Coauthored a call for lasting safety and accountability measures",
+    "summary": "Co-issued one joint written statement welcoming announced deployments while requesting lasting staffing, legal reforms, accountability and community resources. The statement is not completed hiring, enacted legislation or an individual oral speech.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec10-zhuang-he-xie-joint-original"
+    ],
+    "originalUrl": "https://x.com/susanzhuangnyc/status/2130398216885612579",
+    "review": {
+      "checkedOn": "2026-12-11",
+      "reviewer": "Copilot-assisted named-source, certified-election and original-document review; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "joyce-xie-dec8-joint-safety-statement",
+    "personId": "joyce-xiaoqiong-xie",
+    "date": "2026-12-08",
+    "dateBasis": "new-york",
+    "occurredAt": "2026-12-08T20:24:50.000Z",
+    "timeZone": "America/New_York",
+    "dateNote": "Explicit native publication metadata dates this one three-coauthor document to December 8 at 20:24:50 UTC, or 3:24:50 PM New York. It is one source-publication instant, not three oral-speaking times.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "policy",
+      "accountability"
+    ],
+    "sharedStatementId": "zhuang-he-xie-dec8-joint-safety-statement",
+    "title": "Coauthored a call for lasting safety and accountability measures",
+    "summary": "Co-issued one joint written statement welcoming announced deployments while requesting lasting staffing, legal reforms, accountability and community resources. The statement is not completed hiring, enacted legislation or an individual oral speech.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec10-zhuang-he-xie-joint-original"
+    ],
+    "originalUrl": "https://x.com/susanzhuangnyc/status/2130398216885612579",
+    "review": {
+      "checkedOn": "2026-12-11",
+      "reviewer": "Copilot-assisted named-source, certified-election and original-document review; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "bilal-mahmood-dec5-sf-liang-vigil",
+    "personId": "bilal-mahmood",
+    "date": "2026-12-05",
+    "dateBasis": "new-york",
+    "dateNote": "The report expressly describes Saturday evening's December 5 vigil and was already updated by December 6 at 04:26 UTC, or December 5 at 11:26 PM New York. The update clock is not an individual speech time.",
+    "kind": "action",
+    "publicStatement": true,
+    "actions": [
+      "rally",
+      "statement"
+    ],
+    "title": "Spoke at the SanFrancisco vigil and characterized the case as anti-Asian hate",
+    "summary": "The Chronicle names Mahmood as a speaker at the December 5 City Hall vigil and quotes his characterization of the attack as a hate crime. That characterization is his attributed view, not a verified motive or finding of guilt.",
+    "evidence": "reported",
+    "sourceIds": [
+      "dec10-sf-dec5-vigil-specific-report"
+    ],
+    "originalUrl": "https://www.sfchronicle.com/sf/article/san-francisco-mourns-nyc-subway-attack-victim-22566564.php",
+    "additionalEvidenceUrls": [
+      "https://www.yahoo.com/news/us/articles/retraumatizing-san-francisco-honors-nyc-042642896.html"
+    ],
+    "review": {
+      "checkedOn": "2026-12-11",
+      "reviewer": "Copilot-assisted named-source, certified-election and original-document review; maintainer review pending",
+      "humanReviewed": false
+    },
+    "sharedEvidenceId": "sf-dec5-liang-cityhall-vigil"
+  },
+  {
+    "id": "chyanne-chen-dec5-sf-liang-vigil",
+    "personId": "chyanne-chen",
+    "date": "2026-12-05",
+    "dateBasis": "new-york",
+    "dateNote": "The report expressly describes Saturday evening's December 5 vigil and was already updated by December 6 at 04:26 UTC, or December 5 at 11:26 PM New York. The update clock is not an individual speech time.",
+    "kind": "action",
+    "publicStatement": true,
+    "actions": [
+      "rally",
+      "statement"
+    ],
+    "title": "Spoke at the SanFrancisco memorial vigil",
+    "summary": "The Chronicle describes Chen speaking in Cantonese and English at the December 5 Liang vigil and discussing the call for action. This earlier occurrence supplements her later December 8 Board remarks.",
+    "evidence": "reported",
+    "sourceIds": [
+      "dec10-sf-dec5-vigil-specific-report"
+    ],
+    "originalUrl": "https://www.sfchronicle.com/sf/article/san-francisco-mourns-nyc-subway-attack-victim-22566564.php",
+    "additionalEvidenceUrls": [
+      "https://www.yahoo.com/news/us/articles/retraumatizing-san-francisco-honors-nyc-042642896.html"
+    ],
+    "review": {
+      "checkedOn": "2026-12-11",
+      "reviewer": "Copilot-assisted named-source, certified-election and original-document review; maintainer review pending",
+      "humanReviewed": false
+    },
+    "sharedEvidenceId": "sf-dec5-liang-cityhall-vigil"
+  },
+  {
+    "id": "scott-wiener-dec5-sf-liang-vigil",
+    "personId": "scott-wiener",
+    "date": "2026-12-05",
+    "dateBasis": "new-york",
+    "dateNote": "The report expressly describes Saturday evening's December 5 vigil and was already updated by December 6 at 04:26 UTC, or December 5 at 11:26 PM New York. The update clock is not an individual speech time.",
+    "kind": "action",
+    "publicStatement": true,
+    "actions": [
+      "rally",
+      "statement"
+    ],
+    "title": "Expressed support while speaking at the SanFrancisco vigil",
+    "summary": "The Chronicle names Wiener as a December 5 vigil speaker and quotes his pledge to stand with the community in addressing violence. His current state-Senate and incoming House roles remain distinct.",
+    "evidence": "reported",
+    "sourceIds": [
+      "dec10-sf-dec5-vigil-specific-report"
+    ],
+    "originalUrl": "https://www.sfchronicle.com/sf/article/san-francisco-mourns-nyc-subway-attack-victim-22566564.php",
+    "additionalEvidenceUrls": [
+      "https://www.yahoo.com/news/us/articles/retraumatizing-san-francisco-honors-nyc-042642896.html"
+    ],
+    "review": {
+      "checkedOn": "2026-12-11",
+      "reviewer": "Copilot-assisted named-source, certified-election and original-document review; maintainer review pending",
+      "humanReviewed": false
+    },
+    "sharedEvidenceId": "sf-dec5-liang-cityhall-vigil"
+  },
+  {
+    "id": "trump-dec10-fbi-remarks-crime-compact",
+    "personId": "donald-trump",
+    "date": "2026-12-10",
+    "dateBasis": "new-york",
+    "dateNote": "The specific report dates the FBI National Academy appearance to December 10, and the official signed order is also dated December 10. Exact speech and signing clocks are not established.",
+    "kind": "action",
+    "publicStatement": true,
+    "actions": [
+      "official-action",
+      "statement",
+      "policy"
+    ],
+    "title": "Discussed Liang and signed a directive on proposed state crime reforms",
+    "summary": "Reporting places Trump's remarks about Liang at the December 10 FBI National Academy ceremony. The signed official order directs the Attorney General to develop model state legislation within 45 days and establish a federal-state crime compact. Signing is documented; New York enactment, a Liang case opening and completed implementation are not established, nor is the general order attributed exclusively to this case.",
+    "evidence": "reported",
+    "sourceIds": [
+      "dec10-trump-fbi-case-report",
+      "dec10-trump-signed-crime-compact"
+    ],
+    "originalUrl": "https://www.aljazeera.com/news/2026/12/10/trump-signs-new-us-crime-orders-after-fatal-beating-of-chinese-immigrant",
+    "additionalEvidenceUrls": [
+      "https://www.whitehouse.gov/presidential-actions/2026/12/establishing-the-national-compact-to-defeat-violent-crime/"
+    ],
+    "review": {
+      "checkedOn": "2026-12-11",
+      "reviewer": "Copilot-assisted named-source, certified-election and original-document review; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "michelle-wu-dec10-boston-remembrance-plan",
+    "personId": "michelle-wu",
+    "date": "2026-12-10",
+    "dateBasis": "source-date",
+    "dateNote": "December 10 dates the organizer's announcement of planned office involvement. The gathering is scheduled for December 12; exact announcement time, actual attendance and delivered remarks are not established.",
+    "kind": "commitment",
+    "publicStatement": false,
+    "actions": [
+      "other"
+    ],
+    "title": "Office named as an initiator of a forthcoming remembrance",
+    "summary": "The organizing committee names Mayor Wu's office as an initiator of the planned December 12 Boston Common remembrance and says Wu will attend. This is an organizer-reported future role, not direct government confirmation, a personal authored statement, completed attendance or delivered remarks.",
+    "evidence": "reported",
+    "sourceIds": [
+      "dec10-boston-dec12-organizer-announcement"
+    ],
+    "originalUrl": "https://necaa.net/2026/12/more-than-50-great-boston-organizations-and-public-offices-unite-for-national-jacky-liang-day-at-boston-common/",
+    "review": {
+      "checkedOn": "2026-12-11",
+      "reviewer": "Copilot-assisted named-source, certified-election and original-document review; maintainer review pending",
+      "humanReviewed": false
+    },
+    "sharedEvidenceId": "boston-dec12-liang-remembrance-announcement"
+  },
+  {
+    "id": "ed-flynn-dec10-boston-remembrance-plan",
+    "personId": "ed-flynn",
+    "date": "2026-12-10",
+    "dateBasis": "source-date",
+    "dateNote": "December 10 dates the organizer's announcement of planned office involvement. The gathering is scheduled for December 12; exact announcement time, actual attendance and delivered remarks are not established.",
+    "kind": "commitment",
+    "publicStatement": false,
+    "actions": [
+      "other"
+    ],
+    "title": "Office named as an initiator of a forthcoming remembrance",
+    "summary": "The organizing committee names Flynn's office as an initiator of the planned December 12 Boston Common remembrance. This is organizer-reported future office involvement, not completed attendance, a personal authored statement or delivered remarks.",
+    "evidence": "reported",
+    "sourceIds": [
+      "dec10-boston-dec12-organizer-announcement"
+    ],
+    "originalUrl": "https://necaa.net/2026/12/more-than-50-great-boston-organizations-and-public-offices-unite-for-national-jacky-liang-day-at-boston-common/",
+    "review": {
+      "checkedOn": "2026-12-11",
+      "reviewer": "Copilot-assisted named-source, certified-election and original-document review; maintainer review pending",
+      "humanReviewed": false
+    },
+    "sharedEvidenceId": "boston-dec12-liang-remembrance-announcement"
   }
 ]

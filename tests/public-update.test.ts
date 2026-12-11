@@ -109,12 +109,13 @@ describe("partial public update checkpoint", () => {
 
   it("keeps all Larry He followups, his earlier date and his existing distinct-speaker status", () => {
     const entries = eventsFor("larry-he", dataset.events);
-    expect(entries).toHaveLength(5);
+    expect(entries).toHaveLength(6);
     expect(entries.map((event) => event.date)).toEqual([
       "2026-12-01",
       "2026-12-01",
       "2026-12-05",
       "2026-12-05",
+      "2026-12-08",
       "2026-12-09",
     ]);
     const statement = eventById("larry-he-dec5-primary-statement");
@@ -231,12 +232,12 @@ describe("partial public update checkpoint", () => {
     expect(batch.responsePersonIds).not.toContain("tammy-duckworth");
     expect(dataset.meta.researchAsOf).toBe("2026-12-07");
     expect(summarize(dataset)).toMatchObject({
-      people: 81,
-      documented: 75,
-      events: 159,
-      researchIncomplete: 6,
+      people: 91,
+      documented: 86,
+      events: 182,
+      researchIncomplete: 5,
     });
-    expect(dataset.people).toHaveLength(95);
+    expect(dataset.people).toHaveLength(105);
   });
 });
 
@@ -283,17 +284,17 @@ describe("completed finite public update review", () => {
     expect(new Set(dataset.sources.map((source) => source.url)).size).toBe(
       dataset.sources.length,
     );
-    expect(dataset.people).toHaveLength(95);
+    expect(dataset.people).toHaveLength(105);
     expect(summarize(dataset)).toMatchObject({
-      people: 81,
-      documented: 75,
-      events: 159,
-      researchIncomplete: 6,
+      people: 91,
+      documented: 86,
+      events: 182,
+      researchIncomplete: 5,
     });
   });
 
   it.each([
-    ["susan-zhuang", "2026-12-03", "2026-11-30", -4, 12],
+    ["susan-zhuang", "2026-12-03", "2026-11-30", -4, 13],
     ["hakeem-jeffries", "2026-12-05", "2026-12-01", -3, 4],
     ["jumaane-williams", "2026-12-04", "2026-12-03", -1, 5],
   ])(
@@ -391,10 +392,12 @@ describe("completed finite public update review", () => {
       evidence: "reported",
       actions: ["rally", "statement"],
     });
-    expect(levine.sourceIds).toEqual([
-      "worldjournal-rally-dec6",
-      "update-dec8-levine-rally-recap",
-    ]);
+    expect(levine.sourceIds).toEqual(
+      expect.arrayContaining([
+        "worldjournal-rally-dec6",
+        "update-dec8-levine-rally-recap",
+      ]),
+    );
     expect(levine.occurredAt).toBeUndefined();
     expect(levine.summary).toContain("no podium speech");
     const withoutCaption = {
@@ -403,8 +406,8 @@ describe("completed finite public update review", () => {
         event.id === levine.id ? { ...event, publicStatement: false } : event,
       ),
     };
-    expect(statementCounts(dataset, emptyFilters).NY).toBe(40);
-    expect(statementCounts(withoutCaption, emptyFilters).NY).toBe(39);
+    expect(statementCounts(dataset, emptyFilters).NY).toBe(42);
+    expect(statementCounts(withoutCaption, emptyFilters).NY).toBe(41);
     expect(
       statementCounts(
         {
@@ -454,7 +457,11 @@ describe("completed finite public update review", () => {
       kind: "commitment",
       publicStatement: true,
     });
-    expect(eventsFor("michelle-wu", dataset.events)).toEqual([]);
+    expect(
+      eventsFor("michelle-wu", dataset.events).filter(
+        (event) => event.sharedEvidenceId === forum.id,
+      ),
+    ).toEqual([]);
   });
 
   it("keeps cross-publications and language versions on their original events without changing occurrence dates or Trump attribution", () => {
@@ -508,7 +515,7 @@ describe("completed finite public update review", () => {
     );
     expect(
       eventById("wong-reported-enforcement-statement-date-unresolved").date,
-    ).toBeNull();
+    ).toBe("2026-12-04");
     expect(eventById("wong-dec7-newsnation-caption").dateNote).toContain(
       "unreviewed full interview",
     );
