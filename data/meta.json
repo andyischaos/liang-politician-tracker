@@ -1,5 +1,41 @@
 {
   "schemaVersion": 1,
+  "responseCorrections": [
+    {
+      "id": "michelle-wu-personal-response-correction-2026-12-11",
+      "correctedOn": "2026-12-11",
+      "reason": "The organizer named Wu’s office as an initiator of a planned December 12 gathering and announced her future attendance. This does not establish a personal statement, verified attendance or completed personal action by Wu, so it is excluded from active response records. The announcement itself is not disputed. This is not a finding that she never responded.",
+      "event": {
+        "id": "michelle-wu-dec10-boston-remembrance-plan",
+        "personId": "michelle-wu",
+        "date": "2026-12-10",
+        "dateBasis": "source-date",
+        "dateNote": "December 10 dates the organizer's announcement of planned office involvement. The gathering is scheduled for December 12; exact announcement time, actual attendance and delivered remarks are not established.",
+        "kind": "commitment",
+        "publicStatement": false,
+        "actions": [
+          "other"
+        ],
+        "title": "Office named as an initiator of a forthcoming remembrance",
+        "summary": "The organizing committee names Mayor Wu's office as an initiator of the planned December 12 Boston Common remembrance and says Wu will attend. This is an organizer-reported future role, not direct government confirmation, a personal authored statement, completed attendance or delivered remarks.",
+        "evidence": "reported",
+        "sourceIds": [
+          "dec10-boston-dec12-organizer-announcement"
+        ],
+        "originalUrl": "https://necaa.net/2026/12/more-than-50-great-boston-organizations-and-public-offices-unite-for-national-jacky-liang-day-at-boston-common/",
+        "review": {
+          "checkedOn": "2026-12-11",
+          "reviewer": "Copilot-assisted named-source, certified-election and original-document review; maintainer review pending",
+          "humanReviewed": false
+        },
+        "sharedEvidenceId": "boston-dec12-liang-remembrance-announcement"
+      },
+      "supersededReviewIds": [
+        "dec10-checkpoint-4-michelle-wu-response-review",
+        "scan-dec10-full-michelle-wu"
+      ]
+    }
+  ],
   "biographyBatches": [
     {
       "id": "respondent-biography-2026-12-08-1",
@@ -1828,6 +1864,26 @@
         "scott-wiener"
       ],
       "note": "Final coherent v8 reconciliation adds no further people or timeline events beyond checkpoint four. All 87 initially retained profiles were rechecked, including 70 initially visible and 17 omitted IDs: 414 actual public machine requests and 87 individually executed case-news queries. Thirty-four initial profiles yielded new items or source upgrades; 53 retain access/media-limited outcomes, not negative silence findings. Eighteen later added profiles receive separately scoped positive-source reviews, not eighteen additional full multi-platform scans. The 105 final review rows preserve these different scopes and actual date precision; individual request clocks and returned ranges remain in the hashed session audit, without inventing exact per-person or common last-feed times. Research closed December 11 at 00:39:19 New York; artifact generation and later integration checks are not that clock. A separate bounded national tranche attempted twelve roles in nine states and four statewide office types, yielding zero additional verified case entries, not proof of silence or a national census. The discovery inventory's 943 named role rows/939 name-jurisdiction pairs include 800 unreviewed rows and are not imported as verified people or response reviews. The already-recorded Zhuang rally entry joins the same existing December 5 occurrence, with no second rally or invented speech. McCreight's existing native-source ID is upgraded after explicit publication-metadata verification; his march clock is not inferred. The Chronicle/Yahoo source retains its actual update-clock qualification and no unsupported first-publication date. All previous batches, positive-source checks, accepted records, historical holds, profile facts, optional markers and the one admitted Ted overlay remain history. Five unresolved evidence leads are not admitted; the two election-status holds are resolved without seating incoming officials early. Human review remains pending. Private moderation, credentials, production submissions and paid resources were not used."
+    },
+    {
+      "id": "michelle-wu-personal-response-correction-2026-12-11",
+      "stage": "partial-checkpoint",
+      "researchedOn": "2026-12-11",
+      "cutoff": "2026-12-11T07:21:13.831Z",
+      "packetSha256": "01afcbf48ae51e30c4a642642922ba69e108641926e84b5cbd37a5331b98c679",
+      "profileIds": [],
+      "eventIds": [],
+      "upgradedEventIds": [],
+      "sourceIds": [
+        "dec10-boston-dec12-organizer-announcement"
+      ],
+      "reviewIds": [
+        "michelle-wu-personal-response-review-2026-12-11"
+      ],
+      "responsePersonIds": [
+        "michelle-wu"
+      ],
+      "note": "User-directed qualification correction, not a new broad response scan. The existing organizer announcement names Wu's office and future attendance but does not establish her own words, verified attendance or completed personal action. The one earlier item is withdrawn from active response records and preserved verbatim in responseCorrections, with its source, shared-document history and two superseded positive-review IDs retained. Her profile, marker, office and ancestry stay unchanged. No absence or silence finding is made, and no other politician's response is removed."
     }
   ],
   "sharedStatements": [

@@ -130,7 +130,9 @@ export function filterPeople(
         officeMatch &&
         identityMatch &&
         (!filters.response ||
-          responseStatus(person.id, data) === filters.response)
+          (filters.response === "unrecorded"
+            ? !hasDocumentedResponse(person.id, data)
+            : responseStatus(person.id, data) === filters.response))
       );
     })
     .sort((a, b) => {

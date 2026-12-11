@@ -13332,5 +13332,29 @@
     "notes": "This is a positive-source addition, not a full-channel audit. Attendance alone does not establish speech; planned roles and future events remain future. Released public research holds reuse their historical person and reaction IDs.",
     "reviewer": "Copilot-assisted sourced positive discovery; maintainer review pending",
     "humanReviewed": false
+  },
+  {
+    "id": "michelle-wu-personal-response-review-2026-12-11",
+    "personId": "michelle-wu",
+    "checkedOn": "2026-12-11",
+    "checkedAt": "2026-12-11T07:21:13.831Z",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-10",
+    "scope": "Editorial re-evaluation of the existing December 10 organizer announcement only. Naming Wu's office and announcing future attendance do not establish a qualifying personal response. No new account-wide or broad case-news search was performed.",
+    "queries": [],
+    "discovery": "Reclassified the existing sourced item at the user's request; retained the complete earlier item and source as correction history rather than an active personal response.",
+    "checkedUrls": [
+      "https://necaa.net/2026/12/more-than-50-great-boston-organizations-and-public-offices-unite-for-national-jacky-liang-day-at-boston-common/"
+    ],
+    "outcome": "research-incomplete",
+    "sourceIds": [
+      "dec10-boston-dec12-organizer-announcement"
+    ],
+    "accessGaps": [
+      "The announcement supplies no personal statement, verified attendance or completed personal action by Wu. Other sources and full platform histories were not newly searched during this correction."
+    ],
+    "notes": "The organizer evidence is not alleged to be false. The specific office-only future-plan item no longer qualifies as Wu's personal response; earlier positive-review logs are retained as superseded history. No claim is made that she never responded.",
+    "reviewer": "Copilot-assisted editorial correction at the site owner's request; no new broad response search",
+    "humanReviewed": false
   }
 ]

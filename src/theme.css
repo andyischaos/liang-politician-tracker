@@ -342,7 +342,7 @@ p {
 .politician-panel {
   grid-area: people;
   display: grid;
-  grid-template-rows: 40px 38px 42px minmax(0, 1fr);
+  grid-template-rows: 40px 38px auto minmax(0, 1fr);
 }
 .panel-heading {
   display: flex;
@@ -659,20 +659,22 @@ input {
 }
 .directory-toggles {
   display: flex;
-  gap: 8px;
+  flex-wrap: wrap;
+  gap: 6px;
   align-items: center;
   padding: 4px 12px;
   border-bottom: 1px solid var(--line);
 }
 .directory-toggles button {
   min-height: 34px;
-  padding: 5px 11px;
+  padding: 5px 8px;
   border: 1px solid #a99a7c;
   border-radius: 3px;
   background: #f7f2e7;
   color: #28251f;
   font-size: 14px;
   font-weight: 600;
+  white-space: nowrap;
 }
 .directory-toggles button[aria-pressed="true"] {
   color: #ffe477;

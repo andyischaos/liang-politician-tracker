@@ -15,6 +15,38 @@ export function integrityErrors(data: Dataset): string[] {
   const people = unique("person", data.people);
   const sources = unique("source", data.sources);
   const events = unique("event", data.events);
+  const corrections = data.meta.responseCorrections ?? [];
+  unique("response correction", corrections);
+  const withdrawnEvents = corrections.map((correction) => correction.event);
+  const withdrawnIds = unique("withdrawn event", withdrawnEvents);
+  const retainedEvents = [...data.events, ...withdrawnEvents];
+  for (const correction of corrections) {
+    if (events.has(correction.event.id))
+      errors.push(`${correction.id}: withdrawn response is still active`);
+    const batch = data.meta.researchBatches?.find(
+      (batch) => batch.id === correction.id,
+    );
+    if (
+      !batch ||
+      batch.researchedOn !== correction.correctedOn ||
+      !batch.responsePersonIds?.includes(correction.event.personId)
+    )
+      errors.push(`${correction.id}: correction needs a matching review batch`);
+    if (correction.correctedOn < correction.event.review.checkedOn)
+      errors.push(`${correction.id}: correction predates the retained entry`);
+    for (const id of correction.supersededReviewIds) {
+      const review = data.reviews.find((review) => review.id === id);
+      if (
+        !review ||
+        review.personId !== correction.event.personId ||
+        review.outcome !== "response-found" ||
+        review.checkedOn > correction.correctedOn
+      )
+        errors.push(
+          `${correction.id}: invalid superseded response review ${id}`,
+        );
+    }
+  }
   unique("review", data.reviews);
   function refs(owner: string, ids: string[]) {
     for (const id of ids)
@@ -83,7 +115,7 @@ export function integrityErrors(data: Dataset): string[] {
         else extendCutoff(responseProfileCutoffs, id, batch.researchedOn);
       }
       for (const id of [...batch.eventIds, ...batch.upgradedEventIds]) {
-        const event = data.events.find((event) => event.id === id);
+        const event = retainedEvents.find((event) => event.id === id);
         if (!event || !scope.has(event.personId))
           errors.push(
             `${batch.id}: response entry outside its checked scope ${id}`,
@@ -131,7 +163,7 @@ export function integrityErrors(data: Dataset): string[] {
       if (!data.reviews.some((review) => review.id === id))
         errors.push(`${batch.id}: unknown review ${id}`);
     for (const id of [...batch.eventIds, ...batch.upgradedEventIds])
-      if (!events.has(id))
+      if (!events.has(id) && !withdrawnIds.has(id))
         errors.push(`${batch.id}: unknown integrated event ${id}`);
   }
   const sharedStatements = new Map(
@@ -151,7 +183,7 @@ export function integrityErrors(data: Dataset): string[] {
     for (const id of statement.signerPersonIds) {
       if (!people.has(id)) errors.push(`${statement.id}: unknown signer ${id}`);
       if (
-        data.events.filter(
+        retainedEvents.filter(
           (event) =>
             event.personId === id && event.sharedStatementId === statement.id,
         ).length !== 1
@@ -173,7 +205,7 @@ export function integrityErrors(data: Dataset): string[] {
       if (!people.has(id))
         errors.push(`${record.id}: unknown participant ${id}`);
       if (
-        data.events.filter(
+        retainedEvents.filter(
           (event) =>
             event.personId === id && event.sharedEvidenceId === record.id,
         ).length !== 1
@@ -235,7 +267,7 @@ export function integrityErrors(data: Dataset): string[] {
       }
     }
   }
-  for (const event of data.events) {
+  for (const event of retainedEvents) {
     if (!people.has(event.personId))
       errors.push(`${event.id}: unknown politician ${event.personId}`);
     refs(event.id, event.sourceIds);
@@ -297,7 +329,12 @@ export function integrityErrors(data: Dataset): string[] {
       errors.push(`${review.id}: invalid search window`);
     if (
       review.outcome === "response-found" &&
-      !data.events.some((event) => event.personId === review.personId)
+      !data.events.some((event) => event.personId === review.personId) &&
+      !corrections.some(
+        (correction) =>
+          correction.event.personId === review.personId &&
+          correction.supersededReviewIds.includes(review.id),
+      )
     ) {
       errors.push(
         `${review.id}: a found response needs a published evidence record`,

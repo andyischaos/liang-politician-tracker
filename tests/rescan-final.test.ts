@@ -190,8 +190,11 @@ describe("final coherent December 10 rescan", () => {
     });
   });
 
-  it("records the organizer-reported future Wu/Flynn office roles without claiming delivered speech or increasing the speaker map", () => {
-    const wu = event("michelle-wu-dec10-boston-remembrance-plan");
+  it("retains the withdrawn Wu office-plan history and Flynn's record without claiming speech or increasing the speaker map", () => {
+    const wu = dataset.meta.responseCorrections!.find(
+      (correction) =>
+        correction.event.id === "michelle-wu-dec10-boston-remembrance-plan",
+    )!.event;
     expect(wu).toMatchObject({
       kind: "commitment",
       date: "2026-12-10",
@@ -201,7 +204,8 @@ describe("final coherent December 10 rescan", () => {
     expect(wu.summary).toContain("organizer-reported future role");
     expect(wu.summary).toContain("not direct government confirmation");
     expect(wu.occurredAt).toBeUndefined();
-    expect(responseCardStatus("michelle-wu", dataset).responded).toBe(true);
+    expect(eventsFor("michelle-wu", dataset.events)).toEqual([]);
+    expect(responseCardStatus("michelle-wu", dataset).responded).toBe(false);
     expect(
       statementCounts(dataset, { ...emptyFilters, query: "Michelle Wu" }).MA ??
         0,

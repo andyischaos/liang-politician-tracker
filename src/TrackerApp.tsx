@@ -317,10 +317,25 @@ export default function TrackerApp() {
                 type="button"
                 aria-pressed={filters.response === "documented"}
                 onClick={() =>
-                  updateFilter("response", filters.response ? "" : "documented")
+                  updateFilter(
+                    "response",
+                    filters.response === "documented" ? "" : "documented",
+                  )
                 }
               >
                 Responded only
+              </button>
+              <button
+                type="button"
+                aria-pressed={filters.response === "unrecorded"}
+                onClick={() =>
+                  updateFilter(
+                    "response",
+                    filters.response === "unrecorded" ? "" : "unrecorded",
+                  )
+                }
+              >
+                No Response only
               </button>
             </div>
             <div className="politician-list" aria-label="Politician records">

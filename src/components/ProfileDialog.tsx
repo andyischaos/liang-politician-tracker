@@ -44,12 +44,16 @@ export function ProfileDialog({
 }: Props) {
   const dialog = useRef<HTMLDialogElement>(null);
   const events = eventsFor(person.id, data.events);
+  const corrections = (data.meta.responseCorrections ?? []).filter(
+    (correction) => correction.event.personId === person.id,
+  );
   const status = responseStatus(person.id, data);
   const search = latestSearch(person.id, data.reviews);
   const sourceIds = new Set([
     ...person.identity.sourceIds,
     ...person.offices.flatMap((office) => office.sourceIds),
     ...events.flatMap((event) => event.sourceIds),
+    ...corrections.flatMap((correction) => correction.event.sourceIds),
   ]);
   function close() {
     dialog.current?.close();
@@ -317,6 +321,36 @@ export function ProfileDialog({
           );
         })}
       </div>
+      {corrections.map((correction) => (
+        <details
+          className="event-provenance response-correction"
+          key={correction.id}
+        >
+          <summary>
+            <FileText size={13} /> Correction history
+          </summary>
+          <p>
+            {formatDate(correction.correctedOn)} · {correction.reason}
+          </p>
+          <div className="source-chips">
+            {correction.event.sourceIds.map((id) => {
+              const source = data.sources.find((source) => source.id === id);
+              return (
+                source && (
+                  <a
+                    key={id}
+                    href={source.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    {source.publisher} <ArrowUpRight size={12} />
+                  </a>
+                )
+              );
+            })}
+          </div>
+        </details>
+      ))}
       {status === "not-researched" && (
         <div className="empty-research">
           <CircleHelp size={26} />

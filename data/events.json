@@ -3744,31 +3744,6 @@
     }
   },
   {
-    "id": "michelle-wu-dec10-boston-remembrance-plan",
-    "personId": "michelle-wu",
-    "date": "2026-12-10",
-    "dateBasis": "source-date",
-    "dateNote": "December 10 dates the organizer's announcement of planned office involvement. The gathering is scheduled for December 12; exact announcement time, actual attendance and delivered remarks are not established.",
-    "kind": "commitment",
-    "publicStatement": false,
-    "actions": [
-      "other"
-    ],
-    "title": "Office named as an initiator of a forthcoming remembrance",
-    "summary": "The organizing committee names Mayor Wu's office as an initiator of the planned December 12 Boston Common remembrance and says Wu will attend. This is an organizer-reported future role, not direct government confirmation, a personal authored statement, completed attendance or delivered remarks.",
-    "evidence": "reported",
-    "sourceIds": [
-      "dec10-boston-dec12-organizer-announcement"
-    ],
-    "originalUrl": "https://necaa.net/2026/12/more-than-50-great-boston-organizations-and-public-offices-unite-for-national-jacky-liang-day-at-boston-common/",
-    "review": {
-      "checkedOn": "2026-12-11",
-      "reviewer": "Copilot-assisted named-source, certified-election and original-document review; maintainer review pending",
-      "humanReviewed": false
-    },
-    "sharedEvidenceId": "boston-dec12-liang-remembrance-announcement"
-  },
-  {
     "id": "ed-flynn-dec10-boston-remembrance-plan",
     "personId": "ed-flynn",
     "date": "2026-12-10",

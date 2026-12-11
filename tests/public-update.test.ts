@@ -233,9 +233,9 @@ describe("partial public update checkpoint", () => {
     expect(dataset.meta.researchAsOf).toBe("2026-12-07");
     expect(summarize(dataset)).toMatchObject({
       people: 91,
-      documented: 86,
-      events: 182,
-      researchIncomplete: 5,
+      documented: 85,
+      events: 181,
+      researchIncomplete: 6,
     });
     expect(dataset.people).toHaveLength(105);
   });
@@ -287,9 +287,9 @@ describe("completed finite public update review", () => {
     expect(dataset.people).toHaveLength(105);
     expect(summarize(dataset)).toMatchObject({
       people: 91,
-      documented: 86,
-      events: 182,
-      researchIncomplete: 5,
+      documented: 85,
+      events: 181,
+      researchIncomplete: 6,
     });
   });
 

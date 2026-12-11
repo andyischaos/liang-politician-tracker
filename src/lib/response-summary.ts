@@ -1,7 +1,7 @@
 import { responseActions } from "../../shared/response-actions";
 import type { ResponseAction } from "../../shared/response-actions";
 import type { Dataset, ResponseEvent } from "./schema";
-import { latestSearch } from "./tracker";
+import { hasDocumentedResponse, latestSearch } from "./tracker";
 
 const newYork = "America/New_York";
 const dateInNewYork = new Intl.DateTimeFormat("en-CA", {
@@ -143,11 +143,8 @@ export function responseCardStatus(
   personId: string,
   data: Pick<Dataset, "events" | "reviews">,
 ) {
-  const documented = data.events.filter(
-    (event) => event.personId === personId && event.sourceIds.length > 0,
-  );
-  const earliest = earliestDocumentedResponse(personId, documented);
-  if (documented.length)
+  const earliest = earliestDocumentedResponse(personId, data.events);
+  if (hasDocumentedResponse(personId, data))
     return {
       responded: true as const,
       label: "Responded",

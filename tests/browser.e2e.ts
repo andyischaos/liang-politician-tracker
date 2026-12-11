@@ -3,7 +3,11 @@ import AxeBuilder from "@axe-core/playwright";
 import { mkdir } from "node:fs/promises";
 import { readFileSync } from "node:fs";
 import { eventSchema, personSchema } from "../src/lib/schema";
-import { isInPublicDirectory } from "../src/lib/tracker";
+import {
+  hasAsianTag,
+  hasDocumentedResponse,
+  isInPublicDirectory,
+} from "../src/lib/tracker";
 import path from "node:path";
 const readData = (file: string): unknown =>
   JSON.parse(readFileSync(new URL(`../data/${file}`, import.meta.url), "utf8"));
@@ -24,6 +28,11 @@ const starterEvents = eventSchema.array().parse(
 const starterCount = starterPeople.filter((person) =>
   isInPublicDirectory(person, { events: starterEvents }),
 ).length;
+const starterUnrecorded = starterPeople.filter(
+  (person) =>
+    isInPublicDirectory(person, { events: starterEvents }) &&
+    !hasDocumentedResponse(person.id, { events: starterEvents }),
+);
 async function twoCardGeometry(page: Page) {
   const measured = await page.locator(".politician-panel").evaluate((panel) => {
     const box = (element: Element) => {
@@ -168,19 +177,34 @@ for (const viewport of [
         twoCompleteCards: true,
       }),
     );
-    for (const variant of ["asian", "responded", "both", "assembly"] as const) {
+    for (const variant of [
+      "asian",
+      "responded",
+      "both",
+      "unrecorded",
+      "asian-unrecorded",
+      "assembly",
+    ] as const) {
       const clear = page.getByRole("button", {
         name: "Clear filters",
         exact: true,
       });
       if (await clear.count()) await clear.click();
-      if (variant === "asian" || variant === "both")
+      if (
+        variant === "asian" ||
+        variant === "both" ||
+        variant === "asian-unrecorded"
+      )
         await page
           .getByRole("button", { name: "Asian only", exact: true })
           .click();
       if (variant === "responded" || variant === "both")
         await page
           .getByRole("button", { name: "Responded only", exact: true })
+          .click();
+      if (variant === "unrecorded" || variant === "asian-unrecorded")
+        await page
+          .getByRole("button", { name: "No Response only", exact: true })
           .click();
       if (variant === "assembly")
         await page.getByLabel("Search politicians or offices").fill("Assembly");
@@ -581,11 +605,11 @@ test("final New York evidence keeps unknown dates, precise local times and incom
     });
 });
 
-test("the two visible toggles combine independently, and whole cards open profiles with keyboard focus restored", async ({
+test("the visible toggles combine independently, and whole cards open profiles with keyboard focus restored", async ({
   page,
 }) => {
   await page.goto("./");
-  await expect(page.locator(".directory-toggles button")).toHaveCount(2);
+  await expect(page.locator(".directory-toggles button")).toHaveCount(3);
   expect(
     (await page.locator(".politician-row h3").allTextContents()).slice(0, 3),
   ).toEqual([
@@ -641,8 +665,8 @@ test("the two requested Wu profiles retain their markers with the current source
     {
       name: "Michelle Wu",
       office: "Mayor of Boston",
-      responded: true,
-      delay: "6 days after Liang’s death",
+      responded: false,
+      delay: "Research incomplete",
     },
   ]) {
     await search.fill(name);
@@ -672,6 +696,169 @@ test("the two requested Wu profiles retain their markers with the current source
     await page.keyboard.press("Escape");
   }
 });
+
+for (const width of [360, 390, 1280, 1440]) {
+  test(`No Response filter toggles, combines, resets and fits at ${width}px`, async ({
+    page,
+  }) => {
+    await page.setViewportSize({ width, height: width === 1280 ? 720 : 900 });
+    await page.route("http://127.0.0.1:8787/v1/public", (route) =>
+      route.fulfill({ json: { records: [], suppressedStarterIds: [] } }),
+    );
+    await page.goto("./");
+    const asian = page.getByRole("button", { name: "Asian only", exact: true });
+    const responded = page.getByRole("button", {
+      name: "Responded only",
+      exact: true,
+    });
+    const missing = page.getByRole("button", {
+      name: "No Response only",
+      exact: true,
+    });
+    const search = page.getByLabel("Search politicians or offices");
+    const count = page.locator("#list-title span");
+    const cards = page.locator(".politician-row");
+    await expect(count).toHaveText(String(starterCount));
+    for (const button of [asian, responded, missing]) {
+      await expect(button).toBeVisible();
+      await expect(button).toHaveAttribute("aria-pressed", "false");
+      const box = await button.boundingBox();
+      const controls = await page.locator(".directory-toggles").boundingBox();
+      expect(box!.x).toBeGreaterThanOrEqual(controls!.x);
+      expect(box!.x + box!.width).toBeLessThanOrEqual(
+        controls!.x + controls!.width,
+      );
+      expect(box!.y + box!.height).toBeLessThanOrEqual(
+        controls!.y + controls!.height,
+      );
+    }
+    if (width <= 760) {
+      await page
+        .getByRole("button", { name: "Next politicians", exact: true })
+        .click();
+      await expect(
+        page.getByRole("navigation", { name: "Politician list pages" }),
+      ).toContainText("Page 2");
+    }
+    await missing.focus();
+    await page.keyboard.press("Space");
+    await expect(missing).toHaveAttribute("aria-pressed", "true");
+    await expect(responded).toHaveAttribute("aria-pressed", "false");
+    await expect(count).toHaveText(String(starterUnrecorded.length));
+    await expect(cards.locator(".response-badge")).toHaveText(
+      Array(
+        Math.min(
+          starterUnrecorded.length,
+          width <= 760 ? 4 : starterUnrecorded.length,
+        ),
+      ).fill("No response recorded"),
+    );
+    await expect(cards.locator("time")).toHaveCount(0);
+    expect(
+      await page
+        .getByTestId("state-map")
+        .locator("path[data-statement-count]")
+        .evaluateAll((paths) =>
+          paths.every(
+            (path) => path.getAttribute("data-statement-count") === "0",
+          ),
+        ),
+    ).toBe(true);
+    if (width <= 760) {
+      await expect(
+        page.getByRole("navigation", { name: "Politician list pages" }),
+      ).toContainText("Page 1");
+      await page
+        .getByRole("button", { name: "Next politicians", exact: true })
+        .click();
+      await expect(
+        page.getByRole("navigation", { name: "Politician list pages" }),
+      ).toContainText("Page 2");
+    }
+    await responded.click();
+    await expect(responded).toHaveAttribute("aria-pressed", "true");
+    await expect(missing).toHaveAttribute("aria-pressed", "false");
+    await expect(count).toHaveText(
+      String(starterCount - starterUnrecorded.length),
+    );
+    if (width <= 760)
+      await expect(
+        page.getByRole("navigation", { name: "Politician list pages" }),
+      ).toContainText("Page 1");
+    await missing.click();
+    if (width <= 760)
+      await page
+        .getByRole("button", { name: "Next politicians", exact: true })
+        .click();
+    await asian.click();
+    await expect(asian).toHaveAttribute("aria-pressed", "true");
+    await expect(missing).toHaveAttribute("aria-pressed", "true");
+    await expect(count).toHaveText(
+      String(starterUnrecorded.filter(hasAsianTag).length),
+    );
+    if (width <= 760)
+      await expect(
+        page.getByRole("navigation", { name: "Politician list pages" }),
+      ).toContainText("Page 1");
+    await search.fill("Michelle Wu");
+    await expect(cards).toHaveCount(1);
+    await expect(cards.locator(".response-badge")).toHaveText(
+      "No response recorded",
+    );
+    await expect(cards.locator(".card-response-timing")).toHaveClass(
+      /timing-none/,
+    );
+    await expect(cards.locator(".card-action-summary > span")).toHaveCount(0);
+    await cards.locator("a.politician-card").focus();
+    await page.keyboard.press("Enter");
+    const dialog = page.getByRole("dialog");
+    await expect(dialog.locator(".timeline-entry")).toHaveCount(0);
+    await expect(dialog).toContainText("This is not a finding of silence");
+    await dialog.getByText("Correction history", { exact: true }).click();
+    await expect(dialog).toContainText(
+      "does not establish a personal statement",
+    );
+    await expect(dialog.locator(".response-correction a")).toHaveAttribute(
+      "href",
+      /necaa\.net/,
+    );
+    await page.keyboard.press("Escape");
+    await expect(cards.locator("a.politician-card")).toBeFocused();
+    await responded.click();
+    await expect(cards).toHaveCount(0);
+    await expect(asian).toHaveAttribute("aria-pressed", "true");
+    await expect(missing).toHaveAttribute("aria-pressed", "false");
+    await responded.click();
+    await expect(responded).toHaveAttribute("aria-pressed", "false");
+    await expect(cards).toHaveCount(1);
+    await missing.click();
+    await missing.click();
+    await expect(missing).toHaveAttribute("aria-pressed", "false");
+    await expect(cards).toHaveCount(1);
+    await missing.click();
+    await page.getByLabel("Choose a state or jurisdiction").selectOption("NY");
+    await expect(cards).toHaveCount(0);
+    await page
+      .getByRole("button", { name: "Clear filters", exact: true })
+      .click();
+    await expect(search).toHaveValue("");
+    await expect(page.getByLabel("Choose a state or jurisdiction")).toHaveValue(
+      "",
+    );
+    for (const button of [asian, responded, missing])
+      await expect(button).toHaveAttribute("aria-pressed", "false");
+    await expect(count).toHaveText(String(starterCount));
+    if (width <= 760)
+      await expect(
+        page.getByRole("navigation", { name: "Politician list pages" }),
+      ).toContainText("Page 1");
+    expect(
+      await page.evaluate(
+        () => document.documentElement.scrollWidth <= innerWidth,
+      ),
+    ).toBe(true);
+  });
+}
 
 for (const width of [390, 1280]) {
   for (const reducedMotion of ["no-preference", "reduce"] as const) {

@@ -207,6 +207,19 @@ export const metaSchema = z
     deathDate: isoDate,
     reviewNote: z.string().min(1),
     rosterNote: z.string().min(1),
+    responseCorrections: z
+      .array(
+        z
+          .object({
+            id,
+            correctedOn: isoDate,
+            reason: z.string().min(1),
+            event: eventSchema,
+            supersededReviewIds: z.array(id).min(1),
+          })
+          .strict(),
+      )
+      .optional(),
     biographyBatches: z
       .array(
         z

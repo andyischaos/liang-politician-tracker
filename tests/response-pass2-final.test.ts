@@ -308,9 +308,9 @@ describe("completed additional response-search batch", () => {
     expect(dataset.people).toHaveLength(105);
     expect(summarize(dataset)).toMatchObject({
       people: 91,
-      documented: 86,
-      events: 182,
-      researchIncomplete: 5,
+      documented: 85,
+      events: 181,
+      researchIncomplete: 6,
     });
     expect(statementCounts(dataset, emptyFilters)).toEqual({
       NY: 42,
@@ -340,7 +340,7 @@ describe("completed additional response-search batch", () => {
         },
         dataset,
       ),
-    ).toHaveLength(23);
+    ).toHaveLength(22);
     expect(
       hasAsianTag(dataset.people.find((person) => person.id === "chi-osse")!),
     ).toBe(false);
