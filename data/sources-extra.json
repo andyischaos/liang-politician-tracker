@@ -1825,5 +1825,84 @@
     "accessedOn": "2026-12-11",
     "note": "The full relevant report corroborates officials' Tuesday announcement of 100 additional daily NYPD officers and 35 additional Guard stations, while preserving contingent further training and uncertain duration. It does not create another deployment or prove all implementation details. Its separate March-date wording is not used to redate the established December 5 rally.",
     "publishedOn": "2026-12-10"
+  },
+  {
+    "id": "dec12-necaa-boston-actual-vigil",
+    "title": "Thousands gather on BostonCommon to honor Jacky Liang",
+    "publisher": "New England Chinese American Alliance, event organizer",
+    "url": "https://necaa.net/2026/12/thousands-gather-on-boston-common-to-honor-jacky-liang-and-call-for-justice-and-safety/",
+    "type": "reporting",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-13",
+    "note": "The complete organizer report was read. It carries a December 12 release header and December 13 web date, expressly describing the completed Saturday, December 12 vigil. It quotes Wu and Clark and names Flynn as attending. Exact individual arrival and speaking clocks are not established."
+  },
+  {
+    "id": "dec12-necaa-markey-written",
+    "title": "Written statement from Senator Ed Markey for National Jacky Liang Day",
+    "publisher": "New England Chinese American Alliance; message attributed to Senator Edward J. Markey",
+    "url": "https://necaa.net/2026/12/statement-from-u-s-senator-ed-markey/",
+    "type": "reporting",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-12",
+    "note": "The complete host-published message is explicitly dated December 12 for National Jacky Liang Day. It is attributed to Senator Markey, not independently verified as a Senate-owned original or personal attendance. Its explicit call for justice is distinct from enacted policy."
+  },
+  {
+    "id": "dec12-necaa-warren-written",
+    "title": "Written statement from Senator Elizabeth Warren for National Jacky Liang Day",
+    "publisher": "New England Chinese American Alliance; message attributed to Senator Elizabeth Warren",
+    "url": "https://necaa.net/2026/12/statement-from-u-s-senator-elizabeth-warren/",
+    "type": "reporting",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-12",
+    "note": "The complete host-published message is explicitly dated December 12 and attributed to Senator Warren. It calls for justice for Liang and also addresses the prior night's Milwaukee mosque shooting. One written document supports separate incident records, not personal attendance or an exact publication clock."
+  },
+  {
+    "id": "dec12-kprc-houston-rally",
+    "title": "Houston community gathers to demand justice for Brooklyn chef",
+    "publisher": "KPRC Click2Houston; Joy Addison",
+    "url": "https://www.click2houston.com/news/local/2026/12/13/houston-community-gathers-to-demand-justice-for-brooklyn-chef-killed-in-subway-attack/",
+    "type": "reporting",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-12",
+    "note": "The complete KPRC report describes Saturday's December 12 Houston rally and specifically quotes Mayor Whitmire requesting accountability. Its displayed December 12 10:12 PM publication has an unestablished display timezone and is not his speaking time. Attached media was not claimed fully viewed."
+  },
+  {
+    "id": "dec12-houston-current-mayor",
+    "title": "John Whitmire current Mayor of Houston",
+    "publisher": "City of Houston",
+    "url": "https://www.houstontx.gov/mayor/",
+    "type": "biography",
+    "accessedOn": "2026-12-13",
+    "note": "The current official City of Houston page expressly identifies John Whitmire as Mayor and describes the office's executive role. Only the current office and jurisdiction are copied."
+  },
+  {
+    "id": "dec12-aljazeera-nationwide-vigils",
+    "title": "Thousands rally across the US in honor of Jacky Liang",
+    "publisher": "Al Jazeera, AFP and AP",
+    "url": "https://www.aljazeera.com/news/2026/12/13/thousands-rally-across-us-in-honor-of-slain-chinese-immigrant-jacky-liang",
+    "type": "reporting",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-13",
+    "note": "The complete specific report was read and independently quotes Mayor Wu's personal Boston remarks at Saturday's December 12 remembrance. Publication on December 13 is not her speaking time. Other claims about offices, family travel or legal findings are not used for these event records."
+  },
+  {
+    "id": "dec12-milwaukee-police-release",
+    "title": "Milwaukee Police release on the December 11 Islamic Dawah Center shooting",
+    "publisher": "Milwaukee Police Department",
+    "url": "https://mkepdpio.org/wp-content/uploads/2026/12/Press-release-12.11.26-1.pdf",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-11",
+    "note": "The full one-page official release was read. It dates the incident to December 11 and says officers responded at approximately 1:18 PM CST. That is a police-response reference, not a verified first-shot time. The Index compares the whole December 11-through-cutoff window without estimating attack-start or elapsed hours."
+  },
+  {
+    "id": "dec12-milwaukee-katherine-clark-native",
+    "title": "Katherine Clark's personal commentary on the Milwaukee shooting",
+    "publisher": "Katherine Clark, public House leadership account",
+    "url": "https://x.com/WhipKClark/status/2131616027524178247",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-11",
+    "note": "The complete own caption, embedded AP case context and explicit native publication metadata were read. The AP item explicitly identifies the December 11 Milwaukee mosque shooting; its words are not attributed to Clark. Native publication is December 12 at 05:03:59 UTC, December 11 at 11:03:59 PM CST and December 12 at 12:03:59 AM EST. This is a post-publication clock, not the attack or first response anywhere. Attached video and earlier editions were not claimed fully reviewed; unrelated comments and graphic details are excluded."
   }
 ]

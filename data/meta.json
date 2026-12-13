@@ -1884,6 +1884,55 @@
         "michelle-wu"
       ],
       "note": "User-directed qualification correction, not a new broad response scan. The existing organizer announcement names Wu's office and future attendance but does not establish her own words, verified attendance or completed personal action. The one earlier item is withdrawn from active response records and preserved verbatim in responseCorrections, with its source, shared-document history and two superseded positive-review IDs retained. Her profile, marker, office and ancestry stay unchanged. No absence or silence finding is made, and no other politician's response is removed."
+    },
+    {
+      "id": "public-rescan-2026-12-12-checkpoint-1",
+      "stage": "partial-checkpoint",
+      "researchedOn": "2026-12-13",
+      "cutoff": "2026-12-13T06:09:49.274Z",
+      "packetSha256": "d0ad25eb1dec1e3b85da4a6b4a11cf266f7db828744bfd4701ef30eb1b20a88d",
+      "profileIds": [
+        "ed-markey",
+        "elizabeth-warren",
+        "john-whitmire"
+      ],
+      "eventIds": [
+        "michelle-wu-dec12-boston-liang-vigil",
+        "katherine-clark-dec12-boston-liang-vigil",
+        "ed-flynn-dec12-boston-liang-vigil",
+        "ed-markey-dec12-liang-written-statement",
+        "elizabeth-warren-dec12-liang-written-statement",
+        "john-whitmire-dec12-houston-liang-rally"
+      ],
+      "upgradedEventIds": [],
+      "sourceIds": [
+        "dec12-necaa-boston-actual-vigil",
+        "dec12-necaa-markey-written",
+        "dec12-necaa-warren-written",
+        "dec12-kprc-houston-rally",
+        "senate-2026",
+        "dec12-houston-current-mayor",
+        "dec12-aljazeera-nationwide-vigils",
+        "dec12-milwaukee-police-release",
+        "pass2-flynn-statement-reported-dec5"
+      ],
+      "reviewIds": [
+        "dec12-checkpoint-1-michelle-wu-response-review",
+        "dec12-checkpoint-1-katherine-clark-response-review",
+        "dec12-checkpoint-1-ed-flynn-response-review",
+        "dec12-checkpoint-1-ed-markey-response-review",
+        "dec12-checkpoint-1-elizabeth-warren-response-review",
+        "dec12-checkpoint-1-john-whitmire-response-review"
+      ],
+      "responsePersonIds": [
+        "michelle-wu",
+        "katherine-clark",
+        "ed-flynn",
+        "ed-markey",
+        "elizabeth-warren",
+        "john-whitmire"
+      ],
+      "note": "First selected December 12 rally checkpoint: six new Liang records and three current-office-verified profiles. Wu's new personal Boston attendance/remarks are distinct from the preserved withdrawn office-only future-plan item. Clark's later request adds an any-response content point without changing her older card date; Flynn's new attendance alone is not speech. Markey/Warren messages remain attributed host-published documents without inferred attendance or a primary Senate-owned original. Whitmire's Houston remarks are specifically reported; a singleton occurrence ID is not invented. The same Warren document supports one separate Milwaukee response and one Liang statement. The official incident date is December 11, with unknown first-shot clock; no 24-hour test uses the approximate police-response reference. Seven selected content reviews support provisional/verified score ingredients, not a blanket classification of all older statements. Baldwin's separate Milwaukee proposal remains held until clean current-role and paired-check projection is supplied; no orphan response or absence finding is imported. All old records, profile facts, markers, shared-history/corrections and the one Ted admission remain intact. The full known/prominent paired scan is continuing; human review remains pending and no private moderation was accessed."
     }
   ],
   "sharedStatements": [
@@ -2344,6 +2393,18 @@
         "ed-flynn"
       ],
       "note": "One December 10 organizer announcement for a future December 12 gathering. It expressly names the two offices as initiating offices and says Wu will attend; this is reported planned involvement, not direct government confirmation, completed attendance or either official's personal authored speech. Both records have publicStatement false and do not add public speakers."
+    },
+    {
+      "id": "boston-dec12-liang-vigil",
+      "kind": "occurrence",
+      "sourceId": "dec12-necaa-boston-actual-vigil",
+      "date": "2026-12-12",
+      "personIds": [
+        "michelle-wu",
+        "katherine-clark",
+        "ed-flynn"
+      ],
+      "note": "One completed December 12 Boston Common remembrance, with this named supported subset. Wu and Clark have specifically attributed remarks; Flynn's attendance alone is not speech. Written Markey/Warren messages are separate documents, not inferred physical attendance or additional rallies."
     }
   ]
 }

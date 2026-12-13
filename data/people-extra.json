@@ -1544,5 +1544,86 @@
     "aliases": [
       "Scott D. Wiener"
     ]
+  },
+  {
+    "id": "ed-markey",
+    "name": "Ed Markey",
+    "aliases": [
+      "Edward J. Markey",
+      "Edward Markey"
+    ],
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified",
+      "sourceIds": [],
+      "note": "Specific ancestry is not established by this response-focused review."
+    },
+    "offices": [
+      {
+        "title": "U.S. Senator · Massachusetts",
+        "region": "MA",
+        "level": "federal",
+        "status": "current",
+        "seniorRole": "congress",
+        "asOf": "2026-12-13",
+        "sourceIds": [
+          "senate-2026"
+        ],
+        "note": "The complete current U.S. Senate directory was rechecked and confirms this senator and represented state."
+      }
+    ],
+    "inclusion": "Elected official with directly sourced public response concerning Liang.",
+    "website": "https://www.markey.senate.gov/"
+  },
+  {
+    "id": "elizabeth-warren",
+    "name": "Elizabeth Warren",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified",
+      "sourceIds": [],
+      "note": "Specific ancestry is not established by this response-focused review."
+    },
+    "offices": [
+      {
+        "title": "U.S. Senator · Massachusetts",
+        "region": "MA",
+        "level": "federal",
+        "status": "current",
+        "seniorRole": "congress",
+        "asOf": "2026-12-13",
+        "sourceIds": [
+          "senate-2026"
+        ],
+        "note": "The complete current U.S. Senate directory was rechecked and confirms this senator and represented state."
+      }
+    ],
+    "inclusion": "Elected official with directly sourced public response concerning Liang.",
+    "website": "https://www.warren.senate.gov/"
+  },
+  {
+    "id": "john-whitmire",
+    "name": "John Whitmire",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified",
+      "sourceIds": [],
+      "note": "Specific ancestry is not established by this response-focused review."
+    },
+    "offices": [
+      {
+        "title": "Mayor of Houston",
+        "region": "TX",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-13",
+        "sourceIds": [
+          "dec12-houston-current-mayor"
+        ],
+        "note": "The current official City of Houston page identifies John Whitmire as Mayor."
+      }
+    ],
+    "inclusion": "Elected official with directly sourced public response concerning Liang.",
+    "website": "https://www.houstontx.gov/mayor/"
   }
 ]

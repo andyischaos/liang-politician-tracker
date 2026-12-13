@@ -1,0 +1,181 @@
+import { describe, expect, it } from "vitest";
+import { dataset } from "../src/lib/dataset";
+import { integrityErrors } from "../src/lib/integrity";
+import { calculateLiangIndex } from "../src/lib/liang-index";
+import {
+  earliestDocumentedResponse,
+  responseCardStatus,
+} from "../src/lib/response-summary";
+import { emptyFilters, eventsFor, statementCounts } from "../src/lib/tracker";
+
+const batch = dataset.meta.researchBatches!.find(
+  (batch) => batch.id === "public-rescan-2026-12-12-checkpoint-1",
+)!;
+const event = (id: string) => dataset.events.find((event) => event.id === id)!;
+const index = (personId: string) =>
+  calculateLiangIndex(personId, dataset, dataset.indexEvidence!.rules!);
+
+describe("first source-verified December 12 rally checkpoint", () => {
+  it("adds six distinct dated records and three current-office profiles without rescoping the earlier research or assigning markers", () => {
+    expect(integrityErrors(dataset)).toEqual([]);
+    expect(batch.stage).toBe("partial-checkpoint");
+    expect(batch.eventIds).toHaveLength(6);
+    expect(batch.profileIds).toEqual([
+      "ed-markey",
+      "elizabeth-warren",
+      "john-whitmire",
+    ]);
+    expect(batch.reviewIds).toHaveLength(6);
+    expect(batch.researchedOn).toBe("2026-12-13");
+    expect(dataset.meta.researchAsOf).toBe("2026-12-07");
+    for (const id of batch.eventIds) {
+      expect(dataset.events.filter((event) => event.id === id)).toHaveLength(1);
+      expect(event(id).date).toBe("2026-12-12");
+      expect(event(id).occurredAt).toBeUndefined();
+      expect(event(id).review.humanReviewed).toBe(false);
+    }
+    for (const id of batch.profileIds) {
+      const person = dataset.people.find((person) => person.id === id)!;
+      expect(person.identity.category).toBe("unverified");
+      expect(person.showAsianTag).toBeUndefined();
+      expect(person.offices[0].status).toBe("current");
+    }
+    expect(
+      dataset.sources.some(
+        (source) => source.id === "dec12-current-senate-directory",
+      ),
+    ).toBe(false);
+    expect(
+      dataset.people.find((person) => person.id === "ed-markey")!.offices[0]
+        .sourceIds,
+    ).toEqual(["senate-2026"]);
+  });
+
+  it("restores Wu only through new personal remarks while preserving the withdrawn office-only record and one shared Boston occurrence", () => {
+    const old = dataset.meta.responseCorrections!.find(
+      (correction) => correction.event.personId === "michelle-wu",
+    )!;
+    expect(dataset.events.some((event) => event.id === old.event.id)).toBe(
+      false,
+    );
+    const personal = event("michelle-wu-dec12-boston-liang-vigil");
+    expect(personal).toMatchObject({
+      kind: "action",
+      publicStatement: true,
+      evidence: "reported",
+    });
+    expect(personal.sourceIds).toEqual(
+      expect.arrayContaining([
+        "dec12-necaa-boston-actual-vigil",
+        "dec12-aljazeera-nationwide-vigils",
+      ]),
+    );
+    expect(responseCardStatus("michelle-wu", dataset).responded).toBe(true);
+    expect(
+      earliestDocumentedResponse("michelle-wu", dataset.events)!.date,
+    ).toBe("2026-12-12");
+    expect(index("michelle-wu")).toMatchObject({
+      score: 2,
+      provisional: true,
+      dimensions: { content: { points: 0 } },
+    });
+    const group = dataset.meta.sharedEvidence!.find(
+      (group) => group.id === "boston-dec12-liang-vigil",
+    )!;
+    expect(group.personIds).toEqual([
+      "michelle-wu",
+      "katherine-clark",
+      "ed-flynn",
+    ]);
+    expect(
+      dataset.events.filter((event) => event.sharedEvidenceId === group.id),
+    ).toHaveLength(3);
+    expect(event("ed-flynn-dec12-boston-liang-vigil").publicStatement).toBe(
+      false,
+    );
+  });
+
+  it("uses later explicit requests for one content point without moving Clark's or Flynn's older response dates", () => {
+    expect(
+      earliestDocumentedResponse("katherine-clark", dataset.events)!.date,
+    ).toBe("2026-12-07");
+    expect(earliestDocumentedResponse("ed-flynn", dataset.events)!.date).toBe(
+      "2026-12-05",
+    );
+    expect(index("katherine-clark")).toMatchObject({
+      score: 2,
+      dimensions: {
+        speed: { points: 2 },
+        content: { points: 1 },
+        comparison: { deduction: 1 },
+      },
+    });
+    expect(index("ed-flynn")).toMatchObject({
+      score: 4,
+      dimensions: { speed: { points: 3 }, content: { points: 1 } },
+    });
+    expect(
+      statementCounts(dataset, { ...emptyFilters, query: "Ed Flynn" }).MA,
+    ).toBe(1);
+    expect(
+      statementCounts(dataset, { ...emptyFilters, query: "Michelle Wu" }).MA,
+    ).toBe(1);
+    expect(eventsFor("katherine-clark", dataset.events)).toHaveLength(2);
+  });
+
+  it("keeps one Warren document in separate incident datasets and derives a single whole-window deduction without an attack clock", () => {
+    const message = event("elizabeth-warren-dec12-liang-written-statement");
+    expect(message.evidence).toBe("reported");
+    expect(eventsFor("elizabeth-warren", dataset.events)).toHaveLength(1);
+    const comparison = dataset.indexEvidence!.comparison!;
+    expect(comparison.incident).not.toHaveProperty("occurredAt");
+    expect(comparison.incident.date).toBe("2026-12-11");
+    expect(comparison.responses).toHaveLength(2);
+    const warren = comparison.responses.find(
+      (response) => response.personId === "elizabeth-warren",
+    )!;
+    expect(warren.sourceIds).toEqual(message.sourceIds);
+    expect(warren.windowVerified).toBe(true);
+    expect(warren.occurredAt).toBeUndefined();
+    expect(dataset.events.some((event) => event.id === warren.id)).toBe(false);
+    expect(index("elizabeth-warren")).toMatchObject({
+      score: 2,
+      dimensions: {
+        speed: { points: 2 },
+        content: { points: 1 },
+        comparison: { deduction: 1 },
+      },
+    });
+    expect(dataset.people.some((person) => person.id === "tammy-baldwin")).toBe(
+      false,
+    );
+  });
+
+  it("distinguishes reported written messages, personal rally speech and unresolved source clocks without a singleton group", () => {
+    for (const id of [
+      "ed-markey-dec12-liang-written-statement",
+      "elizabeth-warren-dec12-liang-written-statement",
+    ]) {
+      expect(event(id)).toMatchObject({
+        kind: "statement",
+        evidence: "reported",
+        dateBasis: "source-date",
+      });
+      expect(event(id).sharedEvidenceId).toBeUndefined();
+    }
+    const houston = event("john-whitmire-dec12-houston-liang-rally");
+    expect(houston).toMatchObject({
+      publicStatement: true,
+      evidence: "reported",
+    });
+    expect(houston.sharedEvidenceId).toBeUndefined();
+    expect(houston.dateNote).toContain("unestablished display timezone");
+    expect(index("john-whitmire").dimensions.content.points).toBe(1);
+    expect(
+      Date.parse(dataset.indexEvidence!.rules!.cutoff),
+    ).toBeGreaterThanOrEqual(Date.parse(batch.cutoff!));
+    expect(dataset.indexEvidence!.note).toContain(
+      "full nationwide paired roster remain pending",
+    );
+  });
+});

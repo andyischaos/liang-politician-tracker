@@ -2472,12 +2472,48 @@ details > summary {
   line-height: 1.5;
 }
 .card-response-timing {
-  display: block;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px;
   margin-top: 7px;
   padding: 3px 7px;
   border-radius: 3px;
   font-size: 13px;
   line-height: 1.4;
+}
+.liang-index-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 4px;
+  border: 1px solid currentColor;
+  border-radius: 2px;
+  font-size: 13px;
+  line-height: 1.2;
+  white-space: nowrap;
+  margin-left: auto;
+}
+.liang-index-details {
+  border-block: 1px solid var(--line);
+  padding-block: 12px;
+}
+.index-dimensions {
+  margin: 12px 0;
+}
+.index-dimensions > div {
+  border-bottom: 1px solid var(--line);
+  padding-block: 8px;
+}
+.index-dimensions dt {
+  font-size: 14px;
+  font-weight: 700;
+}
+.index-dimensions dd {
+  margin: 4px 0 0;
+  font-size: 13px;
+  line-height: 1.6;
 }
 .card-response-timing time {
   font-size: 14px;

@@ -17,6 +17,16 @@ import {
 
 describe("personal response correction and missing-response filter", () => {
   it("withdraws Wu's office-only announcement from active responses while preserving sourced history and her included profile", () => {
+    const historical = {
+      ...dataset,
+      events: dataset.events.filter(
+        (event) => event.id !== "michelle-wu-dec12-boston-liang-vigil",
+      ),
+      reviews: dataset.reviews.filter(
+        (review) =>
+          review.id !== "dec12-checkpoint-1-michelle-wu-response-review",
+      ),
+    };
     const correction = dataset.meta.responseCorrections!.find(
       (correction) => correction.event.personId === "michelle-wu",
     )!;
@@ -37,16 +47,16 @@ describe("personal response correction and missing-response filter", () => {
       expect(dataset.reviews.find((review) => review.id === id)!.outcome).toBe(
         "response-found",
       );
-    expect(latestSearch("michelle-wu", dataset.reviews)!.outcome).toBe(
+    expect(latestSearch("michelle-wu", historical.reviews)!.outcome).toBe(
       "research-incomplete",
     );
-    expect(responseCardStatus("michelle-wu", dataset)).toMatchObject({
+    expect(responseCardStatus("michelle-wu", historical)).toMatchObject({
       responded: false,
       label: "No response recorded",
       shortNote: "Research incomplete",
       earliest: undefined,
     });
-    expect(responseActionSummary("michelle-wu", dataset.events)).toEqual([]);
+    expect(responseActionSummary("michelle-wu", historical.events)).toEqual([]);
     expect(
       filterPeople(
         dataset.people,
@@ -57,7 +67,7 @@ describe("personal response correction and missing-response filter", () => {
           region: "MA",
           response: "unrecorded",
         },
-        dataset,
+        historical,
       ).map((person) => person.id),
     ).toEqual(["michelle-wu"]);
     expect(
@@ -68,7 +78,7 @@ describe("personal response correction and missing-response filter", () => {
           query: "Michelle Wu",
           response: "documented",
         },
-        dataset,
+        historical,
       ),
     ).toEqual([]);
     expect(
@@ -202,9 +212,21 @@ describe("personal response correction and missing-response filter", () => {
     expect(
       integrityErrors({
         ...dataset,
+        people: [
+          ...dataset.people,
+          {
+            ...dataset.people[0],
+            id: "missing-response-fixture",
+            name: "Test-only missing response",
+          },
+        ],
         reviews: [
           ...dataset.reviews,
-          { ...restoredReview, id: "unrelated-positive-review" },
+          {
+            ...restoredReview,
+            id: "unrelated-positive-review",
+            personId: "missing-response-fixture",
+          },
         ],
       }),
     ).toContain(

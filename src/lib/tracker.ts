@@ -88,14 +88,20 @@ const normalize = (value: string) =>
     .toLowerCase();
 export function isInPublicDirectory(
   person: Person,
-  data: Pick<Dataset, "events">,
+  data: Pick<Dataset, "events" | "indexEvidence">,
 ) {
-  return hasAsianTag(person) || hasDocumentedResponse(person.id, data);
+  return (
+    hasAsianTag(person) ||
+    hasDocumentedResponse(person.id, data) ||
+    (data.indexEvidence?.cohort ?? []).some(
+      (member) => member.personId === person.id,
+    )
+  );
 }
 export function filterPeople(
   people: Person[],
   filters: Filters,
-  data: Pick<Dataset, "events" | "reviews">,
+  data: Pick<Dataset, "events" | "reviews" | "indexEvidence">,
 ) {
   const query = normalize(filters.query.trim());
   return people

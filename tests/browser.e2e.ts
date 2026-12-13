@@ -665,8 +665,8 @@ test("the two requested Wu profiles retain their markers with the current source
     {
       name: "Michelle Wu",
       office: "Mayor of Boston",
-      responded: false,
-      delay: "Research incomplete",
+      responded: true,
+      delay: "8 days after Liang’s death",
     },
   ]) {
     await search.fill(name);
@@ -677,7 +677,9 @@ test("the two requested Wu profiles retain their markers with the current source
     await expect(card.locator(".response-badge")).toHaveText(
       responded ? "Responded" : "No response recorded",
     );
-    await expect(card.locator(".card-response-timing")).toHaveText(delay);
+    await expect(
+      card.locator(".card-response-timing time, .response-timing-label"),
+    ).toHaveText(delay);
     await expect(card.locator("time")).toHaveCount(responded ? 1 : 0);
     await page.getByRole("link", { name, exact: true }).click();
     await expect(
@@ -800,7 +802,7 @@ for (const width of [360, 390, 1280, 1440]) {
       await expect(
         page.getByRole("navigation", { name: "Politician list pages" }),
       ).toContainText("Page 1");
-    await search.fill("Michelle Wu");
+    await search.fill("Marilyn Strickland");
     await expect(cards).toHaveCount(1);
     await expect(cards.locator(".response-badge")).toHaveText(
       "No response recorded",
@@ -814,14 +816,6 @@ for (const width of [360, 390, 1280, 1440]) {
     const dialog = page.getByRole("dialog");
     await expect(dialog.locator(".timeline-entry")).toHaveCount(0);
     await expect(dialog).toContainText("This is not a finding of silence");
-    await dialog.getByText("Correction history", { exact: true }).click();
-    await expect(dialog).toContainText(
-      "does not establish a personal statement",
-    );
-    await expect(dialog.locator(".response-correction a")).toHaveAttribute(
-      "href",
-      /necaa\.net/,
-    );
     await page.keyboard.press("Escape");
     await expect(cards.locator("a.politician-card")).toBeFocused();
     await responded.click();
@@ -836,7 +830,7 @@ for (const width of [360, 390, 1280, 1440]) {
     await expect(missing).toHaveAttribute("aria-pressed", "false");
     await expect(cards).toHaveCount(1);
     await missing.click();
-    await page.getByLabel("Choose a state or jurisdiction").selectOption("NY");
+    await page.getByLabel("Choose a state or jurisdiction").selectOption("MA");
     await expect(cards).toHaveCount(0);
     await page
       .getByRole("button", { name: "Clear filters", exact: true })

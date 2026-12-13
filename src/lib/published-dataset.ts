@@ -140,6 +140,7 @@ export function withPublishedData(
     }
   }
   return {
+    ...base,
     people: [...people.values()],
     sources,
     events,

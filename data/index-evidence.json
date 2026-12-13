@@ -1,0 +1,211 @@
+{
+  "checkedOn": "2026-12-13",
+  "rules": {
+    "id": "liang-index-v1",
+    "cutoff": "2026-12-13T06:44:05.468Z"
+  },
+  "note": "First reviewed December 12 checkpoint: six new Liang entries, seven selected content annotations and two separately verified Milwaukee responses (Warren and Clark). Other content/comparison reviews and the full nationwide paired roster remain pending. Incomplete ingredients are marked provisional; paired absence shows No record, not a fabricated number or proof of silence.",
+  "cohort": [],
+  "comparisonReviews": [
+    {
+      "id": "dec12-checkpoint-1-warren-milwaukee-review",
+      "personId": "elizabeth-warren",
+      "checkedOn": "2026-12-13",
+      "searchedFrom": "2026-12-11",
+      "searchedThrough": "2026-12-12",
+      "scope": "Selected positive comparison evidence only: the complete explicitly dated organizer-hosted Warren message and the official incident release were read. This is not a complete personal-channel Milwaukee response search.",
+      "queries": [],
+      "checkedUrls": [
+        "https://necaa.net/2026/12/statement-from-u-s-senator-elizabeth-warren/",
+        "https://mkepdpio.org/wp-content/uploads/2026/12/Press-release-12.11.26-1.pdf"
+      ],
+      "outcome": "response-found",
+      "sourceIds": [
+        "dec12-necaa-warren-written",
+        "dec12-milwaukee-police-release"
+      ],
+      "checkedAt": "2026-12-13T06:09:49.274Z",
+      "discovery": "The same December 12 attributed message expressly references the prior night's Milwaukee shooting. The official release independently establishes December 11; no approximate police-response clock is used as the attack start.",
+      "accessGaps": [
+        "Other channels and any earlier Milwaukee responses remain unreviewed. The host attribution is not an independently verified Senate publication or exact response clock."
+      ],
+      "reviewer": "Copilot-assisted complete source-text content review; maintainer review pending",
+      "humanReviewed": false
+    },
+    {
+      "id": "dec12-checkpoint-1-clark-milwaukee-review",
+      "personId": "katherine-clark",
+      "checkedOn": "2026-12-13",
+      "checkedAt": "2026-12-13T06:44:05.468Z",
+      "searchedFrom": "2026-12-11",
+      "searchedThrough": "2026-12-12",
+      "scope": "Selected positive comparison evidence only: the actual personal caption, embedded AP case report and explicit native publication metadata were read. This is not a full personal-channel history or an exact attack-response speed comparison.",
+      "queries": [],
+      "discovery": "Read the current own original and its associated AP report of the specific Milwaukee incident. UTC-to-Chicago/New York dates are directly supported by native metadata, not decoded post IDs.",
+      "checkedUrls": [
+        "https://x.com/WhipKClark/status/2131616027524178247"
+      ],
+      "sourceIds": [
+        "dec12-milwaukee-katherine-clark-native"
+      ],
+      "outcome": "response-found",
+      "accessGaps": [
+        "Earlier posts, editions and attached media were not exhaustively reviewed. Only the observed source-specific public response is established."
+      ],
+      "notes": "This separately supports the approved whole-window deduction for red/unrecorded Liang responses, without adding a Liang event or changing the older Liang card date.",
+      "reviewer": "Copilot-assisted complete own caption, quoted-case context and explicit native-metadata review; maintainer review pending",
+      "humanReviewed": false
+    }
+  ],
+  "comparison": {
+    "incident": {
+      "id": "milwaukee-dec11-islamic-dawah-center-shooting",
+      "title": "Milwaukee Islamic Dawah Center shooting",
+      "location": "Islamic Dawah Center, Milwaukee, Wisconsin",
+      "date": "2026-12-11",
+      "timeZone": "America/Chicago",
+      "dateNote": "The official release establishes December 11. Its approximately 1:18 PM CST reference is when police responded, not a verified first-shot time. The approved Index uses the whole December 11-through-cutoff window, not elapsed attack-response hours.",
+      "sourceIds": [
+        "dec12-milwaukee-police-release"
+      ]
+    },
+    "responses": [
+      {
+        "id": "elizabeth-warren-dec12-milwaukee-written-mention",
+        "personId": "elizabeth-warren",
+        "date": "2026-12-12",
+        "dateBasis": "source-date",
+        "windowVerified": true,
+        "sharedDocumentId": "warren-dec12-boston-written-statement",
+        "dateNote": "The host explicitly dates Warren's Boston written message December 12, and it refers to the prior night's Milwaukee shooting. This establishes a response in the approved December 11-through-checkpoint window without inventing an exact publication clock or immediate response.",
+        "kind": "statement",
+        "title": "Addressed the Milwaukee shooting in an attributed written message",
+        "summary": "In the same organizer-hosted December 12 message about Liang, Warren referred to the prior night's mosque shooting in Milwaukee and rejected normalization of hate and violence. This is one document mapped to two separate incidents, not another appearance or a second Liang statement.",
+        "evidence": "reported",
+        "sourceIds": [
+          "dec12-necaa-warren-written"
+        ],
+        "review": {
+          "checkedOn": "2026-12-13",
+          "reviewer": "Copilot-assisted complete source-text content review; maintainer review pending",
+          "humanReviewed": false
+        }
+      },
+      {
+        "id": "katherine-clark-12-11-milwaukee-response",
+        "personId": "katherine-clark",
+        "date": "2026-12-11",
+        "dateBasis": "incident-local",
+        "occurredAt": "2026-12-12T05:03:59.000Z",
+        "windowVerified": true,
+        "dateNote": "Explicit native UTC publication metadata converts to December 11 at 11:03:59 PM Chicago time, while New York is already December 12. Her own commentary responds to the embedded AP report of the specific Milwaukee incident; no attack-start, exact reaction delay or first-anywhere claim is inferred.",
+        "kind": "statement",
+        "title": "Condemned the Milwaukee attack in her own public commentary",
+        "summary": "In her own commentary on the specific AP report of the Milwaukee shooting, Clark expressed distress, thanked the intervening individual and pledged opposition to Islamophobia and hateful violence. This records her public response, not an adjudicated motive or the quoted article's words as hers.",
+        "evidence": "primary",
+        "sourceIds": [
+          "dec12-milwaukee-katherine-clark-native"
+        ],
+        "review": {
+          "checkedOn": "2026-12-13",
+          "reviewer": "Copilot-assisted complete own caption, quoted-case context and explicit native-metadata review; maintainer review pending",
+          "humanReviewed": false
+        }
+      }
+    ]
+  },
+  "contentReviews": [
+    {
+      "eventId": "michelle-wu-dec12-boston-liang-vigil",
+      "supportsJusticeOrAccountability": false,
+      "sourceIds": [
+        "dec12-necaa-boston-actual-vigil",
+        "dec12-aljazeera-nationwide-vigils"
+      ],
+      "rationale": "The quoted personal remarks mourn Liang and urge solidarity/action. Neither the organizer's family-connection quotation nor the independently quoted call to action establishes an explicit justice, accountability or investigation request; presence at a justice vigil alone does not earn the point.",
+      "review": {
+        "checkedOn": "2026-12-13",
+        "reviewer": "Copilot-assisted complete source-text content review; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "katherine-clark-dec12-boston-liang-vigil",
+      "supportsJusticeOrAccountability": true,
+      "sourceIds": [
+        "dec12-necaa-boston-actual-vigil"
+      ],
+      "rationale": "The organizer quotes Clark saying justice must be done and that the response must end with justice, not prayers or kind words.",
+      "review": {
+        "checkedOn": "2026-12-13",
+        "reviewer": "Copilot-assisted complete source-text content review; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "ed-flynn-dec12-boston-liang-vigil",
+      "supportsJusticeOrAccountability": false,
+      "sourceIds": [
+        "dec12-necaa-boston-actual-vigil"
+      ],
+      "rationale": "This source establishes attendance only and supplies no new words from Flynn; attendance itself is not an explicit request.",
+      "review": {
+        "checkedOn": "2026-12-13",
+        "reviewer": "Copilot-assisted complete source-text content review; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "ed-markey-dec12-liang-written-statement",
+      "supportsJusticeOrAccountability": true,
+      "sourceIds": [
+        "dec12-necaa-markey-written"
+      ],
+      "rationale": "The full attributed written message ends with an explicit call for Justice for Jacky and Safety for All.",
+      "review": {
+        "checkedOn": "2026-12-13",
+        "reviewer": "Copilot-assisted complete source-text content review; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "elizabeth-warren-dec12-liang-written-statement",
+      "supportsJusticeOrAccountability": true,
+      "sourceIds": [
+        "dec12-necaa-warren-written"
+      ],
+      "rationale": "The full attributed message pledges to stand with the community to bring about justice for Jacky.",
+      "review": {
+        "checkedOn": "2026-12-13",
+        "reviewer": "Copilot-assisted complete source-text content review; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "john-whitmire-dec12-houston-liang-rally",
+      "supportsJusticeOrAccountability": true,
+      "sourceIds": [
+        "dec12-kprc-houston-rally"
+      ],
+      "rationale": "KPRC specifically quotes Whitmire telling the crowd they want accountability and are not going away.",
+      "review": {
+        "checkedOn": "2026-12-13",
+        "reviewer": "Copilot-assisted complete source-text content review; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "flynn-dec5-reported-statement",
+      "supportsJusticeOrAccountability": true,
+      "sourceIds": [
+        "pass2-flynn-statement-reported-dec5"
+      ],
+      "rationale": "The complete specific December 5 statement report was reread. It quotes Flynn requesting an immediate investigation and justice for Liang, his family and the community; this is a request, not a motive or investigation result.",
+      "review": {
+        "checkedOn": "2026-12-13",
+        "reviewer": "Copilot-assisted complete source-text content review; maintainer review pending",
+        "humanReviewed": false
+      }
+    }
+  ]
+}

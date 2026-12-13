@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { dataset } from "../src/lib/dataset";
 import { integrityErrors } from "../src/lib/integrity";
-import { reviewsThrough } from "./research-fixtures";
+import { eventsThrough, reviewsThrough } from "./research-fixtures";
 import {
   earliestDocumentedResponse,
   responseCardStatus,
@@ -350,12 +350,18 @@ describe("partial evening response checkpoint", () => {
       const additions = dataset.events.filter((event) =>
         national.eventIds.includes(event.id),
       );
-      const previous = {
+      const scoped = {
         ...dataset,
+        events: eventsThrough(national.cutoff!),
+        reviews: reviewsThrough(national.cutoff!),
+        indexEvidence: undefined,
+      };
+      const previous = {
+        ...scoped,
         people: dataset.people.filter(
           (person) => !national.profileIds.includes(person.id),
         ),
-        events: dataset.events.filter(
+        events: scoped.events.filter(
           (event) => !national.eventIds.includes(event.id),
         ),
         reviews: reviewsThrough(national.cutoff!).filter(
@@ -376,7 +382,7 @@ describe("partial evening response checkpoint", () => {
           new Set(additions.map((item) => item.personId)),
         );
         const old = summarize(previous);
-        expect(summarize(dataset)).toMatchObject({
+        expect(summarize(scoped)).toMatchObject({
           people: old.people + 5,
           documented: old.documented + 6,
           events: old.events + 6,
@@ -414,7 +420,7 @@ describe("partial evening response checkpoint", () => {
           identity: "asian",
           response: "documented",
         };
-        expect(filterPeople(dataset.people, both, dataset)).toHaveLength(
+        expect(filterPeople(scoped.people, both, scoped)).toHaveLength(
           filterPeople(previous.people, both, previous).length + 2,
         );
         for (const id of national.profileIds.filter(
@@ -529,7 +535,7 @@ describe("partial evening response checkpoint", () => {
           timeText: "6:19 PM EST",
           calendarDays: 4,
         });
-        const counts = statementCounts(dataset, emptyFilters);
+        const counts = statementCounts(scoped, emptyFilters);
         const oldCounts = statementCounts(previous, emptyFilters);
         expect(counts.CA).toBe(oldCounts.CA + 3);
         expect(counts.MA).toBe(oldCounts.MA + 1);

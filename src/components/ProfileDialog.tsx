@@ -24,6 +24,7 @@ import {
 import { regions } from "../lib/regions";
 import { actionLabel } from "../../shared/response-actions";
 import { responseTiming } from "../lib/response-summary";
+import { LiangIndexDetails } from "./LiangIndex";
 
 type Props = {
   person: Person;
@@ -178,6 +179,7 @@ export function ProfileDialog({
           </div>
         ))}
       </details>
+      <LiangIndexDetails personId={person.id} data={data} />
       <div className="record-heading">
         <h3>Statements & actions</h3>
         <span>

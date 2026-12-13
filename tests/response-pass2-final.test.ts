@@ -125,7 +125,14 @@ describe("completed additional response-search batch", () => {
     ).toEqual(["2026-12-06", "2026-12-07", "2026-12-09", null]);
     expect(
       eventsFor("ed-flynn", dataset.events).map((event) => event.date),
-    ).toEqual(["2026-12-05", "2026-12-06", "2026-12-09", "2026-12-10", null]);
+    ).toEqual([
+      "2026-12-05",
+      "2026-12-06",
+      "2026-12-09",
+      "2026-12-10",
+      "2026-12-12",
+      null,
+    ]);
     expect(
       eventsFor("michelle-wu", dataset.events).filter(
         (event) =>
@@ -305,12 +312,12 @@ describe("completed additional response-search batch", () => {
   });
 
   it("derives directory and distinct-speaker totals while preserving all individual display choices", () => {
-    expect(dataset.people).toHaveLength(105);
+    expect(dataset.people).toHaveLength(108);
     expect(summarize(dataset)).toMatchObject({
-      people: 91,
-      documented: 85,
-      events: 181,
-      researchIncomplete: 6,
+      people: 94,
+      documented: 89,
+      events: 187,
+      researchIncomplete: 5,
     });
     expect(statementCounts(dataset, emptyFilters)).toEqual({
       NY: 42,
@@ -318,9 +325,9 @@ describe("completed additional response-search batch", () => {
       NJ: 1,
       CA: 13,
       US: 1,
-      MA: 7,
+      MA: 10,
       HI: 1,
-      TX: 2,
+      TX: 3,
       WA: 1,
       FL: 1,
       CT: 1,
@@ -340,7 +347,7 @@ describe("completed additional response-search batch", () => {
         },
         dataset,
       ),
-    ).toHaveLength(22);
+    ).toHaveLength(23);
     expect(
       hasAsianTag(dataset.people.find((person) => person.id === "chi-osse")!),
     ).toBe(false);

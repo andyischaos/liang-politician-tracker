@@ -12,8 +12,10 @@ import rawReviews from "../../data/reviews.json";
 import newYorkReviews from "../../data/reviews-ny.json";
 import xReviews from "../../data/reviews-x.json";
 import rawMeta from "../../data/meta.json";
+import rawIndexEvidence from "../../data/index-evidence.json";
 import {
   eventSchema,
+  indexEvidenceSchema,
   metaSchema,
   personSchema,
   searchReviewSchema,
@@ -35,4 +37,5 @@ export const dataset: Dataset = {
     .array()
     .parse([...rawReviews, ...newYorkReviews, ...xReviews]),
   meta: metaSchema.parse(rawMeta),
+  indexEvidence: indexEvidenceSchema.parse(rawIndexEvidence),
 };

@@ -199,6 +199,94 @@ export const searchReviewSchema = z
         message: "A limited review must disclose its access or coverage gaps.",
       });
   });
+const evidenceInstant = z.iso
+  .datetime({ offset: true })
+  .or(z.iso.datetime({ offset: true, precision: -1 }));
+export const indexRulesSchema = z
+  .object({
+    id: z.literal("liang-index-v1"),
+    cutoff: evidenceInstant,
+  })
+  .strict();
+const comparisonResponseSchema = z
+  .object({
+    id,
+    personId: id,
+    date: isoDate.nullable(),
+    dateBasis: z.enum(["incident-local", "source-date"]),
+    occurredAt: evidenceInstant.optional(),
+    windowVerified: z.boolean(),
+    sharedDocumentId: id.optional(),
+    dateNote: z.string().min(1),
+    kind: z.enum(["statement", "action", "commitment"]),
+    title: z.string().min(1),
+    summary: z.string().min(1),
+    evidence: z.enum(["primary", "reported", "community"]),
+    sourceIds,
+    review: eventSchema.shape.review,
+  })
+  .strict()
+  .superRefine((response, context) => {
+    if (response.date === null && response.windowVerified)
+      context.addIssue({
+        code: "custom",
+        path: ["windowVerified"],
+        message: "A verified comparison window needs an established date.",
+      });
+    if (response.date === null && response.occurredAt)
+      context.addIssue({
+        code: "custom",
+        path: ["occurredAt"],
+        message: "An undated comparison response cannot have an exact clock.",
+      });
+  });
+export const indexEvidenceSchema = z
+  .object({
+    checkedOn: isoDate,
+    rules: indexRulesSchema.optional(),
+    note: z.string().min(1).optional(),
+    cohort: z
+      .array(
+        z
+          .object({
+            personId: id,
+            sourceIds,
+            note: z.string().min(1),
+          })
+          .strict(),
+      )
+      .optional(),
+    comparisonReviews: searchReviewSchema.array().optional(),
+    comparison: z
+      .object({
+        incident: z
+          .object({
+            id: z.literal("milwaukee-dec11-islamic-dawah-center-shooting"),
+            title: z.string().min(1),
+            location: z.string().min(1),
+            date: z.literal("2026-12-11"),
+            timeZone: z.literal("America/Chicago"),
+            dateNote: z.string().min(1),
+            sourceIds,
+          })
+          .strict(),
+        responses: comparisonResponseSchema.array(),
+      })
+      .strict()
+      .optional(),
+    contentReviews: z.array(
+      z
+        .object({
+          eventId: id,
+          supportsJusticeOrAccountability: z.boolean(),
+          sourceIds,
+          rationale: z.string().min(1),
+          review: eventSchema.shape.review,
+        })
+        .strict(),
+    ),
+  })
+  .strict();
 export const metaSchema = z
   .object({
     schemaVersion: z.literal(1),
@@ -337,10 +425,14 @@ export type Office = z.infer<typeof officeSchema>;
 export type Source = z.infer<typeof sourceSchema>;
 export type ResponseEvent = z.infer<typeof eventSchema>;
 export type SearchReview = z.infer<typeof searchReviewSchema>;
+export type IndexEvidence = z.infer<typeof indexEvidenceSchema>;
+export type IndexRules = z.infer<typeof indexRulesSchema>;
+export type ComparisonResponse = z.infer<typeof comparisonResponseSchema>;
 export type Dataset = {
   people: Person[];
   sources: Source[];
   events: ResponseEvent[];
   reviews: SearchReview[];
   meta: z.infer<typeof metaSchema>;
+  indexEvidence?: IndexEvidence;
 };

@@ -67,3 +67,5 @@ Observability payload logging is disabled. The public endpoint serializes only a
 ## Source data
 
 `data/people*.json`, `sources*.json`, `events.json` and `reviews.json` are versioned source-reading data. The live private queue never goes into these files, GitHub Issues or workflow artifacts. Add accurate source/as-of dates and follow [METHODOLOGY.md](METHODOLOGY.md). A new build timestamp is not a new research date.
+
+For Liang's Index, maintainers review **evidence, not scores** in `data/index-evidence.json`: link a justice/accountability request to its active Liang entry and sources, add a short factual rationale/review date, and keep Milwaukee records and their verified date/window separate. Do not assign points from an attendance list, generic action tag, name, inferred sincerity or an unreviewed quote. The fixed rule derives the score; there are no public score votes or visitor overrides. The five-question intake is unchanged. Run `pnpm validate` and the focused Index tests after source edits. An explicit comparison cohort needs current-office sources and actual bounded research; unknown dates and held claims remain disclosed, not fabricated.

@@ -31,6 +31,8 @@ import {
 import { StateMap } from "./components/StateMap";
 import { ProfileDialog } from "./components/ProfileDialog";
 import { Contributions } from "./components/Contributions";
+import { LiangIndexBadge } from "./components/LiangIndex";
+import { calculateLiangIndex } from "./lib/liang-index";
 
 const REPO = "https://github.com/andyischaos/liang-politician-tracker";
 const regionOptions = Object.entries(regions)
@@ -341,6 +343,13 @@ export default function TrackerApp() {
             <div className="politician-list" aria-label="Politician records">
               {visible.map((person) => {
                 const status = responseCardStatus(person.id, data);
+                const index = data.indexEvidence?.rules
+                  ? calculateLiangIndex(
+                      person.id,
+                      data,
+                      data.indexEvidence.rules,
+                    )
+                  : null;
                 const actions = responseActionSummary(person.id, data.events);
                 const timing = status.earliest
                   ? responseTiming(status.earliest, data.meta.deathDate)
@@ -360,7 +369,7 @@ export default function TrackerApp() {
                         profileTrigger.current = event.currentTarget;
                       }}
                       aria-labelledby={`card-name-${person.id}`}
-                      aria-describedby={`card-status-${person.id} card-timing-${person.id}${marked ? ` card-tag-${person.id}` : ""}`}
+                      aria-describedby={`card-status-${person.id} card-timing-${person.id}${marked ? ` card-tag-${person.id}` : ""}${index ? ` card-index-${person.id}` : ""}`}
                     >
                       <div className="person-link">
                         <h3>
@@ -420,13 +429,23 @@ export default function TrackerApp() {
                               >
                                 {timing.compactLabel}
                               </time>
+                              <LiangIndexBadge
+                                index={index}
+                                id={`card-index-${person.id}`}
+                              />
                             </div>
                           ) : (
                             <div
                               id={`card-timing-${person.id}`}
                               className="card-response-timing timing-unknown"
                             >
-                              Date unknown
+                              <span className="response-timing-label">
+                                Date unknown
+                              </span>
+                              <LiangIndexBadge
+                                index={index}
+                                id={`card-index-${person.id}`}
+                              />
                             </div>
                           )}
                         </>
@@ -436,7 +455,13 @@ export default function TrackerApp() {
                           className="card-response-timing timing-none"
                           title={status.note}
                         >
-                          <span>{status.shortNote}</span>
+                          <span className="response-timing-label">
+                            {status.shortNote}
+                          </span>
+                          <LiangIndexBadge
+                            index={index}
+                            id={`card-index-${person.id}`}
+                          />
                         </div>
                       )}
                     </a>

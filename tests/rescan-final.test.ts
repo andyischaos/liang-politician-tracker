@@ -41,7 +41,7 @@ describe("final coherent December 10 rescan", () => {
     expect(full).toHaveLength(87);
     expect(positive).toHaveLength(18);
     expect(new Set(reviews.map((review) => review.personId))).toEqual(
-      new Set(dataset.people.map((person) => person.id)),
+      new Set(final.responsePersonIds),
     );
     expect(
       full.filter((review) => review.outcome === "response-found"),
@@ -204,12 +204,15 @@ describe("final coherent December 10 rescan", () => {
     expect(wu.summary).toContain("organizer-reported future role");
     expect(wu.summary).toContain("not direct government confirmation");
     expect(wu.occurredAt).toBeUndefined();
-    expect(eventsFor("michelle-wu", dataset.events)).toEqual([]);
-    expect(responseCardStatus("michelle-wu", dataset).responded).toBe(false);
+    expect(dataset.events.some((event) => event.id === wu.id)).toBe(false);
+    expect(
+      eventsFor("michelle-wu", dataset.events).map((event) => event.date),
+    ).toEqual(["2026-12-12"]);
+    expect(responseCardStatus("michelle-wu", dataset).responded).toBe(true);
     expect(
       statementCounts(dataset, { ...emptyFilters, query: "Michelle Wu" }).MA ??
         0,
-    ).toBe(0);
+    ).toBe(1);
     const group = dataset.meta.sharedEvidence!.find(
       (group) => group.id === wu.sharedEvidenceId,
     )!;

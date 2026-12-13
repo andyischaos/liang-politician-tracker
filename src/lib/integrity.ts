@@ -1,5 +1,6 @@
 import type { Dataset } from "./schema";
 import { regions } from "./regions";
+import { comparisonTiming } from "./liang-index";
 
 export function integrityErrors(data: Dataset): string[] {
   const errors: string[] = [];
@@ -59,6 +60,132 @@ export function integrityErrors(data: Dataset): string[] {
   ) {
     if (date > cutoff)
       errors.push(`${owner}: date exceeds the explicit research cutoff`);
+  }
+  const indexSourceIds = new Set<string>();
+  const index = data.indexEvidence;
+  if (index) {
+    const indexRefs = (owner: string, ids: string[]) => {
+      refs(owner, ids);
+      for (const id of ids) indexSourceIds.add(id);
+    };
+    if (index.rules && index.checkedOn > index.rules.cutoff.slice(0, 10))
+      errors.push(
+        "Liang's Index: evidence check date exceeds its fixed cutoff",
+      );
+    const cohortIds = new Set<string>();
+    for (const member of index.cohort ?? []) {
+      if (cohortIds.has(member.personId))
+        errors.push(`${member.personId}: duplicate Index cohort member`);
+      cohortIds.add(member.personId);
+      const person = data.people.find(
+        (person) => person.id === member.personId,
+      );
+      if (!person)
+        errors.push(`${member.personId}: unknown Index cohort politician`);
+      else if (
+        !member.sourceIds.some((id) =>
+          person.offices.some(
+            (office) =>
+              office.status === "current" && office.sourceIds.includes(id),
+          ),
+        )
+      )
+        errors.push(
+          `${member.personId}: Index cohort needs current-office evidence`,
+        );
+      indexRefs(member.personId, member.sourceIds);
+    }
+    unique("comparison review", index.comparisonReviews ?? []);
+    for (const review of index.comparisonReviews ?? []) {
+      if (!people.has(review.personId))
+        errors.push(`${review.id}: unknown comparison review politician`);
+      indexRefs(review.id, review.sourceIds ?? []);
+      notFuture(review.id, review.checkedOn, index.checkedOn);
+      if (
+        review.searchedFrom !== "2026-12-11" ||
+        review.searchedThrough < review.searchedFrom ||
+        review.searchedThrough > review.checkedOn
+      )
+        errors.push(`${review.id}: invalid separate Milwaukee search window`);
+      if (
+        review.outcome === "response-found" &&
+        !index.comparison?.responses.some(
+          (response) => response.personId === review.personId,
+        )
+      )
+        errors.push(
+          `${review.id}: comparison response review needs separate evidence`,
+        );
+    }
+    const reviewedEvents = new Set<string>();
+    for (const review of index.contentReviews) {
+      if (reviewedEvents.has(review.eventId))
+        errors.push(`${review.eventId}: duplicate Index content review`);
+      reviewedEvents.add(review.eventId);
+      const event = data.events.find((event) => event.id === review.eventId);
+      if (!event)
+        errors.push(
+          `${review.eventId}: Index content needs an active Liang entry`,
+        );
+      else {
+        if (!review.sourceIds.every((id) => event.sourceIds.includes(id)))
+          errors.push(
+            `${review.eventId}: Index content source is not linked to that response`,
+          );
+        if (event.date && review.review.checkedOn < event.date)
+          errors.push(
+            `${review.eventId}: Index content checked before the response`,
+          );
+      }
+      indexRefs(review.eventId, review.sourceIds);
+      notFuture(review.eventId, review.review.checkedOn, index.checkedOn);
+    }
+    if (index.comparison) {
+      const { incident, responses } = index.comparison;
+      indexRefs(incident.id, incident.sourceIds);
+      notFuture(incident.id, incident.date, index.checkedOn);
+      unique("comparison response", responses);
+      for (const response of responses) {
+        if (events.has(response.id) || withdrawnIds.has(response.id))
+          errors.push(
+            `${response.id}: comparison evidence is mixed with Liang history`,
+          );
+        if (!people.has(response.personId))
+          errors.push(`${response.id}: unknown comparison politician`);
+        indexRefs(response.id, response.sourceIds);
+        if (
+          response.evidence === "primary" &&
+          !response.sourceIds.some(
+            (id) =>
+              data.sources.find((source) => source.id === id)?.type ===
+              "official",
+          )
+        )
+          errors.push(
+            `${response.id}: primary comparison evidence needs an official source`,
+          );
+        notFuture(response.id, response.review.checkedOn, index.checkedOn);
+        const timing = comparisonTiming(response, incident);
+        if (timing.date) {
+          notFuture(response.id, timing.date, index.checkedOn);
+          if (timing.date < incident.date)
+            errors.push(
+              `${response.id}: comparison response predates the incident`,
+            );
+          if (response.review.checkedOn < timing.date)
+            errors.push(
+              `${response.id}: comparison checked before the response`,
+            );
+          if (
+            response.dateBasis === "incident-local" &&
+            timing.date !== response.date
+          )
+            errors.push(
+              `${response.id}: comparison instant does not match its local date`,
+            );
+        }
+      }
+    }
   }
   const biographySourceCutoffs = new Map<string, string>();
   unique("biography batch", data.meta.biographyBatches ?? []);
@@ -228,6 +355,9 @@ export function integrityErrors(data: Dataset): string[] {
       [
         biographySourceCutoffs.get(source.id) ?? data.meta.researchAsOf,
         responseSourceCutoffs.get(source.id) ?? data.meta.researchAsOf,
+        indexSourceIds.has(source.id) && index
+          ? index.checkedOn
+          : data.meta.researchAsOf,
       ]
         .sort()
         .at(-1),

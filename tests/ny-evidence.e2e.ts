@@ -40,19 +40,17 @@ for (const width of [390, 1280]) {
     ]);
     await page.keyboard.press("Escape");
     await search.fill("Michelle Wu");
-    await expect(card.locator(".response-badge")).toHaveText(
-      "No response recorded",
-    );
-    await expect(card.locator("time")).toHaveCount(0);
+    await expect(card.locator(".response-badge")).toHaveText("Responded");
+    await expect(card.locator("time")).toHaveText("8 days after Liang’s death");
     await expect(
       page
         .getByTestId("state-map")
         .locator('path[aria-label^="Select Massachusetts,"]'),
-    ).toHaveAttribute("data-statement-count", "0");
+    ).toHaveAttribute("data-statement-count", "1");
     await card.locator("a.politician-card").click();
-    await expect(dialog.locator(".timeline-entry")).toHaveCount(0);
+    await expect(dialog.locator(".timeline-entry")).toHaveCount(1);
     await expect(dialog.locator(".timeline-entry .statement-note")).toHaveCount(
-      0,
+      1,
     );
     await dialog.getByText("Correction history", { exact: true }).click();
     await expect(dialog).toContainText(

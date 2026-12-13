@@ -13356,5 +13356,163 @@
     "notes": "The organizer evidence is not alleged to be false. The specific office-only future-plan item no longer qualifies as Wu's personal response; earlier positive-review logs are retained as superseded history. No claim is made that she never responded.",
     "reviewer": "Copilot-assisted editorial correction at the site owner's request; no new broad response search",
     "humanReviewed": false
+  },
+  {
+    "id": "dec12-checkpoint-1-michelle-wu-response-review",
+    "personId": "michelle-wu",
+    "checkedOn": "2026-12-13",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-13",
+    "scope": "First selected December 12 rally checkpoint: the complete named event report, attributed written message or specific independent reporting was read for this person. This is a supported positive-source subset, not completion of the known/prominent paired scan.",
+    "queries": [],
+    "checkedUrls": [
+      "https://necaa.net/2026/12/thousands-gather-on-boston-common-to-honor-jacky-liang-and-call-for-justice-and-safety/",
+      "https://www.aljazeera.com/news/2026/12/13/thousands-rally-across-us-in-honor-of-slain-chinese-immigrant-jacky-liang"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec12-necaa-boston-actual-vigil",
+      "dec12-aljazeera-nationwide-vigils"
+    ],
+    "checkedAt": "2026-12-13T06:09:49.274Z",
+    "discovery": "Followed the reviewed exact original/report sources and independently checked the new officeholders' current official role sources. Attendance, speech, written messages and future plans remain distinct.",
+    "accessGaps": [
+      "Other personal account histories and the full nationwide paired content/comparison scan are still incomplete.",
+      "Reported attribution does not establish a primary Senate-owned message, exact speaking time, attendance for message authors or an implemented policy."
+    ],
+    "notes": "Dates are actual event/source dates, not article clocks or a fabricated first-ever response. The earlier withdrawn Wu office-only item remains history; only her newly documented personal December 12 remarks qualify. Human review remains pending.",
+    "reviewer": "Copilot-assisted selected-source verification; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec12-checkpoint-1-katherine-clark-response-review",
+    "personId": "katherine-clark",
+    "checkedOn": "2026-12-13",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-13",
+    "scope": "First selected December 12 rally checkpoint: the complete named event report, attributed written message or specific independent reporting was read for this person. This is a supported positive-source subset, not completion of the known/prominent paired scan.",
+    "queries": [],
+    "checkedUrls": [
+      "https://necaa.net/2026/12/thousands-gather-on-boston-common-to-honor-jacky-liang-and-call-for-justice-and-safety/"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec12-necaa-boston-actual-vigil"
+    ],
+    "checkedAt": "2026-12-13T06:09:49.274Z",
+    "discovery": "Followed the reviewed exact original/report sources and independently checked the new officeholders' current official role sources. Attendance, speech, written messages and future plans remain distinct.",
+    "accessGaps": [
+      "Other personal account histories and the full nationwide paired content/comparison scan are still incomplete.",
+      "Reported attribution does not establish a primary Senate-owned message, exact speaking time, attendance for message authors or an implemented policy."
+    ],
+    "notes": "Dates are actual event/source dates, not article clocks or a fabricated first-ever response. The earlier withdrawn Wu office-only item remains history; only her newly documented personal December 12 remarks qualify. Human review remains pending.",
+    "reviewer": "Copilot-assisted selected-source verification; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec12-checkpoint-1-ed-flynn-response-review",
+    "personId": "ed-flynn",
+    "checkedOn": "2026-12-13",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-13",
+    "scope": "First selected December 12 rally checkpoint: the complete named event report, attributed written message or specific independent reporting was read for this person. This is a supported positive-source subset, not completion of the known/prominent paired scan.",
+    "queries": [],
+    "checkedUrls": [
+      "https://necaa.net/2026/12/thousands-gather-on-boston-common-to-honor-jacky-liang-and-call-for-justice-and-safety/"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec12-necaa-boston-actual-vigil"
+    ],
+    "checkedAt": "2026-12-13T06:09:49.274Z",
+    "discovery": "Followed the reviewed exact original/report sources and independently checked the new officeholders' current official role sources. Attendance, speech, written messages and future plans remain distinct.",
+    "accessGaps": [
+      "Other personal account histories and the full nationwide paired content/comparison scan are still incomplete.",
+      "Reported attribution does not establish a primary Senate-owned message, exact speaking time, attendance for message authors or an implemented policy."
+    ],
+    "notes": "Dates are actual event/source dates, not article clocks or a fabricated first-ever response. The earlier withdrawn Wu office-only item remains history; only her newly documented personal December 12 remarks qualify. Human review remains pending.",
+    "reviewer": "Copilot-assisted selected-source verification; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec12-checkpoint-1-ed-markey-response-review",
+    "personId": "ed-markey",
+    "checkedOn": "2026-12-13",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-13",
+    "scope": "First selected December 12 rally checkpoint: the complete named event report, attributed written message or specific independent reporting was read for this person. This is a supported positive-source subset, not completion of the known/prominent paired scan.",
+    "queries": [],
+    "checkedUrls": [
+      "https://necaa.net/2026/12/statement-from-u-s-senator-ed-markey/",
+      "https://www.senate.gov/general/contact_information/senators_cfm.xml"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec12-necaa-markey-written",
+      "senate-2026"
+    ],
+    "checkedAt": "2026-12-13T06:09:49.274Z",
+    "discovery": "Followed the reviewed exact original/report sources and independently checked the new officeholders' current official role sources. Attendance, speech, written messages and future plans remain distinct.",
+    "accessGaps": [
+      "Other personal account histories and the full nationwide paired content/comparison scan are still incomplete.",
+      "Reported attribution does not establish a primary Senate-owned message, exact speaking time, attendance for message authors or an implemented policy."
+    ],
+    "notes": "Dates are actual event/source dates, not article clocks or a fabricated first-ever response. The earlier withdrawn Wu office-only item remains history; only her newly documented personal December 12 remarks qualify. Human review remains pending.",
+    "reviewer": "Copilot-assisted selected-source verification; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec12-checkpoint-1-elizabeth-warren-response-review",
+    "personId": "elizabeth-warren",
+    "checkedOn": "2026-12-13",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-13",
+    "scope": "First selected December 12 rally checkpoint: the complete named event report, attributed written message or specific independent reporting was read for this person. This is a supported positive-source subset, not completion of the known/prominent paired scan.",
+    "queries": [],
+    "checkedUrls": [
+      "https://necaa.net/2026/12/statement-from-u-s-senator-elizabeth-warren/",
+      "https://www.senate.gov/general/contact_information/senators_cfm.xml"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec12-necaa-warren-written",
+      "senate-2026"
+    ],
+    "checkedAt": "2026-12-13T06:09:49.274Z",
+    "discovery": "Followed the reviewed exact original/report sources and independently checked the new officeholders' current official role sources. Attendance, speech, written messages and future plans remain distinct.",
+    "accessGaps": [
+      "Other personal account histories and the full nationwide paired content/comparison scan are still incomplete.",
+      "Reported attribution does not establish a primary Senate-owned message, exact speaking time, attendance for message authors or an implemented policy."
+    ],
+    "notes": "Dates are actual event/source dates, not article clocks or a fabricated first-ever response. The earlier withdrawn Wu office-only item remains history; only her newly documented personal December 12 remarks qualify. Human review remains pending.",
+    "reviewer": "Copilot-assisted selected-source verification; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec12-checkpoint-1-john-whitmire-response-review",
+    "personId": "john-whitmire",
+    "checkedOn": "2026-12-13",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-13",
+    "scope": "First selected December 12 rally checkpoint: the complete named event report, attributed written message or specific independent reporting was read for this person. This is a supported positive-source subset, not completion of the known/prominent paired scan.",
+    "queries": [],
+    "checkedUrls": [
+      "https://www.click2houston.com/news/local/2026/12/13/houston-community-gathers-to-demand-justice-for-brooklyn-chef-killed-in-subway-attack/",
+      "https://www.houstontx.gov/mayor/"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec12-kprc-houston-rally",
+      "dec12-houston-current-mayor"
+    ],
+    "checkedAt": "2026-12-13T06:09:49.274Z",
+    "discovery": "Followed the reviewed exact original/report sources and independently checked the new officeholders' current official role sources. Attendance, speech, written messages and future plans remain distinct.",
+    "accessGaps": [
+      "Other personal account histories and the full nationwide paired content/comparison scan are still incomplete.",
+      "Reported attribution does not establish a primary Senate-owned message, exact speaking time, attendance for message authors or an implemented policy."
+    ],
+    "notes": "Dates are actual event/source dates, not article clocks or a fabricated first-ever response. The earlier withdrawn Wu office-only item remains history; only her newly documented personal December 12 remarks qualify. Human review remains pending.",
+    "reviewer": "Copilot-assisted selected-source verification; maintainer review pending",
+    "humanReviewed": false
   }
 ]

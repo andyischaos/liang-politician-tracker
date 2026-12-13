@@ -3767,5 +3767,160 @@
       "humanReviewed": false
     },
     "sharedEvidenceId": "boston-dec12-liang-remembrance-announcement"
+  },
+  {
+    "id": "michelle-wu-dec12-boston-liang-vigil",
+    "personId": "michelle-wu",
+    "date": "2026-12-12",
+    "dateNote": "The completed-event report explicitly places this Boston remembrance on Saturday, December 12. The December 13 web publication is not the event date. Exact individual arrival and speaking times are unknown.",
+    "kind": "action",
+    "publicStatement": true,
+    "actions": [
+      "rally",
+      "statement"
+    ],
+    "dateBasis": "new-york",
+    "sharedEvidenceId": "boston-dec12-liang-vigil",
+    "title": "Spoke at the completed Boston memorial vigil",
+    "summary": "Wu spoke at the December 12 Boston Common remembrance, mourned Liang and urged solidarity and action against violence. Both the completed-event organizer report and independent reporting quote her own remarks. This is new personal participation, not the earlier office-only announcement.",
+    "evidence": "reported",
+    "sourceIds": [
+      "dec12-necaa-boston-actual-vigil",
+      "dec12-aljazeera-nationwide-vigils"
+    ],
+    "originalUrl": "https://necaa.net/2026/12/thousands-gather-on-boston-common-to-honor-jacky-liang-and-call-for-justice-and-safety/",
+    "review": {
+      "checkedOn": "2026-12-13",
+      "reviewer": "Copilot-assisted selected original/report and current-office verification; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "katherine-clark-dec12-boston-liang-vigil",
+    "personId": "katherine-clark",
+    "date": "2026-12-12",
+    "dateNote": "The completed-event report explicitly places this Boston remembrance on Saturday, December 12. The December 13 web publication is not the event date. Exact individual arrival and speaking times are unknown.",
+    "kind": "action",
+    "publicStatement": true,
+    "actions": [
+      "rally",
+      "statement",
+      "accountability"
+    ],
+    "dateBasis": "new-york",
+    "sharedEvidenceId": "boston-dec12-liang-vigil",
+    "title": "Spoke at the Boston vigil and called for justice",
+    "summary": "At the Boston remembrance, Clark called for justice and said the response could not end with prayers or kind words. These are her reported December 12 remarks, not an enacted measure.",
+    "evidence": "reported",
+    "sourceIds": [
+      "dec12-necaa-boston-actual-vigil"
+    ],
+    "originalUrl": "https://necaa.net/2026/12/thousands-gather-on-boston-common-to-honor-jacky-liang-and-call-for-justice-and-safety/",
+    "review": {
+      "checkedOn": "2026-12-13",
+      "reviewer": "Copilot-assisted selected original/report and current-office verification; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "ed-flynn-dec12-boston-liang-vigil",
+    "personId": "ed-flynn",
+    "date": "2026-12-12",
+    "dateNote": "The completed-event report explicitly places this Boston remembrance on Saturday, December 12. The December 13 web publication is not the event date. Exact individual arrival and speaking times are unknown.",
+    "kind": "action",
+    "publicStatement": false,
+    "actions": [
+      "rally"
+    ],
+    "dateBasis": "new-york",
+    "sharedEvidenceId": "boston-dec12-liang-vigil",
+    "title": "Attended the completed Boston remembrance",
+    "summary": "The organizer explicitly names Flynn as attending the completed December 12 Boston remembrance. No new speech is inferred from attendance; his earlier statements and requests remain separate.",
+    "evidence": "reported",
+    "sourceIds": [
+      "dec12-necaa-boston-actual-vigil"
+    ],
+    "originalUrl": "https://necaa.net/2026/12/thousands-gather-on-boston-common-to-honor-jacky-liang-and-call-for-justice-and-safety/",
+    "review": {
+      "checkedOn": "2026-12-13",
+      "reviewer": "Copilot-assisted selected original/report and current-office verification; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "ed-markey-dec12-liang-written-statement",
+    "personId": "ed-markey",
+    "date": "2026-12-12",
+    "dateNote": "The host explicitly dates this attributed written message December 12 for National Jacky Liang Day. Exact publication time and personal attendance are not established.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "accountability"
+    ],
+    "dateBasis": "source-date",
+    "title": "Issued an attributed written message calling for justice and prevention",
+    "summary": "The organizer published a written message attributed to Markey that mourns Liang and calls for justice, safe public spaces, youth-violence prevention and solidarity. The host publication does not establish personal attendance or a Senate-owned original.",
+    "evidence": "reported",
+    "sourceIds": [
+      "dec12-necaa-markey-written"
+    ],
+    "originalUrl": "https://necaa.net/2026/12/statement-from-u-s-senator-ed-markey/",
+    "review": {
+      "checkedOn": "2026-12-13",
+      "reviewer": "Copilot-assisted selected original/report and current-office verification; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "elizabeth-warren-dec12-liang-written-statement",
+    "personId": "elizabeth-warren",
+    "date": "2026-12-12",
+    "dateNote": "The host explicitly dates this attributed written message December 12 for National Jacky Liang Day. Exact publication time and personal attendance are not established.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "accountability"
+    ],
+    "dateBasis": "source-date",
+    "title": "Issued an attributed written message seeking justice for Liang",
+    "summary": "The organizer published a written message attributed to Warren that mourns Liang and pledges to stand with the community to bring about justice and prevent violence. The same document also discusses Milwaukee; it is not proof of personal attendance.",
+    "evidence": "reported",
+    "sourceIds": [
+      "dec12-necaa-warren-written"
+    ],
+    "originalUrl": "https://necaa.net/2026/12/statement-from-u-s-senator-elizabeth-warren/",
+    "review": {
+      "checkedOn": "2026-12-13",
+      "reviewer": "Copilot-assisted selected original/report and current-office verification; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "john-whitmire-dec12-houston-liang-rally",
+    "personId": "john-whitmire",
+    "date": "2026-12-12",
+    "dateNote": "The specific report explicitly describes the Saturday, December 12 Houston rally. Its displayed December 12 10:12 PM publication has an unestablished display timezone and is not the mayor's speaking time.",
+    "kind": "action",
+    "publicStatement": true,
+    "actions": [
+      "rally",
+      "statement",
+      "accountability"
+    ],
+    "dateBasis": "source-date",
+    "title": "Attended the Houston rally and called for accountability",
+    "summary": "KPRC reports that Whitmire attended the December 12 Houston rally, supported Liang's family and the community, and told the crowd they wanted accountability and would not go away. This is reported personal participation and speech, not completed policy change.",
+    "evidence": "reported",
+    "sourceIds": [
+      "dec12-kprc-houston-rally"
+    ],
+    "originalUrl": "https://www.click2houston.com/news/local/2026/12/13/houston-community-gathers-to-demand-justice-for-brooklyn-chef-killed-in-subway-attack/",
+    "review": {
+      "checkedOn": "2026-12-13",
+      "reviewer": "Copilot-assisted selected original/report and current-office verification; maintainer review pending",
+      "humanReviewed": false
+    }
   }
 ]
