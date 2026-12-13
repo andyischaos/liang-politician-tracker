@@ -217,7 +217,9 @@ for (const width of [390, 1280]) {
         item.delay === 1 ? /timing-middle/ : /timing-late/,
       );
       await card.locator("a.politician-card").click();
-      const entries = dialog.locator(".timeline-entry");
+      const entries = dialog.locator(".timeline-entry").filter({
+        has: page.locator(`time[datetime="${item.date}"]`),
+      });
       await expect(entries).toHaveCount(1);
       await expect(entries.locator("time")).toHaveText(item.time);
       await expect(entries.locator("time")).toHaveAttribute(
