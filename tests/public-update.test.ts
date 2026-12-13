@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { dataset } from "../src/lib/dataset";
 import { integrityErrors } from "../src/lib/integrity";
+import { eventsThroughBatch } from "./research-fixtures";
 import {
   earliestDocumentedResponse,
   responseCardStatus,
@@ -26,6 +27,7 @@ const finalEventIds = new Set(
     (item) => item.id === "public-update-2026-12-08-final",
   )!.eventIds,
 );
+const checkpointEvents = eventsThroughBatch(batch.id);
 
 describe("partial public update checkpoint", () => {
   it("adds four distinct responses and upgrades eight entries without duplicating sources, threads or reprints", () => {
@@ -65,23 +67,16 @@ describe("partial public update checkpoint", () => {
   });
 
   it("retains Meng's December 1, 4 and 5 responses while deriving the card from the older newly found root", () => {
-    const entries = eventsFor(
-      "grace-meng",
-      dataset.events.filter((event) => !finalEventIds.has(event.id)),
-    );
+    const entries = eventsFor("grace-meng", checkpointEvents);
     expect(entries.map((event) => event.date)).toEqual([
       "2026-12-01",
       "2026-12-04",
       "2026-12-05",
-      "2026-12-08",
-      "2026-12-08",
-      "2026-12-08",
-      "2026-12-10",
     ]);
     expect(
       earliestDocumentedResponse(
         "grace-meng",
-        dataset.events.filter((event) => !addedIds.has(event.id)),
+        checkpointEvents.filter((event) => !addedIds.has(event.id)),
       )!.date,
     ).toBe("2026-12-05");
     const first = responseCardStatus("grace-meng", dataset).earliest!;
@@ -212,7 +207,7 @@ describe("partial public update checkpoint", () => {
     ).toBe(false);
   });
 
-  it("records only nine targeted evidence checks, not a completed 57-person refresh or newly completed no-record searches", () => {
+  it("records only nine targeted evidence checks while the current directory includes later batches", () => {
     expect(batch.responsePersonIds).toHaveLength(9);
     expect(batch.reviewIds).toHaveLength(9);
     const reviews = dataset.reviews.filter((review) =>
@@ -232,12 +227,12 @@ describe("partial public update checkpoint", () => {
     expect(batch.responsePersonIds).not.toContain("tammy-duckworth");
     expect(dataset.meta.researchAsOf).toBe("2026-12-07");
     expect(summarize(dataset)).toMatchObject({
-      people: 94,
-      documented: 89,
-      events: 187,
+      people: 123,
+      documented: 118,
+      events: 247,
       researchIncomplete: 5,
     });
-    expect(dataset.people).toHaveLength(108);
+    expect(dataset.people).toHaveLength(136);
   });
 });
 
@@ -250,10 +245,13 @@ describe("completed finite public update review", () => {
   );
   const before = {
     ...dataset,
-    events: dataset.events.filter((event) => !finalEventIds.has(event.id)),
+    events: eventsThroughBatch(final.id).filter(
+      (event) => !finalEventIds.has(event.id),
+    ),
   };
+  const scoped = { ...dataset, events: eventsThroughBatch(final.id) };
 
-  it("integrates sixteen unique entries and ten source upgrades while preserving the earlier checkpoint", () => {
+  it("integrates sixteen unique entries and ten source upgrades while retaining them in the current directory", () => {
     expect(integrityErrors(dataset)).toEqual([]);
     expect(final.stage).toBe("completed-bounded-review");
     expect(final.eventIds).toHaveLength(16);
@@ -284,18 +282,18 @@ describe("completed finite public update review", () => {
     expect(new Set(dataset.sources.map((source) => source.url)).size).toBe(
       dataset.sources.length,
     );
-    expect(dataset.people).toHaveLength(108);
+    expect(dataset.people).toHaveLength(136);
     expect(summarize(dataset)).toMatchObject({
-      people: 94,
-      documented: 89,
-      events: 187,
+      people: 123,
+      documented: 118,
+      events: 247,
       researchIncomplete: 5,
     });
   });
 
   it.each([
-    ["susan-zhuang", "2026-12-03", "2026-11-30", -4, 13],
-    ["hakeem-jeffries", "2026-12-05", "2026-12-01", -3, 4],
+    ["susan-zhuang", "2026-12-03", "2026-11-30", -4, 7],
+    ["hakeem-jeffries", "2026-12-05", "2026-12-01", -3, 3],
     ["jumaane-williams", "2026-12-04", "2026-12-03", -1, 5],
   ])(
     "keeps all %s followups and moves only the summary to its newly established older date",
@@ -303,7 +301,7 @@ describe("completed finite public update review", () => {
       expect(earliestDocumentedResponse(personId, before.events)!.date).toBe(
         oldDate,
       );
-      const entries = eventsFor(personId, dataset.events);
+      const entries = eventsFor(personId, scoped.events);
       expect(entries).toHaveLength(entryCount);
       const earliest = responseCardStatus(personId, dataset).earliest!;
       expect(earliest.date).toBe(newDate);
@@ -368,7 +366,7 @@ describe("completed finite public update review", () => {
       "update-dec8-meng-capac-repost",
     );
     expect(hasPublicRemarks(repost)).toBe(false);
-    expect(eventsFor("grace-meng", dataset.events)).toHaveLength(8);
+    expect(eventsFor("grace-meng", scoped.events)).toHaveLength(4);
     expect(earliestDocumentedResponse("grace-meng", dataset.events)!.date).toBe(
       "2026-12-01",
     );
@@ -401,22 +399,22 @@ describe("completed finite public update review", () => {
     expect(levine.occurredAt).toBeUndefined();
     expect(levine.summary).toContain("no podium speech");
     const withoutCaption = {
-      ...dataset,
-      events: dataset.events.map((event) =>
+      ...scoped,
+      events: scoped.events.map((event) =>
         event.id === levine.id ? { ...event, publicStatement: false } : event,
       ),
     };
-    expect(statementCounts(dataset, emptyFilters).NY).toBe(42);
-    expect(statementCounts(withoutCaption, emptyFilters).NY).toBe(41);
+    expect(statementCounts(scoped, emptyFilters).NY).toBe(34);
+    expect(statementCounts(withoutCaption, emptyFilters).NY).toBe(33);
     expect(
       statementCounts(
         {
-          ...dataset,
-          events: [...dataset.events, ...additions],
+          ...scoped,
+          events: [...scoped.events, ...additions],
         },
         emptyFilters,
       ),
-    ).toEqual(statementCounts(dataset, emptyFilters));
+    ).toEqual(statementCounts(scoped, emptyFilters));
   });
 
   it("records one future shared forum and its next-day reminder without marking it held or adopting the Boston proposal", () => {
@@ -488,8 +486,8 @@ describe("completed finite public update review", () => {
         dataset.sources.find((source) => source.id === id)!.publishedOn,
       ).toBe("2026-12-08");
     }
-    expect(eventsFor("judy-chu", dataset.events)).toHaveLength(1);
-    expect(eventsFor("andy-kim", dataset.events)).toHaveLength(2);
+    expect(eventsFor("judy-chu", scoped.events)).toHaveLength(1);
+    expect(eventsFor("andy-kim", scoped.events)).toHaveLength(1);
     expect(eventById("kim-dec4-statement").occurredAt).toBeUndefined();
   });
 

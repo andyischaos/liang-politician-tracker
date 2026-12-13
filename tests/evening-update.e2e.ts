@@ -27,12 +27,13 @@ for (const width of [390, 1280]) {
     await card.locator("a.politician-card").click();
     const dialog = page.getByRole("dialog");
     const entries = dialog.locator(".timeline-entry");
-    await expect(entries).toHaveCount(4);
+    await expect(entries).toHaveCount(5);
     await expect(entries.locator("time")).toHaveText([
       "Dec 7, 2026",
       "Dec 8, 2026 · 6:39 PM EST",
       "Dec 8, 2026",
       "Dec 10, 2026 · 5:35 PM EST",
+      "Dec 12, 2026",
     ]);
     await expect(entries.first().locator(".statement-note")).toHaveCount(0);
     const recap = entries.filter({
@@ -310,7 +311,7 @@ for (const width of [390, 1280]) {
       "3 days before Liang’s death",
     );
     await card.locator("a.politician-card").click();
-    await expect(entries).toHaveCount(8);
+    await expect(entries).toHaveCount(10);
     const oral = entries.filter({
       has: page.getByRole("heading", {
         name: "Led the House tribute and delivered remarks",
@@ -380,7 +381,7 @@ for (const width of [390, 1280]) {
       "3 days before Liang’s death",
     );
     await card.locator("a.politician-card").click();
-    await expect(dialog.locator(".timeline-entry")).toHaveCount(8);
+    await expect(dialog.locator(".timeline-entry")).toHaveCount(10);
     const caption = dialog.locator(".timeline-entry").filter({
       has: page.getByRole("heading", {
         name: "Renewed a call for a federal response and prevention funding",

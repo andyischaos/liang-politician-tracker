@@ -29,7 +29,7 @@ for (const width of [390, 1280]) {
     await expect(card.locator(".asian-marker")).toHaveCount(0);
     await expect(card.locator("time")).toHaveText("4 days after Liang’s death");
     await card.locator("a.politician-card").click();
-    await expect(dialog.locator(".timeline-entry")).toHaveCount(1);
+    await expect(dialog.locator(".timeline-entry")).toHaveCount(2);
     await expect(dialog).toContainText(
       "could not attend the earlier Liang vigil",
     );
@@ -202,13 +202,13 @@ for (const width of [390, 1280]) {
     await search.fill("");
     await expect(
       page.getByRole("button", {
-        name: "Select Massachusetts, 10 politicians with a sourced public statement",
+        name: "Select Massachusetts, 11 politicians with a sourced public statement",
         exact: true,
       }),
     ).toHaveCount(1);
     await expect(
       page.getByRole("button", {
-        name: "Select New York, 42 politicians with a sourced public statement",
+        name: "Select New York, 52 politicians with a sourced public statement",
         exact: true,
       }),
     ).toHaveCount(1);

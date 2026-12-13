@@ -29,7 +29,7 @@ import {
 const personId = "michelle-wu";
 const sourceId = dataset.sources[0].id;
 const rules = indexRulesSchema.parse({
-  id: "liang-index-v1",
+  id: "liang-index-v2",
   cutoff: "2026-12-13T05:00:00Z",
 });
 const fixture = (
@@ -131,8 +131,9 @@ const fixture = (
 describe("approved Liang's Index rule", () => {
   it.each([
     ["2026-12-04", true, true, 5],
-    ["2026-12-05", false, true, 3],
-    ["2026-12-06", true, true, 4],
+    ["2026-12-05", false, true, 2],
+    ["2026-12-06", true, true, 3],
+    ["2026-12-05", true, false, 4],
     ["2026-12-07", true, true, 2],
     ["2026-12-07", false, true, 1],
     ["2026-12-12", true, false, 3],
@@ -148,6 +149,24 @@ describe("approved Liang's Index rule", () => {
       );
       expect(result.status).toBe(score === null ? "no-record" : "scored");
       expect(result.score).toBe(score);
+      const badge = renderToStaticMarkup(
+        createElement(LiangIndexBadge, { index: result, id: "test-index" }),
+      );
+      const details = renderToStaticMarkup(
+        createElement(LiangIndexDetails, {
+          personId,
+          data: fixture(date, request, milwaukee),
+        }),
+      );
+      expect(badge).toContain(
+        `<strong>${score === null ? "No record" : `${score}/5${result.provisional ? "*" : ""}`}</strong>`,
+      );
+      expect(details).toContain(
+        `<strong>${score === null ? "No record" : `${score}/5`}</strong>`,
+      );
+      expect(details.includes("<dd>−1 point")).toBe(
+        milwaukee && (date === undefined || date > "2026-12-04"),
+      );
       if (score === null) return;
       expect(Number.isFinite(result.score)).toBe(true);
       expect(result.score).toBeGreaterThanOrEqual(1);

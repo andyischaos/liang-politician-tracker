@@ -311,24 +311,24 @@ describe("completed additional response-search batch", () => {
     );
   });
 
-  it("derives directory and distinct-speaker totals while preserving all individual display choices", () => {
-    expect(dataset.people).toHaveLength(108);
+  it("derives current directory and distinct-speaker totals while preserving all individual display choices", () => {
+    expect(dataset.people).toHaveLength(136);
     expect(summarize(dataset)).toMatchObject({
-      people: 94,
-      documented: 89,
-      events: 187,
+      people: 123,
+      documented: 118,
+      events: 247,
       researchIncomplete: 5,
     });
     expect(statementCounts(dataset, emptyFilters)).toEqual({
-      NY: 42,
+      NY: 52,
       OH: 1,
       NJ: 1,
-      CA: 13,
+      CA: 14,
       US: 1,
-      MA: 10,
+      MA: 11,
       HI: 1,
-      TX: 3,
-      WA: 1,
+      TX: 4,
+      WA: 4,
       FL: 1,
       CT: 1,
       AZ: 1,

@@ -4,6 +4,8 @@ import { mkdir } from "node:fs/promises";
 import { readFileSync } from "node:fs";
 import { eventSchema, personSchema } from "../src/lib/schema";
 import {
+  emptyFilters,
+  filterPeople,
   hasAsianTag,
   hasDocumentedResponse,
   isInPublicDirectory,
@@ -27,6 +29,20 @@ const starterEvents = eventSchema.array().parse(
 );
 const starterCount = starterPeople.filter((person) =>
   isInPublicDirectory(person, { events: starterEvents }),
+).length;
+const starterOrdered = filterPeople(starterPeople, emptyFilters, {
+  events: starterEvents,
+  reviews: [],
+});
+const starterNYStatements = starterOrdered.filter(
+  (person) =>
+    person.offices.some((office) => office.region === "NY") &&
+    starterEvents.some(
+      (event) =>
+        event.personId === person.id &&
+        event.sourceIds.length > 0 &&
+        (event.publicStatement ?? event.kind === "statement"),
+    ),
 ).length;
 const starterUnrecorded = starterPeople.filter(
   (person) =>
@@ -145,6 +161,7 @@ for (const viewport of [
     ).toBeVisible();
     for (const selector of [
       '[data-testid="purpose"]',
+      ".index-intro",
       ".portrait",
       ".map-panel",
       ".politician-panel",
@@ -157,6 +174,10 @@ for (const viewport of [
         viewport.height + 1,
       );
     }
+    await expect(
+      page.getByRole("region", { name: "Liang's Index (1–5)", exact: true }),
+    ).toContainText("editorial rating");
+    await expect(page.locator(".index-intro")).toContainText("blue is exempt");
     if (process.env.ARTIFACT_DIR) {
       await mkdir(process.env.ARTIFACT_DIR, { recursive: true });
       await page.screenshot({
@@ -590,7 +611,7 @@ test("final New York evidence keeps unknown dates, precise local times and incom
       .locator('path[aria-label^="Select New York"]'),
   ).toHaveAttribute(
     "aria-label",
-    "Select New York, 42 politicians with a sourced public statement",
+    `Select New York, ${starterNYStatements} politicians with a sourced public statement`,
   );
   expect(await page.locator(".politician-row h3").allTextContents()).toEqual(
     expect.arrayContaining([
@@ -612,11 +633,7 @@ test("the visible toggles combine independently, and whole cards open profiles w
   await expect(page.locator(".directory-toggles button")).toHaveCount(3);
   expect(
     (await page.locator(".politician-row h3").allTextContents()).slice(0, 3),
-  ).toEqual([
-    "Adriano Espaillat",
-    "Alexandria Ocasio-Cortez",
-    "Andrew Gounardes",
-  ]);
+  ).toEqual(starterOrdered.slice(0, 3).map((person) => person.name));
   const search = page.getByLabel("Search politicians or offices");
   const asian = page.getByRole("button", { name: "Asian only", exact: true });
   const responded = page.getByRole("button", {

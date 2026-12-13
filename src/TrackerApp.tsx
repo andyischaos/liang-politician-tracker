@@ -262,6 +262,26 @@ export default function TrackerApp() {
           </div>
         </section>
 
+        <section className="index-intro" aria-labelledby="index-intro-title">
+          <p>
+            <strong id="index-intro-title">Liang's Index (1–5)</strong> is an
+            editorial rating of earliest documented response timing,
+            justice/accountability calls, and Milwaukee replies only when Liang
+            is yellow, red or unrecorded; blue is exempt. Higher means more
+            responsive under this rubric. * means incomplete evidence; neither
+            case verified means <strong>No record</strong>, not a number.
+          </p>
+          <button
+            type="button"
+            className="index-rules-button"
+            aria-label="Liang's Index rules and sources"
+            title="Liang's Index rules and sources"
+            onClick={() => setModal("about")}
+          >
+            <Info size={16} />
+          </button>
+        </section>
+
         <main className="workspace">
           <section
             className="politician-panel"
@@ -631,6 +651,27 @@ export default function TrackerApp() {
               identity is distinct from Asian descent.
             </p>
             <p>{starterData.meta.reviewNote}</p>
+            <h3>Liang's Index</h3>
+            <p>
+              This is an editorial documented-record rating, not a finding about
+              sincerity, intent or moral worth. Blue Liang dates start at 4,
+              yellow at 3 and red at 2. Add 1 for a verified explicit justice,
+              accountability or investigation request in any Liang response,
+              including later follow-ups. Subtract 1 once for a verified
+              personal Milwaukee response from December 11 through the stored
+              evidence cutoff only when Liang is yellow, red or unrecorded. Only
+              blue is exempt from this deduction; timing-unknown Liang responses
+              are not automatically treated as late.
+            </p>
+            <p>
+              Numeric scores stay within 1–5. Milwaukee-only evidence gives a
+              provisional 1/5; neither case verified shows No record without a
+              number. Undated-only Liang responses have no timing score. An
+              asterisk means evidence is incomplete. Open a profile for the
+              source-reviewed breakdown and exact cutoff; this is not a 24-hour
+              test, a claim that someone never spoke or a comparison of victims'
+              worth.
+            </p>
             {starterData.meta.xAudit && (
               <p>
                 The bounded X audit logged{" "}

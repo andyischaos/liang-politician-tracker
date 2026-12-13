@@ -13514,5 +13514,1416 @@
     "notes": "Dates are actual event/source dates, not article clocks or a fabricated first-ever response. The earlier withdrawn Wu office-only item remains history; only her newly documented personal December 12 remarks qualify. Human review remains pending.",
     "reviewer": "Copilot-assisted selected-source verification; maintainer review pending",
     "humanReviewed": false
+  },
+  {
+    "id": "dec12-remaining-v3-v4-eric-gonzalez-response-review",
+    "personId": "eric-gonzalez",
+    "checkedOn": "2026-12-13",
+    "searchedFrom": "2026-12-12",
+    "searchedThrough": "2026-12-12",
+    "scope": "Scoped positive verification of this person's specific pinned December 11–12 originals, named occurrence reporting or shared letter, plus the new profile's cited current official role where applicable. No broad or complete personal-history search is claimed.",
+    "queries": [],
+    "checkedUrls": [
+      "https://x.com/BrooklynDA/status/2131922404264058896"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec12-gonzalez-dec12-national-remembrance-message-original"
+    ],
+    "checkedAt": "2026-12-13T07:45:42.909Z",
+    "discovery": "Followed only the coordinator-pinned v3/v4 source URLs and supplied own originals; checked the named actors and actual source words, not inferred attendance, party membership, action tags or ancestry.",
+    "accessGaps": [
+      "This is a scoped positive-source check of the pinned records, not a complete account timeline, national inventory or known/prominent paired-incident scan.",
+      "Unknown physical arrival and speaking clocks remain unknown; invitations and proposals do not establish future attendance or implemented policy."
+    ],
+    "notes": "The listed source subset establishes positive evidence only. Existing events, profile facts, marker choices and review history remain intact; exact publication clocks are not physical speech clocks. Human review is pending.",
+    "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec12-remaining-v3-v4-julie-menin-response-review",
+    "personId": "julie-menin",
+    "checkedOn": "2026-12-13",
+    "searchedFrom": "2026-12-11",
+    "searchedThrough": "2026-12-12",
+    "scope": "Scoped positive verification of this person's specific pinned December 11–12 originals, named occurrence reporting or shared letter, plus the new profile's cited current official role where applicable. No broad or complete personal-history search is claimed.",
+    "queries": [],
+    "checkedUrls": [
+      "https://x.com/SpeakerMenin/status/2131534630654558340",
+      "https://x.com/SpeakerMenin/status/2131789011337318581"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec12-menin-dec11-venue-cancellation-request-original",
+      "dec12-menin-dec12-venue-followup-original"
+    ],
+    "checkedAt": "2026-12-13T07:45:42.909Z",
+    "discovery": "Followed only the coordinator-pinned v3/v4 source URLs and supplied own originals; checked the named actors and actual source words, not inferred attendance, party membership, action tags or ancestry.",
+    "accessGaps": [
+      "This is a scoped positive-source check of the pinned records, not a complete account timeline, national inventory or known/prominent paired-incident scan.",
+      "Unknown physical arrival and speaking clocks remain unknown; invitations and proposals do not establish future attendance or implemented policy."
+    ],
+    "notes": "The listed source subset establishes positive evidence only. Existing events, profile facts, marker choices and review history remain intact; exact publication clocks are not physical speech clocks. Human review is pending.",
+    "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec12-remaining-v3-v4-carl-wilson-response-review",
+    "personId": "carl-wilson",
+    "checkedOn": "2026-12-13",
+    "searchedFrom": "2026-12-11",
+    "searchedThrough": "2026-12-11",
+    "scope": "Scoped positive verification of this person's specific pinned December 11–12 originals, named occurrence reporting or shared letter, plus the new profile's cited current official role where applicable. No broad or complete personal-history search is claimed.",
+    "queries": [],
+    "checkedUrls": [
+      "https://x.com/CMCarlWilson/status/2131497763598967107"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec12-wilson-dec11-condemned-remarks-original"
+    ],
+    "checkedAt": "2026-12-13T07:45:42.909Z",
+    "discovery": "Followed only the coordinator-pinned v3/v4 source URLs and supplied own originals; checked the named actors and actual source words, not inferred attendance, party membership, action tags or ancestry.",
+    "accessGaps": [
+      "This is a scoped positive-source check of the pinned records, not a complete account timeline, national inventory or known/prominent paired-incident scan.",
+      "Unknown physical arrival and speaking clocks remain unknown; invitations and proposals do not establish future attendance or implemented policy."
+    ],
+    "notes": "The listed source subset establishes positive evidence only. Existing events, profile facts, marker choices and review history remain intact; exact publication clocks are not physical speech clocks. Human review is pending.",
+    "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec12-remaining-v3-v4-sandra-ung-response-review",
+    "personId": "sandra-ung",
+    "checkedOn": "2026-12-13",
+    "searchedFrom": "2026-12-11",
+    "searchedThrough": "2026-12-12",
+    "scope": "Scoped positive verification of this person's specific pinned December 11–12 originals, named occurrence reporting or shared letter, plus the new profile's cited current official role where applicable. No broad or complete personal-history search is claimed.",
+    "queries": [],
+    "checkedUrls": [
+      "https://x.com/CMSandraUng/status/2131502771773854007",
+      "https://x.com/CMSandraUng/status/2131818775293088249",
+      "https://x.com/CMSandraUng/status/2131791207374127440",
+      "https://x.com/CMSandraUng/status/2131762798208446472"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec12-ung-dec11-venue-request-followup-original",
+      "dec12-ung-dec12-flushing-remembrance-message-original",
+      "dec12-ung-dec12-paired-violence-commentary-original",
+      "dec12-ung-full-venue-card"
+    ],
+    "checkedAt": "2026-12-13T07:45:42.909Z",
+    "discovery": "Followed only the coordinator-pinned v3/v4 source URLs and supplied own originals; checked the named actors and actual source words, not inferred attendance, party membership, action tags or ancestry.",
+    "accessGaps": [
+      "This is a scoped positive-source check of the pinned records, not a complete account timeline, national inventory or known/prominent paired-incident scan.",
+      "Unknown physical arrival and speaking clocks remain unknown; invitations and proposals do not establish future attendance or implemented policy.",
+      "The full original image is inspected; it reports postponement and requests eventual cancellation. Independent venue confirmation and a final cancellation remain unverified."
+    ],
+    "notes": "The listed source subset establishes positive evidence only. Existing events, profile facts, marker choices and review history remain intact; exact publication clocks are not physical speech clocks. Human review is pending.",
+    "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec12-remaining-v3-v4-susan-zhuang-response-review",
+    "personId": "susan-zhuang",
+    "checkedOn": "2026-12-13",
+    "searchedFrom": "2026-12-11",
+    "searchedThrough": "2026-12-12",
+    "scope": "Scoped positive verification of this person's specific pinned December 11–12 originals, named occurrence reporting or shared letter, plus the new profile's cited current official role where applicable. No broad or complete personal-history search is claimed.",
+    "queries": [],
+    "checkedUrls": [
+      "https://x.com/CMSusanZhuang/status/2131781940567294171",
+      "https://bsky.app/profile/meng.house.gov/post/3n4iij42kds2w",
+      "https://x.com/CMSusanZhuang/status/2131495106276704435",
+      "https://x.com/CMSusanZhuang/status/2131526007106797895"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec12-zhuang-dec12-harlem-remembrance-original",
+      "dec12-meng-harlem-native-thread",
+      "dec12-zhuang-dec11-weekend-vigils-invitation-original",
+      "dec12-zhuang-dec11-harlem-event-invitation-original"
+    ],
+    "checkedAt": "2026-12-13T07:45:42.909Z",
+    "discovery": "Followed only the coordinator-pinned v3/v4 source URLs and supplied own originals; checked the named actors and actual source words, not inferred attendance, party membership, action tags or ancestry.",
+    "accessGaps": [
+      "This is a scoped positive-source check of the pinned records, not a complete account timeline, national inventory or known/prominent paired-incident scan.",
+      "Unknown physical arrival and speaking clocks remain unknown; invitations and proposals do not establish future attendance or implemented policy.",
+      "The own caption establishes speaking. The two additional clips were not transcribed and do not supply additional speech words or attendees."
+    ],
+    "notes": "The listed source subset establishes positive evidence only. Existing events, profile facts, marker choices and review history remain intact; exact publication clocks are not physical speech clocks. Human review is pending.",
+    "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec12-remaining-v3-v4-letitia-james-response-review",
+    "personId": "letitia-james",
+    "checkedOn": "2026-12-13",
+    "searchedFrom": "2026-12-12",
+    "searchedThrough": "2026-12-12",
+    "scope": "Scoped positive verification of this person's specific pinned December 11–12 originals, named occurrence reporting or shared letter, plus the new profile's cited current official role where applicable. No broad or complete personal-history search is claimed.",
+    "queries": [],
+    "checkedUrls": [
+      "https://x.com/NewYorkStateAG/status/2131809190486102035",
+      "https://bsky.app/profile/meng.house.gov/post/3n4iij42kds2w"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec12-james-dec12-harlem-remembrance-original",
+      "dec12-meng-harlem-native-thread"
+    ],
+    "checkedAt": "2026-12-13T07:45:42.909Z",
+    "discovery": "Followed only the coordinator-pinned v3/v4 source URLs and supplied own originals; checked the named actors and actual source words, not inferred attendance, party membership, action tags or ancestry.",
+    "accessGaps": [
+      "This is a scoped positive-source check of the pinned records, not a complete account timeline, national inventory or known/prominent paired-incident scan.",
+      "Unknown physical arrival and speaking clocks remain unknown; invitations and proposals do not establish future attendance or implemented policy."
+    ],
+    "notes": "The listed source subset establishes positive evidence only. Existing events, profile facts, marker choices and review history remain intact; exact publication clocks are not physical speech clocks. Human review is pending.",
+    "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec12-remaining-v3-v4-linda-lee-response-review",
+    "personId": "linda-lee",
+    "checkedOn": "2026-12-13",
+    "searchedFrom": "2026-12-12",
+    "searchedThrough": "2026-12-12",
+    "scope": "Scoped positive verification of this person's specific pinned December 11–12 originals, named occurrence reporting or shared letter, plus the new profile's cited current official role where applicable. No broad or complete personal-history search is claimed.",
+    "queries": [],
+    "checkedUrls": [
+      "https://x.com/CMLindaLee/status/2131867393970368923",
+      "https://bsky.app/profile/meng.house.gov/post/3n4iij42kds2w"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec12-linda-lee-dec12-harlem-remembrance-original",
+      "dec12-meng-harlem-native-thread"
+    ],
+    "checkedAt": "2026-12-13T07:45:42.909Z",
+    "discovery": "Followed only the coordinator-pinned v3/v4 source URLs and supplied own originals; checked the named actors and actual source words, not inferred attendance, party membership, action tags or ancestry.",
+    "accessGaps": [
+      "This is a scoped positive-source check of the pinned records, not a complete account timeline, national inventory or known/prominent paired-incident scan.",
+      "Unknown physical arrival and speaking clocks remain unknown; invitations and proposals do not establish future attendance or implemented policy."
+    ],
+    "notes": "The listed source subset establishes positive evidence only. Existing events, profile facts, marker choices and review history remain intact; exact publication clocks are not physical speech clocks. Human review is pending.",
+    "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec12-remaining-v3-v4-shekar-krishnan-response-review",
+    "personId": "shekar-krishnan",
+    "checkedOn": "2026-12-13",
+    "searchedFrom": "2026-12-12",
+    "searchedThrough": "2026-12-12",
+    "scope": "Scoped positive verification of this person's specific pinned December 11–12 originals, named occurrence reporting or shared letter, plus the new profile's cited current official role where applicable. No broad or complete personal-history search is claimed.",
+    "queries": [],
+    "checkedUrls": [
+      "https://x.com/voteshekar/status/2131859941954912640",
+      "https://bsky.app/profile/meng.house.gov/post/3n4iij42kds2w"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec12-krishnan-dec12-harlem-remembrance-original",
+      "dec12-meng-harlem-native-thread"
+    ],
+    "checkedAt": "2026-12-13T07:45:42.909Z",
+    "discovery": "Followed only the coordinator-pinned v3/v4 source URLs and supplied own originals; checked the named actors and actual source words, not inferred attendance, party membership, action tags or ancestry.",
+    "accessGaps": [
+      "This is a scoped positive-source check of the pinned records, not a complete account timeline, national inventory or known/prominent paired-incident scan.",
+      "Unknown physical arrival and speaking clocks remain unknown; invitations and proposals do not establish future attendance or implemented policy."
+    ],
+    "notes": "The listed source subset establishes positive evidence only. Existing events, profile facts, marker choices and review history remain intact; exact publication clocks are not physical speech clocks. Human review is pending.",
+    "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec12-remaining-v3-v4-grace-meng-response-review",
+    "personId": "grace-meng",
+    "checkedOn": "2026-12-13",
+    "searchedFrom": "2026-12-12",
+    "searchedThrough": "2026-12-12",
+    "scope": "Scoped positive verification of this person's specific pinned December 11–12 originals, named occurrence reporting or shared letter, plus the new profile's cited current official role where applicable. No broad or complete personal-history search is claimed.",
+    "queries": [],
+    "checkedUrls": [
+      "https://bsky.app/profile/meng.house.gov/post/3n4iij42kds2w",
+      "https://bsky.app/profile/meng.house.gov/post/3n4izgglxis2w"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec12-meng-harlem-native-thread",
+      "dec12-meng-flushing-native-thread"
+    ],
+    "checkedAt": "2026-12-13T07:45:42.909Z",
+    "discovery": "Followed only the coordinator-pinned v3/v4 source URLs and supplied own originals; checked the named actors and actual source words, not inferred attendance, party membership, action tags or ancestry.",
+    "accessGaps": [
+      "This is a scoped positive-source check of the pinned records, not a complete account timeline, national inventory or known/prominent paired-incident scan.",
+      "Unknown physical arrival and speaking clocks remain unknown; invitations and proposals do not establish future attendance or implemented policy."
+    ],
+    "notes": "The listed source subset establishes positive evidence only. Existing events, profile facts, marker choices and review history remain intact; exact publication clocks are not physical speech clocks. Human review is pending.",
+    "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec12-remaining-v3-v4-lester-chang-response-review",
+    "personId": "lester-chang",
+    "checkedOn": "2026-12-13",
+    "searchedFrom": "2026-12-12",
+    "searchedThrough": "2026-12-12",
+    "scope": "Scoped positive verification of this person's specific pinned December 11–12 originals, named occurrence reporting or shared letter, plus the new profile's cited current official role where applicable. No broad or complete personal-history search is claimed.",
+    "queries": [],
+    "checkedUrls": [
+      "https://abc7ny.com/post/family-jacky-liang-attends-candlelight-vigil-subway-station-where-he-was-attacked/20154075/",
+      "https://x.com/AMLesterChangNY/status/2131761221367984573"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec12-wabc-brooklyn-actual-vigil",
+      "dec12-chang-dec12-bill-renaming-claim-original"
+    ],
+    "checkedAt": "2026-12-13T07:45:42.909Z",
+    "discovery": "Followed only the coordinator-pinned v3/v4 source URLs and supplied own originals; checked the named actors and actual source words, not inferred attendance, party membership, action tags or ancestry.",
+    "accessGaps": [
+      "This is a scoped positive-source check of the pinned records, not a complete account timeline, national inventory or known/prominent paired-incident scan.",
+      "Unknown physical arrival and speaking clocks remain unknown; invitations and proposals do not establish future attendance or implemented policy.",
+      "The prior A11222 bill context is preserved. His announcement and WABC's proposal description do not independently verify a post-incident amendment, passage or effective law."
+    ],
+    "notes": "The listed source subset establishes positive evidence only. Existing events, profile facts, marker choices and review history remain intact; exact publication clocks are not physical speech clocks. Human review is pending.",
+    "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec12-remaining-v3-v4-nicole-malliotakis-response-review",
+    "personId": "nicole-malliotakis",
+    "checkedOn": "2026-12-13",
+    "searchedFrom": "2026-12-12",
+    "searchedThrough": "2026-12-12",
+    "scope": "Scoped positive verification of this person's specific pinned December 11–12 originals, named occurrence reporting or shared letter, plus the new profile's cited current official role where applicable. No broad or complete personal-history search is claimed.",
+    "queries": [],
+    "checkedUrls": [
+      "https://x.com/RepNicole/status/2131869371450744947"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec12-malliotakis-dec12-brooklyn-remembrance-original"
+    ],
+    "checkedAt": "2026-12-13T07:45:42.909Z",
+    "discovery": "Followed only the coordinator-pinned v3/v4 source URLs and supplied own originals; checked the named actors and actual source words, not inferred attendance, party membership, action tags or ancestry.",
+    "accessGaps": [
+      "This is a scoped positive-source check of the pinned records, not a complete account timeline, national inventory or known/prominent paired-incident scan.",
+      "Unknown physical arrival and speaking clocks remain unknown; invitations and proposals do not establish future attendance or implemented policy.",
+      "Her own caption verifies joining the family and community but does not name Fort Hamilton Parkway. The attached video was not inspected; Brooklyn venue grouping is held, not her participation or authored accountability request."
+    ],
+    "notes": "The listed source subset establishes positive evidence only. Existing events, profile facts, marker choices and review history remain intact; exact publication clocks are not physical speech clocks. Human review is pending.",
+    "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec12-remaining-v3-v4-michael-novakhov-response-review",
+    "personId": "michael-novakhov",
+    "checkedOn": "2026-12-13",
+    "searchedFrom": "2026-12-12",
+    "searchedThrough": "2026-12-12",
+    "scope": "Scoped positive verification of this person's specific pinned December 11–12 originals, named occurrence reporting or shared letter, plus the new profile's cited current official role where applicable. No broad or complete personal-history search is claimed.",
+    "queries": [],
+    "checkedUrls": [
+      "https://x.com/MichaelforNY/status/2131927397981106265"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec12-novakhov-dec12-vigil-message-original"
+    ],
+    "checkedAt": "2026-12-13T07:45:42.909Z",
+    "discovery": "Followed only the coordinator-pinned v3/v4 source URLs and supplied own originals; checked the named actors and actual source words, not inferred attendance, party membership, action tags or ancestry.",
+    "accessGaps": [
+      "This is a scoped positive-source check of the pinned records, not a complete account timeline, national inventory or known/prominent paired-incident scan.",
+      "Unknown physical arrival and speaking clocks remain unknown; invitations and proposals do not establish future attendance or implemented policy."
+    ],
+    "notes": "The listed source subset establishes positive evidence only. Existing events, profile facts, marker choices and review history remain intact; exact publication clocks are not physical speech clocks. Human review is pending.",
+    "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec12-remaining-v3-v4-gene-wu-response-review",
+    "personId": "gene-wu",
+    "checkedOn": "2026-12-13",
+    "searchedFrom": "2026-12-12",
+    "searchedThrough": "2026-12-12",
+    "scope": "Scoped positive verification of this person's specific pinned December 11–12 originals, named occurrence reporting or shared letter, plus the new profile's cited current official role where applicable. No broad or complete personal-history search is claimed.",
+    "queries": [],
+    "checkedUrls": [
+      "https://chicagochinesetimes.com/2026/12/12/%e6%88%91%e5%80%91%e9%83%bd%e6%98%afjacky%ef%bc%81%e4%bc%91%e6%96%af%e9%a0%93%e8%88%89%e8%a1%8c%e7%b4%80%e5%bf%b5%e9%81%8a%e8%a1%8c%ef%bc%8c%e5%b8%82%e9%95%b7%e8%88%87%e5%9c%8b/",
+      "https://x.com/GeneforTexas/status/2131900056294862945"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec12-houston-wu-green-report",
+      "dec12-gene-wu-houston-recap-original"
+    ],
+    "checkedAt": "2026-12-13T07:45:42.909Z",
+    "discovery": "Followed only the coordinator-pinned v3/v4 source URLs and supplied own originals; checked the named actors and actual source words, not inferred attendance, party membership, action tags or ancestry.",
+    "accessGaps": [
+      "This is a scoped positive-source check of the pinned records, not a complete account timeline, national inventory or known/prominent paired-incident scan.",
+      "Unknown physical arrival and speaking clocks remain unknown; invitations and proposals do not establish future attendance or implemented policy."
+    ],
+    "notes": "The listed source subset establishes positive evidence only. Existing events, profile facts, marker choices and review history remain intact; exact publication clocks are not physical speech clocks. Human review is pending.",
+    "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec12-remaining-v3-v4-al-green-response-review",
+    "personId": "al-green",
+    "checkedOn": "2026-12-13",
+    "searchedFrom": "2026-12-12",
+    "searchedThrough": "2026-12-12",
+    "scope": "Scoped positive verification of this person's specific pinned December 11–12 originals, named occurrence reporting or shared letter, plus the new profile's cited current official role where applicable. No broad or complete personal-history search is claimed.",
+    "queries": [],
+    "checkedUrls": [
+      "https://chicagochinesetimes.com/2026/12/12/%e6%88%91%e5%80%91%e9%83%bd%e6%98%afjacky%ef%bc%81%e4%bc%91%e6%96%af%e9%a0%93%e8%88%89%e8%a1%8c%e7%b4%80%e5%bf%b5%e9%81%8a%e8%a1%8c%ef%bc%8c%e5%b8%82%e9%95%b7%e8%88%87%e5%9c%8b/",
+      "https://x.com/RepAlGreen/status/2131794898164871234",
+      "https://clerk.house.gov/xml/lists/MemberData.xml"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec12-houston-wu-green-report",
+      "dec12-al-green-dec12-houston-invitation-original",
+      "house-2026"
+    ],
+    "checkedAt": "2026-12-13T07:45:42.909Z",
+    "discovery": "Followed only the coordinator-pinned v3/v4 source URLs and supplied own originals; checked the named actors and actual source words, not inferred attendance, party membership, action tags or ancestry.",
+    "accessGaps": [
+      "This is a scoped positive-source check of the pinned records, not a complete account timeline, national inventory or known/prominent paired-incident scan.",
+      "Unknown physical arrival and speaking clocks remain unknown; invitations and proposals do not establish future attendance or implemented policy."
+    ],
+    "notes": "The listed source subset establishes positive evidence only. Existing events, profile facts, marker choices and review history remain intact; exact publication clocks are not physical speech clocks. Human review is pending.",
+    "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec12-remaining-v3-v4-bob-ferguson-response-review",
+    "personId": "bob-ferguson",
+    "checkedOn": "2026-12-13",
+    "searchedFrom": "2026-12-12",
+    "searchedThrough": "2026-12-12",
+    "scope": "Scoped positive verification of this person's specific pinned December 11–12 originals, named occurrence reporting or shared letter, plus the new profile's cited current official role where applicable. No broad or complete personal-history search is claimed.",
+    "queries": [],
+    "checkedUrls": [
+      "https://bsky.app/profile/governorferguson.bsky.social/post/3n4iivnkh5s2j",
+      "https://governor.wa.gov/"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec12-ferguson-liang-native-thread",
+      "dec12-ferguson-current-office"
+    ],
+    "checkedAt": "2026-12-13T07:45:42.909Z",
+    "discovery": "Followed only the coordinator-pinned v3/v4 source URLs and supplied own originals; checked the named actors and actual source words, not inferred attendance, party membership, action tags or ancestry.",
+    "accessGaps": [
+      "This is a scoped positive-source check of the pinned records, not a complete account timeline, national inventory or known/prominent paired-incident scan.",
+      "Unknown physical arrival and speaking clocks remain unknown; invitations and proposals do not establish future attendance or implemented policy."
+    ],
+    "notes": "The listed source subset establishes positive evidence only. Existing events, profile facts, marker choices and review history remain intact; exact publication clocks are not physical speech clocks. Human review is pending.",
+    "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec12-remaining-v3-v4-maura-healey-response-review",
+    "personId": "maura-healey",
+    "checkedOn": "2026-12-13",
+    "searchedFrom": "2026-12-12",
+    "searchedThrough": "2026-12-12",
+    "scope": "Scoped positive verification of this person's specific pinned December 11–12 originals, named occurrence reporting or shared letter, plus the new profile's cited current official role where applicable. No broad or complete personal-history search is claimed.",
+    "queries": [],
+    "checkedUrls": [
+      "https://x.com/MassGovernor/status/2131826015206850870",
+      "https://www.mass.gov/orgs/governor-maura-healey-and-lt-governor-kim-driscoll",
+      "https://www.mass.gov/person/maura-healey-governor"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec12-healey-dec12-liang-statement-original",
+      "dec12-healey-official-accounts",
+      "dec12-healey-current-office"
+    ],
+    "checkedAt": "2026-12-13T07:45:42.909Z",
+    "discovery": "Followed only the coordinator-pinned v3/v4 source URLs and supplied own originals; checked the named actors and actual source words, not inferred attendance, party membership, action tags or ancestry.",
+    "accessGaps": [
+      "This is a scoped positive-source check of the pinned records, not a complete account timeline, national inventory or known/prominent paired-incident scan.",
+      "Unknown physical arrival and speaking clocks remain unknown; invitations and proposals do not establish future attendance or implemented policy."
+    ],
+    "notes": "The listed source subset establishes positive evidence only. Existing events, profile facts, marker choices and review history remain intact; exact publication clocks are not physical speech clocks. Human review is pending.",
+    "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec12-remaining-v3-v4-daniel-lurie-response-review",
+    "personId": "daniel-lurie",
+    "checkedOn": "2026-12-13",
+    "searchedFrom": "2026-12-12",
+    "searchedThrough": "2026-12-12",
+    "scope": "Scoped positive verification of this person's specific pinned December 11–12 originals, named occurrence reporting or shared letter, plus the new profile's cited current official role where applicable. No broad or complete personal-history search is claimed.",
+    "queries": [],
+    "checkedUrls": [
+      "https://www.singtaousa.com/2026/12/12/opinion/dozens-of-cities-across-the-united-states-held-rallies-to-mourn-liang-jiechai-on-the-same-day/",
+      "https://www.singtaousa.com/2026/12/12/news/usa/californians-flood-streets-across-the-state-to-protest-heinous-killing-of-ny-chef-jacky-liang/",
+      "https://www.sf.gov/profile--daniel-lurie"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec12-sf-ccba-named-report",
+      "dec12-sf-la-specific-report",
+      "dec12-lurie-current-office"
+    ],
+    "checkedAt": "2026-12-13T07:45:42.909Z",
+    "discovery": "Followed only the coordinator-pinned v3/v4 source URLs and supplied own originals; checked the named actors and actual source words, not inferred attendance, party membership, action tags or ancestry.",
+    "accessGaps": [
+      "This is a scoped positive-source check of the pinned records, not a complete account timeline, national inventory or known/prominent paired-incident scan.",
+      "Unknown physical arrival and speaking clocks remain unknown; invitations and proposals do not establish future attendance or implemented policy.",
+      "CCBA-to-City Hall and City Hall-to-waterfront are supported location-specific segments, possibly linked within one broader remembrance. Two independent whole-day events are not established."
+    ],
+    "notes": "The listed source subset establishes positive evidence only. Existing events, profile facts, marker choices and review history remain intact; exact publication clocks are not physical speech clocks. Human review is pending.",
+    "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec12-remaining-v3-v4-david-chiu-response-review",
+    "personId": "david-chiu",
+    "checkedOn": "2026-12-13",
+    "searchedFrom": "2026-12-12",
+    "searchedThrough": "2026-12-12",
+    "scope": "Scoped positive verification of this person's specific pinned December 11–12 originals, named occurrence reporting or shared letter, plus the new profile's cited current official role where applicable. No broad or complete personal-history search is claimed.",
+    "queries": [],
+    "checkedUrls": [
+      "https://www.singtaousa.com/2026/12/12/opinion/dozens-of-cities-across-the-united-states-held-rallies-to-mourn-liang-jiechai-on-the-same-day/",
+      "https://missionlocal.org/2026/12/thousands-protest-death-jacky-liang/",
+      "https://www.sf.gov/profile-david-chiu"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec12-sf-ccba-named-report",
+      "dec12-missionlocal-sf-rally",
+      "dec12-chiu-current-office"
+    ],
+    "checkedAt": "2026-12-13T07:45:42.909Z",
+    "discovery": "Followed only the coordinator-pinned v3/v4 source URLs and supplied own originals; checked the named actors and actual source words, not inferred attendance, party membership, action tags or ancestry.",
+    "accessGaps": [
+      "This is a scoped positive-source check of the pinned records, not a complete account timeline, national inventory or known/prominent paired-incident scan.",
+      "Unknown physical arrival and speaking clocks remain unknown; invitations and proposals do not establish future attendance or implemented policy.",
+      "CCBA-to-City Hall and City Hall-to-waterfront are supported location-specific segments, possibly linked within one broader remembrance. Two independent whole-day events are not established."
+    ],
+    "notes": "The listed source subset establishes positive evidence only. Existing events, profile facts, marker choices and review history remain intact; exact publication clocks are not physical speech clocks. Human review is pending.",
+    "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec12-remaining-v3-v4-chyanne-chen-response-review",
+    "personId": "chyanne-chen",
+    "checkedOn": "2026-12-13",
+    "searchedFrom": "2026-12-12",
+    "searchedThrough": "2026-12-12",
+    "scope": "Scoped positive verification of this person's specific pinned December 11–12 originals, named occurrence reporting or shared letter, plus the new profile's cited current official role where applicable. No broad or complete personal-history search is claimed.",
+    "queries": [],
+    "checkedUrls": [
+      "https://www.singtaousa.com/2026/12/12/opinion/dozens-of-cities-across-the-united-states-held-rallies-to-mourn-liang-jiechai-on-the-same-day/"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec12-sf-ccba-named-report"
+    ],
+    "checkedAt": "2026-12-13T07:45:42.909Z",
+    "discovery": "Followed only the coordinator-pinned v3/v4 source URLs and supplied own originals; checked the named actors and actual source words, not inferred attendance, party membership, action tags or ancestry.",
+    "accessGaps": [
+      "This is a scoped positive-source check of the pinned records, not a complete account timeline, national inventory or known/prominent paired-incident scan.",
+      "Unknown physical arrival and speaking clocks remain unknown; invitations and proposals do not establish future attendance or implemented policy.",
+      "CCBA-to-City Hall and City Hall-to-waterfront are supported location-specific segments, possibly linked within one broader remembrance. Two independent whole-day events are not established."
+    ],
+    "notes": "The listed source subset establishes positive evidence only. Existing events, profile facts, marker choices and review history remain intact; exact publication clocks are not physical speech clocks. Human review is pending.",
+    "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec12-remaining-v3-v4-scott-wiener-response-review",
+    "personId": "scott-wiener",
+    "checkedOn": "2026-12-13",
+    "searchedFrom": "2026-12-12",
+    "searchedThrough": "2026-12-12",
+    "scope": "Scoped positive verification of this person's specific pinned December 11–12 originals, named occurrence reporting or shared letter, plus the new profile's cited current official role where applicable. No broad or complete personal-history search is claimed.",
+    "queries": [],
+    "checkedUrls": [
+      "https://www.singtaousa.com/2026/12/12/news/usa/californians-flood-streets-across-the-state-to-protest-heinous-killing-of-ny-chef-jacky-liang/"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec12-sf-la-specific-report"
+    ],
+    "checkedAt": "2026-12-13T07:45:42.909Z",
+    "discovery": "Followed only the coordinator-pinned v3/v4 source URLs and supplied own originals; checked the named actors and actual source words, not inferred attendance, party membership, action tags or ancestry.",
+    "accessGaps": [
+      "This is a scoped positive-source check of the pinned records, not a complete account timeline, national inventory or known/prominent paired-incident scan.",
+      "Unknown physical arrival and speaking clocks remain unknown; invitations and proposals do not establish future attendance or implemented policy.",
+      "CCBA-to-City Hall and City Hall-to-waterfront are supported location-specific segments, possibly linked within one broader remembrance. Two independent whole-day events are not established."
+    ],
+    "notes": "The listed source subset establishes positive evidence only. Existing events, profile facts, marker choices and review history remain intact; exact publication clocks are not physical speech clocks. Human review is pending.",
+    "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec12-remaining-v3-v4-alan-wong-response-review",
+    "personId": "alan-wong",
+    "checkedOn": "2026-12-13",
+    "searchedFrom": "2026-12-12",
+    "searchedThrough": "2026-12-12",
+    "scope": "Scoped positive verification of this person's specific pinned December 11–12 originals, named occurrence reporting or shared letter, plus the new profile's cited current official role where applicable. No broad or complete personal-history search is claimed.",
+    "queries": [],
+    "checkedUrls": [
+      "https://www.singtaousa.com/2026/12/12/news/usa/californians-flood-streets-across-the-state-to-protest-heinous-killing-of-ny-chef-jacky-liang/",
+      "https://missionlocal.org/2026/12/thousands-protest-death-jacky-liang/"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec12-sf-la-specific-report",
+      "dec12-missionlocal-sf-rally"
+    ],
+    "checkedAt": "2026-12-13T07:45:42.909Z",
+    "discovery": "Followed only the coordinator-pinned v3/v4 source URLs and supplied own originals; checked the named actors and actual source words, not inferred attendance, party membership, action tags or ancestry.",
+    "accessGaps": [
+      "This is a scoped positive-source check of the pinned records, not a complete account timeline, national inventory or known/prominent paired-incident scan.",
+      "Unknown physical arrival and speaking clocks remain unknown; invitations and proposals do not establish future attendance or implemented policy.",
+      "CCBA-to-City Hall and City Hall-to-waterfront are supported location-specific segments, possibly linked within one broader remembrance. Two independent whole-day events are not established."
+    ],
+    "notes": "The listed source subset establishes positive evidence only. Existing events, profile facts, marker choices and review history remain intact; exact publication clocks are not physical speech clocks. Human review is pending.",
+    "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec12-remaining-v3-v4-judy-chu-response-review",
+    "personId": "judy-chu",
+    "checkedOn": "2026-12-13",
+    "searchedFrom": "2026-12-12",
+    "searchedThrough": "2026-12-12",
+    "scope": "Scoped positive verification of this person's specific pinned December 11–12 originals, named occurrence reporting or shared letter, plus the new profile's cited current official role where applicable. No broad or complete personal-history search is claimed.",
+    "queries": [],
+    "checkedUrls": [
+      "https://www.singtaousa.com/2026/12/12/news/usa/californians-flood-streets-across-the-state-to-protest-heinous-killing-of-ny-chef-jacky-liang/"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec12-sf-la-specific-report"
+    ],
+    "checkedAt": "2026-12-13T07:45:42.909Z",
+    "discovery": "Followed only the coordinator-pinned v3/v4 source URLs and supplied own originals; checked the named actors and actual source words, not inferred attendance, party membership, action tags or ancestry.",
+    "accessGaps": [
+      "This is a scoped positive-source check of the pinned records, not a complete account timeline, national inventory or known/prominent paired-incident scan.",
+      "Unknown physical arrival and speaking clocks remain unknown; invitations and proposals do not establish future attendance or implemented policy."
+    ],
+    "notes": "The listed source subset establishes positive evidence only. Existing events, profile facts, marker choices and review history remain intact; exact publication clocks are not physical speech clocks. Human review is pending.",
+    "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec12-remaining-v3-v4-vanna-howard-response-review",
+    "personId": "vanna-howard",
+    "checkedOn": "2026-12-13",
+    "searchedFrom": "2026-12-12",
+    "searchedThrough": "2026-12-12",
+    "scope": "Scoped positive verification of this person's specific pinned December 11–12 originals, named occurrence reporting or shared letter, plus the new profile's cited current official role where applicable. No broad or complete personal-history search is claimed.",
+    "queries": [],
+    "checkedUrls": [
+      "https://necaa.net/2026/12/thousands-gather-on-boston-common-to-honor-jacky-liang-and-call-for-justice-and-safety/",
+      "https://malegislature.gov/Legislators/Members/Senate"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec12-necaa-boston-actual-vigil",
+      "dec12-massachusetts-current-senate"
+    ],
+    "checkedAt": "2026-12-13T07:45:42.909Z",
+    "discovery": "Followed only the coordinator-pinned v3/v4 source URLs and supplied own originals; checked the named actors and actual source words, not inferred attendance, party membership, action tags or ancestry.",
+    "accessGaps": [
+      "This is a scoped positive-source check of the pinned records, not a complete account timeline, national inventory or known/prominent paired-incident scan.",
+      "Unknown physical arrival and speaking clocks remain unknown; invitations and proposals do not establish future attendance or implemented policy."
+    ],
+    "notes": "The listed source subset establishes positive evidence only. Existing events, profile facts, marker choices and review history remain intact; exact publication clocks are not physical speech clocks. Human review is pending.",
+    "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec12-remaining-v3-v4-william-brownsberger-response-review",
+    "personId": "william-brownsberger",
+    "checkedOn": "2026-12-13",
+    "searchedFrom": "2026-12-12",
+    "searchedThrough": "2026-12-12",
+    "scope": "Scoped positive verification of this person's specific pinned December 11–12 originals, named occurrence reporting or shared letter, plus the new profile's cited current official role where applicable. No broad or complete personal-history search is claimed.",
+    "queries": [],
+    "checkedUrls": [
+      "https://necaa.net/2026/12/thousands-gather-on-boston-common-to-honor-jacky-liang-and-call-for-justice-and-safety/",
+      "https://malegislature.gov/Legislators/Members/Senate"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec12-necaa-boston-actual-vigil",
+      "dec12-massachusetts-current-senate"
+    ],
+    "checkedAt": "2026-12-13T07:45:42.909Z",
+    "discovery": "Followed only the coordinator-pinned v3/v4 source URLs and supplied own originals; checked the named actors and actual source words, not inferred attendance, party membership, action tags or ancestry.",
+    "accessGaps": [
+      "This is a scoped positive-source check of the pinned records, not a complete account timeline, national inventory or known/prominent paired-incident scan.",
+      "Unknown physical arrival and speaking clocks remain unknown; invitations and proposals do not establish future attendance or implemented policy."
+    ],
+    "notes": "The listed source subset establishes positive evidence only. Existing events, profile facts, marker choices and review history remain intact; exact publication clocks are not physical speech clocks. Human review is pending.",
+    "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec12-remaining-v3-v4-james-eldridge-response-review",
+    "personId": "james-eldridge",
+    "checkedOn": "2026-12-13",
+    "searchedFrom": "2026-12-12",
+    "searchedThrough": "2026-12-12",
+    "scope": "Scoped positive verification of this person's specific pinned December 11–12 originals, named occurrence reporting or shared letter, plus the new profile's cited current official role where applicable. No broad or complete personal-history search is claimed.",
+    "queries": [],
+    "checkedUrls": [
+      "https://necaa.net/2026/12/thousands-gather-on-boston-common-to-honor-jacky-liang-and-call-for-justice-and-safety/",
+      "https://malegislature.gov/Legislators/Members/Senate"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec12-necaa-boston-actual-vigil",
+      "dec12-massachusetts-current-senate"
+    ],
+    "checkedAt": "2026-12-13T07:45:42.909Z",
+    "discovery": "Followed only the coordinator-pinned v3/v4 source URLs and supplied own originals; checked the named actors and actual source words, not inferred attendance, party membership, action tags or ancestry.",
+    "accessGaps": [
+      "This is a scoped positive-source check of the pinned records, not a complete account timeline, national inventory or known/prominent paired-incident scan.",
+      "Unknown physical arrival and speaking clocks remain unknown; invitations and proposals do not establish future attendance or implemented policy."
+    ],
+    "notes": "The listed source subset establishes positive evidence only. Existing events, profile facts, marker choices and review history remain intact; exact publication clocks are not physical speech clocks. Human review is pending.",
+    "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec12-remaining-v3-v4-tram-nguyen-response-review",
+    "personId": "tram-nguyen",
+    "checkedOn": "2026-12-13",
+    "searchedFrom": "2026-12-12",
+    "searchedThrough": "2026-12-12",
+    "scope": "Scoped positive verification of this person's specific pinned December 11–12 originals, named occurrence reporting or shared letter, plus the new profile's cited current official role where applicable. No broad or complete personal-history search is claimed.",
+    "queries": [],
+    "checkedUrls": [
+      "https://necaa.net/2026/12/thousands-gather-on-boston-common-to-honor-jacky-liang-and-call-for-justice-and-safety/",
+      "https://malegislature.gov/Legislators/Members/House"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec12-necaa-boston-actual-vigil",
+      "dec12-massachusetts-current-house"
+    ],
+    "checkedAt": "2026-12-13T07:45:42.909Z",
+    "discovery": "Followed only the coordinator-pinned v3/v4 source URLs and supplied own originals; checked the named actors and actual source words, not inferred attendance, party membership, action tags or ancestry.",
+    "accessGaps": [
+      "This is a scoped positive-source check of the pinned records, not a complete account timeline, national inventory or known/prominent paired-incident scan.",
+      "Unknown physical arrival and speaking clocks remain unknown; invitations and proposals do not establish future attendance or implemented policy."
+    ],
+    "notes": "The listed source subset establishes positive evidence only. Existing events, profile facts, marker choices and review history remain intact; exact publication clocks are not physical speech clocks. Human review is pending.",
+    "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec12-remaining-v3-v4-amy-sangiolo-response-review",
+    "personId": "amy-sangiolo",
+    "checkedOn": "2026-12-13",
+    "searchedFrom": "2026-12-12",
+    "searchedThrough": "2026-12-12",
+    "scope": "Scoped positive verification of this person's specific pinned December 11–12 originals, named occurrence reporting or shared letter, plus the new profile's cited current official role where applicable. No broad or complete personal-history search is claimed.",
+    "queries": [],
+    "checkedUrls": [
+      "https://necaa.net/2026/12/thousands-gather-on-boston-common-to-honor-jacky-liang-and-call-for-justice-and-safety/",
+      "https://malegislature.gov/Legislators/Members/House"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec12-necaa-boston-actual-vigil",
+      "dec12-massachusetts-current-house"
+    ],
+    "checkedAt": "2026-12-13T07:45:42.909Z",
+    "discovery": "Followed only the coordinator-pinned v3/v4 source URLs and supplied own originals; checked the named actors and actual source words, not inferred attendance, party membership, action tags or ancestry.",
+    "accessGaps": [
+      "This is a scoped positive-source check of the pinned records, not a complete account timeline, national inventory or known/prominent paired-incident scan.",
+      "Unknown physical arrival and speaking clocks remain unknown; invitations and proposals do not establish future attendance or implemented policy."
+    ],
+    "notes": "The listed source subset establishes positive evidence only. Existing events, profile facts, marker choices and review history remain intact; exact publication clocks are not physical speech clocks. Human review is pending.",
+    "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec12-remaining-v3-v4-donald-wong-response-review",
+    "personId": "donald-wong",
+    "checkedOn": "2026-12-13",
+    "searchedFrom": "2026-12-12",
+    "searchedThrough": "2026-12-12",
+    "scope": "Scoped positive verification of this person's specific pinned December 11–12 originals, named occurrence reporting or shared letter, plus the new profile's cited current official role where applicable. No broad or complete personal-history search is claimed.",
+    "queries": [],
+    "checkedUrls": [
+      "https://necaa.net/2026/12/thousands-gather-on-boston-common-to-honor-jacky-liang-and-call-for-justice-and-safety/",
+      "https://malegislature.gov/Legislators/Members/House"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec12-necaa-boston-actual-vigil",
+      "dec12-massachusetts-current-house"
+    ],
+    "checkedAt": "2026-12-13T07:45:42.909Z",
+    "discovery": "Followed only the coordinator-pinned v3/v4 source URLs and supplied own originals; checked the named actors and actual source words, not inferred attendance, party membership, action tags or ancestry.",
+    "accessGaps": [
+      "This is a scoped positive-source check of the pinned records, not a complete account timeline, national inventory or known/prominent paired-incident scan.",
+      "Unknown physical arrival and speaking clocks remain unknown; invitations and proposals do not establish future attendance or implemented policy."
+    ],
+    "notes": "The listed source subset establishes positive evidence only. Existing events, profile facts, marker choices and review history remain intact; exact publication clocks are not physical speech clocks. Human review is pending.",
+    "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec12-remaining-v3-v4-kim-driscoll-response-review",
+    "personId": "kim-driscoll",
+    "checkedOn": "2026-12-13",
+    "searchedFrom": "2026-12-12",
+    "searchedThrough": "2026-12-12",
+    "scope": "Scoped positive verification of this person's specific pinned December 11–12 originals, named occurrence reporting or shared letter, plus the new profile's cited current official role where applicable. No broad or complete personal-history search is claimed.",
+    "queries": [],
+    "checkedUrls": [
+      "https://necaa.net/2026/12/thousands-gather-on-boston-common-to-honor-jacky-liang-and-call-for-justice-and-safety/",
+      "https://www.mass.gov/person/kim-driscoll-lieutenant-governor"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec12-necaa-boston-actual-vigil",
+      "dec12-driscoll-current-office"
+    ],
+    "checkedAt": "2026-12-13T07:45:42.909Z",
+    "discovery": "Followed only the coordinator-pinned v3/v4 source URLs and supplied own originals; checked the named actors and actual source words, not inferred attendance, party membership, action tags or ancestry.",
+    "accessGaps": [
+      "This is a scoped positive-source check of the pinned records, not a complete account timeline, national inventory or known/prominent paired-incident scan.",
+      "Unknown physical arrival and speaking clocks remain unknown; invitations and proposals do not establish future attendance or implemented policy."
+    ],
+    "notes": "The listed source subset establishes positive evidence only. Existing events, profile facts, marker choices and review history remain intact; exact publication clocks are not physical speech clocks. Human review is pending.",
+    "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec12-remaining-v3-v4-sumbul-siddiqui-response-review",
+    "personId": "sumbul-siddiqui",
+    "checkedOn": "2026-12-13",
+    "searchedFrom": "2026-12-12",
+    "searchedThrough": "2026-12-12",
+    "scope": "Scoped positive verification of this person's specific pinned December 11–12 originals, named occurrence reporting or shared letter, plus the new profile's cited current official role where applicable. No broad or complete personal-history search is claimed.",
+    "queries": [],
+    "checkedUrls": [
+      "https://necaa.net/2026/12/thousands-gather-on-boston-common-to-honor-jacky-liang-and-call-for-justice-and-safety/",
+      "https://www.cambridgema.gov/departments/citycouncil/members/sumbulsiddiqui"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec12-necaa-boston-actual-vigil",
+      "dec12-siddiqui-current-office"
+    ],
+    "checkedAt": "2026-12-13T07:45:42.909Z",
+    "discovery": "Followed only the coordinator-pinned v3/v4 source URLs and supplied own originals; checked the named actors and actual source words, not inferred attendance, party membership, action tags or ancestry.",
+    "accessGaps": [
+      "This is a scoped positive-source check of the pinned records, not a complete account timeline, national inventory or known/prominent paired-incident scan.",
+      "Unknown physical arrival and speaking clocks remain unknown; invitations and proposals do not establish future attendance or implemented policy."
+    ],
+    "notes": "The listed source subset establishes positive evidence only. Existing events, profile facts, marker choices and review history remain intact; exact publication clocks are not physical speech clocks. Human review is pending.",
+    "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec12-remaining-v3-v4-steven-tompkins-response-review",
+    "personId": "steven-tompkins",
+    "checkedOn": "2026-12-13",
+    "searchedFrom": "2026-12-12",
+    "searchedThrough": "2026-12-12",
+    "scope": "Scoped positive verification of this person's specific pinned December 11–12 originals, named occurrence reporting or shared letter, plus the new profile's cited current official role where applicable. No broad or complete personal-history search is claimed.",
+    "queries": [],
+    "checkedUrls": [
+      "https://necaa.net/2026/12/thousands-gather-on-boston-common-to-honor-jacky-liang-and-call-for-justice-and-safety/",
+      "https://scsdma.org/"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec12-necaa-boston-actual-vigil",
+      "dec12-tompkins-current-office"
+    ],
+    "checkedAt": "2026-12-13T07:45:42.909Z",
+    "discovery": "Followed only the coordinator-pinned v3/v4 source URLs and supplied own originals; checked the named actors and actual source words, not inferred attendance, party membership, action tags or ancestry.",
+    "accessGaps": [
+      "This is a scoped positive-source check of the pinned records, not a complete account timeline, national inventory or known/prominent paired-incident scan.",
+      "Unknown physical arrival and speaking clocks remain unknown; invitations and proposals do not establish future attendance or implemented policy."
+    ],
+    "notes": "The listed source subset establishes positive evidence only. Existing events, profile facts, marker choices and review history remain intact; exact publication clocks are not physical speech clocks. Human review is pending.",
+    "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec12-remaining-v3-v4-anne-mahoney-response-review",
+    "personId": "anne-mahoney",
+    "checkedOn": "2026-12-13",
+    "searchedFrom": "2026-12-12",
+    "searchedThrough": "2026-12-12",
+    "scope": "Scoped positive verification of this person's specific pinned December 11–12 originals, named occurrence reporting or shared letter, plus the new profile's cited current official role where applicable. No broad or complete personal-history search is claimed.",
+    "queries": [],
+    "checkedUrls": [
+      "https://necaa.net/2026/12/thousands-gather-on-boston-common-to-honor-jacky-liang-and-call-for-justice-and-safety/",
+      "https://www.quincyma.gov/government/elected_officials/city_council/city_councillors/index.php"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec12-necaa-boston-actual-vigil",
+      "dec12-mahoney-current-office"
+    ],
+    "checkedAt": "2026-12-13T07:45:42.909Z",
+    "discovery": "Followed only the coordinator-pinned v3/v4 source URLs and supplied own originals; checked the named actors and actual source words, not inferred attendance, party membership, action tags or ancestry.",
+    "accessGaps": [
+      "This is a scoped positive-source check of the pinned records, not a complete account timeline, national inventory or known/prominent paired-incident scan.",
+      "Unknown physical arrival and speaking clocks remain unknown; invitations and proposals do not establish future attendance or implemented policy."
+    ],
+    "notes": "The listed source subset establishes positive evidence only. Existing events, profile facts, marker choices and review history remain intact; exact publication clocks are not physical speech clocks. Human review is pending.",
+    "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec12-remaining-v3-v4-ziqiang-yuan-response-review",
+    "personId": "ziqiang-yuan",
+    "checkedOn": "2026-12-13",
+    "searchedFrom": "2026-12-12",
+    "searchedThrough": "2026-12-12",
+    "scope": "Scoped positive verification of this person's specific pinned December 11–12 originals, named occurrence reporting or shared letter, plus the new profile's cited current official role where applicable. No broad or complete personal-history search is claimed.",
+    "queries": [],
+    "checkedUrls": [
+      "https://necaa.net/2026/12/thousands-gather-on-boston-common-to-honor-jacky-liang-and-call-for-justice-and-safety/",
+      "https://www.quincyma.gov/government/elected_officials/city_council/city_councillors/councillor_at_large_(3).php"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec12-necaa-boston-actual-vigil",
+      "dec12-yuan-current-office"
+    ],
+    "checkedAt": "2026-12-13T07:45:42.909Z",
+    "discovery": "Followed only the coordinator-pinned v3/v4 source URLs and supplied own originals; checked the named actors and actual source words, not inferred attendance, party membership, action tags or ancestry.",
+    "accessGaps": [
+      "This is a scoped positive-source check of the pinned records, not a complete account timeline, national inventory or known/prominent paired-incident scan.",
+      "Unknown physical arrival and speaking clocks remain unknown; invitations and proposals do not establish future attendance or implemented policy."
+    ],
+    "notes": "The listed source subset establishes positive evidence only. Existing events, profile facts, marker choices and review history remain intact; exact publication clocks are not physical speech clocks. Human review is pending.",
+    "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec12-remaining-v3-v4-david-jacobs-response-review",
+    "personId": "david-jacobs",
+    "checkedOn": "2026-12-13",
+    "searchedFrom": "2026-12-12",
+    "searchedThrough": "2026-12-12",
+    "scope": "Scoped positive verification of this person's specific pinned December 11–12 originals, named occurrence reporting or shared letter, plus the new profile's cited current official role where applicable. No broad or complete personal-history search is claimed.",
+    "queries": [],
+    "checkedUrls": [
+      "https://necaa.net/2026/12/thousands-gather-on-boston-common-to-honor-jacky-liang-and-call-for-justice-and-safety/",
+      "https://www.quincyma.gov/government/elected_officials/city_council/city_councillors/ward_1.php"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec12-necaa-boston-actual-vigil",
+      "dec12-jacobs-current-office"
+    ],
+    "checkedAt": "2026-12-13T07:45:42.909Z",
+    "discovery": "Followed only the coordinator-pinned v3/v4 source URLs and supplied own originals; checked the named actors and actual source words, not inferred attendance, party membership, action tags or ancestry.",
+    "accessGaps": [
+      "This is a scoped positive-source check of the pinned records, not a complete account timeline, national inventory or known/prominent paired-incident scan.",
+      "Unknown physical arrival and speaking clocks remain unknown; invitations and proposals do not establish future attendance or implemented policy."
+    ],
+    "notes": "The listed source subset establishes positive evidence only. Existing events, profile facts, marker choices and review history remain intact; exact publication clocks are not physical speech clocks. Human review is pending.",
+    "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec12-remaining-v3-v4-walter-hubley-response-review",
+    "personId": "walter-hubley",
+    "checkedOn": "2026-12-13",
+    "searchedFrom": "2026-12-12",
+    "searchedThrough": "2026-12-12",
+    "scope": "Scoped positive verification of this person's specific pinned December 11–12 originals, named occurrence reporting or shared letter, plus the new profile's cited current official role where applicable. No broad or complete personal-history search is claimed.",
+    "queries": [],
+    "checkedUrls": [
+      "https://necaa.net/2026/12/thousands-gather-on-boston-common-to-honor-jacky-liang-and-call-for-justice-and-safety/",
+      "https://www.quincyma.gov/government/elected_officials/city_council/city_councillors/ward_3.php"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec12-necaa-boston-actual-vigil",
+      "dec12-hubley-current-office"
+    ],
+    "checkedAt": "2026-12-13T07:45:42.909Z",
+    "discovery": "Followed only the coordinator-pinned v3/v4 source URLs and supplied own originals; checked the named actors and actual source words, not inferred attendance, party membership, action tags or ancestry.",
+    "accessGaps": [
+      "This is a scoped positive-source check of the pinned records, not a complete account timeline, national inventory or known/prominent paired-incident scan.",
+      "Unknown physical arrival and speaking clocks remain unknown; invitations and proposals do not establish future attendance or implemented policy."
+    ],
+    "notes": "The listed source subset establishes positive evidence only. Existing events, profile facts, marker choices and review history remain intact; exact publication clocks are not physical speech clocks. Human review is pending.",
+    "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec12-remaining-v3-v4-shelley-mayer-response-review",
+    "personId": "shelley-mayer",
+    "checkedOn": "2026-12-13",
+    "searchedFrom": "2026-12-12",
+    "searchedThrough": "2026-12-12",
+    "scope": "Scoped positive verification of this person's specific pinned December 11–12 originals, named occurrence reporting or shared letter, plus the new profile's cited current official role where applicable. No broad or complete personal-history search is claimed.",
+    "queries": [],
+    "checkedUrls": [
+      "https://www.cbsnews.com/newyork/news/shelley-mayer-jacky-liang-attack/"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec12-mayer-interview-report"
+    ],
+    "checkedAt": "2026-12-13T07:45:42.909Z",
+    "discovery": "Followed only the coordinator-pinned v3/v4 source URLs and supplied own originals; checked the named actors and actual source words, not inferred attendance, party membership, action tags or ancestry.",
+    "accessGaps": [
+      "This is a scoped positive-source check of the pinned records, not a complete account timeline, national inventory or known/prominent paired-incident scan.",
+      "Unknown physical arrival and speaking clocks remain unknown; invitations and proposals do not establish future attendance or implemented policy.",
+      "The CBS interview is admitted, but its Majority Leader title does not replace the retained, independently verified current State Senator profile."
+    ],
+    "notes": "The listed source subset establishes positive evidence only. Existing events, profile facts, marker choices and review history remain intact; exact publication clocks are not physical speech clocks. Human review is pending.",
+    "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec12-remaining-v3-v4-donald-trump-response-review",
+    "personId": "donald-trump",
+    "checkedOn": "2026-12-13",
+    "searchedFrom": "2026-12-12",
+    "searchedThrough": "2026-12-12",
+    "scope": "Scoped positive verification of this person's specific pinned December 11–12 originals, named occurrence reporting or shared letter, plus the new profile's cited current official role where applicable. No broad or complete personal-history search is claimed.",
+    "queries": [],
+    "checkedUrls": [
+      "https://www.cbsnews.com/news/jacky-liang-family-arrives-us-subway-attack-rallies/"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec12-cbs-trump-family-arrival"
+    ],
+    "checkedAt": "2026-12-13T07:45:42.909Z",
+    "discovery": "Followed only the coordinator-pinned v3/v4 source URLs and supplied own originals; checked the named actors and actual source words, not inferred attendance, party membership, action tags or ancestry.",
+    "accessGaps": [
+      "This is a scoped positive-source check of the pinned records, not a complete account timeline, national inventory or known/prominent paired-incident scan.",
+      "Unknown physical arrival and speaking clocks remain unknown; invitations and proposals do not establish future attendance or implemented policy.",
+      "CBS attribution is admitted as reported. The linked Truth Social original is access-limited; individual visa issuance, clinical details and exact travel clocks are not independently verified."
+    ],
+    "notes": "The listed source subset establishes positive evidence only. Existing events, profile facts, marker choices and review history remain intact; exact publication clocks are not physical speech clocks. Human review is pending.",
+    "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec12-remaining-v3-v4-zohran-kwame-mamdani-response-review",
+    "personId": "zohran-kwame-mamdani",
+    "checkedOn": "2026-12-13",
+    "searchedFrom": "2026-12-11",
+    "searchedThrough": "2026-12-11",
+    "scope": "Scoped positive verification of this person's specific pinned December 11–12 originals, named occurrence reporting or shared letter, plus the new profile's cited current official role where applicable. No broad or complete personal-history search is claimed.",
+    "queries": [],
+    "checkedUrls": [
+      "https://qz.com/mamdani-liang-relatives-arrived-new-york-rallies-121126"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec12-qz-mayor-arrival-report"
+    ],
+    "checkedAt": "2026-12-13T07:45:42.909Z",
+    "discovery": "Followed only the coordinator-pinned v3/v4 source URLs and supplied own originals; checked the named actors and actual source words, not inferred attendance, party membership, action tags or ancestry.",
+    "accessGaps": [
+      "This is a scoped positive-source check of the pinned records, not a complete account timeline, national inventory or known/prominent paired-incident scan.",
+      "Unknown physical arrival and speaking clocks remain unknown; invitations and proposals do not establish future attendance or implemented policy."
+    ],
+    "notes": "The listed source subset establishes positive evidence only. Existing events, profile facts, marker choices and review history remain intact; exact publication clocks are not physical speech clocks. Human review is pending.",
+    "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec12-remaining-v3-v4-althea-stevens-response-review",
+    "personId": "althea-stevens",
+    "checkedOn": "2026-12-13",
+    "searchedFrom": "2026-12-11",
+    "searchedThrough": "2026-12-11",
+    "scope": "Scoped positive verification of this person's specific pinned December 11–12 originals, named occurrence reporting or shared letter, plus the new profile's cited current official role where applicable. No broad or complete personal-history search is claimed.",
+    "queries": [],
+    "checkedUrls": [
+      "https://www.nysnaacp.org/statements/naacp-new-york-state-conference-and-black-leaders-across-new-york-sign-open-letter-in-response-to-anti-black-rhetoric-surrounding-the-tragic-death-of-jacky-liang",
+      "https://council.nyc.gov/althea-stevens/"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec12-naacp-dec11-signed-letter",
+      "dec12-althea-stevens-current-office"
+    ],
+    "checkedAt": "2026-12-13T07:45:42.909Z",
+    "discovery": "Followed only the coordinator-pinned v3/v4 source URLs and supplied own originals; checked the named actors and actual source words, not inferred attendance, party membership, action tags or ancestry.",
+    "accessGaps": [
+      "This is a scoped positive-source check of the pinned records, not a complete account timeline, national inventory or known/prominent paired-incident scan.",
+      "Unknown physical arrival and speaking clocks remain unknown; invitations and proposals do not establish future attendance or implemented policy."
+    ],
+    "notes": "The listed source subset establishes positive evidence only. Existing events, profile facts, marker choices and review history remain intact; exact publication clocks are not physical speech clocks. Human review is pending.",
+    "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec12-remaining-v3-v4-chris-banks-response-review",
+    "personId": "chris-banks",
+    "checkedOn": "2026-12-13",
+    "searchedFrom": "2026-12-11",
+    "searchedThrough": "2026-12-11",
+    "scope": "Scoped positive verification of this person's specific pinned December 11–12 originals, named occurrence reporting or shared letter, plus the new profile's cited current official role where applicable. No broad or complete personal-history search is claimed.",
+    "queries": [],
+    "checkedUrls": [
+      "https://www.nysnaacp.org/statements/naacp-new-york-state-conference-and-black-leaders-across-new-york-sign-open-letter-in-response-to-anti-black-rhetoric-surrounding-the-tragic-death-of-jacky-liang",
+      "https://council.nyc.gov/chris-banks/"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec12-naacp-dec11-signed-letter",
+      "dec12-chris-banks-current-office"
+    ],
+    "checkedAt": "2026-12-13T07:45:42.909Z",
+    "discovery": "Followed only the coordinator-pinned v3/v4 source URLs and supplied own originals; checked the named actors and actual source words, not inferred attendance, party membership, action tags or ancestry.",
+    "accessGaps": [
+      "This is a scoped positive-source check of the pinned records, not a complete account timeline, national inventory or known/prominent paired-incident scan.",
+      "Unknown physical arrival and speaking clocks remain unknown; invitations and proposals do not establish future attendance or implemented policy."
+    ],
+    "notes": "The listed source subset establishes positive evidence only. Existing events, profile facts, marker choices and review history remain intact; exact publication clocks are not physical speech clocks. Human review is pending.",
+    "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec12-remaining-v3-v4-sandy-nurse-response-review",
+    "personId": "sandy-nurse",
+    "checkedOn": "2026-12-13",
+    "searchedFrom": "2026-12-11",
+    "searchedThrough": "2026-12-11",
+    "scope": "Scoped positive verification of this person's specific pinned December 11–12 originals, named occurrence reporting or shared letter, plus the new profile's cited current official role where applicable. No broad or complete personal-history search is claimed.",
+    "queries": [],
+    "checkedUrls": [
+      "https://www.nysnaacp.org/statements/naacp-new-york-state-conference-and-black-leaders-across-new-york-sign-open-letter-in-response-to-anti-black-rhetoric-surrounding-the-tragic-death-of-jacky-liang",
+      "https://council.nyc.gov/sandy-nurse/"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec12-naacp-dec11-signed-letter",
+      "dec12-sandy-nurse-current-office"
+    ],
+    "checkedAt": "2026-12-13T07:45:42.909Z",
+    "discovery": "Followed only the coordinator-pinned v3/v4 source URLs and supplied own originals; checked the named actors and actual source words, not inferred attendance, party membership, action tags or ancestry.",
+    "accessGaps": [
+      "This is a scoped positive-source check of the pinned records, not a complete account timeline, national inventory or known/prominent paired-incident scan.",
+      "Unknown physical arrival and speaking clocks remain unknown; invitations and proposals do not establish future attendance or implemented policy."
+    ],
+    "notes": "The listed source subset establishes positive evidence only. Existing events, profile facts, marker choices and review history remain intact; exact publication clocks are not physical speech clocks. Human review is pending.",
+    "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec12-remaining-v3-v4-crystal-hudson-response-review",
+    "personId": "crystal-hudson",
+    "checkedOn": "2026-12-13",
+    "searchedFrom": "2026-12-11",
+    "searchedThrough": "2026-12-11",
+    "scope": "Scoped positive verification of this person's specific pinned December 11–12 originals, named occurrence reporting or shared letter, plus the new profile's cited current official role where applicable. No broad or complete personal-history search is claimed.",
+    "queries": [],
+    "checkedUrls": [
+      "https://www.nysnaacp.org/statements/naacp-new-york-state-conference-and-black-leaders-across-new-york-sign-open-letter-in-response-to-anti-black-rhetoric-surrounding-the-tragic-death-of-jacky-liang",
+      "https://council.nyc.gov/crystal-hudson/"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec12-naacp-dec11-signed-letter",
+      "dec12-crystal-hudson-current-office"
+    ],
+    "checkedAt": "2026-12-13T07:45:42.909Z",
+    "discovery": "Followed only the coordinator-pinned v3/v4 source URLs and supplied own originals; checked the named actors and actual source words, not inferred attendance, party membership, action tags or ancestry.",
+    "accessGaps": [
+      "This is a scoped positive-source check of the pinned records, not a complete account timeline, national inventory or known/prominent paired-incident scan.",
+      "Unknown physical arrival and speaking clocks remain unknown; invitations and proposals do not establish future attendance or implemented policy."
+    ],
+    "notes": "The listed source subset establishes positive evidence only. Existing events, profile facts, marker choices and review history remain intact; exact publication clocks are not physical speech clocks. Human review is pending.",
+    "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec12-remaining-v3-v4-nantasha-williams-response-review",
+    "personId": "nantasha-williams",
+    "checkedOn": "2026-12-13",
+    "searchedFrom": "2026-12-11",
+    "searchedThrough": "2026-12-11",
+    "scope": "Scoped positive verification of this person's specific pinned December 11–12 originals, named occurrence reporting or shared letter, plus the new profile's cited current official role where applicable. No broad or complete personal-history search is claimed.",
+    "queries": [],
+    "checkedUrls": [
+      "https://www.nysnaacp.org/statements/naacp-new-york-state-conference-and-black-leaders-across-new-york-sign-open-letter-in-response-to-anti-black-rhetoric-surrounding-the-tragic-death-of-jacky-liang",
+      "https://council.nyc.gov/nantasha-williams/"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec12-naacp-dec11-signed-letter",
+      "dec12-nantasha-williams-current-office"
+    ],
+    "checkedAt": "2026-12-13T07:45:42.909Z",
+    "discovery": "Followed only the coordinator-pinned v3/v4 source URLs and supplied own originals; checked the named actors and actual source words, not inferred attendance, party membership, action tags or ancestry.",
+    "accessGaps": [
+      "This is a scoped positive-source check of the pinned records, not a complete account timeline, national inventory or known/prominent paired-incident scan.",
+      "Unknown physical arrival and speaking clocks remain unknown; invitations and proposals do not establish future attendance or implemented policy."
+    ],
+    "notes": "The listed source subset establishes positive evidence only. Existing events, profile facts, marker choices and review history remain intact; exact publication clocks are not physical speech clocks. Human review is pending.",
+    "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec12-remaining-v3-v4-shanel-thomas-henry-response-review",
+    "personId": "shanel-thomas-henry",
+    "checkedOn": "2026-12-13",
+    "searchedFrom": "2026-12-11",
+    "searchedThrough": "2026-12-11",
+    "scope": "Scoped positive verification of this person's specific pinned December 11–12 originals, named occurrence reporting or shared letter, plus the new profile's cited current official role where applicable. No broad or complete personal-history search is claimed.",
+    "queries": [],
+    "checkedUrls": [
+      "https://www.nysnaacp.org/statements/naacp-new-york-state-conference-and-black-leaders-across-new-york-sign-open-letter-in-response-to-anti-black-rhetoric-surrounding-the-tragic-death-of-jacky-liang",
+      "https://council.nyc.gov/shanel-thomas-henry/"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec12-naacp-dec11-signed-letter",
+      "dec12-shanel-thomas-henry-current-office"
+    ],
+    "checkedAt": "2026-12-13T07:45:42.909Z",
+    "discovery": "Followed only the coordinator-pinned v3/v4 source URLs and supplied own originals; checked the named actors and actual source words, not inferred attendance, party membership, action tags or ancestry.",
+    "accessGaps": [
+      "This is a scoped positive-source check of the pinned records, not a complete account timeline, national inventory or known/prominent paired-incident scan.",
+      "Unknown physical arrival and speaking clocks remain unknown; invitations and proposals do not establish future attendance or implemented policy."
+    ],
+    "notes": "The listed source subset establishes positive evidence only. Existing events, profile facts, marker choices and review history remain intact; exact publication clocks are not physical speech clocks. Human review is pending.",
+    "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec12-remaining-v3-v4-jabari-brisport-response-review",
+    "personId": "jabari-brisport",
+    "checkedOn": "2026-12-13",
+    "searchedFrom": "2026-12-11",
+    "searchedThrough": "2026-12-11",
+    "scope": "Scoped positive verification of this person's specific pinned December 11–12 originals, named occurrence reporting or shared letter, plus the new profile's cited current official role where applicable. No broad or complete personal-history search is claimed.",
+    "queries": [],
+    "checkedUrls": [
+      "https://www.nysnaacp.org/statements/naacp-new-york-state-conference-and-black-leaders-across-new-york-sign-open-letter-in-response-to-anti-black-rhetoric-surrounding-the-tragic-death-of-jacky-liang",
+      "https://www.nysenate.gov/senators/jabari-brisport/about"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec12-naacp-dec11-signed-letter",
+      "dec12-jabari-brisport-current-office"
+    ],
+    "checkedAt": "2026-12-13T07:45:42.909Z",
+    "discovery": "Followed only the coordinator-pinned v3/v4 source URLs and supplied own originals; checked the named actors and actual source words, not inferred attendance, party membership, action tags or ancestry.",
+    "accessGaps": [
+      "This is a scoped positive-source check of the pinned records, not a complete account timeline, national inventory or known/prominent paired-incident scan.",
+      "Unknown physical arrival and speaking clocks remain unknown; invitations and proposals do not establish future attendance or implemented policy."
+    ],
+    "notes": "The listed source subset establishes positive evidence only. Existing events, profile facts, marker choices and review history remain intact; exact publication clocks are not physical speech clocks. Human review is pending.",
+    "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec12-remaining-v3-v4-phara-souffrant-forrest-response-review",
+    "personId": "phara-souffrant-forrest",
+    "checkedOn": "2026-12-13",
+    "searchedFrom": "2026-12-11",
+    "searchedThrough": "2026-12-11",
+    "scope": "Scoped positive verification of this person's specific pinned December 11–12 originals, named occurrence reporting or shared letter, plus the new profile's cited current official role where applicable. No broad or complete personal-history search is claimed.",
+    "queries": [],
+    "checkedUrls": [
+      "https://www.nysnaacp.org/statements/naacp-new-york-state-conference-and-black-leaders-across-new-york-sign-open-letter-in-response-to-anti-black-rhetoric-surrounding-the-tragic-death-of-jacky-liang",
+      "https://nyassembly.gov/mem/Phara-Souffrant-Forrest"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec12-naacp-dec11-signed-letter",
+      "dec12-phara-souffrant-forrest-current-office"
+    ],
+    "checkedAt": "2026-12-13T07:45:42.909Z",
+    "discovery": "Followed only the coordinator-pinned v3/v4 source URLs and supplied own originals; checked the named actors and actual source words, not inferred attendance, party membership, action tags or ancestry.",
+    "accessGaps": [
+      "This is a scoped positive-source check of the pinned records, not a complete account timeline, national inventory or known/prominent paired-incident scan.",
+      "Unknown physical arrival and speaking clocks remain unknown; invitations and proposals do not establish future attendance or implemented policy."
+    ],
+    "notes": "The listed source subset establishes positive evidence only. Existing events, profile facts, marker choices and review history remain intact; exact publication clocks are not physical speech clocks. Human review is pending.",
+    "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec12-remaining-v3-v4-chi-osse-response-review",
+    "personId": "chi-osse",
+    "checkedOn": "2026-12-13",
+    "searchedFrom": "2026-12-11",
+    "searchedThrough": "2026-12-11",
+    "scope": "Scoped positive verification of this person's specific pinned December 11–12 originals, named occurrence reporting or shared letter, plus the new profile's cited current official role where applicable. No broad or complete personal-history search is claimed.",
+    "queries": [],
+    "checkedUrls": [
+      "https://www.nysnaacp.org/statements/naacp-new-york-state-conference-and-black-leaders-across-new-york-sign-open-letter-in-response-to-anti-black-rhetoric-surrounding-the-tragic-death-of-jacky-liang"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec12-naacp-dec11-signed-letter"
+    ],
+    "checkedAt": "2026-12-13T07:45:42.909Z",
+    "discovery": "Followed only the coordinator-pinned v3/v4 source URLs and supplied own originals; checked the named actors and actual source words, not inferred attendance, party membership, action tags or ancestry.",
+    "accessGaps": [
+      "This is a scoped positive-source check of the pinned records, not a complete account timeline, national inventory or known/prominent paired-incident scan.",
+      "Unknown physical arrival and speaking clocks remain unknown; invitations and proposals do not establish future attendance or implemented policy."
+    ],
+    "notes": "The listed source subset establishes positive evidence only. Existing events, profile facts, marker choices and review history remain intact; exact publication clocks are not physical speech clocks. Human review is pending.",
+    "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec12-remaining-v3-v4-jumaane-williams-response-review",
+    "personId": "jumaane-williams",
+    "checkedOn": "2026-12-13",
+    "searchedFrom": "2026-12-11",
+    "searchedThrough": "2026-12-11",
+    "scope": "Scoped positive verification of this person's specific pinned December 11–12 originals, named occurrence reporting or shared letter, plus the new profile's cited current official role where applicable. No broad or complete personal-history search is claimed.",
+    "queries": [],
+    "checkedUrls": [
+      "https://www.nysnaacp.org/statements/naacp-new-york-state-conference-and-black-leaders-across-new-york-sign-open-letter-in-response-to-anti-black-rhetoric-surrounding-the-tragic-death-of-jacky-liang"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec12-naacp-dec11-signed-letter"
+    ],
+    "checkedAt": "2026-12-13T07:45:42.909Z",
+    "discovery": "Followed only the coordinator-pinned v3/v4 source URLs and supplied own originals; checked the named actors and actual source words, not inferred attendance, party membership, action tags or ancestry.",
+    "accessGaps": [
+      "This is a scoped positive-source check of the pinned records, not a complete account timeline, national inventory or known/prominent paired-incident scan.",
+      "Unknown physical arrival and speaking clocks remain unknown; invitations and proposals do not establish future attendance or implemented policy."
+    ],
+    "notes": "The listed source subset establishes positive evidence only. Existing events, profile facts, marker choices and review history remain intact; exact publication clocks are not physical speech clocks. Human review is pending.",
+    "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec12-remaining-v3-v4-fiona-ma-response-review",
+    "personId": "fiona-ma",
+    "checkedOn": "2026-12-13",
+    "searchedFrom": "2026-12-12",
+    "searchedThrough": "2026-12-12",
+    "scope": "Scoped positive verification of this person's specific pinned December 11–12 originals, named occurrence reporting or shared letter, plus the new profile's cited current official role where applicable. No broad or complete personal-history search is claimed.",
+    "queries": [],
+    "checkedUrls": [
+      "https://missionlocal.org/2026/12/thousands-protest-death-jacky-liang/",
+      "https://www.singtaousa.com/2026/12/12/news/usa/californians-flood-streets-across-the-state-to-protest-heinous-killing-of-ny-chef-jacky-liang/"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec12-missionlocal-sf-rally",
+      "dec12-sf-la-specific-report"
+    ],
+    "checkedAt": "2026-12-13T07:45:42.909Z",
+    "discovery": "Followed only the coordinator-pinned v3/v4 source URLs and supplied own originals; checked the named actors and actual source words, not inferred attendance, party membership, action tags or ancestry.",
+    "accessGaps": [
+      "This is a scoped positive-source check of the pinned records, not a complete account timeline, national inventory or known/prominent paired-incident scan.",
+      "Unknown physical arrival and speaking clocks remain unknown; invitations and proposals do not establish future attendance or implemented policy.",
+      "CCBA-to-City Hall and City Hall-to-waterfront are supported location-specific segments, possibly linked within one broader remembrance. Two independent whole-day events are not established."
+    ],
+    "notes": "The listed source subset establishes positive evidence only. Existing events, profile facts, marker choices and review history remain intact; exact publication clocks are not physical speech clocks. Human review is pending.",
+    "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec12-remaining-v3-v4-jared-nieuwenhuis-response-review",
+    "personId": "jared-nieuwenhuis",
+    "checkedOn": "2026-12-13",
+    "searchedFrom": "2026-12-12",
+    "searchedThrough": "2026-12-12",
+    "scope": "Scoped positive verification of this person's specific pinned December 11–12 originals, named occurrence reporting or shared letter, plus the new profile's cited current official role where applicable. No broad or complete personal-history search is claimed.",
+    "queries": [],
+    "checkedUrls": [
+      "https://komonews.com/news/local/thousands-gather-across-seattle-and-bellevue-to-honor-jacky-liangs-life-demand-justice-new-york-city-attack-asian-community-justice-crime",
+      "https://bellevuewa.gov/city-government/city-council/councilmembers/jared-nieuwenhuis"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec12-komo-seattle-bellevue",
+      "dec12-nieuwenhuis-current-office"
+    ],
+    "checkedAt": "2026-12-13T07:45:42.909Z",
+    "discovery": "Followed only the coordinator-pinned v3/v4 source URLs and supplied own originals; checked the named actors and actual source words, not inferred attendance, party membership, action tags or ancestry.",
+    "accessGaps": [
+      "This is a scoped positive-source check of the pinned records, not a complete account timeline, national inventory or known/prominent paired-incident scan.",
+      "Unknown physical arrival and speaking clocks remain unknown; invitations and proposals do not establish future attendance or implemented policy.",
+      "KOMO quotes him in regional reporting without explicitly anchoring the remarks to a park. No singleton Bellevue group is created."
+    ],
+    "notes": "The listed source subset establishes positive evidence only. Existing events, profile facts, marker choices and review history remain intact; exact publication clocks are not physical speech clocks. Human review is pending.",
+    "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec12-remaining-v3-v4-rebecca-saldana-response-review",
+    "personId": "rebecca-saldana",
+    "checkedOn": "2026-12-13",
+    "searchedFrom": "2026-12-12",
+    "searchedThrough": "2026-12-12",
+    "scope": "Scoped positive verification of this person's specific pinned December 11–12 originals, named occurrence reporting or shared letter, plus the new profile's cited current official role where applicable. No broad or complete personal-history search is claimed.",
+    "queries": [],
+    "checkedUrls": [
+      "https://komonews.com/news/local/thousands-gather-across-seattle-and-bellevue-to-honor-jacky-liangs-life-demand-justice-new-york-city-attack-asian-community-justice-crime",
+      "https://kingcounty.gov/en/dept/council/governance-leadership/county-council/councilmembers-districts/rebecca-saldana"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec12-komo-seattle-bellevue",
+      "dec12-saldana-current-office"
+    ],
+    "checkedAt": "2026-12-13T07:45:42.909Z",
+    "discovery": "Followed only the coordinator-pinned v3/v4 source URLs and supplied own originals; checked the named actors and actual source words, not inferred attendance, party membership, action tags or ancestry.",
+    "accessGaps": [
+      "This is a scoped positive-source check of the pinned records, not a complete account timeline, national inventory or known/prominent paired-incident scan.",
+      "Unknown physical arrival and speaking clocks remain unknown; invitations and proposals do not establish future attendance or implemented policy.",
+      "The current County District 2 role and personal quotation are corroborated, but no precise Seattle or Bellevue park or speaking clock is supplied.",
+      "Ordinary public curl verifies the current official heading and District 2 description after a normal-web transport failure; a limited full biography and older navigation text are disclosed."
+    ],
+    "notes": "The listed source subset establishes positive evidence only. Existing events, profile facts, marker choices and review history remain intact; exact publication clocks are not physical speech clocks. Human review is pending.",
+    "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec12-remaining-v3-v4-john-whitmire-response-review",
+    "personId": "john-whitmire",
+    "checkedOn": "2026-12-13",
+    "searchedFrom": "2026-12-12",
+    "searchedThrough": "2026-12-12",
+    "scope": "Scoped positive verification of this person's specific pinned December 11–12 originals, named occurrence reporting or shared letter, plus the new profile's cited current official role where applicable. No broad or complete personal-history search is claimed.",
+    "queries": [],
+    "checkedUrls": [
+      "https://www.click2houston.com/news/local/2026/12/13/houston-community-gathers-to-demand-justice-for-brooklyn-chef-killed-in-subway-attack/",
+      "https://chicagochinesetimes.com/2026/12/12/%e6%88%91%e5%80%91%e9%83%bd%e6%98%afjacky%ef%bc%81%e4%bc%91%e6%96%af%e9%a0%93%e8%88%89%e8%a1%8c%e7%b4%80%e5%bf%b5%e9%81%8a%e8%a1%8c%ef%bc%8c%e5%b8%82%e9%95%b7%e8%88%87%e5%9c%8b/"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec12-kprc-houston-rally",
+      "dec12-houston-wu-green-report"
+    ],
+    "checkedAt": "2026-12-13T07:45:42.909Z",
+    "discovery": "Followed only the coordinator-pinned v3/v4 source URLs and supplied own originals; checked the named actors and actual source words, not inferred attendance, party membership, action tags or ancestry.",
+    "accessGaps": [
+      "This is a scoped positive-source check of the pinned records, not a complete account timeline, national inventory or known/prominent paired-incident scan.",
+      "Unknown physical arrival and speaking clocks remain unknown; invitations and proposals do not establish future attendance or implemented policy."
+    ],
+    "notes": "The listed source subset establishes positive evidence only. Existing events, profile facts, marker choices and review history remain intact; exact publication clocks are not physical speech clocks. Human review is pending.",
+    "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+    "humanReviewed": false
   }
 ]

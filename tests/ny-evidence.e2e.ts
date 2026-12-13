@@ -21,6 +21,7 @@ for (const width of [390, 1280]) {
     await expect(dialog.locator(".timeline-entry time")).toHaveText([
       "Dec 5, 2026",
       "Dec 8, 2026",
+      "Dec 12, 2026",
     ]);
     await page.keyboard.press("Escape");
     await search.fill("Joyce Xie");
@@ -304,7 +305,7 @@ for (const width of [390, 1280]) {
     );
     await page.getByRole("link", { name: "Grace Meng", exact: true }).click();
     const dialog = page.getByRole("dialog");
-    await expect(dialog.locator(".timeline-entry")).toHaveCount(8);
+    await expect(dialog.locator(".timeline-entry")).toHaveCount(10);
     await expect(dialog.locator(".timeline-entry time")).toHaveText([
       "Dec 1, 2026 · 12:43 PM EST",
       "Dec 4, 2026 · 7:31 PM EST",
@@ -314,6 +315,8 @@ for (const width of [390, 1280]) {
       "Dec 8, 2026",
       "Dec 8, 2026",
       "Dec 10, 2026 · 11:32 AM EST",
+      "Dec 12, 2026",
+      "Dec 12, 2026",
     ]);
     await expect(dialog.locator(".event-timing-note").nth(1)).toContainText(
       "Same day as Liang’s death",
@@ -336,7 +339,7 @@ for (const width of [390, 1280]) {
     await page
       .getByRole("link", { name: "Nicole Malliotakis", exact: true })
       .click();
-    await expect(dialog.locator(".timeline-entry")).toHaveCount(3);
+    await expect(dialog.locator(".timeline-entry")).toHaveCount(4);
     const column = dialog.locator(".timeline-entry").filter({
       has: page.getByRole("heading", {
         name: "Published an authored column calling for federal review",
@@ -360,7 +363,7 @@ for (const width of [390, 1280]) {
     ).toBe(true);
   });
 
-  test(`the final review preserves older dates, full followups and pure re-share attribution at ${width}px`, async ({
+  test(`the current directory preserves older dates, full followups and pure re-share attribution at ${width}px`, async ({
     page,
   }) => {
     await page.setViewportSize({ width, height: 900 });
@@ -376,7 +379,7 @@ for (const width of [390, 1280]) {
         query: "Susan Zhuang",
         delay: "4 days before Liang’s death",
         date: "Nov 30, 2026",
-        entries: 13,
+        entries: 16,
       },
       {
         query: "Hakeem Jeffries",
@@ -388,7 +391,7 @@ for (const width of [390, 1280]) {
         query: "Jumaane",
         delay: "1 day before Liang’s death",
         date: "Dec 3, 2026 · 12:23 PM EST",
-        entries: 5,
+        entries: 6,
       },
     ]) {
       await search.fill(person.query);

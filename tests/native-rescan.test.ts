@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { dataset } from "../src/lib/dataset";
 import { integrityErrors } from "../src/lib/integrity";
+import { eventsThroughBatch } from "./research-fixtures";
 import {
   earliestDocumentedResponse,
   responseTiming,
@@ -147,7 +148,7 @@ describe("third partial native rescan checkpoint", () => {
     expect(invitation.date).toBe("2026-12-10");
     expect(invitation.summary).toContain("planned for Saturday, December 12");
     expect(invitation.sharedEvidenceId).toBeUndefined();
-    expect(eventsFor("gene-wu", dataset.events)).toHaveLength(4);
+    expect(eventsFor("gene-wu", eventsThroughBatch(batch.id))).toHaveLength(4);
     expect(
       statementCounts(dataset, { ...emptyFilters, query: "Gene Wu" }).TX,
     ).toBe(1);

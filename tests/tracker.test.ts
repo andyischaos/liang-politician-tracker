@@ -71,11 +71,26 @@ describe("sourced starter data", () => {
         "susan-zhuang",
         "larry-he",
         "joyce-xiaoqiong-xie",
+        "al-green",
+        "bob-ferguson",
+        "carl-wilson",
+        "julie-menin",
+        "lester-chang",
+        "maura-healey",
+        "michael-novakhov",
       ]),
     );
   });
   it("derives totals from data rather than treating missing records as silence", () => {
     const totals = summarize(dataset);
+    expect(dataset.people).toHaveLength(136);
+    expect(totals).toMatchObject({
+      people: 123,
+      documented: 118,
+      unresearched: 0,
+      researchIncomplete: 5,
+      events: 247,
+    });
     expect(
       totals.documented + totals.unresearched + totals.researchIncomplete,
     ).toBe(filterPeople(dataset.people, emptyFilters, dataset).length);
@@ -332,10 +347,10 @@ describe("individual display flags and public membership", () => {
 describe("map and GitHub fallback", () => {
   it("counts distinct politicians with sourced statements, not posts, actions or all profiles", () => {
     const counts = statementCounts(dataset, emptyFilters);
-    expect(counts.NY).toBe(42);
+    expect(counts.NY).toBe(52);
     expect(counts.NJ).toBe(1);
     expect(counts.US).toBe(1);
-    expect(counts.CA).toBe(13);
+    expect(counts.CA).toBe(14);
     expect(counts.HI).toBe(1);
     expect(
       statementCounts(dataset, { ...emptyFilters, query: "Mamdani" }).NY,

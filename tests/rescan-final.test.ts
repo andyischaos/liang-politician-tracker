@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import historicalHolds from "../data/research-ny-holds.json";
 import { dataset } from "../src/lib/dataset";
 import { integrityErrors } from "../src/lib/integrity";
+import { eventsThroughBatch } from "./research-fixtures";
 import {
   earliestDocumentedResponse,
   responseCardStatus,
@@ -153,10 +154,9 @@ describe("final coherent December 10 rescan", () => {
 
   it("moves only newly established earlier SF cards to December 5 and retains December 8 remarks without borrowing an update clock", () => {
     for (const id of ["bilal-mahmood", "chyanne-chen"]) {
-      expect(eventsFor(id, dataset.events).map((event) => event.date)).toEqual([
-        "2026-12-05",
-        "2026-12-08",
-      ]);
+      expect(
+        eventsFor(id, eventsThroughBatch(fourth.id)).map((event) => event.date),
+      ).toEqual(["2026-12-05", "2026-12-08"]);
       const earliest = earliestDocumentedResponse(id, dataset.events)!;
       expect(earliest.occurredAt).toBeUndefined();
       expect(responseTiming(earliest, dataset.meta.deathDate)).toMatchObject({

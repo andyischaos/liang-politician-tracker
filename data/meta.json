@@ -1933,6 +1933,298 @@
         "john-whitmire"
       ],
       "note": "First selected December 12 rally checkpoint: six new Liang records and three current-office-verified profiles. Wu's new personal Boston attendance/remarks are distinct from the preserved withdrawn office-only future-plan item. Clark's later request adds an any-response content point without changing her older card date; Flynn's new attendance alone is not speech. Markey/Warren messages remain attributed host-published documents without inferred attendance or a primary Senate-owned original. Whitmire's Houston remarks are specifically reported; a singleton occurrence ID is not invented. The same Warren document supports one separate Milwaukee response and one Liang statement. The official incident date is December 11, with unknown first-shot clock; no 24-hour test uses the approximate police-response reference. Seven selected content reviews support provisional/verified score ingredients, not a blanket classification of all older statements. Baldwin's separate Milwaukee proposal remains held until clean current-role and paired-check projection is supplied; no orphan response or absence finding is imported. All old records, profile facts, markers, shared-history/corrections and the one Ted admission remain intact. The full known/prominent paired scan is continuing; human review remains pending and no private moderation was accessed."
+    },
+    {
+      "id": "public-rescan-2026-12-12-remaining-v3-v4",
+      "stage": "partial-checkpoint",
+      "researchedOn": "2026-12-13",
+      "cutoff": "2026-12-13T07:45:42.909Z",
+      "packetSha256": "879fa56dd7314a257b0537945ec82fa9034774ea731e423e1ee514680bf518e2",
+      "profileIds": [
+        "al-green",
+        "bob-ferguson",
+        "maura-healey",
+        "daniel-lurie",
+        "david-chiu",
+        "vanna-howard",
+        "william-brownsberger",
+        "james-eldridge",
+        "tram-nguyen",
+        "amy-sangiolo",
+        "donald-wong",
+        "kim-driscoll",
+        "sumbul-siddiqui",
+        "steven-tompkins",
+        "anne-mahoney",
+        "ziqiang-yuan",
+        "david-jacobs",
+        "walter-hubley",
+        "althea-stevens",
+        "chris-banks",
+        "sandy-nurse",
+        "crystal-hudson",
+        "nantasha-williams",
+        "shanel-thomas-henry",
+        "jabari-brisport",
+        "phara-souffrant-forrest",
+        "jared-nieuwenhuis",
+        "rebecca-saldana"
+      ],
+      "eventIds": [
+        "gonzalez-dec12-national-remembrance-message",
+        "menin-dec11-venue-cancellation-request",
+        "menin-dec12-venue-followup",
+        "wilson-dec11-condemned-remarks",
+        "ung-dec11-venue-request-followup",
+        "ung-dec12-flushing-remembrance-message",
+        "ung-dec12-paired-violence-commentary",
+        "zhuang-dec12-harlem-remembrance",
+        "james-dec12-harlem-remembrance",
+        "linda-lee-dec12-harlem-remembrance",
+        "krishnan-dec12-harlem-remembrance",
+        "zhuang-dec11-weekend-vigils-invitation",
+        "zhuang-dec11-harlem-event-invitation",
+        "meng-dec12-harlem-remembrance",
+        "meng-dec12-flushing-remembrance",
+        "chang-dec12-brooklyn-candlelight-vigil",
+        "malliotakis-dec12-brooklyn-remembrance",
+        "novakhov-dec12-vigil-message",
+        "chang-dec12-bill-renaming-claim",
+        "gene-wu-dec12-houston-liang-rally",
+        "al-green-dec12-houston-liang-rally",
+        "al-green-dec12-houston-invitation",
+        "ferguson-dec12-liang-statement",
+        "healey-dec12-liang-statement",
+        "daniel-lurie-dec12-sf-chinatown-remembrance",
+        "david-chiu-dec12-sf-chinatown-remembrance",
+        "chyanne-chen-dec12-sf-chinatown-remembrance",
+        "scott-wiener-dec12-sf-remembrance-march",
+        "alan-wong-dec12-sf-remembrance-march",
+        "chu-dec12-los-angeles-liang-rally",
+        "vanna-howard-dec12-boston-liang-vigil",
+        "william-brownsberger-dec12-boston-liang-vigil",
+        "james-eldridge-dec12-boston-liang-vigil",
+        "tram-nguyen-dec12-boston-liang-vigil",
+        "amy-sangiolo-dec12-boston-liang-vigil",
+        "donald-wong-dec12-boston-liang-vigil",
+        "kim-driscoll-dec12-boston-liang-vigil",
+        "sumbul-siddiqui-dec12-boston-liang-vigil",
+        "steven-tompkins-dec12-boston-liang-vigil",
+        "anne-mahoney-dec12-boston-liang-vigil",
+        "ziqiang-yuan-dec12-boston-liang-vigil",
+        "david-jacobs-dec12-boston-liang-vigil",
+        "walter-hubley-dec12-boston-liang-vigil",
+        "mayer-dec12-published-liang-interview",
+        "trump-dec12-family-arrival-message",
+        "mamdani-dec11-reported-family-arrival",
+        "althea-stevens-dec11-naacp-liang-signed-letter",
+        "chris-banks-dec11-naacp-liang-signed-letter",
+        "sandy-nurse-dec11-naacp-liang-signed-letter",
+        "crystal-hudson-dec11-naacp-liang-signed-letter",
+        "nantasha-williams-dec11-naacp-liang-signed-letter",
+        "shanel-thomas-henry-dec11-naacp-liang-signed-letter",
+        "jabari-brisport-dec11-naacp-liang-signed-letter",
+        "phara-souffrant-forrest-dec11-naacp-liang-signed-letter",
+        "chi-osse-dec11-naacp-liang-signed-letter",
+        "jumaane-williams-dec11-naacp-liang-signed-letter",
+        "ung-dec12-full-venue-postponement-statement",
+        "fiona-ma-dec12-sf-remembrance",
+        "jared-nieuwenhuis-dec12-regional-liang-remembrance",
+        "rebecca-saldana-dec12-regional-liang-remembrance"
+      ],
+      "upgradedEventIds": [
+        "john-whitmire-dec12-houston-liang-rally"
+      ],
+      "sourceIds": [
+        "house-2026",
+        "dec12-ferguson-current-office",
+        "dec12-healey-current-office",
+        "dec12-lurie-current-office",
+        "dec12-chiu-current-office",
+        "dec12-massachusetts-current-senate",
+        "dec12-massachusetts-current-house",
+        "dec12-driscoll-current-office",
+        "dec12-siddiqui-current-office",
+        "dec12-tompkins-current-office",
+        "dec12-mahoney-current-office",
+        "dec12-yuan-current-office",
+        "dec12-jacobs-current-office",
+        "dec12-hubley-current-office",
+        "dec12-althea-stevens-current-office",
+        "dec12-chris-banks-current-office",
+        "dec12-sandy-nurse-current-office",
+        "dec12-crystal-hudson-current-office",
+        "dec12-nantasha-williams-current-office",
+        "dec12-shanel-thomas-henry-current-office",
+        "dec12-jabari-brisport-current-office",
+        "dec12-phara-souffrant-forrest-current-office",
+        "dec12-nieuwenhuis-current-office",
+        "dec12-saldana-current-office",
+        "dec12-gonzalez-dec12-national-remembrance-message-original",
+        "dec12-menin-dec11-venue-cancellation-request-original",
+        "dec12-menin-dec12-venue-followup-original",
+        "dec12-wilson-dec11-condemned-remarks-original",
+        "dec12-ung-dec11-venue-request-followup-original",
+        "dec12-ung-dec12-flushing-remembrance-message-original",
+        "dec12-ung-dec12-paired-violence-commentary-original",
+        "dec12-zhuang-dec12-harlem-remembrance-original",
+        "dec12-meng-harlem-native-thread",
+        "dec12-james-dec12-harlem-remembrance-original",
+        "dec12-linda-lee-dec12-harlem-remembrance-original",
+        "dec12-krishnan-dec12-harlem-remembrance-original",
+        "dec12-zhuang-dec11-weekend-vigils-invitation-original",
+        "dec12-zhuang-dec11-harlem-event-invitation-original",
+        "dec12-meng-flushing-native-thread",
+        "dec12-wabc-brooklyn-actual-vigil",
+        "dec12-malliotakis-dec12-brooklyn-remembrance-original",
+        "dec12-novakhov-dec12-vigil-message-original",
+        "dec12-chang-dec12-bill-renaming-claim-original",
+        "dec12-houston-wu-green-report",
+        "dec12-gene-wu-houston-recap-original",
+        "dec12-al-green-dec12-houston-invitation-original",
+        "dec12-ferguson-liang-native-thread",
+        "dec12-healey-dec12-liang-statement-original",
+        "dec12-healey-official-accounts",
+        "dec12-sf-ccba-named-report",
+        "dec12-sf-la-specific-report",
+        "dec12-missionlocal-sf-rally",
+        "dec12-necaa-boston-actual-vigil",
+        "dec12-mayer-interview-report",
+        "dec12-cbs-trump-family-arrival",
+        "dec12-qz-mayor-arrival-report",
+        "dec12-naacp-dec11-signed-letter",
+        "dec12-ung-full-venue-card",
+        "dec12-komo-seattle-bellevue",
+        "dec12-kprc-houston-rally",
+        "dec12-milwaukee-alexandria-ocasio-cortez-native"
+      ],
+      "reviewIds": [
+        "dec12-remaining-v3-v4-eric-gonzalez-response-review",
+        "dec12-remaining-v3-v4-julie-menin-response-review",
+        "dec12-remaining-v3-v4-carl-wilson-response-review",
+        "dec12-remaining-v3-v4-sandra-ung-response-review",
+        "dec12-remaining-v3-v4-susan-zhuang-response-review",
+        "dec12-remaining-v3-v4-letitia-james-response-review",
+        "dec12-remaining-v3-v4-linda-lee-response-review",
+        "dec12-remaining-v3-v4-shekar-krishnan-response-review",
+        "dec12-remaining-v3-v4-grace-meng-response-review",
+        "dec12-remaining-v3-v4-lester-chang-response-review",
+        "dec12-remaining-v3-v4-nicole-malliotakis-response-review",
+        "dec12-remaining-v3-v4-michael-novakhov-response-review",
+        "dec12-remaining-v3-v4-gene-wu-response-review",
+        "dec12-remaining-v3-v4-al-green-response-review",
+        "dec12-remaining-v3-v4-bob-ferguson-response-review",
+        "dec12-remaining-v3-v4-maura-healey-response-review",
+        "dec12-remaining-v3-v4-daniel-lurie-response-review",
+        "dec12-remaining-v3-v4-david-chiu-response-review",
+        "dec12-remaining-v3-v4-chyanne-chen-response-review",
+        "dec12-remaining-v3-v4-scott-wiener-response-review",
+        "dec12-remaining-v3-v4-alan-wong-response-review",
+        "dec12-remaining-v3-v4-judy-chu-response-review",
+        "dec12-remaining-v3-v4-vanna-howard-response-review",
+        "dec12-remaining-v3-v4-william-brownsberger-response-review",
+        "dec12-remaining-v3-v4-james-eldridge-response-review",
+        "dec12-remaining-v3-v4-tram-nguyen-response-review",
+        "dec12-remaining-v3-v4-amy-sangiolo-response-review",
+        "dec12-remaining-v3-v4-donald-wong-response-review",
+        "dec12-remaining-v3-v4-kim-driscoll-response-review",
+        "dec12-remaining-v3-v4-sumbul-siddiqui-response-review",
+        "dec12-remaining-v3-v4-steven-tompkins-response-review",
+        "dec12-remaining-v3-v4-anne-mahoney-response-review",
+        "dec12-remaining-v3-v4-ziqiang-yuan-response-review",
+        "dec12-remaining-v3-v4-david-jacobs-response-review",
+        "dec12-remaining-v3-v4-walter-hubley-response-review",
+        "dec12-remaining-v3-v4-shelley-mayer-response-review",
+        "dec12-remaining-v3-v4-donald-trump-response-review",
+        "dec12-remaining-v3-v4-zohran-kwame-mamdani-response-review",
+        "dec12-remaining-v3-v4-althea-stevens-response-review",
+        "dec12-remaining-v3-v4-chris-banks-response-review",
+        "dec12-remaining-v3-v4-sandy-nurse-response-review",
+        "dec12-remaining-v3-v4-crystal-hudson-response-review",
+        "dec12-remaining-v3-v4-nantasha-williams-response-review",
+        "dec12-remaining-v3-v4-shanel-thomas-henry-response-review",
+        "dec12-remaining-v3-v4-jabari-brisport-response-review",
+        "dec12-remaining-v3-v4-phara-souffrant-forrest-response-review",
+        "dec12-remaining-v3-v4-chi-osse-response-review",
+        "dec12-remaining-v3-v4-jumaane-williams-response-review",
+        "dec12-remaining-v3-v4-fiona-ma-response-review",
+        "dec12-remaining-v3-v4-jared-nieuwenhuis-response-review",
+        "dec12-remaining-v3-v4-rebecca-saldana-response-review",
+        "dec12-remaining-v3-v4-john-whitmire-response-review"
+      ],
+      "responsePersonIds": [
+        "eric-gonzalez",
+        "julie-menin",
+        "carl-wilson",
+        "sandra-ung",
+        "susan-zhuang",
+        "letitia-james",
+        "linda-lee",
+        "shekar-krishnan",
+        "grace-meng",
+        "lester-chang",
+        "nicole-malliotakis",
+        "michael-novakhov",
+        "gene-wu",
+        "al-green",
+        "bob-ferguson",
+        "maura-healey",
+        "daniel-lurie",
+        "david-chiu",
+        "chyanne-chen",
+        "scott-wiener",
+        "alan-wong",
+        "judy-chu",
+        "vanna-howard",
+        "william-brownsberger",
+        "james-eldridge",
+        "tram-nguyen",
+        "amy-sangiolo",
+        "donald-wong",
+        "kim-driscoll",
+        "sumbul-siddiqui",
+        "steven-tompkins",
+        "anne-mahoney",
+        "ziqiang-yuan",
+        "david-jacobs",
+        "walter-hubley",
+        "shelley-mayer",
+        "donald-trump",
+        "zohran-kwame-mamdani",
+        "althea-stevens",
+        "chris-banks",
+        "sandy-nurse",
+        "crystal-hudson",
+        "nantasha-williams",
+        "shanel-thomas-henry",
+        "jabari-brisport",
+        "phara-souffrant-forrest",
+        "chi-osse",
+        "jumaane-williams",
+        "fiona-ma",
+        "jared-nieuwenhuis",
+        "rebecca-saldana",
+        "john-whitmire"
+      ],
+      "updatedProfileIds": [],
+      "heldProfileIds": [
+        "dan-koh",
+        "leila-migliorelli",
+        "ravi-simon",
+        "thomas-koch",
+        "marian-ryan",
+        "brooke-jenkins"
+      ],
+      "heldEventIds": [
+        "dan-koh-dec12-boston-liang-vigil",
+        "leila-migliorelli-dec12-boston-liang-vigil",
+        "ravi-simon-dec12-boston-liang-vigil",
+        "thomas-koch-dec12-boston-liang-vigil",
+        "marian-ryan-dec12-boston-liang-vigil",
+        "brooke-jenkins-dec12-sf-remembrance"
+      ],
+      "note": "One scoped partial checkpoint of exactly the 46 remaining v3 and 14 additional v4 Liang records, not a complete national or 105/153-person paired scan. All 28 new profiles have corroborated current roles and default unverified ancestry with no marker flags set. Boston expands the existing occurrence for named, role-verified actors; attendance alone is not speech. Houston adds two actors and enriches the original Whitmire record instead of duplicating it. The ten NAACP coauthor entries refer to one December 11 document. San Francisco segment IDs may describe linked stages of one broader remembrance, not two independently established whole-day events. Unsupported park attribution, untranscribed clips, final cancellation, amended/passed law, incoming-election proof, unverified leadership titles and primary travel verification remain held. Singleton group IDs are omitted. All older events, facts, optional markers, reviews, Wu's withdrawn office-only forecast and the first six entries are preserved except the explicit Whitmire group/source enrichment and Boston shared-source enrichment. Only one coordinator-verified AOC Milwaukee source row is appended as ancillary source support; it adds no Liang event or AOC scan coverage. Index content annotations are a separate session delta, no numeric scores or Index-file edits are made, and Ted remains solely the existing GET /v1/public admission.",
+      "projectionSha256": "b7a7bf61409b7e31601909682f5babd6dfba70f52ea935c9aa50acf3c585c849"
     }
   ],
   "sharedStatements": [
@@ -1973,6 +2265,24 @@
         "joyce-xiaoqiong-xie"
       ],
       "note": "One explicitly named joint written statement by Zhuang, Senator-elect He and Assemblymember-elect Xie, not three independent publications or oral speeches. The common native source-clock dates publication, not individual delivery. Requests for staffing, reform, accountability and resources are not enacted measures, and incoming officials are not seated early."
+    },
+    {
+      "id": "naacp-nys-dec11-liang-signed-letter",
+      "sourceId": "dec12-naacp-dec11-signed-letter",
+      "date": "2026-12-11",
+      "signerPersonIds": [
+        "althea-stevens",
+        "chris-banks",
+        "sandy-nurse",
+        "crystal-hudson",
+        "nantasha-williams",
+        "shanel-thomas-henry",
+        "jabari-brisport",
+        "phara-souffrant-forrest",
+        "chi-osse",
+        "jumaane-williams"
+      ],
+      "note": "One original December 11 NAACP New York State Conference open letter, with ten explicitly named and independently role-verified political coauthors. The ten participation records are not ten speeches, meetings or publications. The letter mourns Liang, protects due process and seeks accountability, prevention and unity without a guilt or motive finding. Other signatories are not imported and its generic description of Black leaders is not ancestry evidence."
     }
   ],
   "researchHolds": [
@@ -2039,6 +2349,78 @@
       "reason": "Preliminary checks did not verify a case-specific response. This lead remains incomplete and is not an active profile or a finding of silence.",
       "sourceIds": [],
       "eventIds": []
+    },
+    {
+      "id": "dan-koh",
+      "name": "Dan Koh",
+      "reportedOffice": "U.S. Representative-elect · Massachusetts",
+      "reason": "The completed NECAA report explicitly names attendance. Proper independent incoming-election proof was not supplied in this bounded packet; district, seating and start dates are not inferred.",
+      "sourceIds": [
+        "dec12-necaa-boston-actual-vigil"
+      ],
+      "eventIds": [
+        "dan-koh-dec12-boston-liang-vigil"
+      ]
+    },
+    {
+      "id": "leila-migliorelli",
+      "name": "Leila Migliorelli",
+      "reportedOffice": "Massachusetts House member-elect",
+      "reason": "The completed NECAA report explicitly names attendance and newly elected status. The hold concerns proper independent incoming-election proof, not absence from the current House roster or doubt about named attendance.",
+      "sourceIds": [
+        "dec12-necaa-boston-actual-vigil"
+      ],
+      "eventIds": [
+        "leila-migliorelli-dec12-boston-liang-vigil"
+      ]
+    },
+    {
+      "id": "ravi-simon",
+      "name": "Ravi Simon",
+      "reportedOffice": "Massachusetts House member-elect",
+      "reason": "The completed NECAA report explicitly names attendance and newly elected status. The hold concerns proper independent incoming-election proof; district and seating are not guessed and roster absence is not used as an attendance doubt.",
+      "sourceIds": [
+        "dec12-necaa-boston-actual-vigil"
+      ],
+      "eventIds": [
+        "ravi-simon-dec12-boston-liang-vigil"
+      ]
+    },
+    {
+      "id": "thomas-koch",
+      "name": "Thomas P. Koch",
+      "reportedOffice": "Mayor of Quincy (reported)",
+      "reason": "The completed NECAA report names attendance, but a current official role source was not independently supplied/read for this actor in the bounded packet. The role attribution remains held, not the organizer's attendance lead.",
+      "sourceIds": [
+        "dec12-necaa-boston-actual-vigil"
+      ],
+      "eventIds": [
+        "thomas-koch-dec12-boston-liang-vigil"
+      ]
+    },
+    {
+      "id": "marian-ryan",
+      "name": "Marian Ryan",
+      "reportedOffice": "Middlesex District Attorney (reported)",
+      "reason": "The completed NECAA report names attendance, but a current official role source was not independently supplied/read for this actor in the bounded packet. The role attribution remains held without an absence finding.",
+      "sourceIds": [
+        "dec12-necaa-boston-actual-vigil"
+      ],
+      "eventIds": [
+        "marian-ryan-dec12-boston-liang-vigil"
+      ]
+    },
+    {
+      "id": "brooke-jenkins",
+      "name": "Brooke Jenkins",
+      "reportedOffice": "San Francisco District Attorney (reported)",
+      "reason": "Mission Local explicitly names this actor in a City Hall caption. Current official role corroboration remains unavailable in the bounded packet; no profile or attendance record is admitted from a photograph or reported title alone.",
+      "sourceIds": [
+        "dec12-missionlocal-sf-rally"
+      ],
+      "eventIds": [
+        "brooke-jenkins-dec12-sf-remembrance"
+      ]
     }
   ],
   "xAudit": {
@@ -2402,9 +2784,72 @@
       "personIds": [
         "michelle-wu",
         "katherine-clark",
-        "ed-flynn"
+        "ed-flynn",
+        "vanna-howard",
+        "william-brownsberger",
+        "james-eldridge",
+        "tram-nguyen",
+        "amy-sangiolo",
+        "donald-wong",
+        "kim-driscoll",
+        "sumbul-siddiqui",
+        "steven-tompkins",
+        "anne-mahoney",
+        "ziqiang-yuan",
+        "david-jacobs",
+        "walter-hubley"
       ],
-      "note": "One completed December 12 Boston Common remembrance, with this named supported subset. Wu and Clark have specifically attributed remarks; Flynn's attendance alone is not speech. Written Markey/Warren messages are separate documents, not inferred physical attendance or additional rallies."
+      "note": "One completed December 12 Boston Common remembrance, expanded only for explicitly named officials whose current roles were independently corroborated. Wu and Clark have specifically attributed remarks; Flynn and the thirteen newly mapped attendees have attendance-only records. Markey and Warren's written messages remain separate documents. Incoming-election and current-role holds do not imply absence, and appointed managers, commission officials and faith or community leaders are not added as politicians."
+    },
+    {
+      "id": "houston-dec12-liang-rally",
+      "kind": "occurrence",
+      "sourceId": "dec12-houston-wu-green-report",
+      "date": "2026-12-12",
+      "personIds": [
+        "john-whitmire",
+        "gene-wu",
+        "al-green"
+      ],
+      "note": "One completed December 12 Houston gathering near Post Oak Boulevard and Westheimer Road, with three specifically reported attending speakers. Whitmire's original KPRC record is enriched, not duplicated. Wu's own recap corroborates participation; Green's earlier invitation remains a distinct future-oriented publication. Report and post clocks are not individual speech times, and words are not transferred between actors."
+    },
+    {
+      "id": "harlem-dec12-liang-solidarity-event",
+      "kind": "occurrence",
+      "sourceId": "dec12-meng-harlem-native-thread",
+      "date": "2026-12-12",
+      "personIds": [
+        "susan-zhuang",
+        "letitia-james",
+        "linda-lee",
+        "shekar-krishnan",
+        "grace-meng"
+      ],
+      "note": "One Harlem remembrance described by same-day own accounts, with this supported named subset. Meng's thread anchors the occurrence and specifically names James; each actor's own linked post supplies their participation and words. The common source is context, not authorship of other actors' messages. Zhuang's own caption expressly establishes speaking; attendance and authored messages do not establish a separate podium speech by every participant. Future invitations and untranscribed clips are distinct."
+    },
+    {
+      "id": "sf-dec12-ccba-liang-remembrance",
+      "kind": "occurrence",
+      "sourceId": "dec12-sf-ccba-named-report",
+      "date": "2026-12-12",
+      "personIds": [
+        "daniel-lurie",
+        "david-chiu",
+        "chyanne-chen"
+      ],
+      "note": "The Chinatown CCBA-to-City Hall location-specific segment expressly names this supported subset. Chiu's separately named City Hall caption enriches his same appearance record, not a second record. This may be linked to sf-dec12-cityhall-waterfront-march within one broader remembrance; two independent whole-day physical events are not established. Named attendance is not automatically an oral speech or an authored justice request."
+    },
+    {
+      "id": "sf-dec12-cityhall-waterfront-march",
+      "kind": "occurrence",
+      "sourceId": "dec12-sf-la-specific-report",
+      "date": "2026-12-12",
+      "personIds": [
+        "scott-wiener",
+        "alan-wong",
+        "fiona-ma"
+      ],
+      "note": "The City Hall-to-waterfront location-specific segment has these individually sourced participants and remarks. Mission Local specifically quotes Wong and Ma, and the other report names Wiener marching. This may be linked to sf-dec12-ccba-liang-remembrance within one broader remembrance; the two segment IDs do not assert two independent whole-day events. Ma's current Treasurer office and every actor's older timeline are preserved."
     }
   ]
 }

@@ -13,7 +13,7 @@ import {
 import { hasDocumentedResponse, latestSearch } from "./tracker";
 
 export const liangIndexRule = {
-  id: "liang-index-v1",
+  id: "liang-index-v2",
   speedPoints: { early: 4, middle: 3, late: 2 },
   noRecordedResponse: 2,
   justiceBonus: 1,
@@ -152,7 +152,7 @@ export function calculateLiangIndex(
     : [];
   const comparisonApplies =
     speedPoints !== null &&
-    (!responded || speedBand === "late") &&
+    (!responded || speedBand === "middle" || speedBand === "late") &&
     comparisonMatches.length > 0;
   const deduction = comparisonApplies ? liangIndexRule.comparisonDeduction : 0;
   const comparisonReview = latestSearch(
@@ -187,7 +187,7 @@ export function calculateLiangIndex(
       note: comparisonApplies
         ? !responded
           ? `Milwaukee response verified; no Liang response recorded as of ${rules.cutoff}. This provisional score describes the documented record, not proof that the politician never spoke or a finding about intent.`
-          : "A verified personal Milwaukee response was recorded from December 11 through the stated cutoff, while Liang's response is red. This is a documented-record comparison, not a finding about intent."
+          : "A verified personal Milwaukee response was recorded from December 11 through the stated cutoff, while Liang's response is yellow or red. Only blue is exempt. This is a documented-record comparison, not a finding about intent."
         : "No deduction applies. Missing or imprecise comparison evidence is not proof of silence.",
     },
   };
@@ -222,7 +222,7 @@ export function calculateLiangIndex(
       !responded ||
       !contentKnown ||
       (earliest?.dateBasis === "source-date" && !earliest.occurredAt) ||
-      (speedBand === "late" && comparisonPending),
+      ((speedBand === "middle" || speedBand === "late") && comparisonPending),
     ruleId: rules.id,
     dimensions,
   };

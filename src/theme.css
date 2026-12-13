@@ -101,7 +101,30 @@ p {
   height: 100svh;
   min-height: 580px;
   display: grid;
-  grid-template-rows: 56px minmax(174px, max-content) minmax(0, 1fr) 20px;
+  grid-template-rows: 56px minmax(174px, max-content) auto minmax(0, 1fr) 20px;
+}
+.index-intro {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 3px 24px;
+  border-bottom: 1px solid var(--line);
+  background: #fff5cf;
+}
+.index-intro p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.4;
+}
+.index-rules-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 22px;
+  height: 22px;
+  padding: 0;
+  background: transparent;
 }
 .site-header {
   display: flex;
@@ -1493,12 +1516,12 @@ details > summary {
 
 @media (min-width: 1060px) {
   .overview-screen {
-    grid-template-rows: 56px minmax(132px, max-content) minmax(0, 1fr) 20px;
+    grid-template-rows: 56px minmax(132px, max-content) auto minmax(0, 1fr) 20px;
   }
   .purpose {
     grid-template-columns: 290px minmax(0, 1fr);
     gap: 20px;
-    padding: 4px 24px;
+    padding: 2px 24px;
   }
   .portrait {
     display: flex;
@@ -1573,6 +1596,14 @@ details > summary {
     min-height: 0;
     display: flex;
     flex-direction: column;
+  }
+  .index-intro {
+    align-items: flex-start;
+    padding: 10px 16px;
+  }
+  .index-rules-button {
+    width: 44px;
+    height: 44px;
   }
   .site-header {
     min-height: 57px;
@@ -2482,6 +2513,26 @@ details > summary {
   border-radius: 3px;
   font-size: 13px;
   line-height: 1.4;
+}
+@media (min-width: 761px) {
+  .politician-card {
+    padding-block: 6px;
+  }
+  .person-office {
+    margin-top: 3px;
+    margin-bottom: 4px;
+  }
+  .person-tags.card-action-summary {
+    row-gap: 4px;
+    align-items: flex-start;
+  }
+  .card-action-summary > span {
+    padding-block: 2px;
+  }
+  .card-response-timing {
+    margin-top: 4px;
+    padding-block: 2px;
+  }
 }
 .liang-index-badge {
   display: inline-flex;

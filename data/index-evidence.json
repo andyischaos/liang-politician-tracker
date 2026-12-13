@@ -1,10 +1,10 @@
 {
   "checkedOn": "2026-12-13",
   "rules": {
-    "id": "liang-index-v1",
-    "cutoff": "2026-12-13T06:44:05.468Z"
+    "id": "liang-index-v2",
+    "cutoff": "2026-12-13T07:59:16.849Z"
   },
-  "note": "First reviewed December 12 checkpoint: six new Liang entries, seven selected content annotations and two separately verified Milwaukee responses (Warren and Clark). Other content/comparison reviews and the full nationwide paired roster remain pending. Incomplete ingredients are marked provisional; paired absence shows No record, not a fabricated number or proof of silence.",
+  "note": "Source-backed December12 rally update: 66 new Liang records across the initial and remaining checkpoints, with selected source-reviewed content support. Milwaukee and the nationwide comparison cohort remain separately scoped and incomplete. Only blue is exempt under rule v2; No record is nonnumeric, and incomplete ingredients retain provisional marks.",
   "cohort": [],
   "comparisonReviews": [
     {
@@ -36,24 +36,48 @@
       "id": "dec12-checkpoint-1-clark-milwaukee-review",
       "personId": "katherine-clark",
       "checkedOn": "2026-12-13",
-      "checkedAt": "2026-12-13T06:44:05.468Z",
       "searchedFrom": "2026-12-11",
       "searchedThrough": "2026-12-12",
       "scope": "Selected positive comparison evidence only: the actual personal caption, embedded AP case report and explicit native publication metadata were read. This is not a full personal-channel history or an exact attack-response speed comparison.",
       "queries": [],
-      "discovery": "Read the current own original and its associated AP report of the specific Milwaukee incident. UTC-to-Chicago/New York dates are directly supported by native metadata, not decoded post IDs.",
       "checkedUrls": [
         "https://x.com/WhipKClark/status/2131616027524178247"
       ],
+      "outcome": "response-found",
       "sourceIds": [
         "dec12-milwaukee-katherine-clark-native"
       ],
-      "outcome": "response-found",
+      "checkedAt": "2026-12-13T06:44:05.468Z",
+      "discovery": "Read the current own original and its associated AP report of the specific Milwaukee incident. UTC-to-Chicago/New York dates are directly supported by native metadata, not decoded post IDs.",
       "accessGaps": [
         "Earlier posts, editions and attached media were not exhaustively reviewed. Only the observed source-specific public response is established."
       ],
       "notes": "This separately supports the approved whole-window deduction for red/unrecorded Liang responses, without adding a Liang event or changing the older Liang card date.",
       "reviewer": "Copilot-assisted complete own caption, quoted-case context and explicit native-metadata review; maintainer review pending",
+      "humanReviewed": false
+    },
+    {
+      "id": "dec12-aoc-milwaukee-selected-review",
+      "personId": "alexandria-ocasio-cortez",
+      "checkedOn": "2026-12-13",
+      "checkedAt": "2026-12-13T07:46:04.633Z",
+      "searchedFrom": "2026-12-11",
+      "searchedThrough": "2026-12-12",
+      "scope": "Selected personal-source review for the specific Milwaukee incident: the complete own caption and explicit native publication metadata were read. This is not a complete account-history search or a finding of silence.",
+      "queries": [],
+      "discovery": "Read the actual own original and native metadata without decoding its ID. Liang content is assessed separately against active recorded sources.",
+      "checkedUrls": [
+        "https://x.com/RepAOC/status/2131528583365411144"
+      ],
+      "sourceIds": [
+        "dec12-milwaukee-alexandria-ocasio-cortez-native"
+      ],
+      "outcome": "response-found",
+      "accessGaps": [
+        "Earlier publications and full media/history are not claimed exhaustively reviewed."
+      ],
+      "notes": "Deduction is once under the shared blue-only-exemption rule, not a person-specific or motive-based penalty.",
+      "reviewer": "Copilot-assisted complete own caption and native-publication review; maintainer review pending",
       "humanReviewed": false
     }
   ],
@@ -109,6 +133,27 @@
         "review": {
           "checkedOn": "2026-12-13",
           "reviewer": "Copilot-assisted complete own caption, quoted-case context and explicit native-metadata review; maintainer review pending",
+          "humanReviewed": false
+        }
+      },
+      {
+        "id": "alexandria-ocasio-cortez-12-11-milwaukee-response",
+        "personId": "alexandria-ocasio-cortez",
+        "date": "2026-12-11",
+        "dateBasis": "incident-local",
+        "occurredAt": "2026-12-11T23:16:30.000Z",
+        "windowVerified": true,
+        "dateNote": "The complete own caption explicitly names the Milwaukee Islamic Dawah Center attack. Native publication metadata is December 11 at 23:16:30 UTC, 5:16:30 PM CST and 6:16:30 PM EST. This is a publication clock, not attack start, exact response delay or a claim of her first response anywhere.",
+        "kind": "statement",
+        "title": "Expressed sympathy after the Milwaukee Islamic Dawah Center shooting",
+        "summary": "In her own public statement, Ocasio-Cortez expressed sympathy for the victims and loved ones, supported worship without fear and called for opposition to Islamophobia, bigotry and hate. This is a separate Milwaukee response, not a Liang statement.",
+        "evidence": "primary",
+        "sourceIds": [
+          "dec12-milwaukee-alexandria-ocasio-cortez-native"
+        ],
+        "review": {
+          "checkedOn": "2026-12-13",
+          "reviewer": "Copilot-assisted complete own caption and native-publication review; maintainer review pending",
           "humanReviewed": false
         }
       }
@@ -204,6 +249,804 @@
       "review": {
         "checkedOn": "2026-12-13",
         "reviewer": "Copilot-assisted complete source-text content review; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "aoc-dec7-statement-x",
+      "supportsJusticeOrAccountability": false,
+      "sourceIds": [
+        "x-audit-aoc-x-dec7",
+        "x-audit-aoc-fox-dec7",
+        "x-audit-aoc-yahoo-dec7"
+      ],
+      "rationale": "The complete current December 7 own caption expresses horror, prayers, solidarity and opposition to hate. No explicit justice, accountability or investigation request is verified in that record. This is a content classification, not a finding about intent or any statement outside the reviewed record.",
+      "review": {
+        "checkedOn": "2026-12-13",
+        "reviewer": "Copilot-assisted complete own caption and native-publication review; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "gonzalez-dec12-national-remembrance-message",
+      "supportsJusticeOrAccountability": true,
+      "sourceIds": [
+        "dec12-gonzalez-dec12-national-remembrance-message-original"
+      ],
+      "rationale": "His own original expressly reaffirms a commitment to vigorously pursue justice on Liang's behalf.",
+      "review": {
+        "checkedOn": "2026-12-13",
+        "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "menin-dec11-venue-cancellation-request",
+      "supportsJusticeOrAccountability": false,
+      "sourceIds": [
+        "dec12-menin-dec11-venue-cancellation-request-original"
+      ],
+      "rationale": "The inspected message requests cancellation of a performance, not justice or criminal accountability for Liang's killing.",
+      "review": {
+        "checkedOn": "2026-12-13",
+        "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "menin-dec12-venue-followup",
+      "supportsJusticeOrAccountability": false,
+      "sourceIds": [
+        "dec12-menin-dec12-venue-followup-original"
+      ],
+      "rationale": "The inspected follow-up concerns a venue listing and lack of confirmation, not an explicit case-specific justice or accountability request.",
+      "review": {
+        "checkedOn": "2026-12-13",
+        "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "wilson-dec11-condemned-remarks",
+      "supportsJusticeOrAccountability": false,
+      "sourceIds": [
+        "dec12-wilson-dec11-condemned-remarks-original"
+      ],
+      "rationale": "The inspected own text condemns hateful remarks and affirms dignity and support; it does not explicitly request justice or accountability for the killing.",
+      "review": {
+        "checkedOn": "2026-12-13",
+        "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "ung-dec11-venue-request-followup",
+      "supportsJusticeOrAccountability": false,
+      "sourceIds": [
+        "dec12-ung-dec11-venue-request-followup-original"
+      ],
+      "rationale": "The inspected own text supports a performance-cancellation request, not a request for justice or criminal accountability in Liang's case.",
+      "review": {
+        "checkedOn": "2026-12-13",
+        "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "ung-dec12-flushing-remembrance-message",
+      "supportsJusticeOrAccountability": true,
+      "sourceIds": [
+        "dec12-ung-dec12-flushing-remembrance-message-original"
+      ],
+      "rationale": "Her own original ends with 'Justice for Jacky' and expressly asks for changes to criminal laws.",
+      "review": {
+        "checkedOn": "2026-12-13",
+        "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "ung-dec12-paired-violence-commentary",
+      "supportsJusticeOrAccountability": false,
+      "sourceIds": [
+        "dec12-ung-dec12-paired-violence-commentary-original"
+      ],
+      "rationale": "The inspected Liang-specific passage describes grief and community fear, without an explicit justice or accountability request.",
+      "review": {
+        "checkedOn": "2026-12-13",
+        "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "zhuang-dec12-harlem-remembrance",
+      "supportsJusticeOrAccountability": false,
+      "sourceIds": [
+        "dec12-zhuang-dec12-harlem-remembrance-original"
+      ],
+      "rationale": "The inspected own caption establishes speaking and a unity call; no explicit justice or accountability request is stated in that caption.",
+      "review": {
+        "checkedOn": "2026-12-13",
+        "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "james-dec12-harlem-remembrance",
+      "supportsJusticeOrAccountability": false,
+      "sourceIds": [
+        "dec12-james-dec12-harlem-remembrance-original"
+      ],
+      "rationale": "The inspected own message and named attendance evidence establish solidarity, not an explicit justice or accountability request by James.",
+      "review": {
+        "checkedOn": "2026-12-13",
+        "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "linda-lee-dec12-harlem-remembrance",
+      "supportsJusticeOrAccountability": false,
+      "sourceIds": [
+        "dec12-linda-lee-dec12-harlem-remembrance-original"
+      ],
+      "rationale": "Her own message describes a city grieving and demanding justice but does not itself make an explicit personal justice or accountability request.",
+      "review": {
+        "checkedOn": "2026-12-13",
+        "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "krishnan-dec12-harlem-remembrance",
+      "supportsJusticeOrAccountability": true,
+      "sourceIds": [
+        "dec12-krishnan-dec12-harlem-remembrance-original"
+      ],
+      "rationale": "His own original expressly says 'there must be justice' while memorializing Liang.",
+      "review": {
+        "checkedOn": "2026-12-13",
+        "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "zhuang-dec11-weekend-vigils-invitation",
+      "supportsJusticeOrAccountability": false,
+      "sourceIds": [
+        "dec12-zhuang-dec11-weekend-vigils-invitation-original"
+      ],
+      "rationale": "The inspected own caption promotes forthcoming remembrances; a justice hashtag alone is not an explicit request.",
+      "review": {
+        "checkedOn": "2026-12-13",
+        "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "zhuang-dec11-harlem-event-invitation",
+      "supportsJusticeOrAccountability": false,
+      "sourceIds": [
+        "dec12-zhuang-dec11-harlem-event-invitation-original"
+      ],
+      "rationale": "The inspected own invitation calls for safety and unity, without an explicit case-specific justice or accountability request.",
+      "review": {
+        "checkedOn": "2026-12-13",
+        "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "meng-dec12-harlem-remembrance",
+      "supportsJusticeOrAccountability": true,
+      "sourceIds": [
+        "dec12-meng-harlem-native-thread"
+      ],
+      "rationale": "The inspected same-author continuation explicitly says 'We will keep demanding justice for Jacky and Javits.'",
+      "review": {
+        "checkedOn": "2026-12-13",
+        "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "meng-dec12-flushing-remembrance",
+      "supportsJusticeOrAccountability": true,
+      "sourceIds": [
+        "dec12-meng-flushing-native-thread"
+      ],
+      "rationale": "Her own original expressly says she stood in Flushing to 'demand justice for him'.",
+      "review": {
+        "checkedOn": "2026-12-13",
+        "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "chang-dec12-brooklyn-candlelight-vigil",
+      "supportsJusticeOrAccountability": false,
+      "sourceIds": [
+        "dec12-wabc-brooklyn-actual-vigil"
+      ],
+      "rationale": "The inspected report establishes attendance and a description of a sentencing proposal, not a separate explicit justice or accountability request.",
+      "review": {
+        "checkedOn": "2026-12-13",
+        "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "malliotakis-dec12-brooklyn-remembrance",
+      "supportsJusticeOrAccountability": true,
+      "sourceIds": [
+        "dec12-malliotakis-dec12-brooklyn-remembrance-original"
+      ],
+      "rationale": "Her own original expressly says she joined the family and community to 'demand stronger laws, accountability'.",
+      "review": {
+        "checkedOn": "2026-12-13",
+        "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "novakhov-dec12-vigil-message",
+      "supportsJusticeOrAccountability": true,
+      "sourceIds": [
+        "dec12-novakhov-dec12-vigil-message-original"
+      ],
+      "rationale": "His own original expressly states 'Jacky's family deserves justice'.",
+      "review": {
+        "checkedOn": "2026-12-13",
+        "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "chang-dec12-bill-renaming-claim",
+      "supportsJusticeOrAccountability": false,
+      "sourceIds": [
+        "dec12-chang-dec12-bill-renaming-claim-original"
+      ],
+      "rationale": "The inspected announcement describes a proposed bill change; no separate explicit justice or accountability request was read, and implementation is unverified.",
+      "review": {
+        "checkedOn": "2026-12-13",
+        "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "gene-wu-dec12-houston-liang-rally",
+      "supportsJusticeOrAccountability": true,
+      "sourceIds": [
+        "dec12-houston-wu-green-report",
+        "dec12-gene-wu-houston-recap-original"
+      ],
+      "rationale": "The inspected report attributes a call to seek justice for Liang and shared safety and fairness to Wu; his exact own recap independently describes coming together for justice.",
+      "review": {
+        "checkedOn": "2026-12-13",
+        "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "al-green-dec12-houston-liang-rally",
+      "supportsJusticeOrAccountability": false,
+      "sourceIds": [
+        "dec12-houston-wu-green-report"
+      ],
+      "rationale": "The inspected occurrence report names Green speaking but supplies no explicit justice or accountability words attributable to that speech; his invitation is reviewed separately.",
+      "review": {
+        "checkedOn": "2026-12-13",
+        "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "al-green-dec12-houston-invitation",
+      "supportsJusticeOrAccountability": true,
+      "sourceIds": [
+        "dec12-al-green-dec12-houston-invitation-original"
+      ],
+      "rationale": "His own invitation expressly asks residents to join Houston's rally 'for justice, safety, and dignity for all'.",
+      "review": {
+        "checkedOn": "2026-12-13",
+        "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "ferguson-dec12-liang-statement",
+      "supportsJusticeOrAccountability": false,
+      "sourceIds": [
+        "dec12-ferguson-liang-native-thread"
+      ],
+      "rationale": "The inspected own root and self-reply call for unity and reject hate and violence, without an explicit case-specific request for justice or accountability.",
+      "review": {
+        "checkedOn": "2026-12-13",
+        "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "healey-dec12-liang-statement",
+      "supportsJusticeOrAccountability": false,
+      "sourceIds": [
+        "dec12-healey-dec12-liang-statement-original"
+      ],
+      "rationale": "Her own message acknowledges a national demand for justice but personally offers condolences, support and safety; that generic reference is not an explicit request.",
+      "review": {
+        "checkedOn": "2026-12-13",
+        "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "daniel-lurie-dec12-sf-chinatown-remembrance",
+      "supportsJusticeOrAccountability": false,
+      "sourceIds": [
+        "dec12-sf-ccba-named-report",
+        "dec12-sf-la-specific-report"
+      ],
+      "rationale": "The inspected sources establish named attendance and a separately attributed solidarity and safety statement, without an explicit justice or accountability request.",
+      "review": {
+        "checkedOn": "2026-12-13",
+        "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "david-chiu-dec12-sf-chinatown-remembrance",
+      "supportsJusticeOrAccountability": false,
+      "sourceIds": [
+        "dec12-sf-ccba-named-report",
+        "dec12-missionlocal-sf-rally"
+      ],
+      "rationale": "Named attendance and a photo caption do not establish Chiu's own explicit justice or accountability request.",
+      "review": {
+        "checkedOn": "2026-12-13",
+        "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "chyanne-chen-dec12-sf-chinatown-remembrance",
+      "supportsJusticeOrAccountability": false,
+      "sourceIds": [
+        "dec12-sf-ccba-named-report"
+      ],
+      "rationale": "The inspected source names attendance only; it supplies no own explicit justice or accountability request for this entry.",
+      "review": {
+        "checkedOn": "2026-12-13",
+        "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "scott-wiener-dec12-sf-remembrance-march",
+      "supportsJusticeOrAccountability": false,
+      "sourceIds": [
+        "dec12-sf-la-specific-report"
+      ],
+      "rationale": "The inspected attributed remarks describe anti-Asian violence and concern, without an explicit case-specific justice or accountability request.",
+      "review": {
+        "checkedOn": "2026-12-13",
+        "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "alan-wong-dec12-sf-remembrance-march",
+      "supportsJusticeOrAccountability": true,
+      "sourceIds": [
+        "dec12-sf-la-specific-report"
+      ],
+      "rationale": "The inspected Chinese report explicitly attributes to Wong's Liang memorial statement a demand for accountability; this is not inferred from attendance or a policy tag.",
+      "review": {
+        "checkedOn": "2026-12-13",
+        "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "chu-dec12-los-angeles-liang-rally",
+      "supportsJusticeOrAccountability": false,
+      "sourceIds": [
+        "dec12-sf-la-specific-report"
+      ],
+      "rationale": "The inspected direct quotation expresses shock and heartbreak; it does not explicitly request justice or accountability.",
+      "review": {
+        "checkedOn": "2026-12-13",
+        "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "vanna-howard-dec12-boston-liang-vigil",
+      "supportsJusticeOrAccountability": false,
+      "sourceIds": [
+        "dec12-necaa-boston-actual-vigil"
+      ],
+      "rationale": "The inspected completed-event report explicitly names attendance only; it provides no own remarks or explicit justice or accountability request for this actor.",
+      "review": {
+        "checkedOn": "2026-12-13",
+        "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "william-brownsberger-dec12-boston-liang-vigil",
+      "supportsJusticeOrAccountability": false,
+      "sourceIds": [
+        "dec12-necaa-boston-actual-vigil"
+      ],
+      "rationale": "The inspected completed-event report explicitly names attendance only; it provides no own remarks or explicit justice or accountability request for this actor.",
+      "review": {
+        "checkedOn": "2026-12-13",
+        "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "james-eldridge-dec12-boston-liang-vigil",
+      "supportsJusticeOrAccountability": false,
+      "sourceIds": [
+        "dec12-necaa-boston-actual-vigil"
+      ],
+      "rationale": "The inspected completed-event report explicitly names attendance only; it provides no own remarks or explicit justice or accountability request for this actor.",
+      "review": {
+        "checkedOn": "2026-12-13",
+        "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "tram-nguyen-dec12-boston-liang-vigil",
+      "supportsJusticeOrAccountability": false,
+      "sourceIds": [
+        "dec12-necaa-boston-actual-vigil"
+      ],
+      "rationale": "The inspected completed-event report explicitly names attendance only; it provides no own remarks or explicit justice or accountability request for this actor.",
+      "review": {
+        "checkedOn": "2026-12-13",
+        "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "amy-sangiolo-dec12-boston-liang-vigil",
+      "supportsJusticeOrAccountability": false,
+      "sourceIds": [
+        "dec12-necaa-boston-actual-vigil"
+      ],
+      "rationale": "The inspected completed-event report explicitly names attendance only; it provides no own remarks or explicit justice or accountability request for this actor.",
+      "review": {
+        "checkedOn": "2026-12-13",
+        "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "donald-wong-dec12-boston-liang-vigil",
+      "supportsJusticeOrAccountability": false,
+      "sourceIds": [
+        "dec12-necaa-boston-actual-vigil"
+      ],
+      "rationale": "The inspected completed-event report explicitly names attendance only; it provides no own remarks or explicit justice or accountability request for this actor.",
+      "review": {
+        "checkedOn": "2026-12-13",
+        "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "kim-driscoll-dec12-boston-liang-vigil",
+      "supportsJusticeOrAccountability": false,
+      "sourceIds": [
+        "dec12-necaa-boston-actual-vigil"
+      ],
+      "rationale": "The inspected completed-event report explicitly names attendance only; it provides no own remarks or explicit justice or accountability request for this actor.",
+      "review": {
+        "checkedOn": "2026-12-13",
+        "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "sumbul-siddiqui-dec12-boston-liang-vigil",
+      "supportsJusticeOrAccountability": false,
+      "sourceIds": [
+        "dec12-necaa-boston-actual-vigil"
+      ],
+      "rationale": "The inspected completed-event report explicitly names attendance only; it provides no own remarks or explicit justice or accountability request for this actor.",
+      "review": {
+        "checkedOn": "2026-12-13",
+        "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "steven-tompkins-dec12-boston-liang-vigil",
+      "supportsJusticeOrAccountability": false,
+      "sourceIds": [
+        "dec12-necaa-boston-actual-vigil"
+      ],
+      "rationale": "The inspected completed-event report explicitly names attendance only; it provides no own remarks or explicit justice or accountability request for this actor.",
+      "review": {
+        "checkedOn": "2026-12-13",
+        "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "anne-mahoney-dec12-boston-liang-vigil",
+      "supportsJusticeOrAccountability": false,
+      "sourceIds": [
+        "dec12-necaa-boston-actual-vigil"
+      ],
+      "rationale": "The inspected completed-event report explicitly names attendance only; it provides no own remarks or explicit justice or accountability request for this actor.",
+      "review": {
+        "checkedOn": "2026-12-13",
+        "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "ziqiang-yuan-dec12-boston-liang-vigil",
+      "supportsJusticeOrAccountability": false,
+      "sourceIds": [
+        "dec12-necaa-boston-actual-vigil"
+      ],
+      "rationale": "The inspected completed-event report explicitly names attendance only; it provides no own remarks or explicit justice or accountability request for this actor.",
+      "review": {
+        "checkedOn": "2026-12-13",
+        "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "david-jacobs-dec12-boston-liang-vigil",
+      "supportsJusticeOrAccountability": false,
+      "sourceIds": [
+        "dec12-necaa-boston-actual-vigil"
+      ],
+      "rationale": "The inspected completed-event report explicitly names attendance only; it provides no own remarks or explicit justice or accountability request for this actor.",
+      "review": {
+        "checkedOn": "2026-12-13",
+        "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "walter-hubley-dec12-boston-liang-vigil",
+      "supportsJusticeOrAccountability": false,
+      "sourceIds": [
+        "dec12-necaa-boston-actual-vigil"
+      ],
+      "rationale": "The inspected completed-event report explicitly names attendance only; it provides no own remarks or explicit justice or accountability request for this actor.",
+      "review": {
+        "checkedOn": "2026-12-13",
+        "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "mayer-dec12-published-liang-interview",
+      "supportsJusticeOrAccountability": true,
+      "sourceIds": [
+        "dec12-mayer-interview-report"
+      ],
+      "rationale": "The inspected specifically attributed interview says this case 'requires a strong response of accountability' and calls for revisiting judicial discretion.",
+      "review": {
+        "checkedOn": "2026-12-13",
+        "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "trump-dec12-family-arrival-message",
+      "supportsJusticeOrAccountability": false,
+      "sourceIds": [
+        "dec12-cbs-trump-family-arrival"
+      ],
+      "rationale": "The inspected reporting attributes an arrival and memorial message, not a new explicit justice or accountability request.",
+      "review": {
+        "checkedOn": "2026-12-13",
+        "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "mamdani-dec11-reported-family-arrival",
+      "supportsJusticeOrAccountability": false,
+      "sourceIds": [
+        "dec12-qz-mayor-arrival-report"
+      ],
+      "rationale": "The inspected report attributes a family-arrival account, without an explicit justice or accountability request in this new statement.",
+      "review": {
+        "checkedOn": "2026-12-13",
+        "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "althea-stevens-dec11-naacp-liang-signed-letter",
+      "supportsJusticeOrAccountability": true,
+      "sourceIds": [
+        "dec12-naacp-dec11-signed-letter"
+      ],
+      "rationale": "The inspected original letter explicitly names this politician as a coauthor and says those found responsible must be held accountable within the criminal justice system.",
+      "review": {
+        "checkedOn": "2026-12-13",
+        "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "chris-banks-dec11-naacp-liang-signed-letter",
+      "supportsJusticeOrAccountability": true,
+      "sourceIds": [
+        "dec12-naacp-dec11-signed-letter"
+      ],
+      "rationale": "The inspected original letter explicitly names this politician as a coauthor and says those found responsible must be held accountable within the criminal justice system.",
+      "review": {
+        "checkedOn": "2026-12-13",
+        "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "sandy-nurse-dec11-naacp-liang-signed-letter",
+      "supportsJusticeOrAccountability": true,
+      "sourceIds": [
+        "dec12-naacp-dec11-signed-letter"
+      ],
+      "rationale": "The inspected original letter explicitly names this politician as a coauthor and says those found responsible must be held accountable within the criminal justice system.",
+      "review": {
+        "checkedOn": "2026-12-13",
+        "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "crystal-hudson-dec11-naacp-liang-signed-letter",
+      "supportsJusticeOrAccountability": true,
+      "sourceIds": [
+        "dec12-naacp-dec11-signed-letter"
+      ],
+      "rationale": "The inspected original letter explicitly names this politician as a coauthor and says those found responsible must be held accountable within the criminal justice system.",
+      "review": {
+        "checkedOn": "2026-12-13",
+        "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "nantasha-williams-dec11-naacp-liang-signed-letter",
+      "supportsJusticeOrAccountability": true,
+      "sourceIds": [
+        "dec12-naacp-dec11-signed-letter"
+      ],
+      "rationale": "The inspected original letter explicitly names this politician as a coauthor and says those found responsible must be held accountable within the criminal justice system.",
+      "review": {
+        "checkedOn": "2026-12-13",
+        "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "shanel-thomas-henry-dec11-naacp-liang-signed-letter",
+      "supportsJusticeOrAccountability": true,
+      "sourceIds": [
+        "dec12-naacp-dec11-signed-letter"
+      ],
+      "rationale": "The inspected original letter explicitly names this politician as a coauthor and says those found responsible must be held accountable within the criminal justice system.",
+      "review": {
+        "checkedOn": "2026-12-13",
+        "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "jabari-brisport-dec11-naacp-liang-signed-letter",
+      "supportsJusticeOrAccountability": true,
+      "sourceIds": [
+        "dec12-naacp-dec11-signed-letter"
+      ],
+      "rationale": "The inspected original letter explicitly names this politician as a coauthor and says those found responsible must be held accountable within the criminal justice system.",
+      "review": {
+        "checkedOn": "2026-12-13",
+        "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "phara-souffrant-forrest-dec11-naacp-liang-signed-letter",
+      "supportsJusticeOrAccountability": true,
+      "sourceIds": [
+        "dec12-naacp-dec11-signed-letter"
+      ],
+      "rationale": "The inspected original letter explicitly names this politician as a coauthor and says those found responsible must be held accountable within the criminal justice system.",
+      "review": {
+        "checkedOn": "2026-12-13",
+        "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "chi-osse-dec11-naacp-liang-signed-letter",
+      "supportsJusticeOrAccountability": true,
+      "sourceIds": [
+        "dec12-naacp-dec11-signed-letter"
+      ],
+      "rationale": "The inspected original letter explicitly names this politician as a coauthor and says those found responsible must be held accountable within the criminal justice system.",
+      "review": {
+        "checkedOn": "2026-12-13",
+        "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "jumaane-williams-dec11-naacp-liang-signed-letter",
+      "supportsJusticeOrAccountability": true,
+      "sourceIds": [
+        "dec12-naacp-dec11-signed-letter"
+      ],
+      "rationale": "The inspected original letter explicitly names this politician as a coauthor and says those found responsible must be held accountable within the criminal justice system.",
+      "review": {
+        "checkedOn": "2026-12-13",
+        "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "ung-dec12-full-venue-postponement-statement",
+      "supportsJusticeOrAccountability": false,
+      "sourceIds": [
+        "dec12-ung-full-venue-card"
+      ],
+      "rationale": "The full original image was visually inspected. It seeks performance cancellation and condemns hate, not case-specific justice or criminal accountability for Liang's killing.",
+      "review": {
+        "checkedOn": "2026-12-13",
+        "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "fiona-ma-dec12-sf-remembrance",
+      "supportsJusticeOrAccountability": false,
+      "sourceIds": [
+        "dec12-missionlocal-sf-rally"
+      ],
+      "rationale": "The inspected quotation urges youth education and responsibility, without an explicit case-specific justice or accountability request in these new remarks.",
+      "review": {
+        "checkedOn": "2026-12-13",
+        "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "jared-nieuwenhuis-dec12-regional-liang-remembrance",
+      "supportsJusticeOrAccountability": false,
+      "sourceIds": [
+        "dec12-komo-seattle-bellevue"
+      ],
+      "rationale": "The inspected quotation calls for awareness and action without specifying a justice or accountability request; a rally theme is not transferred to him.",
+      "review": {
+        "checkedOn": "2026-12-13",
+        "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "rebecca-saldana-dec12-regional-liang-remembrance",
+      "supportsJusticeOrAccountability": false,
+      "sourceIds": [
+        "dec12-komo-seattle-bellevue"
+      ],
+      "rationale": "The inspected personally attributed quotation affirms universal safety, without an explicit justice or accountability request.",
+      "review": {
+        "checkedOn": "2026-12-13",
+        "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
         "humanReviewed": false
       }
     }

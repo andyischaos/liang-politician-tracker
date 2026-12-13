@@ -204,7 +204,7 @@ const evidenceInstant = z.iso
   .or(z.iso.datetime({ offset: true, precision: -1 }));
 export const indexRulesSchema = z
   .object({
-    id: z.literal("liang-index-v1"),
+    id: z.literal("liang-index-v2"),
     cutoff: evidenceInstant,
   })
   .strict();
@@ -257,6 +257,18 @@ export const indexEvidenceSchema = z
       )
       .optional(),
     comparisonReviews: searchReviewSchema.array().optional(),
+    publishedResponseRefs: z
+      .array(
+        z
+          .object({
+            id: z.uuid(),
+            personId: id,
+            sourceUrl: z.url().startsWith("https://"),
+            admittedOn: isoDate,
+          })
+          .strict(),
+      )
+      .optional(),
     comparison: z
       .object({
         incident: z

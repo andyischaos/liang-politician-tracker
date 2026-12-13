@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { dataset } from "../src/lib/dataset";
 import { integrityErrors } from "../src/lib/integrity";
+import { eventsThroughBatch, researchBatch } from "./research-fixtures";
 import { calculateLiangIndex } from "../src/lib/liang-index";
 import {
   earliestDocumentedResponse,
@@ -82,13 +83,13 @@ describe("first source-verified December 12 rally checkpoint", () => {
     const group = dataset.meta.sharedEvidence!.find(
       (group) => group.id === "boston-dec12-liang-vigil",
     )!;
-    expect(group.personIds).toEqual([
-      "michelle-wu",
-      "katherine-clark",
-      "ed-flynn",
-    ]);
+    expect(group.personIds).toEqual(
+      expect.arrayContaining(["michelle-wu", "katherine-clark", "ed-flynn"]),
+    );
     expect(
-      dataset.events.filter((event) => event.sharedEvidenceId === group.id),
+      eventsThroughBatch(batch.id).filter(
+        (event) => event.sharedEvidenceId === group.id,
+      ),
     ).toHaveLength(3);
     expect(event("ed-flynn-dec12-boston-liang-vigil").publicStatement).toBe(
       false,
@@ -130,7 +131,11 @@ describe("first source-verified December 12 rally checkpoint", () => {
     const comparison = dataset.indexEvidence!.comparison!;
     expect(comparison.incident).not.toHaveProperty("occurredAt");
     expect(comparison.incident.date).toBe("2026-12-11");
-    expect(comparison.responses).toHaveLength(2);
+    expect(
+      comparison.responses.filter((response) =>
+        batch.responsePersonIds!.includes(response.personId),
+      ),
+    ).toHaveLength(2);
     const warren = comparison.responses.find(
       (response) => response.personId === "elizabeth-warren",
     )!;
@@ -151,7 +156,7 @@ describe("first source-verified December 12 rally checkpoint", () => {
     );
   });
 
-  it("distinguishes reported written messages, personal rally speech and unresolved source clocks without a singleton group", () => {
+  it("retains first-checkpoint source precision while Houston gains a later supported multi-actor group", () => {
     for (const id of [
       "ed-markey-dec12-liang-written-statement",
       "elizabeth-warren-dec12-liang-written-statement",
@@ -168,14 +173,31 @@ describe("first source-verified December 12 rally checkpoint", () => {
       publicStatement: true,
       evidence: "reported",
     });
-    expect(houston.sharedEvidenceId).toBeUndefined();
+    expect(houston.sharedEvidenceId).toBe("houston-dec12-liang-rally");
+    expect(
+      researchBatch("public-rescan-2026-12-12-remaining-v3-v4")
+        .upgradedEventIds,
+    ).toContain(houston.id);
+    const participants = dataset.events.filter(
+      (event) => event.sharedEvidenceId === houston.sharedEvidenceId,
+    );
+    expect(participants.map((event) => event.personId)).toEqual([
+      "john-whitmire",
+      "gene-wu",
+      "al-green",
+    ]);
+    expect(
+      eventsThroughBatch(batch.id).filter(
+        (event) => event.sharedEvidenceId === houston.sharedEvidenceId,
+      ),
+    ).toEqual([houston]);
     expect(houston.dateNote).toContain("unestablished display timezone");
     expect(index("john-whitmire").dimensions.content.points).toBe(1);
     expect(
       Date.parse(dataset.indexEvidence!.rules!.cutoff),
     ).toBeGreaterThanOrEqual(Date.parse(batch.cutoff!));
-    expect(dataset.indexEvidence!.note).toContain(
-      "full nationwide paired roster remain pending",
+    expect(batch.note).toContain(
+      "full known/prominent paired scan is continuing",
     );
   });
 });

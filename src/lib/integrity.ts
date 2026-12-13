@@ -64,8 +64,31 @@ export function integrityErrors(data: Dataset): string[] {
   const indexSourceIds = new Set<string>();
   const index = data.indexEvidence;
   if (index) {
+    unique(
+      "published Index response reference",
+      index.publishedResponseRefs ?? [],
+    );
+    const publishedRefs = new Map(
+      (index.publishedResponseRefs ?? []).map((record) => [
+        `community-${record.id}`,
+        record,
+      ]),
+    );
+    const publishedSources = new Set(
+      (index.publishedResponseRefs ?? []).map(
+        (record) => `response-${record.id}`,
+      ),
+    );
+    for (const record of publishedRefs.values()) {
+      if (!people.has(record.personId))
+        errors.push(`${record.id}: unknown published Index politician`);
+      notFuture(record.id, record.admittedOn, index.checkedOn);
+    }
     const indexRefs = (owner: string, ids: string[]) => {
-      refs(owner, ids);
+      refs(
+        owner,
+        ids.filter((id) => !publishedSources.has(id)),
+      );
       for (const id of ids) indexSourceIds.add(id);
     };
     if (index.rules && index.checkedOn > index.rules.cutoff.slice(0, 10))
@@ -123,11 +146,12 @@ export function integrityErrors(data: Dataset): string[] {
         errors.push(`${review.eventId}: duplicate Index content review`);
       reviewedEvents.add(review.eventId);
       const event = data.events.find((event) => event.id === review.eventId);
-      if (!event)
+      const published = publishedRefs.get(review.eventId);
+      if (!event && !published)
         errors.push(
           `${review.eventId}: Index content needs an active Liang entry`,
         );
-      else {
+      else if (event) {
         if (!review.sourceIds.every((id) => event.sourceIds.includes(id)))
           errors.push(
             `${review.eventId}: Index content source is not linked to that response`,
@@ -135,6 +159,27 @@ export function integrityErrors(data: Dataset): string[] {
         if (event.date && review.review.checkedOn < event.date)
           errors.push(
             `${review.eventId}: Index content checked before the response`,
+          );
+      }
+      if (published) {
+        if (
+          !review.sourceIds.every((id) => id === `response-${published.id}`) ||
+          review.review.checkedOn < published.admittedOn
+        )
+          errors.push(
+            `${review.eventId}: invalid published Index source reference`,
+          );
+        if (
+          event &&
+          (event.personId !== published.personId ||
+            event.sourceIds.some(
+              (id) =>
+                data.sources.find((source) => source.id === id)?.url !==
+                published.sourceUrl,
+            ))
+        )
+          errors.push(
+            `${review.eventId}: published Index reference does not match the active admission`,
           );
       }
       indexRefs(review.eventId, review.sourceIds);

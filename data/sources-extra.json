@@ -1828,13 +1828,13 @@
   },
   {
     "id": "dec12-necaa-boston-actual-vigil",
-    "title": "Thousands gather on BostonCommon to honor Jacky Liang",
+    "title": "Thousands gather on Boston Common to honor Jacky Liang",
     "publisher": "New England Chinese American Alliance, event organizer",
     "url": "https://necaa.net/2026/12/thousands-gather-on-boston-common-to-honor-jacky-liang-and-call-for-justice-and-safety/",
     "type": "reporting",
     "accessedOn": "2026-12-13",
     "publishedOn": "2026-12-13",
-    "note": "The complete organizer report was read. It carries a December 12 release header and December 13 web date, expressly describing the completed Saturday, December 12 vigil. It quotes Wu and Clark and names Flynn as attending. Exact individual arrival and speaking clocks are not established."
+    "note": "The complete completed-event organizer report was read, including its participating-officials list. It carries a December 12 release header and December 13 web date and describes the Saturday, December 12 Boston Common vigil. Wu and Clark have specifically quoted remarks; the other admitted named officials have attendance-only records. Incoming-election and current-role holds are retained separately. Exact individual arrival and speaking clocks are unknown."
   },
   {
     "id": "dec12-necaa-markey-written",
@@ -1904,5 +1904,561 @@
     "accessedOn": "2026-12-13",
     "publishedOn": "2026-12-11",
     "note": "The complete own caption, embedded AP case context and explicit native publication metadata were read. The AP item explicitly identifies the December 11 Milwaukee mosque shooting; its words are not attributed to Clark. Native publication is December 12 at 05:03:59 UTC, December 11 at 11:03:59 PM CST and December 12 at 12:03:59 AM EST. This is a post-publication clock, not the attack or first response anywhere. Attached video and earlier editions were not claimed fully reviewed; unrelated comments and graphic details are excluded."
+  },
+  {
+    "id": "dec12-milwaukee-alexandria-ocasio-cortez-native",
+    "title": "Alexandria Ocasio-Cortez's response to the Milwaukee shooting",
+    "publisher": "Alexandria Ocasio-Cortez, public U.S. House account",
+    "url": "https://x.com/RepAOC/status/2131528583365411144",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-11",
+    "note": "The coordinator read the complete own caption and native publication metadata. The caption specifically names the Milwaukee Islamic Dawah Center attack. Native publication is December 11 at 23:16:30 UTC, 5:16:30 PM CST and 6:16:30 PM EST. This is her publication clock, not the attack-start time or proof of her first response anywhere; attached media and earlier history were not claimed fully inspected. This source adds no Liang record."
+  },
+  {
+    "id": "dec12-ferguson-current-office",
+    "title": "Governor Bob Ferguson current official office",
+    "publisher": "State of Washington",
+    "url": "https://governor.wa.gov/",
+    "type": "biography",
+    "accessedOn": "2026-12-13",
+    "note": "The current Washington governor website explicitly identifies Bob Ferguson and links https://bsky.app/profile/governorferguson.bsky.social. No guessed Bluesky handle or former Attorney General title is used."
+  },
+  {
+    "id": "dec12-healey-current-office",
+    "title": "Maura Healey current official biography",
+    "publisher": "Commonwealth of Massachusetts",
+    "url": "https://www.mass.gov/person/maura-healey-governor",
+    "type": "biography",
+    "accessedOn": "2026-12-13",
+    "note": "The current Commonwealth biography explicitly identifies Maura Healey as Governor. Her public account is separately linked from the official administration page; current office does not establish personal vigil attendance."
+  },
+  {
+    "id": "dec12-lurie-current-office",
+    "title": "Daniel Lurie — current official office",
+    "publisher": "City and County of San Francisco",
+    "url": "https://www.sf.gov/profile--daniel-lurie",
+    "type": "biography",
+    "accessedOn": "2026-12-13",
+    "note": "The current City and County of San Francisco profile identifies Daniel Lurie as Mayor. This is current-role evidence, not ancestry evidence; private and contact details are excluded."
+  },
+  {
+    "id": "dec12-chiu-current-office",
+    "title": "David Chiu — current official office",
+    "publisher": "City and County of San Francisco",
+    "url": "https://www.sf.gov/profile-david-chiu",
+    "type": "biography",
+    "accessedOn": "2026-12-13",
+    "note": "The current City and County of San Francisco biography identifies David Chiu as City Attorney. This is current-role evidence, not ancestry evidence; private and contact details are excluded."
+  },
+  {
+    "id": "dec12-massachusetts-current-senate",
+    "title": "Current Massachusetts Senate directory",
+    "publisher": "Massachusetts General Court",
+    "url": "https://malegislature.gov/Legislators/Members/Senate",
+    "type": "registry",
+    "accessedOn": "2026-12-13",
+    "note": "The current official roster was read for the individually named attending legislators and their districts. It is role evidence, not a response scan of every roster member, an incoming-election certificate or ancestry evidence. Contact details are not copied."
+  },
+  {
+    "id": "dec12-massachusetts-current-house",
+    "title": "Current Massachusetts House directory",
+    "publisher": "Massachusetts General Court",
+    "url": "https://malegislature.gov/Legislators/Members/House",
+    "type": "registry",
+    "accessedOn": "2026-12-13",
+    "note": "The current official roster was read for the individually named attending legislators and their districts. It is role evidence, not a response scan of every roster member, an incoming-election certificate or ancestry evidence. Contact details are not copied."
+  },
+  {
+    "id": "dec12-driscoll-current-office",
+    "title": "Kim Driscoll — current official office",
+    "publisher": "Commonwealth of Massachusetts",
+    "url": "https://www.mass.gov/person/kim-driscoll-lieutenant-governor",
+    "type": "biography",
+    "accessedOn": "2026-12-13",
+    "note": "The current Commonwealth biography identifies Kim Driscoll as Lieutenant Governor. This is current-role evidence, not ancestry evidence; private and contact details are excluded."
+  },
+  {
+    "id": "dec12-siddiqui-current-office",
+    "title": "Sumbul Siddiqui — current official office",
+    "publisher": "City of Cambridge",
+    "url": "https://www.cambridgema.gov/departments/citycouncil/members/sumbulsiddiqui",
+    "type": "biography",
+    "accessedOn": "2026-12-13",
+    "note": "The current Cambridge biography identifies Sumbul Siddiqui as Mayor and explicitly lists the 2026–27 mayoral term. This is current-role evidence, not ancestry evidence; private and contact details are excluded."
+  },
+  {
+    "id": "dec12-tompkins-current-office",
+    "title": "Steven W. Tompkins — current official office",
+    "publisher": "Suffolk County Sheriff's Department",
+    "url": "https://scsdma.org/",
+    "type": "biography",
+    "accessedOn": "2026-12-13",
+    "note": "The current Sheriff's Department website identifies Steven W. Tompkins as Sheriff of Suffolk County. This is current-role evidence, not ancestry evidence; private and contact details are excluded."
+  },
+  {
+    "id": "dec12-mahoney-current-office",
+    "title": "Anne Mahoney — current official office",
+    "publisher": "City of Quincy",
+    "url": "https://www.quincyma.gov/government/elected_officials/city_council/city_councillors/index.php",
+    "type": "biography",
+    "accessedOn": "2026-12-13",
+    "note": "The current Quincy council page identifies Anne Mahoney as Council President and Councillor At Large. This is current-role evidence, not ancestry evidence; private and contact details are excluded."
+  },
+  {
+    "id": "dec12-yuan-current-office",
+    "title": "Ziqiang Susan Yuan — current official office",
+    "publisher": "City of Quincy",
+    "url": "https://www.quincyma.gov/government/elected_officials/city_council/city_councillors/councillor_at_large_(3).php",
+    "type": "biography",
+    "accessedOn": "2026-12-13",
+    "note": "The current Quincy council page identifies Ziqiang Yuan as Councillor At Large. This is current-role evidence, not ancestry evidence; private and contact details are excluded."
+  },
+  {
+    "id": "dec12-jacobs-current-office",
+    "title": "David Jacobs — current official office",
+    "publisher": "City of Quincy",
+    "url": "https://www.quincyma.gov/government/elected_officials/city_council/city_councillors/ward_1.php",
+    "type": "biography",
+    "accessedOn": "2026-12-13",
+    "note": "The current Quincy council page identifies David Jacobs as the Ward 1 City Councillor. This is current-role evidence, not ancestry evidence; private and contact details are excluded."
+  },
+  {
+    "id": "dec12-hubley-current-office",
+    "title": "Walter Hubley — current official office",
+    "publisher": "City of Quincy",
+    "url": "https://www.quincyma.gov/government/elected_officials/city_council/city_councillors/ward_3.php",
+    "type": "biography",
+    "accessedOn": "2026-12-13",
+    "note": "The current Quincy council page identifies Walter Hubley as the Ward 3 City Councillor. This is current-role evidence, not ancestry evidence; private and contact details are excluded."
+  },
+  {
+    "id": "dec12-althea-stevens-current-office",
+    "title": "Althea Stevens — current official office",
+    "publisher": "New York City Council",
+    "url": "https://council.nyc.gov/althea-stevens/",
+    "type": "biography",
+    "accessedOn": "2026-12-13",
+    "note": "The current official Council biography identifies Althea Stevens as the member representing District 16. This is current-role evidence, not ancestry evidence; private and contact details are excluded."
+  },
+  {
+    "id": "dec12-chris-banks-current-office",
+    "title": "Chris Banks — current official office",
+    "publisher": "New York City Council",
+    "url": "https://council.nyc.gov/chris-banks/",
+    "type": "biography",
+    "accessedOn": "2026-12-13",
+    "note": "The current official Council biography identifies Chris Banks as the member representing District 42. This is current-role evidence, not ancestry evidence; private and contact details are excluded."
+  },
+  {
+    "id": "dec12-sandy-nurse-current-office",
+    "title": "Sandy Nurse — current official office",
+    "publisher": "New York City Council",
+    "url": "https://council.nyc.gov/sandy-nurse/",
+    "type": "biography",
+    "accessedOn": "2026-12-13",
+    "note": "The current official Council biography identifies Sandy Nurse as the member representing District 37. This is current-role evidence, not ancestry evidence; private and contact details are excluded."
+  },
+  {
+    "id": "dec12-crystal-hudson-current-office",
+    "title": "Crystal Hudson — current official office",
+    "publisher": "New York City Council",
+    "url": "https://council.nyc.gov/crystal-hudson/",
+    "type": "biography",
+    "accessedOn": "2026-12-13",
+    "note": "The current official Council biography identifies Crystal Hudson as the member representing District 35. This is current-role evidence, not ancestry evidence; private and contact details are excluded."
+  },
+  {
+    "id": "dec12-nantasha-williams-current-office",
+    "title": "Nantasha Williams — current official office",
+    "publisher": "New York City Council",
+    "url": "https://council.nyc.gov/nantasha-williams/",
+    "type": "biography",
+    "accessedOn": "2026-12-13",
+    "note": "The current official Council biography identifies Nantasha Williams as Deputy Speaker and the member representing District 27. This is current-role evidence, not ancestry evidence; private and contact details are excluded."
+  },
+  {
+    "id": "dec12-shanel-thomas-henry-current-office",
+    "title": "Shanel Thomas-Henry — current official office",
+    "publisher": "New York City Council",
+    "url": "https://council.nyc.gov/shanel-thomas-henry/",
+    "type": "biography",
+    "accessedOn": "2026-12-13",
+    "note": "The current official Council biography identifies Shanel Thomas-Henry as the member representing District 21. This is current-role evidence, not ancestry evidence; private and contact details are excluded."
+  },
+  {
+    "id": "dec12-jabari-brisport-current-office",
+    "title": "Jabari Brisport — current official office",
+    "publisher": "New York State Senate",
+    "url": "https://www.nysenate.gov/senators/jabari-brisport/about",
+    "type": "biography",
+    "accessedOn": "2026-12-13",
+    "note": "The current official Senate biography identifies Jabari Brisport as the senator representing District 25. This is current-role evidence, not ancestry evidence; private and contact details are excluded."
+  },
+  {
+    "id": "dec12-phara-souffrant-forrest-current-office",
+    "title": "Phara Souffrant Forrest — current official office",
+    "publisher": "New York State Assembly",
+    "url": "https://nyassembly.gov/mem/Phara-Souffrant-Forrest",
+    "type": "biography",
+    "accessedOn": "2026-12-13",
+    "note": "The current official Assembly biography identifies Phara Souffrant Forrest as the member representing District 57. This is current-role evidence, not ancestry evidence; private and contact details are excluded."
+  },
+  {
+    "id": "dec12-nieuwenhuis-current-office",
+    "title": "Jared Nieuwenhuis current official Councilentry",
+    "publisher": "City of Bellevue",
+    "url": "https://bellevuewa.gov/city-government/city-council/councilmembers/jared-nieuwenhuis",
+    "type": "biography",
+    "accessedOn": "2026-12-13",
+    "note": "Ordinary public access to the current official Council page verifies Jared Nieuwenhuis as a Bellevue councilmember with service through December 31, 2029. The full relevant biography was read; prior deputy mayor terms are historical, not his current title."
+  },
+  {
+    "id": "dec12-saldana-current-office",
+    "title": "Rebecca Saldaña current official Councilentry",
+    "publisher": "King County",
+    "url": "https://kingcounty.gov/en/dept/council/governance-leadership/county-council/councilmembers-districts/rebecca-saldana",
+    "type": "biography",
+    "accessedOn": "2026-12-13",
+    "note": "Normal web retrieval had a transport failure, but ordinary unauthenticated public curl succeeded. The official heading and description explicitly identify Rebecca Saldaña as King County Councilmember for District 2. Older Rhonda Lewis navigation and newsletter text and limited full-biography content are disclosed, not substituted as Saldaña's role."
+  },
+  {
+    "id": "dec12-gonzalez-dec12-national-remembrance-message-original",
+    "title": "Reaffirmed pursuit of justice during national remembrance",
+    "publisher": "Eric Gonzalez, established public official account",
+    "url": "https://x.com/BrooklynDA/status/2131922404264058896",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "note": "The complete relevant own text and native publication metadata were read. Native publication is 2026-12-13T01:21:25.000Z; this is the statement or invitation's publication clock, not an earlier physical arrival or speech. Embedded media were not transcribed, and other actors' quoted words are not transferred to this author.",
+    "publishedOn": "2026-12-12"
+  },
+  {
+    "id": "dec12-menin-dec11-venue-cancellation-request-original",
+    "title": "Condemned remarks about Liang and urged a venue to cancel a show",
+    "publisher": "Julie Menin, established public official account",
+    "url": "https://x.com/SpeakerMenin/status/2131534630654558340",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "note": "The complete relevant own text and native publication metadata were read. Native publication is 2026-12-11T23:40:32.000Z; this is the statement or invitation's publication clock, not an earlier physical arrival or speech. Embedded media were not transcribed, and other actors' quoted words are not transferred to this author.",
+    "publishedOn": "2026-12-11"
+  },
+  {
+    "id": "dec12-menin-dec12-venue-followup-original",
+    "title": "Published a follow-up on the venue's listing",
+    "publisher": "Julie Menin, established public official account",
+    "url": "https://x.com/SpeakerMenin/status/2131789011337318581",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "note": "The complete relevant own text and native publication metadata were read. Native publication is 2026-12-12T16:31:21.000Z; this is the statement or invitation's publication clock, not an earlier physical arrival or speech. Embedded media were not transcribed, and other actors' quoted words are not transferred to this author.",
+    "publishedOn": "2026-12-12"
+  },
+  {
+    "id": "dec12-wilson-dec11-condemned-remarks-original",
+    "title": "Condemned remarks about Liang and affirmed dignity",
+    "publisher": "Carl Wilson, established public official account",
+    "url": "https://x.com/CMCarlWilson/status/2131497763598967107",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "note": "The complete relevant own text and native publication metadata were read. Native publication is 2026-12-11T21:14:02.000Z; this is the statement or invitation's publication clock, not an earlier physical arrival or speech. Embedded media were not transcribed, and other actors' quoted words are not transferred to this author.",
+    "publishedOn": "2026-12-11"
+  },
+  {
+    "id": "dec12-ung-dec11-venue-request-followup-original",
+    "title": "Supported the effort to cancel a performance after remarks about Liang",
+    "publisher": "Sandra Ung, established public official account",
+    "url": "https://x.com/CMSandraUng/status/2131502771773854007",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "note": "The complete relevant own text and native publication metadata were read. Native publication is 2026-12-11T21:33:56.000Z; this is the statement or invitation's publication clock, not an earlier physical arrival or speech. Embedded media were not transcribed, and other actors' quoted words are not transferred to this author.",
+    "publishedOn": "2026-12-11"
+  },
+  {
+    "id": "dec12-ung-dec12-flushing-remembrance-message-original",
+    "title": "Called for justice and legal changes after the Flushing gathering",
+    "publisher": "Sandra Ung, established public official account",
+    "url": "https://x.com/CMSandraUng/status/2131818775293088249",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "note": "The complete relevant own text and native publication metadata were read. Native publication is 2026-12-12T18:29:37.000Z; this is the statement or invitation's publication clock, not an earlier physical arrival or speech. Embedded media were not transcribed, and other actors' quoted words are not transferred to this author.",
+    "publishedOn": "2026-12-12"
+  },
+  {
+    "id": "dec12-ung-dec12-paired-violence-commentary-original",
+    "title": "Discussed the fear caused by two distinct violent incidents",
+    "publisher": "Sandra Ung, established public official account",
+    "url": "https://x.com/CMSandraUng/status/2131791207374127440",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "note": "The complete relevant own text and native publication metadata were read. Native publication is 2026-12-12T16:40:05.000Z; this is the statement or invitation's publication clock, not an earlier physical arrival or speech. Embedded media were not transcribed, and other actors' quoted words are not transferred to this author.",
+    "publishedOn": "2026-12-12"
+  },
+  {
+    "id": "dec12-zhuang-dec12-harlem-remembrance-original",
+    "title": "Addressed the Harlem remembrance and called for unity",
+    "publisher": "Susan Zhuang, established public official account",
+    "url": "https://x.com/CMSusanZhuang/status/2131781940567294171",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "note": "The complete relevant own text and native publication metadata were read. Native publication is 2026-12-12T16:03:15.000Z; this is the statement or invitation's publication clock, not an earlier physical arrival or speech. Embedded media were not transcribed, and other actors' quoted words are not transferred to this author.",
+    "publishedOn": "2026-12-12"
+  },
+  {
+    "id": "dec12-meng-harlem-native-thread",
+    "title": "Meng's authored Harlem remembrance thread",
+    "publisher": "Representative Grace Meng",
+    "url": "https://bsky.app/profile/meng.house.gov/post/3n4iij42kds2w",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "note": "The complete own three-part native thread was read. Its root was published December 12 at 18:02:53.938Z; the same-author continuations explicitly demand justice and discuss safety resources. It documents that morning's Harlem gathering and specifically names James. The X copy is the same authored account, not another appearance or a physical speaking clock.",
+    "publishedOn": "2026-12-12"
+  },
+  {
+    "id": "dec12-james-dec12-harlem-remembrance-original",
+    "title": "Joined the Harlem remembrance and called for solidarity",
+    "publisher": "Letitia James, established public official account",
+    "url": "https://x.com/NewYorkStateAG/status/2131809190486102035",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "note": "The complete relevant own text and native publication metadata were read. Native publication is 2026-12-12T17:51:32.000Z; this is the statement or invitation's publication clock, not an earlier physical arrival or speech. Embedded media were not transcribed, and other actors' quoted words are not transferred to this author.",
+    "publishedOn": "2026-12-12"
+  },
+  {
+    "id": "dec12-linda-lee-dec12-harlem-remembrance-original",
+    "title": "Joined the Harlem remembrance and called for unity",
+    "publisher": "Linda Lee, established public official account",
+    "url": "https://x.com/CMLindaLee/status/2131867393970368923",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "note": "The complete relevant own text and native publication metadata were read. Native publication is 2026-12-12T21:42:49.000Z; this is the statement or invitation's publication clock, not an earlier physical arrival or speech. Embedded media were not transcribed, and other actors' quoted words are not transferred to this author.",
+    "publishedOn": "2026-12-12"
+  },
+  {
+    "id": "dec12-krishnan-dec12-harlem-remembrance-original",
+    "title": "Joined the Harlem remembrance and demanded justice",
+    "publisher": "Shekar Krishnan, established public official account",
+    "url": "https://x.com/voteshekar/status/2131859941954912640",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "note": "The complete relevant own text and native publication metadata were read. Native publication is 2026-12-12T21:13:12.000Z; this is the statement or invitation's publication clock, not an earlier physical arrival or speech. Embedded media were not transcribed, and other actors' quoted words are not transferred to this author.",
+    "publishedOn": "2026-12-12"
+  },
+  {
+    "id": "dec12-zhuang-dec11-weekend-vigils-invitation-original",
+    "title": "Advertised the forthcoming remembrance and solidarity events",
+    "publisher": "Susan Zhuang, established public official account",
+    "url": "https://x.com/CMSusanZhuang/status/2131495106276704435",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "note": "The complete relevant own text and native publication metadata were read. Native publication is 2026-12-11T21:03:29.000Z; this is the statement or invitation's publication clock, not an earlier physical arrival or speech. Embedded media were not transcribed, and other actors' quoted words are not transferred to this author.",
+    "publishedOn": "2026-12-11"
+  },
+  {
+    "id": "dec12-zhuang-dec11-harlem-event-invitation-original",
+    "title": "Advertised the forthcoming remembrance and solidarity events",
+    "publisher": "Susan Zhuang, established public official account",
+    "url": "https://x.com/CMSusanZhuang/status/2131526007106797895",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "note": "The complete relevant own text and native publication metadata were read. Native publication is 2026-12-11T23:06:16.000Z; this is the statement or invitation's publication clock, not an earlier physical arrival or speech. Embedded media were not transcribed, and other actors' quoted words are not transferred to this author.",
+    "publishedOn": "2026-12-11"
+  },
+  {
+    "id": "dec12-meng-flushing-native-thread",
+    "title": "Meng's authored Flushing remembrance thread",
+    "publisher": "Representative Grace Meng",
+    "url": "https://bsky.app/profile/meng.house.gov/post/3n4izgglxis2w",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "note": "The complete own two-part native thread was read. Its root was published December 12 at 23:05:37.944Z and expressly reports participation in Flushing and a justice demand. The X copy is source corroboration, not another appearance; the publication clock is not an individual arrival or speaking clock.",
+    "publishedOn": "2026-12-12"
+  },
+  {
+    "id": "dec12-wabc-brooklyn-actual-vigil",
+    "title": "Family and community attend the Brooklyn candlelight vigil",
+    "publisher": "WABC / ABC7 New York",
+    "url": "https://abc7ny.com/post/family-jacky-liang-attends-candlelight-vigil-subway-station-where-he-was-attacked/20154075/",
+    "type": "reporting",
+    "accessedOn": "2026-12-13",
+    "note": "The complete specific report was read. It describes the completed Saturday, December 12 Fort Hamilton Parkway candlelight vigil, names Lester Chang in the crowd and quotes his bill-renaming and sentencing proposal. Native article publication is December 12 at 23:06:00Z, not Chang's speaking time. An amended or passed law and other politicians' attendance are not inferred.",
+    "publishedOn": "2026-12-12"
+  },
+  {
+    "id": "dec12-malliotakis-dec12-brooklyn-remembrance-original",
+    "title": "Joined the family and community and called for accountability",
+    "publisher": "Nicole Malliotakis, established public official account",
+    "url": "https://x.com/RepNicole/status/2131869371450744947",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "note": "The complete relevant own text and native publication metadata were read. Native publication is 2026-12-12T21:50:41.000Z; this is the statement or invitation's publication clock, not an earlier physical arrival or speech. Embedded media were not transcribed, and other actors' quoted words are not transferred to this author.",
+    "publishedOn": "2026-12-12"
+  },
+  {
+    "id": "dec12-novakhov-dec12-vigil-message-original",
+    "title": "Called for justice and praised vigil organizers",
+    "publisher": "Michael Novakhov, established public official account",
+    "url": "https://x.com/MichaelforNY/status/2131927397981106265",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "note": "The complete relevant own text and native publication metadata were read. Native publication is 2026-12-13T01:41:15.000Z; this is the statement or invitation's publication clock, not an earlier physical arrival or speech. Embedded media were not transcribed, and other actors' quoted words are not transferred to this author.",
+    "publishedOn": "2026-12-12"
+  },
+  {
+    "id": "dec12-chang-dec12-bill-renaming-claim-original",
+    "title": "Discussed proposed renaming and amendment of a public-safety bill",
+    "publisher": "Lester Chang, established public official account",
+    "url": "https://x.com/AMLesterChangNY/status/2131761221367984573",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "note": "The complete relevant own text and native publication metadata were read. Native publication is 2026-12-12T14:40:56.000Z; this is the statement or invitation's publication clock, not an earlier physical arrival or speech. Embedded media were not transcribed, and other actors' quoted words are not transferred to this author.",
+    "publishedOn": "2026-12-12"
+  },
+  {
+    "id": "dec12-houston-wu-green-report",
+    "title": "Houston rally names Whitmire, AlGreen and GeneWu",
+    "publisher": "Chicago Chinese Times; Southern News",
+    "url": "https://chicagochinesetimes.com/2026/12/12/%e6%88%91%e5%80%91%e9%83%bd%e6%98%afjacky%ef%bc%81%e4%bc%91%e6%96%af%e9%a0%93%e8%88%89%e8%a1%8c%e7%b4%80%e5%bf%b5%e9%81%8a%e8%a1%8c%ef%bc%8c%e5%b8%82%e9%95%b7%e8%88%87%e5%9c%8b/",
+    "type": "reporting",
+    "accessedOn": "2026-12-13",
+    "note": "The complete specific Chinese report was read. It identifies the December 12 afternoon Houston gathering near Post Oak Boulevard and Westheimer Road, names Whitmire, Gene Wu and Al Green as attending and speaking, and attributes calls for justice and shared safety to Wu. The report's references to KHOU and Chronicle footage are not a claim that the full videos were inspected. The publication is not an individual speech clock.",
+    "publishedOn": "2026-12-12"
+  },
+  {
+    "id": "dec12-gene-wu-houston-recap-original",
+    "title": "Gene Wu's own recap of the Houston remembrance",
+    "publisher": "Gene Wu, established public political account",
+    "url": "https://x.com/GeneforTexas/status/2131900056294862945",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-12",
+    "note": "The complete own recap and native publication metadata were read. Wu confirms personal participation and says people came together for justice, peace and safety. Native publication is December 12 at 23:52:36.000Z; this is not his earlier physical speaking time."
+  },
+  {
+    "id": "dec12-al-green-dec12-houston-invitation-original",
+    "title": "Invited people to Houston's rally for justice",
+    "publisher": "Al Green, established public official account",
+    "url": "https://x.com/RepAlGreen/status/2131794898164871234",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "note": "The complete relevant own text and native publication metadata were read. Native publication is 2026-12-12T16:54:45.000Z; this is the statement or invitation's publication clock, not an earlier physical arrival or speech. Embedded media were not transcribed, and other actors' quoted words are not transferred to this author.",
+    "publishedOn": "2026-12-12"
+  },
+  {
+    "id": "dec12-ferguson-liang-native-thread",
+    "title": "Ferguson's authored statement after Liang's death",
+    "publisher": "Office of Governor Bob Ferguson",
+    "url": "https://bsky.app/profile/governorferguson.bsky.social/post/3n4iivnkh5s2j",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "note": "The governor's current official website links this exact public account. The native root and same-author self-reply were read, with createdAt values December 12 at 18:09:54.938Z and 18:09:54.939Z. These are publication instants for one statement, not rally attendance. A statistic in the reply is not independently adopted.",
+    "publishedOn": "2026-12-12"
+  },
+  {
+    "id": "dec12-healey-dec12-liang-statement-original",
+    "title": "Mourned Liang and expressed support for community safety",
+    "publisher": "Maura Healey, established public official account",
+    "url": "https://x.com/MassGovernor/status/2131826015206850870",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "note": "The complete relevant own text and native publication metadata were read. Native publication is 2026-12-12T18:58:24.000Z; this is the statement or invitation's publication clock, not an earlier physical arrival or speech. Embedded media were not transcribed, and other actors' quoted words are not transferred to this author.",
+    "publishedOn": "2026-12-12"
+  },
+  {
+    "id": "dec12-healey-official-accounts",
+    "title": "Healey–Driscoll administration's official public account links",
+    "publisher": "Commonwealth of Massachusetts",
+    "url": "https://www.mass.gov/orgs/governor-maura-healey-and-lt-governor-kim-driscoll",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "note": "The current official administration page identifies Maura Healey and Kim Driscoll and links the MassGovernor public X account. This verifies the source account, not personal vigil attendance."
+  },
+  {
+    "id": "dec12-sf-ccba-named-report",
+    "title": "National remembrances: named San Francisco Chinatown attendees",
+    "publisher": "Sing Tao Daily / Chinese Information Radio",
+    "url": "https://www.singtaousa.com/2026/12/12/opinion/dozens-of-cities-across-the-united-states-held-rallies-to-mourn-liang-jiechai-on-the-same-day/",
+    "type": "reporting",
+    "accessedOn": "2026-12-13",
+    "note": "The complete specific text was read. It expressly names Lurie, Chiu and Chyanne Chen at the Chinatown CCBA remembrance and march toward City Hall. That location-specific segment may be linked to the City Hall-to-waterfront gathering; the reports do not establish two independent whole-day physical events. No additional attendee is inferred from a face or tag.",
+    "publishedOn": "2026-12-12"
+  },
+  {
+    "id": "dec12-sf-la-specific-report",
+    "title": "California's December 12 remembrances and individually quoted officials",
+    "publisher": "Sing Tao Daily; California reporting",
+    "url": "https://www.singtaousa.com/2026/12/12/news/usa/californians-flood-streets-across-the-state-to-protest-heinous-killing-of-ny-chef-jacky-liang/",
+    "type": "reporting",
+    "accessedOn": "2026-12-13",
+    "note": "The complete specific Chinese report was read. It quotes Chu at the Los Angeles rally, names Wiener in the City Hall-to-waterfront march, identifies Wong as helping organize the San Francisco gathering and attributes a separate Liang memorial statement demanding accountability to him. Lurie's separately quoted solidarity statement is not assigned to a specific podium. Linked media were not transcribed; opinions about hate or motive are not adopted as findings.",
+    "publishedOn": "2026-12-12"
+  },
+  {
+    "id": "dec12-missionlocal-sf-rally",
+    "title": "San Francisco remembrance and individually named speakers",
+    "publisher": "Mission Local; Adriana Gutierrez",
+    "url": "https://missionlocal.org/2026/12/thousands-protest-death-jacky-liang/",
+    "type": "reporting",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-12",
+    "note": "The complete report was read. It individually quotes Wong and Fiona Ma at City Hall and describes a march to the Embarcadero. Its caption explicitly names Chiu and Brooke Jenkins; Jenkins's current role remains held. The City Hall caption is source enrichment, not a second Chiu appearance record. Publication and update clocks are not speech clocks; Ma's current Treasurer office is unchanged."
+  },
+  {
+    "id": "dec12-mayer-interview-report",
+    "title": "Shelley Mayer discusses judicial discretion and accountability",
+    "publisher": "CBS New York; Marcia Kramer",
+    "url": "https://www.cbsnews.com/newyork/news/shelley-mayer-jacky-liang-attack/",
+    "type": "reporting",
+    "accessedOn": "2026-12-13",
+    "note": "The complete specifically attributed CBS interview report was read, published December 12 at 11:30 AM EST. It quotes Mayer seeking a strong accountability response and a review of judicial discretion. Exact recording time and enacted reform are unknown. The reported Majority Leader title is not imported over her existing verified State Senator office.",
+    "publishedOn": "2026-12-12"
+  },
+  {
+    "id": "dec12-cbs-trump-family-arrival",
+    "title": "Trump's separately reported family-arrival message",
+    "publisher": "CBS News; Mark Osborne",
+    "url": "https://www.cbsnews.com/news/jacky-liang-family-arrives-us-subway-attack-rallies/",
+    "type": "reporting",
+    "accessedOn": "2026-12-13",
+    "note": "The complete specific CBS report was read, published December 12 at 2:55 PM EST. It attributes a new arrival and memorial message to Trump and links the Truth Social original. The original remains access-limited and is not represented as primary-read; no protected API bypass, exact travel clock, individual visa issuance or clinical detail is asserted.",
+    "publishedOn": "2026-12-12"
+  },
+  {
+    "id": "dec12-qz-mayor-arrival-report",
+    "title": "Mamdani says Liang's relatives arrived in New York",
+    "publisher": "Quartz; cites NBCNews",
+    "url": "https://qz.com/mamdani-liang-relatives-arrived-new-york-rallies-121126",
+    "type": "reporting",
+    "accessedOn": "2026-12-13",
+    "note": "The complete specific report, updated December 11, was read. It attributes to Mamdani a statement on the eve of the December 12 rallies that relatives traveling from China had arrived and links NBC reporting. This is a reported public statement, not exact travel timing or independent verification of every visa.",
+    "publishedOn": "2026-12-11"
+  },
+  {
+    "id": "dec12-naacp-dec11-signed-letter",
+    "title": "Signed open letter after Liang's death",
+    "publisher": "NAACP New York State Conference",
+    "url": "https://www.nysnaacp.org/statements/naacp-new-york-state-conference-and-black-leaders-across-new-york-sign-open-letter-in-response-to-anti-black-rhetoric-surrounding-the-tragic-death-of-jacky-liang",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-11",
+    "note": "The complete original letter and named signatory list were read. The release explicitly dates December 11, mourns Liang, protects due process and says those found responsible must be held accountable within the criminal justice system. Exactly ten independently role-verified political signers are mapped to one shared written document. Private and other signatories are not imported, and no ancestry or motive finding is inferred."
+  },
+  {
+    "id": "dec12-ung-full-venue-card",
+    "title": "Ung's full image statement on a performance postponement",
+    "publisher": "Council Member Sandra Ung",
+    "url": "https://x.com/CMSandraUng/status/2131762798208446472",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-12",
+    "note": "The original 1080×1350 JPEG was downloaded without recompression and visually inspected in full. It says Ung is relieved at a reported postponement and wants eventual cancellation; this is her report and request, not independent venue confirmation. Native post publication is December 12 at 14:47:11.000Z. No offensive quoted performer material is reproduced."
+  },
+  {
+    "id": "dec12-komo-seattle-bellevue",
+    "title": "Seattle and Bellevue remembrances with named elected remarks",
+    "publisher": "KOMO News; Claire Weber",
+    "url": "https://komonews.com/news/local/thousands-gather-across-seattle-and-bellevue-to-honor-jacky-liangs-life-demand-justice-new-york-city-attack-asian-community-justice-crime",
+    "type": "reporting",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-12",
+    "note": "The complete regional report was read. It separately describes Bellevue Downtown Park and Seattle's Hing Hay Park and personally quotes Nieuwenhuis and Saldaña. The report does not anchor either quoted remark to a precise park or individual clock, so neither actor is forced into a venue-specific shared occurrence. No Seattle mayor attendance is inferred."
   }
 ]

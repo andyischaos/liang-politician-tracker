@@ -128,7 +128,7 @@ export function LiangIndexDetails({
               ? "No Liang response available to classify"
               : index.dimensions.content.points === null
                 ? "Required content not classified"
-                : `+${index.dimensions.content.points} points · ${index.dimensions.content.supportsJusticeOrAccountability ? "Explicit request documented" : "No explicit request established in the reviewed response"}`}
+                : `+${index.dimensions.content.points} ${index.dimensions.content.points === 1 ? "point" : "points"} · ${index.dimensions.content.supportsJusticeOrAccountability ? "Explicit request documented" : "No explicit request established in the reviewed response"}`}
             {" · "}Any documented response, including later follow-ups
             {evidenceLinks(index.dimensions.content.sourceIds)}
             {index.dimensions.content.eventIds.length > 0 && (
@@ -161,7 +161,7 @@ export function LiangIndexDetails({
           <dt>Milwaukee comparison</dt>
           <dd>
             {index.dimensions.comparison.deduction
-              ? `−${index.dimensions.comparison.deduction} points`
+              ? `−${index.dimensions.comparison.deduction} ${index.dimensions.comparison.deduction === 1 ? "point" : "points"}`
               : "No deduction"}
             {" · "}
             {index.dimensions.comparison.note}
@@ -192,7 +192,8 @@ export function LiangIndexDetails({
         = 2. Add 1 for a verified explicit justice, accountability or
         investigation request in any Liang response. Subtract 1 once for a
         verified personal Milwaukee response from Dec 11 through the cutoff only
-        when Liang is red or unrecorded. Scores are bounded to 1–5; this is not
+        when Liang is yellow, red or unrecorded. Only blue is exempt; unknown
+        timing is not automatically late. Scores are bounded to 1–5; this is not
         a 24-hour test. Undated-only Liang responses have no numeric Index.
         Milwaukee-only evidence uses an internal base of 2 less 1, giving
         provisional 1/5. If neither case has a qualifying record, show “No

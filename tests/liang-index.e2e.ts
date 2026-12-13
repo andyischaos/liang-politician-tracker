@@ -9,6 +9,21 @@ for (const width of [390, 1280]) {
       route.fulfill({ json: { records: [], suppressedStarterIds: [] } }),
     );
     await page.goto("./");
+    const intro = page.getByRole("region", {
+      name: "Liang's Index (1–5)",
+      exact: true,
+    });
+    await expect(intro).toBeVisible();
+    await expect(intro).toContainText("earliest documented response timing");
+    await expect(intro).toContainText("blue is exempt");
+    await page
+      .getByRole("button", {
+        name: "Liang's Index rules and sources",
+        exact: true,
+      })
+      .click();
+    await expect(page.getByRole("dialog")).toContainText("Only blue is exempt");
+    await page.keyboard.press("Escape");
     const search = page.getByLabel("Search politicians or offices");
     const card = page.locator(".politician-row");
     const dialog = page.getByRole("dialog");
@@ -18,9 +33,10 @@ for (const width of [390, 1280]) {
     await card.locator("a.politician-card").click();
     const details = dialog.locator(".liang-index-details");
     await expect(details).toContainText("2/5");
-    await expect(details).toContainText("+1 points");
-    await expect(details).toContainText("−1 points");
+    await expect(details).toContainText("+1 point");
+    await expect(details).toContainText("−1 point");
     await expect(details).toContainText("not a 24-hour test");
+    await expect(details).toContainText("Only blue is exempt");
     await expect(details).toContainText("Evidence cutoff:");
     await expect(details).toContainText("editorial assessment");
     await expect(dialog.locator(".timeline-entry")).toHaveCount(1);
@@ -80,6 +96,57 @@ for (const width of [390, 1280]) {
     await expect(dialog).toContainText(
       "The announcement itself is not disputed",
     );
+    await page.keyboard.press("Escape");
+    await search.fill("Alexandria Ocasio-Cortez");
+    await expect(card.locator(".liang-index-badge strong")).toHaveText("1/5");
+    await card.locator("a.politician-card").click();
+    await expect(dialog.locator(".liang-index-details")).toContainText(
+      "0 points",
+    );
+    await expect(dialog.locator(".liang-index-details")).toContainText(
+      "−1 point",
+    );
+    await expect(dialog.locator(".liang-index-details")).toContainText(
+      "Only blue is exempt",
+    );
+    expect(
+      await page.evaluate(
+        () => document.documentElement.scrollWidth <= innerWidth,
+      ),
+    ).toBe(true);
+  });
+}
+
+for (const width of [360, 390]) {
+  test(`front-page Index explanation stays between purpose and list at ${width}px`, async ({
+    page,
+  }) => {
+    await page.setViewportSize({ width, height: 844 });
+    await page.goto("./");
+    const positions = await page.evaluate(() =>
+      [
+        '[data-testid="purpose"]',
+        ".index-intro",
+        ".politician-panel",
+        ".map-panel",
+        "#contribute",
+      ].map((selector) => {
+        const box = document.querySelector(selector)!.getBoundingClientRect();
+        return {
+          selector,
+          top: box.top + scrollY,
+          bottom: box.bottom + scrollY,
+        };
+      }),
+    );
+    for (let index = 1; index < positions.length; index++)
+      expect(positions[index - 1].bottom).toBeLessThanOrEqual(
+        positions[index].top,
+      );
+    for (const name of ["Submit a data point", "Report a specific error"])
+      await expect(
+        page.getByRole("button", { name, exact: true }),
+      ).toHaveAttribute("aria-expanded", "false");
     expect(
       await page.evaluate(
         () => document.documentElement.scrollWidth <= innerWidth,

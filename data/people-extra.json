@@ -1625,5 +1625,721 @@
     ],
     "inclusion": "Elected official with directly sourced public response concerning Liang.",
     "website": "https://www.houstontx.gov/mayor/"
+  },
+  {
+    "id": "al-green",
+    "name": "Al Green",
+    "website": "https://algreen.house.gov/",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified",
+      "sourceIds": [],
+      "note": "Specific ancestry has not been independently verified in this response-focused review."
+    },
+    "offices": [
+      {
+        "title": "U.S. Representative · TX-09",
+        "region": "TX",
+        "level": "federal",
+        "status": "current",
+        "asOf": "2026-12-13",
+        "sourceIds": [
+          "house-2026"
+        ],
+        "note": "The current House Clerk XML identifies Al Green, bioguide G000553, as the member for TX09.",
+        "seniorRole": "congress"
+      }
+    ],
+    "inclusion": "Current public official with a specifically sourced public response or named participation concerning Liang."
+  },
+  {
+    "id": "bob-ferguson",
+    "name": "Bob Ferguson",
+    "website": "https://governor.wa.gov/",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified",
+      "sourceIds": [],
+      "note": "Specific ancestry has not been independently verified in this response-focused review."
+    },
+    "offices": [
+      {
+        "title": "Governor of Washington",
+        "region": "WA",
+        "level": "state",
+        "status": "current",
+        "asOf": "2026-12-13",
+        "sourceIds": [
+          "dec12-ferguson-current-office"
+        ],
+        "note": "Washington's current governor website identifies Governor Bob Ferguson and links his public Bluesky account.",
+        "seniorRole": "statewide"
+      }
+    ],
+    "inclusion": "Current public official with a specifically sourced public response or named participation concerning Liang."
+  },
+  {
+    "id": "maura-healey",
+    "name": "Maura Healey",
+    "website": "https://www.mass.gov/person/maura-healey-governor",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified",
+      "sourceIds": [],
+      "note": "Specific ancestry has not been independently verified in this response-focused review."
+    },
+    "offices": [
+      {
+        "title": "Governor of Massachusetts",
+        "region": "MA",
+        "level": "state",
+        "status": "current",
+        "asOf": "2026-12-13",
+        "sourceIds": [
+          "dec12-healey-current-office"
+        ],
+        "note": "The current Commonwealth biography identifies Maura Healey as the 73rd Governor of Massachusetts.",
+        "seniorRole": "statewide"
+      }
+    ],
+    "inclusion": "Current public official with a specifically sourced public response or named participation concerning Liang."
+  },
+  {
+    "id": "daniel-lurie",
+    "name": "Daniel Lurie",
+    "website": "https://www.sf.gov/profile--daniel-lurie",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified",
+      "sourceIds": [],
+      "note": "Specific ancestry has not been independently verified in this response-focused review."
+    },
+    "offices": [
+      {
+        "title": "Mayor of San Francisco",
+        "region": "CA",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-13",
+        "sourceIds": [
+          "dec12-lurie-current-office"
+        ],
+        "note": "The current City and County of San Francisco profile identifies Daniel Lurie as Mayor."
+      }
+    ],
+    "inclusion": "Current public official with a specifically sourced public response or named participation concerning Liang."
+  },
+  {
+    "id": "david-chiu",
+    "name": "David Chiu",
+    "website": "https://www.sf.gov/profile-david-chiu",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified",
+      "sourceIds": [],
+      "note": "Specific ancestry has not been independently verified in this response-focused review."
+    },
+    "offices": [
+      {
+        "title": "San Francisco City Attorney",
+        "region": "CA",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-13",
+        "sourceIds": [
+          "dec12-chiu-current-office"
+        ],
+        "note": "The current City and County of San Francisco biography identifies David Chiu as City Attorney."
+      }
+    ],
+    "inclusion": "Current public official with a specifically sourced public response or named participation concerning Liang."
+  },
+  {
+    "id": "vanna-howard",
+    "name": "Vanna Howard",
+    "website": "https://malegislature.gov/Legislators/Profile/V_H0",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified",
+      "sourceIds": [],
+      "note": "Specific ancestry has not been independently verified in this response-focused review."
+    },
+    "offices": [
+      {
+        "title": "Massachusetts State Senator · First Middlesex",
+        "region": "MA",
+        "level": "state",
+        "status": "current",
+        "asOf": "2026-12-13",
+        "sourceIds": [
+          "dec12-massachusetts-current-senate"
+        ],
+        "note": "The current Massachusetts Senate roster lists Vanna Howard for First Middlesex."
+      }
+    ],
+    "inclusion": "Current public official with a specifically sourced public response or named participation concerning Liang."
+  },
+  {
+    "id": "william-brownsberger",
+    "name": "William N. Brownsberger",
+    "website": "https://malegislature.gov/Legislators/Profile/WNB0",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified",
+      "sourceIds": [],
+      "note": "Specific ancestry has not been independently verified in this response-focused review."
+    },
+    "offices": [
+      {
+        "title": "Massachusetts State Senator · Suffolk and Middlesex",
+        "region": "MA",
+        "level": "state",
+        "status": "current",
+        "asOf": "2026-12-13",
+        "sourceIds": [
+          "dec12-massachusetts-current-senate"
+        ],
+        "note": "The current Massachusetts Senate roster lists William Brownsberger for Suffolk and Middlesex."
+      }
+    ],
+    "inclusion": "Current public official with a specifically sourced public response or named participation concerning Liang.",
+    "aliases": [
+      "William Brownsberger"
+    ]
+  },
+  {
+    "id": "james-eldridge",
+    "name": "James B. Eldridge",
+    "website": "https://malegislature.gov/Legislators/Profile/JBE0",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified",
+      "sourceIds": [],
+      "note": "Specific ancestry has not been independently verified in this response-focused review."
+    },
+    "offices": [
+      {
+        "title": "Massachusetts State Senator · Middlesex and Worcester",
+        "region": "MA",
+        "level": "state",
+        "status": "current",
+        "asOf": "2026-12-13",
+        "sourceIds": [
+          "dec12-massachusetts-current-senate"
+        ],
+        "note": "The current Massachusetts Senate roster lists James Eldridge for Middlesex and Worcester."
+      }
+    ],
+    "inclusion": "Current public official with a specifically sourced public response or named participation concerning Liang.",
+    "aliases": [
+      "Jamie Eldridge"
+    ]
+  },
+  {
+    "id": "tram-nguyen",
+    "name": "Tram Nguyen",
+    "website": "https://malegislature.gov/Legislators/Profile/TTN1",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified",
+      "sourceIds": [],
+      "note": "Specific ancestry has not been independently verified in this response-focused review."
+    },
+    "offices": [
+      {
+        "title": "Massachusetts State Representative · 18th Essex",
+        "region": "MA",
+        "level": "state",
+        "status": "current",
+        "asOf": "2026-12-13",
+        "sourceIds": [
+          "dec12-massachusetts-current-house"
+        ],
+        "note": "The current Massachusetts House roster lists Tram Nguyen for 18th Essex."
+      }
+    ],
+    "inclusion": "Current public official with a specifically sourced public response or named participation concerning Liang."
+  },
+  {
+    "id": "amy-sangiolo",
+    "name": "Amy Mah Sangiolo",
+    "website": "https://malegislature.gov/Legislators/Profile/AMS3",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified",
+      "sourceIds": [],
+      "note": "Specific ancestry has not been independently verified in this response-focused review."
+    },
+    "offices": [
+      {
+        "title": "Massachusetts State Representative · 11th Middlesex",
+        "region": "MA",
+        "level": "state",
+        "status": "current",
+        "asOf": "2026-12-13",
+        "sourceIds": [
+          "dec12-massachusetts-current-house"
+        ],
+        "note": "The current Massachusetts House roster lists Amy Sangiolo for 11th Middlesex."
+      }
+    ],
+    "inclusion": "Current public official with a specifically sourced public response or named participation concerning Liang.",
+    "aliases": [
+      "Amy Sangiolo"
+    ]
+  },
+  {
+    "id": "donald-wong",
+    "name": "Donald Wong",
+    "website": "https://malegislature.gov/Legislators/Profile/DHW1",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified",
+      "sourceIds": [],
+      "note": "Specific ancestry has not been independently verified in this response-focused review."
+    },
+    "offices": [
+      {
+        "title": "Massachusetts State Representative · 9th Essex",
+        "region": "MA",
+        "level": "state",
+        "status": "current",
+        "asOf": "2026-12-13",
+        "sourceIds": [
+          "dec12-massachusetts-current-house"
+        ],
+        "note": "The current Massachusetts House roster lists Donald Wong for 9th Essex."
+      }
+    ],
+    "inclusion": "Current public official with a specifically sourced public response or named participation concerning Liang."
+  },
+  {
+    "id": "kim-driscoll",
+    "name": "Kim Driscoll",
+    "website": "https://www.mass.gov/person/kim-driscoll-lieutenant-governor",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified",
+      "sourceIds": [],
+      "note": "Specific ancestry has not been independently verified in this response-focused review."
+    },
+    "offices": [
+      {
+        "title": "Lieutenant Governor of Massachusetts",
+        "region": "MA",
+        "level": "state",
+        "status": "current",
+        "asOf": "2026-12-13",
+        "sourceIds": [
+          "dec12-driscoll-current-office"
+        ],
+        "note": "The current Commonwealth biography identifies Kim Driscoll as Lieutenant Governor.",
+        "seniorRole": "statewide"
+      }
+    ],
+    "inclusion": "Current public official with a specifically sourced public response or named participation concerning Liang."
+  },
+  {
+    "id": "sumbul-siddiqui",
+    "name": "Sumbul Siddiqui",
+    "website": "https://www.cambridgema.gov/departments/citycouncil/members/sumbulsiddiqui",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified",
+      "sourceIds": [],
+      "note": "Specific ancestry has not been independently verified in this response-focused review."
+    },
+    "offices": [
+      {
+        "title": "Mayor of Cambridge",
+        "region": "MA",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-13",
+        "sourceIds": [
+          "dec12-siddiqui-current-office"
+        ],
+        "note": "The current Cambridge biography identifies Sumbul Siddiqui as Mayor and explicitly lists the 2026–27 mayoral term."
+      }
+    ],
+    "inclusion": "Current public official with a specifically sourced public response or named participation concerning Liang."
+  },
+  {
+    "id": "steven-tompkins",
+    "name": "Steven W. Tompkins",
+    "website": "https://scsdma.org/",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified",
+      "sourceIds": [],
+      "note": "Specific ancestry has not been independently verified in this response-focused review."
+    },
+    "offices": [
+      {
+        "title": "Suffolk County Sheriff",
+        "region": "MA",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-13",
+        "sourceIds": [
+          "dec12-tompkins-current-office"
+        ],
+        "note": "The current Sheriff's Department website identifies Steven W. Tompkins as Sheriff of Suffolk County."
+      }
+    ],
+    "inclusion": "Current public official with a specifically sourced public response or named participation concerning Liang."
+  },
+  {
+    "id": "anne-mahoney",
+    "name": "Anne Mahoney",
+    "website": "https://www.quincyma.gov/government/elected_officials/city_council/city_councillors/index.php",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified",
+      "sourceIds": [],
+      "note": "Specific ancestry has not been independently verified in this response-focused review."
+    },
+    "offices": [
+      {
+        "title": "Quincy City Council President · At-Large",
+        "region": "MA",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-13",
+        "sourceIds": [
+          "dec12-mahoney-current-office"
+        ],
+        "note": "The current Quincy council page identifies Anne Mahoney as Council President and Councillor At Large."
+      }
+    ],
+    "inclusion": "Current public official with a specifically sourced public response or named participation concerning Liang."
+  },
+  {
+    "id": "ziqiang-yuan",
+    "name": "Ziqiang Susan Yuan",
+    "website": "https://www.quincyma.gov/government/elected_officials/city_council/city_councillors/councillor_at_large_(3).php",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified",
+      "sourceIds": [],
+      "note": "Specific ancestry has not been independently verified in this response-focused review."
+    },
+    "offices": [
+      {
+        "title": "Quincy City Councillor · At-Large",
+        "region": "MA",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-13",
+        "sourceIds": [
+          "dec12-yuan-current-office"
+        ],
+        "note": "The current Quincy council page identifies Ziqiang Yuan as Councillor At Large."
+      }
+    ],
+    "inclusion": "Current public official with a specifically sourced public response or named participation concerning Liang.",
+    "aliases": [
+      "Ziqiang Yuan"
+    ]
+  },
+  {
+    "id": "david-jacobs",
+    "name": "David Jacobs",
+    "website": "https://www.quincyma.gov/government/elected_officials/city_council/city_councillors/ward_1.php",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified",
+      "sourceIds": [],
+      "note": "Specific ancestry has not been independently verified in this response-focused review."
+    },
+    "offices": [
+      {
+        "title": "Quincy City Councillor · Ward 1",
+        "region": "MA",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-13",
+        "sourceIds": [
+          "dec12-jacobs-current-office"
+        ],
+        "note": "The current Quincy council page identifies David Jacobs as the Ward 1 City Councillor."
+      }
+    ],
+    "inclusion": "Current public official with a specifically sourced public response or named participation concerning Liang."
+  },
+  {
+    "id": "walter-hubley",
+    "name": "Walter Hubley",
+    "website": "https://www.quincyma.gov/government/elected_officials/city_council/city_councillors/ward_3.php",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified",
+      "sourceIds": [],
+      "note": "Specific ancestry has not been independently verified in this response-focused review."
+    },
+    "offices": [
+      {
+        "title": "Quincy City Councillor · Ward 3",
+        "region": "MA",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-13",
+        "sourceIds": [
+          "dec12-hubley-current-office"
+        ],
+        "note": "The current Quincy council page identifies Walter Hubley as the Ward 3 City Councillor."
+      }
+    ],
+    "inclusion": "Current public official with a specifically sourced public response or named participation concerning Liang."
+  },
+  {
+    "id": "althea-stevens",
+    "name": "Althea Stevens",
+    "website": "https://council.nyc.gov/althea-stevens/",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified",
+      "sourceIds": [],
+      "note": "Specific ancestry has not been independently verified in this response-focused review."
+    },
+    "offices": [
+      {
+        "title": "New York City Council Member · District 16",
+        "region": "NY",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-13",
+        "sourceIds": [
+          "dec12-althea-stevens-current-office"
+        ],
+        "note": "The current official Council biography identifies Althea Stevens as the member representing District 16."
+      }
+    ],
+    "inclusion": "Current public official explicitly named as a coauthor of the December 11 Liang letter."
+  },
+  {
+    "id": "chris-banks",
+    "name": "Chris Banks",
+    "website": "https://council.nyc.gov/chris-banks/",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified",
+      "sourceIds": [],
+      "note": "Specific ancestry has not been independently verified in this response-focused review."
+    },
+    "offices": [
+      {
+        "title": "New York City Council Member · District 42",
+        "region": "NY",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-13",
+        "sourceIds": [
+          "dec12-chris-banks-current-office"
+        ],
+        "note": "The current official Council biography identifies Chris Banks as the member representing District 42."
+      }
+    ],
+    "inclusion": "Current public official explicitly named as a coauthor of the December 11 Liang letter."
+  },
+  {
+    "id": "sandy-nurse",
+    "name": "Sandy Nurse",
+    "website": "https://council.nyc.gov/sandy-nurse/",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified",
+      "sourceIds": [],
+      "note": "Specific ancestry has not been independently verified in this response-focused review."
+    },
+    "offices": [
+      {
+        "title": "New York City Council Member · District 37",
+        "region": "NY",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-13",
+        "sourceIds": [
+          "dec12-sandy-nurse-current-office"
+        ],
+        "note": "The current official Council biography identifies Sandy Nurse as the member representing District 37."
+      }
+    ],
+    "inclusion": "Current public official explicitly named as a coauthor of the December 11 Liang letter."
+  },
+  {
+    "id": "crystal-hudson",
+    "name": "Crystal Hudson",
+    "website": "https://council.nyc.gov/crystal-hudson/",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified",
+      "sourceIds": [],
+      "note": "Specific ancestry has not been independently verified in this response-focused review."
+    },
+    "offices": [
+      {
+        "title": "New York City Council Member · District 35",
+        "region": "NY",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-13",
+        "sourceIds": [
+          "dec12-crystal-hudson-current-office"
+        ],
+        "note": "The current official Council biography identifies Crystal Hudson as the member representing District 35."
+      }
+    ],
+    "inclusion": "Current public official explicitly named as a coauthor of the December 11 Liang letter."
+  },
+  {
+    "id": "nantasha-williams",
+    "name": "Nantasha Williams",
+    "website": "https://council.nyc.gov/nantasha-williams/",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified",
+      "sourceIds": [],
+      "note": "Specific ancestry has not been independently verified in this response-focused review."
+    },
+    "offices": [
+      {
+        "title": "Deputy Speaker, New York City Council · District 27",
+        "region": "NY",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-13",
+        "sourceIds": [
+          "dec12-nantasha-williams-current-office"
+        ],
+        "note": "The current official Council biography identifies Nantasha Williams as Deputy Speaker and the member representing District 27."
+      }
+    ],
+    "inclusion": "Current public official explicitly named as a coauthor of the December 11 Liang letter."
+  },
+  {
+    "id": "shanel-thomas-henry",
+    "name": "Shanel Thomas-Henry",
+    "website": "https://council.nyc.gov/shanel-thomas-henry/",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified",
+      "sourceIds": [],
+      "note": "Specific ancestry has not been independently verified in this response-focused review."
+    },
+    "offices": [
+      {
+        "title": "New York City Council Member · District 21",
+        "region": "NY",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-13",
+        "sourceIds": [
+          "dec12-shanel-thomas-henry-current-office"
+        ],
+        "note": "The current official Council biography identifies Shanel Thomas-Henry as the member representing District 21."
+      }
+    ],
+    "inclusion": "Current public official explicitly named as a coauthor of the December 11 Liang letter."
+  },
+  {
+    "id": "jabari-brisport",
+    "name": "Jabari Brisport",
+    "website": "https://www.nysenate.gov/senators/jabari-brisport/about",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified",
+      "sourceIds": [],
+      "note": "Specific ancestry has not been independently verified in this response-focused review."
+    },
+    "offices": [
+      {
+        "title": "New York State Senator · District 25",
+        "region": "NY",
+        "level": "state",
+        "status": "current",
+        "asOf": "2026-12-13",
+        "sourceIds": [
+          "dec12-jabari-brisport-current-office"
+        ],
+        "note": "The current official Senate biography identifies Jabari Brisport as the senator representing District 25."
+      }
+    ],
+    "inclusion": "Current public official explicitly named as a coauthor of the December 11 Liang letter."
+  },
+  {
+    "id": "phara-souffrant-forrest",
+    "name": "Phara Souffrant Forrest",
+    "website": "https://nyassembly.gov/mem/Phara-Souffrant-Forrest",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified",
+      "sourceIds": [],
+      "note": "Specific ancestry has not been independently verified in this response-focused review."
+    },
+    "offices": [
+      {
+        "title": "New York State Assembly Member · District 57",
+        "region": "NY",
+        "level": "state",
+        "status": "current",
+        "asOf": "2026-12-13",
+        "sourceIds": [
+          "dec12-phara-souffrant-forrest-current-office"
+        ],
+        "note": "The current official Assembly biography identifies Phara Souffrant Forrest as the member representing District 57."
+      }
+    ],
+    "inclusion": "Current public official explicitly named as a coauthor of the December 11 Liang letter."
+  },
+  {
+    "id": "jared-nieuwenhuis",
+    "name": "Jared Nieuwenhuis",
+    "website": "https://bellevuewa.gov/city-government/city-council/councilmembers/jared-nieuwenhuis",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified",
+      "sourceIds": [],
+      "note": "Specific ancestry has not been independently verified in this response-focused review."
+    },
+    "offices": [
+      {
+        "title": "Bellevue City Councilmember",
+        "region": "WA",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-13",
+        "sourceIds": [
+          "dec12-nieuwenhuis-current-office"
+        ],
+        "note": "The official Bellevue council page identifies Jared Nieuwenhuis as a councilmember with service through December 31, 2029. His earlier deputy mayor service is historical."
+      }
+    ],
+    "inclusion": "Current public official with a specifically sourced public response or named participation concerning Liang."
+  },
+  {
+    "id": "rebecca-saldana",
+    "name": "Rebecca Saldaña",
+    "website": "https://kingcounty.gov/en/dept/council/governance-leadership/county-council/councilmembers-districts/rebecca-saldana",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified",
+      "sourceIds": [],
+      "note": "Specific ancestry has not been independently verified in this response-focused review."
+    },
+    "offices": [
+      {
+        "title": "King County Councilmember · District 2",
+        "region": "WA",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-13",
+        "sourceIds": [
+          "dec12-saldana-current-office"
+        ],
+        "note": "The current official page's heading and description identify Rebecca Saldaña as the King County District 2 councilmember. Older Rhonda Lewis navigation and newsletter text are not used as her current title."
+      }
+    ],
+    "inclusion": "Current public official with a specifically sourced public response or named participation concerning Liang."
   }
 ]

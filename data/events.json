@@ -3914,12 +3914,1610 @@
     "summary": "KPRC reports that Whitmire attended the December 12 Houston rally, supported Liang's family and the community, and told the crowd they wanted accountability and would not go away. This is reported personal participation and speech, not completed policy change.",
     "evidence": "reported",
     "sourceIds": [
-      "dec12-kprc-houston-rally"
+      "dec12-kprc-houston-rally",
+      "dec12-houston-wu-green-report"
     ],
     "originalUrl": "https://www.click2houston.com/news/local/2026/12/13/houston-community-gathers-to-demand-justice-for-brooklyn-chef-killed-in-subway-attack/",
     "review": {
       "checkedOn": "2026-12-13",
       "reviewer": "Copilot-assisted selected original/report and current-office verification; maintainer review pending",
+      "humanReviewed": false
+    },
+    "sharedEvidenceId": "houston-dec12-liang-rally"
+  },
+  {
+    "id": "gonzalez-dec12-national-remembrance-message",
+    "personId": "eric-gonzalez",
+    "date": "2026-12-12",
+    "dateBasis": "new-york",
+    "dateNote": "The exact native publication instant dates this authored statement or invitation in New York. It is not an individual arrival or physical speaking clock and does not establish an unspecified earlier act.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "accountability"
+    ],
+    "title": "Reaffirmed pursuit of justice during national remembrance",
+    "summary": "In his own December 12 message, Gonzalez mourned Liang as communities gathered across the country and reaffirmed his office's commitment to vigorously pursue justice on his behalf. This is a public statement, not a new charging decision, motive finding or verdict.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec12-gonzalez-dec12-national-remembrance-message-original"
+    ],
+    "originalUrl": "https://x.com/BrooklynDA/status/2131922404264058896",
+    "review": {
+      "checkedOn": "2026-12-13",
+      "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+      "humanReviewed": false
+    },
+    "occurredAt": "2026-12-13T01:21:25.000Z",
+    "timeZone": "America/New_York"
+  },
+  {
+    "id": "menin-dec11-venue-cancellation-request",
+    "personId": "julie-menin",
+    "date": "2026-12-11",
+    "dateBasis": "new-york",
+    "dateNote": "The exact native publication instant dates this authored statement or invitation in New York. It is not an individual arrival or physical speaking clock and does not establish an unspecified earlier act.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement"
+    ],
+    "title": "Condemned remarks about Liang and urged cancellation of a performance",
+    "summary": "In her own message, Menin condemned a performer's remarks about Liang and said she joined colleagues in urging the venue to cancel an upcoming show. The request is not independent confirmation of cancellation; the offensive material is not reproduced.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec12-menin-dec11-venue-cancellation-request-original"
+    ],
+    "originalUrl": "https://x.com/SpeakerMenin/status/2131534630654558340",
+    "review": {
+      "checkedOn": "2026-12-13",
+      "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+      "humanReviewed": false
+    },
+    "occurredAt": "2026-12-11T23:40:32.000Z",
+    "timeZone": "America/New_York"
+  },
+  {
+    "id": "menin-dec12-venue-followup",
+    "personId": "julie-menin",
+    "date": "2026-12-12",
+    "dateBasis": "new-york",
+    "dateNote": "The exact native publication instant dates this authored statement or invitation in New York. It is not an individual arrival or physical speaking clock and does not establish an unspecified earlier act.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement"
+    ],
+    "title": "Reported a change to the venue's listing",
+    "summary": "Menin said the show no longer appeared on the venue's website and criticized the lack of confirmation. This records her attributed follow-up, not independently verified cancellation.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec12-menin-dec12-venue-followup-original"
+    ],
+    "originalUrl": "https://x.com/SpeakerMenin/status/2131789011337318581",
+    "review": {
+      "checkedOn": "2026-12-13",
+      "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+      "humanReviewed": false
+    },
+    "occurredAt": "2026-12-12T16:31:21.000Z",
+    "timeZone": "America/New_York"
+  },
+  {
+    "id": "wilson-dec11-condemned-remarks",
+    "personId": "carl-wilson",
+    "date": "2026-12-11",
+    "dateBasis": "new-york",
+    "dateNote": "The exact native publication instant dates this authored statement or invitation in New York. It is not an individual arrival or physical speaking clock and does not establish an unspecified earlier act.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement"
+    ],
+    "title": "Condemned remarks about Liang and affirmed dignity",
+    "summary": "In his own statement, Wilson condemned a performer's remarks about Liang, called for dignity for his loved ones and affirmed support for AAPI neighbors. No additional coauthor or signed action is inferred from uninspected accompanying media.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec12-wilson-dec11-condemned-remarks-original"
+    ],
+    "originalUrl": "https://x.com/CMCarlWilson/status/2131497763598967107",
+    "review": {
+      "checkedOn": "2026-12-13",
+      "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+      "humanReviewed": false
+    },
+    "occurredAt": "2026-12-11T21:14:02.000Z",
+    "timeZone": "America/New_York"
+  },
+  {
+    "id": "ung-dec11-venue-request-followup",
+    "personId": "sandra-ung",
+    "date": "2026-12-11",
+    "dateBasis": "new-york",
+    "dateNote": "The exact native publication instant dates this authored statement or invitation in New York. It is not an individual arrival or physical speaking clock and does not establish an unspecified earlier act.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement"
+    ],
+    "title": "Supported a request to cancel a performance",
+    "summary": "Ung thanked Wilson for urging a venue to cancel a performance after remarks about Liang and for standing with the Asian American community. This authored follow-up does not establish a completed venue action.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec12-ung-dec11-venue-request-followup-original"
+    ],
+    "originalUrl": "https://x.com/CMSandraUng/status/2131502771773854007",
+    "review": {
+      "checkedOn": "2026-12-13",
+      "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+      "humanReviewed": false
+    },
+    "occurredAt": "2026-12-11T21:33:56.000Z",
+    "timeZone": "America/New_York"
+  },
+  {
+    "id": "ung-dec12-flushing-remembrance-message",
+    "personId": "sandra-ung",
+    "date": "2026-12-12",
+    "dateBasis": "new-york",
+    "dateNote": "The exact native publication instant dates this authored statement or invitation in New York. It is not an individual arrival or physical speaking clock and does not establish an unspecified earlier act.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "accountability",
+      "policy"
+    ],
+    "title": "Called for justice and legal changes after the Flushing gathering",
+    "summary": "In her own message about National Jacky Liang Day in Flushing, Ung called for justice and changes to laws governing repeat offenses. The caption does not establish her personal physical attendance, an oral speech or enacted reform.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec12-ung-dec12-flushing-remembrance-message-original"
+    ],
+    "originalUrl": "https://x.com/CMSandraUng/status/2131818775293088249",
+    "review": {
+      "checkedOn": "2026-12-13",
+      "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+      "humanReviewed": false
+    },
+    "occurredAt": "2026-12-12T18:29:37.000Z",
+    "timeZone": "America/New_York"
+  },
+  {
+    "id": "ung-dec12-paired-violence-commentary",
+    "personId": "sandra-ung",
+    "date": "2026-12-12",
+    "dateBasis": "new-york",
+    "dateNote": "The exact native publication instant dates this authored statement or invitation in New York. It is not an individual arrival or physical speaking clock and does not establish an unspecified earlier act.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement"
+    ],
+    "title": "Discussed the fear caused by two distinct violent incidents",
+    "summary": "Within one authored post, Ung condemned the Milwaukee Islamic Dawah Center shooting and referred to grief after Liang's killing, explicitly noting that the circumstances differed. This is not a merged physical event.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec12-ung-dec12-paired-violence-commentary-original"
+    ],
+    "originalUrl": "https://x.com/CMSandraUng/status/2131791207374127440",
+    "review": {
+      "checkedOn": "2026-12-13",
+      "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+      "humanReviewed": false
+    },
+    "occurredAt": "2026-12-12T16:40:05.000Z",
+    "timeZone": "America/New_York"
+  },
+  {
+    "id": "zhuang-dec12-harlem-remembrance",
+    "personId": "susan-zhuang",
+    "date": "2026-12-12",
+    "dateBasis": "new-york",
+    "dateNote": "The cited source explicitly places this completed gathering on December 12. Exact individual arrival and speaking times are unknown; article and post publication clocks are not assigned to the physical appearance.",
+    "kind": "action",
+    "publicStatement": true,
+    "actions": [
+      "rally",
+      "statement"
+    ],
+    "title": "Spoke at the Harlem remembrance and called for unity",
+    "summary": "Zhuang's own post says she was speaking at National Action Network to honor Liang and call for unity between Asian and Black communities. Other linked clips are not treated as transcribed speeches or evidence of additional attendees.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec12-zhuang-dec12-harlem-remembrance-original",
+      "dec12-meng-harlem-native-thread"
+    ],
+    "originalUrl": "https://x.com/CMSusanZhuang/status/2131781940567294171",
+    "review": {
+      "checkedOn": "2026-12-13",
+      "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+      "humanReviewed": false
+    },
+    "sharedEvidenceId": "harlem-dec12-liang-solidarity-event"
+  },
+  {
+    "id": "james-dec12-harlem-remembrance",
+    "personId": "letitia-james",
+    "date": "2026-12-12",
+    "dateBasis": "new-york",
+    "dateNote": "The cited source explicitly places this completed gathering on December 12. Exact individual arrival and speaking times are unknown; article and post publication clocks are not assigned to the physical appearance.",
+    "kind": "action",
+    "publicStatement": true,
+    "actions": [
+      "rally",
+      "statement"
+    ],
+    "title": "Joined the Harlem remembrance and affirmed solidarity",
+    "summary": "James's own same-day message thanked the organizers for bringing communities together to honor Liang and rejected division. Meng's own account specifically identifies James at the gathering. No podium speech is inferred.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec12-james-dec12-harlem-remembrance-original",
+      "dec12-meng-harlem-native-thread"
+    ],
+    "originalUrl": "https://x.com/NewYorkStateAG/status/2131809190486102035",
+    "review": {
+      "checkedOn": "2026-12-13",
+      "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+      "humanReviewed": false
+    },
+    "sharedEvidenceId": "harlem-dec12-liang-solidarity-event"
+  },
+  {
+    "id": "linda-lee-dec12-harlem-remembrance",
+    "personId": "linda-lee",
+    "date": "2026-12-12",
+    "dateBasis": "new-york",
+    "dateNote": "The cited source explicitly places this completed gathering on December 12. Exact individual arrival and speaking times are unknown; article and post publication clocks are not assigned to the physical appearance.",
+    "kind": "action",
+    "publicStatement": true,
+    "actions": [
+      "rally",
+      "statement"
+    ],
+    "title": "Joined the Harlem remembrance and called for unity",
+    "summary": "Lee said she stood with the organizers and AAPI colleagues to remember Liang that morning and described unity as stronger than racial hatred and tension. This supports participation and an authored message, not a separately verified podium speech.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec12-linda-lee-dec12-harlem-remembrance-original",
+      "dec12-meng-harlem-native-thread"
+    ],
+    "originalUrl": "https://x.com/CMLindaLee/status/2131867393970368923",
+    "review": {
+      "checkedOn": "2026-12-13",
+      "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+      "humanReviewed": false
+    },
+    "sharedEvidenceId": "harlem-dec12-liang-solidarity-event"
+  },
+  {
+    "id": "krishnan-dec12-harlem-remembrance",
+    "personId": "shekar-krishnan",
+    "date": "2026-12-12",
+    "dateBasis": "new-york",
+    "dateNote": "The cited source explicitly places this completed gathering on December 12. Exact individual arrival and speaking times are unknown; article and post publication clocks are not assigned to the physical appearance.",
+    "kind": "action",
+    "publicStatement": true,
+    "actions": [
+      "rally",
+      "statement",
+      "accountability"
+    ],
+    "title": "Joined the Harlem remembrance and demanded justice",
+    "summary": "Krishnan said he joined a coalition to memorialize Liang, affirmed safe transit and explicitly called for justice and racial solidarity. This is one supported gathering and authored account, not another coalition meeting.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec12-krishnan-dec12-harlem-remembrance-original",
+      "dec12-meng-harlem-native-thread"
+    ],
+    "originalUrl": "https://x.com/voteshekar/status/2131859941954912640",
+    "review": {
+      "checkedOn": "2026-12-13",
+      "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+      "humanReviewed": false
+    },
+    "sharedEvidenceId": "harlem-dec12-liang-solidarity-event"
+  },
+  {
+    "id": "zhuang-dec11-weekend-vigils-invitation",
+    "personId": "susan-zhuang",
+    "date": "2026-12-11",
+    "dateBasis": "new-york",
+    "dateNote": "The exact native publication instant dates this authored statement or invitation in New York. It is not an individual arrival or physical speaking clock and does not establish an unspecified earlier act.",
+    "kind": "commitment",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "other"
+    ],
+    "title": "Publicized forthcoming weekend remembrances",
+    "summary": "Zhuang promoted opportunities across the country to honor Liang that weekend. Only the own caption was used; the linked video's full event list was not transcribed. This invitation does not establish any future attendance or completed gathering.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec12-zhuang-dec11-weekend-vigils-invitation-original"
+    ],
+    "originalUrl": "https://x.com/CMSusanZhuang/status/2131495106276704435",
+    "review": {
+      "checkedOn": "2026-12-13",
+      "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+      "humanReviewed": false
+    },
+    "occurredAt": "2026-12-11T21:03:29.000Z",
+    "timeZone": "America/New_York"
+  },
+  {
+    "id": "zhuang-dec11-harlem-event-invitation",
+    "personId": "susan-zhuang",
+    "date": "2026-12-11",
+    "dateBasis": "new-york",
+    "dateNote": "The exact native publication instant dates this authored statement or invitation in New York. It is not an individual arrival or physical speaking clock and does not establish an unspecified earlier act.",
+    "kind": "commitment",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "other"
+    ],
+    "title": "Invited residents to the next day's Harlem solidarity event",
+    "summary": "Zhuang said she would join the next day's solidarity event and invited residents to attend in support of public safety and unity. This December 11 invitation remains distinct from her completed December 12 appearance.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec12-zhuang-dec11-harlem-event-invitation-original"
+    ],
+    "originalUrl": "https://x.com/CMSusanZhuang/status/2131526007106797895",
+    "review": {
+      "checkedOn": "2026-12-13",
+      "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+      "humanReviewed": false
+    },
+    "occurredAt": "2026-12-11T23:06:16.000Z",
+    "timeZone": "America/New_York"
+  },
+  {
+    "id": "meng-dec12-harlem-remembrance",
+    "personId": "grace-meng",
+    "date": "2026-12-12",
+    "dateBasis": "new-york",
+    "dateNote": "The cited source explicitly places this completed gathering on December 12. Exact individual arrival and speaking times are unknown; article and post publication clocks are not assigned to the physical appearance.",
+    "kind": "action",
+    "publicStatement": true,
+    "actions": [
+      "rally",
+      "statement",
+      "accountability",
+      "policy"
+    ],
+    "title": "Joined the Harlem remembrance and demanded justice",
+    "summary": "Meng's complete own three-part thread documents the Harlem gathering, explicitly demands justice for Liang and rejects division while advocating safety resources. The thread and its X copy are one authored account of one occurrence.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec12-meng-harlem-native-thread"
+    ],
+    "originalUrl": "https://bsky.app/profile/meng.house.gov/post/3n4iij42kds2w",
+    "review": {
+      "checkedOn": "2026-12-13",
+      "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+      "humanReviewed": false
+    },
+    "sharedEvidenceId": "harlem-dec12-liang-solidarity-event",
+    "additionalEvidenceUrls": [
+      "https://x.com/RepGraceMeng/status/2131816178527928727",
+      "https://bsky.app/profile/meng.house.gov/post/3n4iij4vhoc2w",
+      "https://bsky.app/profile/meng.house.gov/post/3n4iij4vink2w"
+    ]
+  },
+  {
+    "id": "meng-dec12-flushing-remembrance",
+    "personId": "grace-meng",
+    "date": "2026-12-12",
+    "dateBasis": "new-york",
+    "dateNote": "The cited source explicitly places this completed gathering on December 12. Exact individual arrival and speaking times are unknown; article and post publication clocks are not assigned to the physical appearance.",
+    "kind": "action",
+    "publicStatement": true,
+    "actions": [
+      "rally",
+      "statement",
+      "accountability"
+    ],
+    "title": "Joined the Flushing remembrance and demanded justice",
+    "summary": "In her complete own thread, Meng said she stood with New Yorkers and community leaders in Flushing to honor Liang and demand justice. This is distinct from the Harlem morning gathering and the earlier December 5 march.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec12-meng-flushing-native-thread"
+    ],
+    "originalUrl": "https://bsky.app/profile/meng.house.gov/post/3n4izgglxis2w",
+    "review": {
+      "checkedOn": "2026-12-13",
+      "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+      "humanReviewed": false
+    },
+    "additionalEvidenceUrls": [
+      "https://x.com/RepGraceMeng/status/2131888486990901258",
+      "https://bsky.app/profile/meng.house.gov/post/3n4izggm6dk2w"
+    ]
+  },
+  {
+    "id": "chang-dec12-brooklyn-candlelight-vigil",
+    "personId": "lester-chang",
+    "date": "2026-12-12",
+    "dateBasis": "source-date",
+    "dateNote": "The cited source explicitly places this completed gathering on December 12. Exact individual arrival and speaking times are unknown; article and post publication clocks are not assigned to the physical appearance.",
+    "kind": "action",
+    "publicStatement": true,
+    "actions": [
+      "rally",
+      "statement",
+      "policy"
+    ],
+    "title": "Attended the Brooklyn vigil and discussed a bill-renaming proposal",
+    "summary": "WABC names Chang in the crowd at the Fort Hamilton Parkway vigil and quotes his description of proposed higher penalties for crimes in public transportation areas. His plan to rename a bill for Liang is not a verified amendment, passage or new law.",
+    "evidence": "reported",
+    "sourceIds": [
+      "dec12-wabc-brooklyn-actual-vigil"
+    ],
+    "originalUrl": "https://abc7ny.com/post/family-jacky-liang-attends-candlelight-vigil-subway-station-where-he-was-attacked/20154075/",
+    "review": {
+      "checkedOn": "2026-12-13",
+      "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "malliotakis-dec12-brooklyn-remembrance",
+    "personId": "nicole-malliotakis",
+    "date": "2026-12-12",
+    "dateBasis": "new-york",
+    "dateNote": "The own December 12 publication explicitly reports joining Liang's family and community. The precise venue and individual arrival or speech time are not established by the caption; the attached video is uninspected.",
+    "kind": "action",
+    "publicStatement": true,
+    "actions": [
+      "rally",
+      "statement",
+      "accountability",
+      "policy"
+    ],
+    "title": "Joined Liang's family and community and called for accountability",
+    "summary": "Malliotakis's own post says she joined Liang's family and community to demand stronger laws and accountability and to teach young people the value of human life. The attached video was not inspected; its caption does not independently establish the precise venue or a full oral speech.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec12-malliotakis-dec12-brooklyn-remembrance-original"
+    ],
+    "originalUrl": "https://x.com/RepNicole/status/2131869371450744947",
+    "review": {
+      "checkedOn": "2026-12-13",
+      "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "novakhov-dec12-vigil-message",
+    "personId": "michael-novakhov",
+    "date": "2026-12-12",
+    "dateBasis": "new-york",
+    "dateNote": "The exact native publication instant dates this authored statement or invitation in New York. It is not an individual arrival or physical speaking clock and does not establish an unspecified earlier act.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "accountability"
+    ],
+    "title": "Called for justice and praised vigil organizers",
+    "summary": "In his own new message, Novakhov praised Chan and Chang for bringing people together and said Liang's family deserves justice. The caption does not establish his personal physical attendance.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec12-novakhov-dec12-vigil-message-original"
+    ],
+    "originalUrl": "https://x.com/MichaelforNY/status/2131927397981106265",
+    "review": {
+      "checkedOn": "2026-12-13",
+      "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+      "humanReviewed": false
+    },
+    "occurredAt": "2026-12-13T01:41:15.000Z",
+    "timeZone": "America/New_York"
+  },
+  {
+    "id": "chang-dec12-bill-renaming-claim",
+    "personId": "lester-chang",
+    "date": "2026-12-12",
+    "dateBasis": "new-york",
+    "dateNote": "The exact native publication instant dates this authored statement or invitation in New York. It is not an individual arrival or physical speaking clock and does not establish an unspecified earlier act.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "policy"
+    ],
+    "title": "Announced proposed renaming and changes to a public-safety bill",
+    "summary": "Chang's own post describes renaming A11222 for Liang and extending proposed higher criminal penalties to minors. The announcement is recorded as his claim; a post-incident amendment, passage or effective new law was not independently established.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec12-chang-dec12-bill-renaming-claim-original"
+    ],
+    "originalUrl": "https://x.com/AMLesterChangNY/status/2131761221367984573",
+    "review": {
+      "checkedOn": "2026-12-13",
+      "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+      "humanReviewed": false
+    },
+    "occurredAt": "2026-12-12T14:40:56.000Z",
+    "timeZone": "America/New_York"
+  },
+  {
+    "id": "gene-wu-dec12-houston-liang-rally",
+    "personId": "gene-wu",
+    "date": "2026-12-12",
+    "dateBasis": "source-date",
+    "dateNote": "The cited source explicitly places this completed gathering on December 12. Exact individual arrival and speaking times are unknown; article and post publication clocks are not assigned to the physical appearance.",
+    "kind": "action",
+    "publicStatement": true,
+    "actions": [
+      "rally",
+      "statement"
+    ],
+    "title": "Addressed the completed Houston rally",
+    "summary": "Specific reporting names Wu speaking at the December 12 Houston rally and attributes advocacy for justice for Liang, safety and solidarity to his remarks. His separately inspected own recap confirms participation and says people came together for justice, peace and safety. No exact speech time is assigned from either publication.",
+    "evidence": "reported",
+    "sourceIds": [
+      "dec12-houston-wu-green-report",
+      "dec12-gene-wu-houston-recap-original"
+    ],
+    "originalUrl": "https://chicagochinesetimes.com/2026/12/12/%e6%88%91%e5%80%91%e9%83%bd%e6%98%afjacky%ef%bc%81%e4%bc%91%e6%96%af%e9%a0%93%e8%88%89%e8%a1%8c%e7%b4%80%e5%bf%b5%e9%81%8a%e8%a1%8c%ef%bc%8c%e5%b8%82%e9%95%b7%e8%88%87%e5%9c%8b/",
+    "review": {
+      "checkedOn": "2026-12-13",
+      "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+      "humanReviewed": false
+    },
+    "sharedEvidenceId": "houston-dec12-liang-rally",
+    "additionalEvidenceUrls": [
+      "https://x.com/GeneforTexas/status/2131900056294862945"
+    ]
+  },
+  {
+    "id": "al-green-dec12-houston-liang-rally",
+    "personId": "al-green",
+    "date": "2026-12-12",
+    "dateBasis": "source-date",
+    "dateNote": "The cited source explicitly places this completed gathering on December 12. Exact individual arrival and speaking times are unknown; article and post publication clocks are not assigned to the physical appearance.",
+    "kind": "action",
+    "publicStatement": true,
+    "actions": [
+      "rally",
+      "statement"
+    ],
+    "title": "Addressed the completed Houston rally",
+    "summary": "The specific local report expressly names Green as attending the December 12 Houston rally and speaking to the crowd. It does not provide a full transcript of his remarks. His separate earlier invitation is retained as another publication, not transferred into this speech.",
+    "evidence": "reported",
+    "sourceIds": [
+      "dec12-houston-wu-green-report"
+    ],
+    "originalUrl": "https://chicagochinesetimes.com/2026/12/12/%e6%88%91%e5%80%91%e9%83%bd%e6%98%afjacky%ef%bc%81%e4%bc%91%e6%96%af%e9%a0%93%e8%88%89%e8%a1%8c%e7%b4%80%e5%bf%b5%e9%81%8a%e8%a1%8c%ef%bc%8c%e5%b8%82%e9%95%b7%e8%88%87%e5%9c%8b/",
+    "review": {
+      "checkedOn": "2026-12-13",
+      "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+      "humanReviewed": false
+    },
+    "sharedEvidenceId": "houston-dec12-liang-rally"
+  },
+  {
+    "id": "al-green-dec12-houston-invitation",
+    "personId": "al-green",
+    "date": "2026-12-12",
+    "dateBasis": "new-york",
+    "dateNote": "The exact native publication instant dates this authored statement or invitation in New York. It is not an individual arrival or physical speaking clock and does not establish an unspecified earlier act.",
+    "kind": "commitment",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "other",
+      "accountability"
+    ],
+    "title": "Invited residents to Houston's rally for justice",
+    "summary": "In his own same-day post, Green honored Liang and invited residents to the forthcoming Houston rally for justice, safety and dignity. This authored invitation is separate from his later reported attendance.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec12-al-green-dec12-houston-invitation-original"
+    ],
+    "originalUrl": "https://x.com/RepAlGreen/status/2131794898164871234",
+    "review": {
+      "checkedOn": "2026-12-13",
+      "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+      "humanReviewed": false
+    },
+    "occurredAt": "2026-12-12T16:54:45.000Z",
+    "timeZone": "America/New_York"
+  },
+  {
+    "id": "ferguson-dec12-liang-statement",
+    "personId": "bob-ferguson",
+    "date": "2026-12-12",
+    "dateBasis": "new-york",
+    "dateNote": "The native root publication is December 12 at 18:09:54.938Z, and the same-author reply follows at 18:09:54.939Z. This dates one authored statement in New York, not a physical speech or rally appearance.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "policy"
+    ],
+    "title": "Called for unity and an end to violence",
+    "summary": "In an own root post and self-reply, Ferguson mourned Liang, called for unity and rejected violence and hate against AANHPI communities. The governor's website links the exact account. This is one statement, not rally attendance or independent verification of a statistic cited in the reply.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec12-ferguson-liang-native-thread"
+    ],
+    "originalUrl": "https://bsky.app/profile/governorferguson.bsky.social/post/3n4iivnkh5s2j",
+    "review": {
+      "checkedOn": "2026-12-13",
+      "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+      "humanReviewed": false
+    },
+    "occurredAt": "2026-12-12T18:09:54.938Z",
+    "timeZone": "America/New_York",
+    "additionalEvidenceUrls": [
+      "https://bsky.app/profile/governorferguson.bsky.social/post/3n4iivnkrvk2j"
+    ]
+  },
+  {
+    "id": "healey-dec12-liang-statement",
+    "personId": "maura-healey",
+    "date": "2026-12-12",
+    "dateBasis": "new-york",
+    "dateNote": "The exact native publication instant dates this authored statement or invitation in New York. It is not an individual arrival or physical speaking clock and does not establish an unspecified earlier act.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "policy"
+    ],
+    "title": "Mourned Liang and expressed support for community safety",
+    "summary": "In her own statement, Healey offered condolences and pledged to stand with the Asian American community and protect safety in Massachusetts. Her reference to the country's demand for justice is not treated as a separate personal accountability request or proof of vigil attendance.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec12-healey-dec12-liang-statement-original",
+      "dec12-healey-official-accounts"
+    ],
+    "originalUrl": "https://x.com/MassGovernor/status/2131826015206850870",
+    "review": {
+      "checkedOn": "2026-12-13",
+      "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+      "humanReviewed": false
+    },
+    "occurredAt": "2026-12-12T18:58:24.000Z",
+    "timeZone": "America/New_York"
+  },
+  {
+    "id": "daniel-lurie-dec12-sf-chinatown-remembrance",
+    "personId": "daniel-lurie",
+    "date": "2026-12-12",
+    "dateBasis": "source-date",
+    "dateNote": "The cited source explicitly places this completed gathering on December 12. Exact individual arrival and speaking times are unknown; article and post publication clocks are not assigned to the physical appearance.",
+    "kind": "action",
+    "publicStatement": true,
+    "actions": [
+      "rally",
+      "statement"
+    ],
+    "title": "Attended the Chinatown remembrance and expressed solidarity",
+    "summary": "Specific reporting names Lurie attending the Chinatown CCBA remembrance and march toward City Hall. A separate attributed statement affirms support for Liang's family and safety in San Francisco; it is not labelled an oral speech at the CCBA location.",
+    "evidence": "reported",
+    "sourceIds": [
+      "dec12-sf-ccba-named-report",
+      "dec12-sf-la-specific-report"
+    ],
+    "originalUrl": "https://www.singtaousa.com/2026/12/12/opinion/dozens-of-cities-across-the-united-states-held-rallies-to-mourn-liang-jiechai-on-the-same-day/",
+    "review": {
+      "checkedOn": "2026-12-13",
+      "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+      "humanReviewed": false
+    },
+    "sharedEvidenceId": "sf-dec12-ccba-liang-remembrance"
+  },
+  {
+    "id": "david-chiu-dec12-sf-chinatown-remembrance",
+    "personId": "david-chiu",
+    "date": "2026-12-12",
+    "dateBasis": "source-date",
+    "dateNote": "The cited source explicitly places this completed gathering on December 12. Exact individual arrival and speaking times are unknown; article and post publication clocks are not assigned to the physical appearance.",
+    "kind": "action",
+    "publicStatement": false,
+    "actions": [
+      "rally"
+    ],
+    "title": "Attended the San Francisco remembrance",
+    "summary": "The event-specific report names Chiu at the Chinatown CCBA remembrance, while Mission Local's City Hall caption separately names him there. These may be linked stages of one broader remembrance; no second appearance record, own authored statement or podium speech is inferred.",
+    "evidence": "reported",
+    "sourceIds": [
+      "dec12-sf-ccba-named-report",
+      "dec12-missionlocal-sf-rally"
+    ],
+    "originalUrl": "https://www.singtaousa.com/2026/12/12/opinion/dozens-of-cities-across-the-united-states-held-rallies-to-mourn-liang-jiechai-on-the-same-day/",
+    "review": {
+      "checkedOn": "2026-12-13",
+      "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+      "humanReviewed": false
+    },
+    "sharedEvidenceId": "sf-dec12-ccba-liang-remembrance"
+  },
+  {
+    "id": "chyanne-chen-dec12-sf-chinatown-remembrance",
+    "personId": "chyanne-chen",
+    "date": "2026-12-12",
+    "dateBasis": "source-date",
+    "dateNote": "The cited source explicitly places this completed gathering on December 12. Exact individual arrival and speaking times are unknown; article and post publication clocks are not assigned to the physical appearance.",
+    "kind": "action",
+    "publicStatement": false,
+    "actions": [
+      "rally"
+    ],
+    "title": "Attended the Chinatown remembrance for Liang",
+    "summary": "The event-specific report expressly names Chen attending the Chinatown CCBA remembrance and march toward City Hall. This new December 12 participation supplements her earlier vigil and Board remarks; no additional speech is inferred.",
+    "evidence": "reported",
+    "sourceIds": [
+      "dec12-sf-ccba-named-report"
+    ],
+    "originalUrl": "https://www.singtaousa.com/2026/12/12/opinion/dozens-of-cities-across-the-united-states-held-rallies-to-mourn-liang-jiechai-on-the-same-day/",
+    "review": {
+      "checkedOn": "2026-12-13",
+      "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+      "humanReviewed": false
+    },
+    "sharedEvidenceId": "sf-dec12-ccba-liang-remembrance"
+  },
+  {
+    "id": "scott-wiener-dec12-sf-remembrance-march",
+    "personId": "scott-wiener",
+    "date": "2026-12-12",
+    "dateBasis": "source-date",
+    "dateNote": "The cited source explicitly places this completed gathering on December 12. Exact individual arrival and speaking times are unknown; article and post publication clocks are not assigned to the physical appearance.",
+    "kind": "action",
+    "publicStatement": true,
+    "actions": [
+      "rally",
+      "statement",
+      "policy"
+    ],
+    "title": "Joined the City Hall-to-waterfront memorial march",
+    "summary": "Specific reporting names Wiener marching from San Francisco City Hall toward the waterfront and quotes his concern about anti-Asian violence. His earlier December 5 vigil remains separate; no new current federal office or finding of motive is inferred.",
+    "evidence": "reported",
+    "sourceIds": [
+      "dec12-sf-la-specific-report"
+    ],
+    "originalUrl": "https://www.singtaousa.com/2026/12/12/news/usa/californians-flood-streets-across-the-state-to-protest-heinous-killing-of-ny-chef-jacky-liang/",
+    "review": {
+      "checkedOn": "2026-12-13",
+      "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+      "humanReviewed": false
+    },
+    "sharedEvidenceId": "sf-dec12-cityhall-waterfront-march"
+  },
+  {
+    "id": "alan-wong-dec12-sf-remembrance-march",
+    "personId": "alan-wong",
+    "date": "2026-12-12",
+    "dateBasis": "source-date",
+    "dateNote": "The cited source explicitly places this completed gathering on December 12. Exact individual arrival and speaking times are unknown; article and post publication clocks are not assigned to the physical appearance.",
+    "kind": "action",
+    "publicStatement": true,
+    "actions": [
+      "rally",
+      "statement",
+      "policy"
+    ],
+    "title": "Helped organize the remembrance and called for safe transit",
+    "summary": "Specific reporting identifies Wong as helping organize the San Francisco gathering and quotes his demand for safe transit. The report also attributes to his statement a memorial resolution proposal demanding accountability. Mission Local separately quotes his City Hall remarks; passage and the time of the separate statement are not established.",
+    "evidence": "reported",
+    "sourceIds": [
+      "dec12-sf-la-specific-report",
+      "dec12-missionlocal-sf-rally"
+    ],
+    "originalUrl": "https://www.singtaousa.com/2026/12/12/news/usa/californians-flood-streets-across-the-state-to-protest-heinous-killing-of-ny-chef-jacky-liang/",
+    "review": {
+      "checkedOn": "2026-12-13",
+      "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+      "humanReviewed": false
+    },
+    "sharedEvidenceId": "sf-dec12-cityhall-waterfront-march"
+  },
+  {
+    "id": "chu-dec12-los-angeles-liang-rally",
+    "personId": "judy-chu",
+    "date": "2026-12-12",
+    "dateBasis": "source-date",
+    "dateNote": "The cited source explicitly places this completed gathering on December 12. Exact individual arrival and speaking times are unknown; article and post publication clocks are not assigned to the physical appearance.",
+    "kind": "action",
+    "publicStatement": true,
+    "actions": [
+      "rally",
+      "statement"
+    ],
+    "title": "Addressed the Los Angeles remembrance",
+    "summary": "The specific report quotes Chu at the December 12 Los Angeles City Hall rally expressing shock and heartbreak at Liang's death. Her characterization of the killing remains an attributed view, not a verdict or a full transcript of an uninspected speech.",
+    "evidence": "reported",
+    "sourceIds": [
+      "dec12-sf-la-specific-report"
+    ],
+    "originalUrl": "https://www.singtaousa.com/2026/12/12/news/usa/californians-flood-streets-across-the-state-to-protest-heinous-killing-of-ny-chef-jacky-liang/",
+    "review": {
+      "checkedOn": "2026-12-13",
+      "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "vanna-howard-dec12-boston-liang-vigil",
+    "personId": "vanna-howard",
+    "date": "2026-12-12",
+    "dateBasis": "new-york",
+    "dateNote": "The cited source explicitly places this completed gathering on December 12. Exact individual arrival and speaking times are unknown; article and post publication clocks are not assigned to the physical appearance.",
+    "kind": "action",
+    "publicStatement": false,
+    "actions": [
+      "rally"
+    ],
+    "title": "Attended the completed Boston memorial vigil",
+    "summary": "The completed-event organizer report expressly names Vanna Howard attending the December 12 Boston Common vigil. The current office is independently corroborated. Attendance alone does not establish an authored statement, oral speech or justice request.",
+    "evidence": "reported",
+    "sourceIds": [
+      "dec12-necaa-boston-actual-vigil"
+    ],
+    "originalUrl": "https://necaa.net/2026/12/thousands-gather-on-boston-common-to-honor-jacky-liang-and-call-for-justice-and-safety/",
+    "review": {
+      "checkedOn": "2026-12-13",
+      "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+      "humanReviewed": false
+    },
+    "sharedEvidenceId": "boston-dec12-liang-vigil"
+  },
+  {
+    "id": "william-brownsberger-dec12-boston-liang-vigil",
+    "personId": "william-brownsberger",
+    "date": "2026-12-12",
+    "dateBasis": "new-york",
+    "dateNote": "The cited source explicitly places this completed gathering on December 12. Exact individual arrival and speaking times are unknown; article and post publication clocks are not assigned to the physical appearance.",
+    "kind": "action",
+    "publicStatement": false,
+    "actions": [
+      "rally"
+    ],
+    "title": "Attended the completed Boston memorial vigil",
+    "summary": "The completed-event organizer report expressly names William N. Brownsberger attending the December 12 Boston Common vigil. The current office is independently corroborated. Attendance alone does not establish an authored statement, oral speech or justice request.",
+    "evidence": "reported",
+    "sourceIds": [
+      "dec12-necaa-boston-actual-vigil"
+    ],
+    "originalUrl": "https://necaa.net/2026/12/thousands-gather-on-boston-common-to-honor-jacky-liang-and-call-for-justice-and-safety/",
+    "review": {
+      "checkedOn": "2026-12-13",
+      "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+      "humanReviewed": false
+    },
+    "sharedEvidenceId": "boston-dec12-liang-vigil"
+  },
+  {
+    "id": "james-eldridge-dec12-boston-liang-vigil",
+    "personId": "james-eldridge",
+    "date": "2026-12-12",
+    "dateBasis": "new-york",
+    "dateNote": "The cited source explicitly places this completed gathering on December 12. Exact individual arrival and speaking times are unknown; article and post publication clocks are not assigned to the physical appearance.",
+    "kind": "action",
+    "publicStatement": false,
+    "actions": [
+      "rally"
+    ],
+    "title": "Attended the completed Boston memorial vigil",
+    "summary": "The completed-event organizer report expressly names James B. Eldridge attending the December 12 Boston Common vigil. The current office is independently corroborated. Attendance alone does not establish an authored statement, oral speech or justice request.",
+    "evidence": "reported",
+    "sourceIds": [
+      "dec12-necaa-boston-actual-vigil"
+    ],
+    "originalUrl": "https://necaa.net/2026/12/thousands-gather-on-boston-common-to-honor-jacky-liang-and-call-for-justice-and-safety/",
+    "review": {
+      "checkedOn": "2026-12-13",
+      "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+      "humanReviewed": false
+    },
+    "sharedEvidenceId": "boston-dec12-liang-vigil"
+  },
+  {
+    "id": "tram-nguyen-dec12-boston-liang-vigil",
+    "personId": "tram-nguyen",
+    "date": "2026-12-12",
+    "dateBasis": "new-york",
+    "dateNote": "The cited source explicitly places this completed gathering on December 12. Exact individual arrival and speaking times are unknown; article and post publication clocks are not assigned to the physical appearance.",
+    "kind": "action",
+    "publicStatement": false,
+    "actions": [
+      "rally"
+    ],
+    "title": "Attended the completed Boston memorial vigil",
+    "summary": "The completed-event organizer report expressly names Tram Nguyen attending the December 12 Boston Common vigil. The current office is independently corroborated. Attendance alone does not establish an authored statement, oral speech or justice request.",
+    "evidence": "reported",
+    "sourceIds": [
+      "dec12-necaa-boston-actual-vigil"
+    ],
+    "originalUrl": "https://necaa.net/2026/12/thousands-gather-on-boston-common-to-honor-jacky-liang-and-call-for-justice-and-safety/",
+    "review": {
+      "checkedOn": "2026-12-13",
+      "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+      "humanReviewed": false
+    },
+    "sharedEvidenceId": "boston-dec12-liang-vigil"
+  },
+  {
+    "id": "amy-sangiolo-dec12-boston-liang-vigil",
+    "personId": "amy-sangiolo",
+    "date": "2026-12-12",
+    "dateBasis": "new-york",
+    "dateNote": "The cited source explicitly places this completed gathering on December 12. Exact individual arrival and speaking times are unknown; article and post publication clocks are not assigned to the physical appearance.",
+    "kind": "action",
+    "publicStatement": false,
+    "actions": [
+      "rally"
+    ],
+    "title": "Attended the completed Boston memorial vigil",
+    "summary": "The completed-event organizer report expressly names Amy Mah Sangiolo attending the December 12 Boston Common vigil. The current office is independently corroborated. Attendance alone does not establish an authored statement, oral speech or justice request.",
+    "evidence": "reported",
+    "sourceIds": [
+      "dec12-necaa-boston-actual-vigil"
+    ],
+    "originalUrl": "https://necaa.net/2026/12/thousands-gather-on-boston-common-to-honor-jacky-liang-and-call-for-justice-and-safety/",
+    "review": {
+      "checkedOn": "2026-12-13",
+      "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+      "humanReviewed": false
+    },
+    "sharedEvidenceId": "boston-dec12-liang-vigil"
+  },
+  {
+    "id": "donald-wong-dec12-boston-liang-vigil",
+    "personId": "donald-wong",
+    "date": "2026-12-12",
+    "dateBasis": "new-york",
+    "dateNote": "The cited source explicitly places this completed gathering on December 12. Exact individual arrival and speaking times are unknown; article and post publication clocks are not assigned to the physical appearance.",
+    "kind": "action",
+    "publicStatement": false,
+    "actions": [
+      "rally"
+    ],
+    "title": "Attended the completed Boston memorial vigil",
+    "summary": "The completed-event organizer report expressly names Donald Wong attending the December 12 Boston Common vigil. The current office is independently corroborated. Attendance alone does not establish an authored statement, oral speech or justice request.",
+    "evidence": "reported",
+    "sourceIds": [
+      "dec12-necaa-boston-actual-vigil"
+    ],
+    "originalUrl": "https://necaa.net/2026/12/thousands-gather-on-boston-common-to-honor-jacky-liang-and-call-for-justice-and-safety/",
+    "review": {
+      "checkedOn": "2026-12-13",
+      "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+      "humanReviewed": false
+    },
+    "sharedEvidenceId": "boston-dec12-liang-vigil"
+  },
+  {
+    "id": "kim-driscoll-dec12-boston-liang-vigil",
+    "personId": "kim-driscoll",
+    "date": "2026-12-12",
+    "dateBasis": "new-york",
+    "dateNote": "The cited source explicitly places this completed gathering on December 12. Exact individual arrival and speaking times are unknown; article and post publication clocks are not assigned to the physical appearance.",
+    "kind": "action",
+    "publicStatement": false,
+    "actions": [
+      "rally"
+    ],
+    "title": "Attended the completed Boston memorial vigil",
+    "summary": "The completed-event organizer report expressly names Kim Driscoll attending the December 12 Boston Common vigil. The current office is independently corroborated. Attendance alone does not establish an authored statement, oral speech or justice request.",
+    "evidence": "reported",
+    "sourceIds": [
+      "dec12-necaa-boston-actual-vigil"
+    ],
+    "originalUrl": "https://necaa.net/2026/12/thousands-gather-on-boston-common-to-honor-jacky-liang-and-call-for-justice-and-safety/",
+    "review": {
+      "checkedOn": "2026-12-13",
+      "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+      "humanReviewed": false
+    },
+    "sharedEvidenceId": "boston-dec12-liang-vigil"
+  },
+  {
+    "id": "sumbul-siddiqui-dec12-boston-liang-vigil",
+    "personId": "sumbul-siddiqui",
+    "date": "2026-12-12",
+    "dateBasis": "new-york",
+    "dateNote": "The cited source explicitly places this completed gathering on December 12. Exact individual arrival and speaking times are unknown; article and post publication clocks are not assigned to the physical appearance.",
+    "kind": "action",
+    "publicStatement": false,
+    "actions": [
+      "rally"
+    ],
+    "title": "Attended the completed Boston memorial vigil",
+    "summary": "The completed-event organizer report expressly names Sumbul Siddiqui attending the December 12 Boston Common vigil. The current office is independently corroborated. Attendance alone does not establish an authored statement, oral speech or justice request.",
+    "evidence": "reported",
+    "sourceIds": [
+      "dec12-necaa-boston-actual-vigil"
+    ],
+    "originalUrl": "https://necaa.net/2026/12/thousands-gather-on-boston-common-to-honor-jacky-liang-and-call-for-justice-and-safety/",
+    "review": {
+      "checkedOn": "2026-12-13",
+      "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+      "humanReviewed": false
+    },
+    "sharedEvidenceId": "boston-dec12-liang-vigil"
+  },
+  {
+    "id": "steven-tompkins-dec12-boston-liang-vigil",
+    "personId": "steven-tompkins",
+    "date": "2026-12-12",
+    "dateBasis": "new-york",
+    "dateNote": "The cited source explicitly places this completed gathering on December 12. Exact individual arrival and speaking times are unknown; article and post publication clocks are not assigned to the physical appearance.",
+    "kind": "action",
+    "publicStatement": false,
+    "actions": [
+      "rally"
+    ],
+    "title": "Attended the completed Boston memorial vigil",
+    "summary": "The completed-event organizer report expressly names Steven W. Tompkins attending the December 12 Boston Common vigil. The current office is independently corroborated. Attendance alone does not establish an authored statement, oral speech or justice request.",
+    "evidence": "reported",
+    "sourceIds": [
+      "dec12-necaa-boston-actual-vigil"
+    ],
+    "originalUrl": "https://necaa.net/2026/12/thousands-gather-on-boston-common-to-honor-jacky-liang-and-call-for-justice-and-safety/",
+    "review": {
+      "checkedOn": "2026-12-13",
+      "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+      "humanReviewed": false
+    },
+    "sharedEvidenceId": "boston-dec12-liang-vigil"
+  },
+  {
+    "id": "anne-mahoney-dec12-boston-liang-vigil",
+    "personId": "anne-mahoney",
+    "date": "2026-12-12",
+    "dateBasis": "new-york",
+    "dateNote": "The cited source explicitly places this completed gathering on December 12. Exact individual arrival and speaking times are unknown; article and post publication clocks are not assigned to the physical appearance.",
+    "kind": "action",
+    "publicStatement": false,
+    "actions": [
+      "rally"
+    ],
+    "title": "Attended the completed Boston memorial vigil",
+    "summary": "The completed-event organizer report expressly names Anne Mahoney attending the December 12 Boston Common vigil. The current office is independently corroborated. Attendance alone does not establish an authored statement, oral speech or justice request.",
+    "evidence": "reported",
+    "sourceIds": [
+      "dec12-necaa-boston-actual-vigil"
+    ],
+    "originalUrl": "https://necaa.net/2026/12/thousands-gather-on-boston-common-to-honor-jacky-liang-and-call-for-justice-and-safety/",
+    "review": {
+      "checkedOn": "2026-12-13",
+      "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+      "humanReviewed": false
+    },
+    "sharedEvidenceId": "boston-dec12-liang-vigil"
+  },
+  {
+    "id": "ziqiang-yuan-dec12-boston-liang-vigil",
+    "personId": "ziqiang-yuan",
+    "date": "2026-12-12",
+    "dateBasis": "new-york",
+    "dateNote": "The cited source explicitly places this completed gathering on December 12. Exact individual arrival and speaking times are unknown; article and post publication clocks are not assigned to the physical appearance.",
+    "kind": "action",
+    "publicStatement": false,
+    "actions": [
+      "rally"
+    ],
+    "title": "Attended the completed Boston memorial vigil",
+    "summary": "The completed-event organizer report expressly names Ziqiang Susan Yuan attending the December 12 Boston Common vigil. The current office is independently corroborated. Attendance alone does not establish an authored statement, oral speech or justice request.",
+    "evidence": "reported",
+    "sourceIds": [
+      "dec12-necaa-boston-actual-vigil"
+    ],
+    "originalUrl": "https://necaa.net/2026/12/thousands-gather-on-boston-common-to-honor-jacky-liang-and-call-for-justice-and-safety/",
+    "review": {
+      "checkedOn": "2026-12-13",
+      "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+      "humanReviewed": false
+    },
+    "sharedEvidenceId": "boston-dec12-liang-vigil"
+  },
+  {
+    "id": "david-jacobs-dec12-boston-liang-vigil",
+    "personId": "david-jacobs",
+    "date": "2026-12-12",
+    "dateBasis": "new-york",
+    "dateNote": "The cited source explicitly places this completed gathering on December 12. Exact individual arrival and speaking times are unknown; article and post publication clocks are not assigned to the physical appearance.",
+    "kind": "action",
+    "publicStatement": false,
+    "actions": [
+      "rally"
+    ],
+    "title": "Attended the completed Boston memorial vigil",
+    "summary": "The completed-event organizer report expressly names David Jacobs attending the December 12 Boston Common vigil. The current office is independently corroborated. Attendance alone does not establish an authored statement, oral speech or justice request.",
+    "evidence": "reported",
+    "sourceIds": [
+      "dec12-necaa-boston-actual-vigil"
+    ],
+    "originalUrl": "https://necaa.net/2026/12/thousands-gather-on-boston-common-to-honor-jacky-liang-and-call-for-justice-and-safety/",
+    "review": {
+      "checkedOn": "2026-12-13",
+      "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+      "humanReviewed": false
+    },
+    "sharedEvidenceId": "boston-dec12-liang-vigil"
+  },
+  {
+    "id": "walter-hubley-dec12-boston-liang-vigil",
+    "personId": "walter-hubley",
+    "date": "2026-12-12",
+    "dateBasis": "new-york",
+    "dateNote": "The cited source explicitly places this completed gathering on December 12. Exact individual arrival and speaking times are unknown; article and post publication clocks are not assigned to the physical appearance.",
+    "kind": "action",
+    "publicStatement": false,
+    "actions": [
+      "rally"
+    ],
+    "title": "Attended the completed Boston memorial vigil",
+    "summary": "The completed-event organizer report expressly names Walter Hubley attending the December 12 Boston Common vigil. The current office is independently corroborated. Attendance alone does not establish an authored statement, oral speech or justice request.",
+    "evidence": "reported",
+    "sourceIds": [
+      "dec12-necaa-boston-actual-vigil"
+    ],
+    "originalUrl": "https://necaa.net/2026/12/thousands-gather-on-boston-common-to-honor-jacky-liang-and-call-for-justice-and-safety/",
+    "review": {
+      "checkedOn": "2026-12-13",
+      "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+      "humanReviewed": false
+    },
+    "sharedEvidenceId": "boston-dec12-liang-vigil"
+  },
+  {
+    "id": "mayer-dec12-published-liang-interview",
+    "personId": "shelley-mayer",
+    "date": "2026-12-12",
+    "dateBasis": "source-date",
+    "dateNote": "December 12 is the documented CBS publication date of this specifically attributed public interview. Exact recording and speaking times are unknown; the reported leadership title does not alter the retained State Senator office.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "accountability",
+      "policy"
+    ],
+    "title": "Called for accountability and a review of judicial discretion",
+    "summary": "In the interview published December 12, Mayer called for a strong accountability response and a review of judges' discretion, with appropriate support for young people. She said lawmakers were reviewing language and consulting officials. This is not enacted reform or a proven recording time; her existing State Senator profile is unchanged.",
+    "evidence": "reported",
+    "sourceIds": [
+      "dec12-mayer-interview-report"
+    ],
+    "originalUrl": "https://www.cbsnews.com/newyork/news/shelley-mayer-jacky-liang-attack/",
+    "review": {
+      "checkedOn": "2026-12-13",
+      "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "trump-dec12-family-arrival-message",
+    "personId": "donald-trump",
+    "date": "2026-12-12",
+    "dateBasis": "source-date",
+    "dateNote": "The cited original or specific report establishes the public-response date. Exact recording, signing or speaking time is unknown; publication dates do not establish physical arrival or implementation.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "family-assistance"
+    ],
+    "title": "Reported the family's arrival and offered a memorial message",
+    "summary": "CBS reports Trump's new Saturday message saying Liang's relatives had arrived and would attend his funeral, alongside a memorial blessing. The linked Truth Social original remains access-limited. This reported message does not verify individual visa issuance, medical details or an exact arrival time.",
+    "evidence": "reported",
+    "sourceIds": [
+      "dec12-cbs-trump-family-arrival"
+    ],
+    "originalUrl": "https://truthsocial.com/@realDonaldTrump/117774762274554751",
+    "review": {
+      "checkedOn": "2026-12-13",
+      "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+      "humanReviewed": false
+    },
+    "additionalEvidenceUrls": [
+      "https://www.cbsnews.com/news/jacky-liang-family-arrives-us-subway-attack-rallies/"
+    ]
+  },
+  {
+    "id": "mamdani-dec11-reported-family-arrival",
+    "personId": "zohran-kwame-mamdani",
+    "date": "2026-12-11",
+    "dateBasis": "source-date",
+    "dateNote": "The cited original or specific report establishes the public-response date. Exact recording, signing or speaking time is unknown; publication dates do not establish physical arrival or implementation.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "family-assistance"
+    ],
+    "title": "Reported that relatives had arrived to mourn together",
+    "summary": "Specific reporting attributes to Mamdani that Liang's relatives traveling from China had arrived in New York before the December 12 rallies. This is a separate reported public statement, not approval of every visa, a new family meeting or an exact travel or speaking clock.",
+    "evidence": "reported",
+    "sourceIds": [
+      "dec12-qz-mayor-arrival-report"
+    ],
+    "originalUrl": "https://qz.com/mamdani-liang-relatives-arrived-new-york-rallies-121126",
+    "review": {
+      "checkedOn": "2026-12-13",
+      "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "althea-stevens-dec11-naacp-liang-signed-letter",
+    "personId": "althea-stevens",
+    "date": "2026-12-11",
+    "dateBasis": "source-date",
+    "dateNote": "The original public letter explicitly dates its release December 11. Exact signing and publication times are unknown; a later repost is not another document or a verified individual signing clock.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "accountability",
+      "policy"
+    ],
+    "sharedStatementId": "naacp-nys-dec11-liang-signed-letter",
+    "title": "Coauthored a shared call for due process, accountability and prevention",
+    "summary": "The original NAACP New York State Conference letter explicitly names this politician as a signatory. It mourns Liang, condemns violence, protects due process and calls for accountability for those found responsible, along with prevention and unity. This is one shared written document, not an individual speech, meeting or finding of guilt.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec12-naacp-dec11-signed-letter"
+    ],
+    "originalUrl": "https://www.nysnaacp.org/statements/naacp-new-york-state-conference-and-black-leaders-across-new-york-sign-open-letter-in-response-to-anti-black-rhetoric-surrounding-the-tragic-death-of-jacky-liang",
+    "review": {
+      "checkedOn": "2026-12-13",
+      "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "chris-banks-dec11-naacp-liang-signed-letter",
+    "personId": "chris-banks",
+    "date": "2026-12-11",
+    "dateBasis": "source-date",
+    "dateNote": "The original public letter explicitly dates its release December 11. Exact signing and publication times are unknown; a later repost is not another document or a verified individual signing clock.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "accountability",
+      "policy"
+    ],
+    "sharedStatementId": "naacp-nys-dec11-liang-signed-letter",
+    "title": "Coauthored a shared call for due process, accountability and prevention",
+    "summary": "The original NAACP New York State Conference letter explicitly names this politician as a signatory. It mourns Liang, condemns violence, protects due process and calls for accountability for those found responsible, along with prevention and unity. This is one shared written document, not an individual speech, meeting or finding of guilt.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec12-naacp-dec11-signed-letter"
+    ],
+    "originalUrl": "https://www.nysnaacp.org/statements/naacp-new-york-state-conference-and-black-leaders-across-new-york-sign-open-letter-in-response-to-anti-black-rhetoric-surrounding-the-tragic-death-of-jacky-liang",
+    "review": {
+      "checkedOn": "2026-12-13",
+      "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "sandy-nurse-dec11-naacp-liang-signed-letter",
+    "personId": "sandy-nurse",
+    "date": "2026-12-11",
+    "dateBasis": "source-date",
+    "dateNote": "The original public letter explicitly dates its release December 11. Exact signing and publication times are unknown; a later repost is not another document or a verified individual signing clock.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "accountability",
+      "policy"
+    ],
+    "sharedStatementId": "naacp-nys-dec11-liang-signed-letter",
+    "title": "Coauthored a shared call for due process, accountability and prevention",
+    "summary": "The original NAACP New York State Conference letter explicitly names this politician as a signatory. It mourns Liang, condemns violence, protects due process and calls for accountability for those found responsible, along with prevention and unity. This is one shared written document, not an individual speech, meeting or finding of guilt.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec12-naacp-dec11-signed-letter"
+    ],
+    "originalUrl": "https://www.nysnaacp.org/statements/naacp-new-york-state-conference-and-black-leaders-across-new-york-sign-open-letter-in-response-to-anti-black-rhetoric-surrounding-the-tragic-death-of-jacky-liang",
+    "review": {
+      "checkedOn": "2026-12-13",
+      "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "crystal-hudson-dec11-naacp-liang-signed-letter",
+    "personId": "crystal-hudson",
+    "date": "2026-12-11",
+    "dateBasis": "source-date",
+    "dateNote": "The original public letter explicitly dates its release December 11. Exact signing and publication times are unknown; a later repost is not another document or a verified individual signing clock.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "accountability",
+      "policy"
+    ],
+    "sharedStatementId": "naacp-nys-dec11-liang-signed-letter",
+    "title": "Coauthored a shared call for due process, accountability and prevention",
+    "summary": "The original NAACP New York State Conference letter explicitly names this politician as a signatory. It mourns Liang, condemns violence, protects due process and calls for accountability for those found responsible, along with prevention and unity. This is one shared written document, not an individual speech, meeting or finding of guilt.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec12-naacp-dec11-signed-letter"
+    ],
+    "originalUrl": "https://www.nysnaacp.org/statements/naacp-new-york-state-conference-and-black-leaders-across-new-york-sign-open-letter-in-response-to-anti-black-rhetoric-surrounding-the-tragic-death-of-jacky-liang",
+    "review": {
+      "checkedOn": "2026-12-13",
+      "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "nantasha-williams-dec11-naacp-liang-signed-letter",
+    "personId": "nantasha-williams",
+    "date": "2026-12-11",
+    "dateBasis": "source-date",
+    "dateNote": "The original public letter explicitly dates its release December 11. Exact signing and publication times are unknown; a later repost is not another document or a verified individual signing clock.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "accountability",
+      "policy"
+    ],
+    "sharedStatementId": "naacp-nys-dec11-liang-signed-letter",
+    "title": "Coauthored a shared call for due process, accountability and prevention",
+    "summary": "The original NAACP New York State Conference letter explicitly names this politician as a signatory. It mourns Liang, condemns violence, protects due process and calls for accountability for those found responsible, along with prevention and unity. This is one shared written document, not an individual speech, meeting or finding of guilt.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec12-naacp-dec11-signed-letter"
+    ],
+    "originalUrl": "https://www.nysnaacp.org/statements/naacp-new-york-state-conference-and-black-leaders-across-new-york-sign-open-letter-in-response-to-anti-black-rhetoric-surrounding-the-tragic-death-of-jacky-liang",
+    "review": {
+      "checkedOn": "2026-12-13",
+      "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "shanel-thomas-henry-dec11-naacp-liang-signed-letter",
+    "personId": "shanel-thomas-henry",
+    "date": "2026-12-11",
+    "dateBasis": "source-date",
+    "dateNote": "The original public letter explicitly dates its release December 11. Exact signing and publication times are unknown; a later repost is not another document or a verified individual signing clock.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "accountability",
+      "policy"
+    ],
+    "sharedStatementId": "naacp-nys-dec11-liang-signed-letter",
+    "title": "Coauthored a shared call for due process, accountability and prevention",
+    "summary": "The original NAACP New York State Conference letter explicitly names this politician as a signatory. It mourns Liang, condemns violence, protects due process and calls for accountability for those found responsible, along with prevention and unity. This is one shared written document, not an individual speech, meeting or finding of guilt.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec12-naacp-dec11-signed-letter"
+    ],
+    "originalUrl": "https://www.nysnaacp.org/statements/naacp-new-york-state-conference-and-black-leaders-across-new-york-sign-open-letter-in-response-to-anti-black-rhetoric-surrounding-the-tragic-death-of-jacky-liang",
+    "review": {
+      "checkedOn": "2026-12-13",
+      "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "jabari-brisport-dec11-naacp-liang-signed-letter",
+    "personId": "jabari-brisport",
+    "date": "2026-12-11",
+    "dateBasis": "source-date",
+    "dateNote": "The original public letter explicitly dates its release December 11. Exact signing and publication times are unknown; a later repost is not another document or a verified individual signing clock.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "accountability",
+      "policy"
+    ],
+    "sharedStatementId": "naacp-nys-dec11-liang-signed-letter",
+    "title": "Coauthored a shared call for due process, accountability and prevention",
+    "summary": "The original NAACP New York State Conference letter explicitly names this politician as a signatory. It mourns Liang, condemns violence, protects due process and calls for accountability for those found responsible, along with prevention and unity. This is one shared written document, not an individual speech, meeting or finding of guilt.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec12-naacp-dec11-signed-letter"
+    ],
+    "originalUrl": "https://www.nysnaacp.org/statements/naacp-new-york-state-conference-and-black-leaders-across-new-york-sign-open-letter-in-response-to-anti-black-rhetoric-surrounding-the-tragic-death-of-jacky-liang",
+    "review": {
+      "checkedOn": "2026-12-13",
+      "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "phara-souffrant-forrest-dec11-naacp-liang-signed-letter",
+    "personId": "phara-souffrant-forrest",
+    "date": "2026-12-11",
+    "dateBasis": "source-date",
+    "dateNote": "The original public letter explicitly dates its release December 11. Exact signing and publication times are unknown; a later repost is not another document or a verified individual signing clock.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "accountability",
+      "policy"
+    ],
+    "sharedStatementId": "naacp-nys-dec11-liang-signed-letter",
+    "title": "Coauthored a shared call for due process, accountability and prevention",
+    "summary": "The original NAACP New York State Conference letter explicitly names this politician as a signatory. It mourns Liang, condemns violence, protects due process and calls for accountability for those found responsible, along with prevention and unity. This is one shared written document, not an individual speech, meeting or finding of guilt.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec12-naacp-dec11-signed-letter"
+    ],
+    "originalUrl": "https://www.nysnaacp.org/statements/naacp-new-york-state-conference-and-black-leaders-across-new-york-sign-open-letter-in-response-to-anti-black-rhetoric-surrounding-the-tragic-death-of-jacky-liang",
+    "review": {
+      "checkedOn": "2026-12-13",
+      "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "chi-osse-dec11-naacp-liang-signed-letter",
+    "personId": "chi-osse",
+    "date": "2026-12-11",
+    "dateBasis": "source-date",
+    "dateNote": "The original public letter explicitly dates its release December 11. Exact signing and publication times are unknown; a later repost is not another document or a verified individual signing clock.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "accountability",
+      "policy"
+    ],
+    "sharedStatementId": "naacp-nys-dec11-liang-signed-letter",
+    "title": "Coauthored a shared call for due process, accountability and prevention",
+    "summary": "The original NAACP New York State Conference letter explicitly names this politician as a signatory. It mourns Liang, condemns violence, protects due process and calls for accountability for those found responsible, along with prevention and unity. This is one shared written document, not an individual speech, meeting or finding of guilt.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec12-naacp-dec11-signed-letter"
+    ],
+    "originalUrl": "https://www.nysnaacp.org/statements/naacp-new-york-state-conference-and-black-leaders-across-new-york-sign-open-letter-in-response-to-anti-black-rhetoric-surrounding-the-tragic-death-of-jacky-liang",
+    "review": {
+      "checkedOn": "2026-12-13",
+      "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "jumaane-williams-dec11-naacp-liang-signed-letter",
+    "personId": "jumaane-williams",
+    "date": "2026-12-11",
+    "dateBasis": "source-date",
+    "dateNote": "The original public letter explicitly dates its release December 11. Exact signing and publication times are unknown; a later repost is not another document or a verified individual signing clock.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "accountability",
+      "policy"
+    ],
+    "sharedStatementId": "naacp-nys-dec11-liang-signed-letter",
+    "title": "Coauthored a shared call for due process, accountability and prevention",
+    "summary": "The original NAACP New York State Conference letter explicitly names this politician as a signatory. It mourns Liang, condemns violence, protects due process and calls for accountability for those found responsible, along with prevention and unity. This is one shared written document, not an individual speech, meeting or finding of guilt.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec12-naacp-dec11-signed-letter"
+    ],
+    "originalUrl": "https://www.nysnaacp.org/statements/naacp-new-york-state-conference-and-black-leaders-across-new-york-sign-open-letter-in-response-to-anti-black-rhetoric-surrounding-the-tragic-death-of-jacky-liang",
+    "review": {
+      "checkedOn": "2026-12-13",
+      "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "ung-dec12-full-venue-postponement-statement",
+    "personId": "sandra-ung",
+    "date": "2026-12-12",
+    "dateBasis": "new-york",
+    "dateNote": "Native publication is December 12 at 14:47:11.000Z, December 12 in New York. The complete original image is inspected; this is its publication clock, not a confirmed postponement or cancellation time.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement"
+    ],
+    "title": "Responded to a reported postponement and sought cancellation",
+    "summary": "In the complete original image statement, Ung said a venue had postponed a performance after remarks about Liang, thanked colleagues for their support and urged eventual cancellation. This records her report and request, not independent venue confirmation or a completed cancellation.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec12-ung-full-venue-card"
+    ],
+    "originalUrl": "https://x.com/CMSandraUng/status/2131762798208446472",
+    "review": {
+      "checkedOn": "2026-12-13",
+      "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+      "humanReviewed": false
+    },
+    "occurredAt": "2026-12-12T14:47:11.000Z",
+    "timeZone": "America/New_York"
+  },
+  {
+    "id": "fiona-ma-dec12-sf-remembrance",
+    "personId": "fiona-ma",
+    "date": "2026-12-12",
+    "dateBasis": "source-date",
+    "dateNote": "The cited source explicitly places this completed gathering on December 12. Exact individual arrival and speaking times are unknown; article and post publication clocks are not assigned to the physical appearance. The current Treasurer office and separately verified incoming lieutenant governorship remain unchanged.",
+    "kind": "action",
+    "publicStatement": true,
+    "actions": [
+      "rally",
+      "statement",
+      "policy"
+    ],
+    "sharedEvidenceId": "sf-dec12-cityhall-waterfront-march",
+    "title": "Spoke at the City Hall remembrance and urged youth-violence prevention",
+    "summary": "Mission Local quotes Ma at the December 12 City Hall remembrance asking about young people's behavior and urging education about human life, kindness and responsibility. Her current Treasurer office and earlier statement remain unchanged; this is a new appearance, not a seated lieutenant governorship or enacted program.",
+    "evidence": "reported",
+    "sourceIds": [
+      "dec12-missionlocal-sf-rally",
+      "dec12-sf-la-specific-report"
+    ],
+    "originalUrl": "https://missionlocal.org/2026/12/thousands-protest-death-jacky-liang/",
+    "review": {
+      "checkedOn": "2026-12-13",
+      "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "jared-nieuwenhuis-dec12-regional-liang-remembrance",
+    "personId": "jared-nieuwenhuis",
+    "date": "2026-12-12",
+    "dateBasis": "source-date",
+    "dateNote": "KOMO reports the Saturday, December 12 regional remembrances and personally attributes the remarks. The exact park and individual speaking clock are unresolved; article clocks are not physical speech times.",
+    "kind": "action",
+    "publicStatement": true,
+    "actions": [
+      "rally",
+      "statement"
+    ],
+    "title": "Offered remarks at a Puget Sound remembrance",
+    "summary": "KOMO specifically quotes Nieuwenhuis on solidarity, awareness and action during the December 12 regional remembrances. His current Bellevue Council role is independently verified; no precise park or individual speech clock is assigned from the regional report.",
+    "evidence": "reported",
+    "sourceIds": [
+      "dec12-komo-seattle-bellevue"
+    ],
+    "originalUrl": "https://komonews.com/news/local/thousands-gather-across-seattle-and-bellevue-to-honor-jacky-liangs-life-demand-justice-new-york-city-attack-asian-community-justice-crime",
+    "review": {
+      "checkedOn": "2026-12-13",
+      "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "rebecca-saldana-dec12-regional-liang-remembrance",
+    "personId": "rebecca-saldana",
+    "date": "2026-12-12",
+    "dateBasis": "source-date",
+    "dateNote": "KOMO reports the Saturday, December 12 regional remembrances and personally attributes the remarks. The exact park and individual speaking clock are unresolved; article clocks are not physical speech times.",
+    "kind": "action",
+    "publicStatement": true,
+    "actions": [
+      "rally",
+      "statement"
+    ],
+    "title": "Offered remarks at a Puget Sound remembrance",
+    "summary": "KOMO specifically quotes Saldaña saying everyone should be able to finish work and get home safely. The current official page identifies her as King County District 2 councilmember. The report does not establish which local park hosted her remarks or an exact speaking time.",
+    "evidence": "reported",
+    "sourceIds": [
+      "dec12-komo-seattle-bellevue"
+    ],
+    "originalUrl": "https://komonews.com/news/local/thousands-gather-across-seattle-and-bellevue-to-honor-jacky-liangs-life-demand-justice-new-york-city-attack-asian-community-justice-crime",
+    "review": {
+      "checkedOn": "2026-12-13",
+      "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
       "humanReviewed": false
     }
   }
