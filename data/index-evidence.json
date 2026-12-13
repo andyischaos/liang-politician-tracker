@@ -2,9 +2,9 @@
   "checkedOn": "2026-12-13",
   "rules": {
     "id": "liang-index-v2",
-    "cutoff": "2026-12-13T08:48:39.519269+00:00"
+    "cutoff": "2026-12-13T09:05:22.330891+00:00"
   },
-  "note": "Source-backed v6 paired checkpoint with separately verified current offices and an explicit 24-official comparison cohort. Source-attempt logs and selected content annotations are bounded, not complete public-platform histories; final source-pointer reconciliation remains pending. Only blue is exempt under rule v2. No record is nonnumeric, and incomplete evidence remains provisional.",
+  "note": "The validated v9 bounded source handoff is reconciled with the current public record. Existing responses, dates, sources, comparison evidence and scores are unchanged; individual source-review clocks and gaps remain explicit. This completes the scoped handoff, not nationwide coverage or complete public-platform histories. Only blue is exempt under rule v2; No record is nonnumeric, and incomplete evidence remains provisional.",
   "cohort": [
     {
       "personId": "katie-wilson",
