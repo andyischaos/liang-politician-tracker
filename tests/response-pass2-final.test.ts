@@ -75,16 +75,14 @@ describe("completed additional response-search batch", () => {
     ).toContain("2021");
     expect(
       addedEvents.filter((event) => event.evidence === "primary"),
-    ).toHaveLength(6);
+    ).toHaveLength(7);
     expect(
       addedEvents.filter((event) => event.evidence === "reported"),
-    ).toHaveLength(6);
-    expect(addedEvents.filter((event) => event.date === null)).toHaveLength(5);
-    expect(
-      addedEvents.every(
-        (event) => !event.review.humanReviewed && !event.occurredAt,
-      ),
-    ).toBe(true);
+    ).toHaveLength(5);
+    expect(addedEvents.filter((event) => event.date === null)).toHaveLength(4);
+    expect(addedEvents.every((event) => !event.review.humanReviewed)).toBe(
+      true,
+    );
   });
 
   it("keeps the Boston proposal as one undated joint document and two commitments, not filing, adoption or a mayoral response", () => {
@@ -192,7 +190,7 @@ describe("completed additional response-search batch", () => {
   });
 
   it("does not borrow article dates for Fine, Fallon or Chan's reported intent, or turn prior bills into new laws", () => {
-    for (const personId of ["randy-fine", "pat-fallon"]) {
+    for (const personId of ["randy-fine"]) {
       const event = eventsFor(personId, dataset.events)[0];
       expect(event).toMatchObject({
         date: null,
@@ -212,6 +210,12 @@ describe("completed additional response-search batch", () => {
         band: "unknown",
       });
     }
+    expect(eventsFor("pat-fallon", dataset.events)[0]).toMatchObject({
+      date: "2026-12-07",
+      occurredAt: "2026-12-07T18:10:15.000Z",
+      evidence: "primary",
+      kind: "statement",
+    });
     const intent = addedEvents.find(
       (event) => event.id === "chan-undated-jacky-bill-intent",
     )!;
@@ -265,10 +269,15 @@ describe("completed additional response-search batch", () => {
     ).toBe("2026-12-07");
     expect(batch.heldProfileIds).toHaveLength(8);
     for (const id of batch.heldProfileIds!) {
-      expect(dataset.people.some((person) => person.id === id)).toBe(false);
-      expect(dataset.reviews.some((review) => review.personId === id)).toBe(
-        false,
-      );
+      expect(
+        dataset.people.some((person) => person.id === id) &&
+          !dataset.meta.researchHoldResolutions?.some(
+            (record) => record.hold.id === id,
+          ),
+      ).toBe(false);
+      expect(
+        reviewsThrough(batch.cutoff!).some((review) => review.personId === id),
+      ).toBe(false);
     }
     const refreshedOffice = {
       ...dataset,
@@ -278,7 +287,7 @@ describe("completed additional response-search batch", () => {
               ...person,
               offices: person.offices.map((office) => ({
                 ...office,
-                asOf: "2026-12-08",
+                asOf: "2026-12-14",
               })),
             }
           : person,
@@ -312,29 +321,32 @@ describe("completed additional response-search batch", () => {
   });
 
   it("derives current directory and distinct-speaker totals while preserving all individual display choices", () => {
-    expect(dataset.people).toHaveLength(139);
+    expect(dataset.people).toHaveLength(172);
     expect(summarize(dataset)).toMatchObject({
-      people: 126,
-      documented: 121,
-      events: 250,
-      researchIncomplete: 5,
+      people: 159,
+      documented: 137,
+      events: 275,
+      researchIncomplete: 21,
     });
     expect(statementCounts(dataset, emptyFilters)).toEqual({
-      NY: 52,
+      NY: 57,
       OH: 1,
-      NJ: 1,
+      NJ: 2,
       CA: 14,
       US: 1,
-      MA: 11,
-      HI: 1,
+      MA: 12,
+      HI: 2,
       TX: 4,
       WA: 4,
       FL: 1,
-      CT: 1,
+      CT: 2,
       AZ: 1,
-      IL: 1,
+      IL: 2,
       MI: 1,
-      SC: 1,
+      SC: 2,
+      MD: 1,
+      VT: 1,
+      NV: 1,
     });
     expect(dataset.people.filter(hasAsianTag)).toHaveLength(28);
     expect(

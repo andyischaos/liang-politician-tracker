@@ -109,6 +109,39 @@ for (const width of [390, 1280]) {
     await expect(dialog.locator(".liang-index-details")).toContainText(
       "Only blue is exempt",
     );
+    await page.keyboard.press("Escape");
+    await search.fill("Katie B. Wilson");
+    await expect(card.locator(".response-badge")).toHaveText(
+      "No response recorded",
+    );
+    await expect(card.locator(".liang-index-badge strong")).toHaveText("1/5*");
+    await expect(card.locator("time")).toHaveCount(0);
+    await card.locator("a.politician-card").click();
+    await expect(dialog.locator(".timeline-entry")).toHaveCount(0);
+    await expect(dialog.locator(".liang-index-details")).toContainText(
+      "Milwaukee response verified; no Liang response recorded as of",
+    );
+    await page.keyboard.press("Escape");
+    await search.fill("Kathy Hochul");
+    await expect(card.locator(".liang-index-badge strong")).toHaveText("5/5");
+    await card.locator("a.politician-card").click();
+    await expect(dialog.locator(".liang-index-details")).toContainText(
+      "No deduction",
+    );
+    await expect(dialog.locator(".liang-index-details")).toContainText(
+      "Milwaukee",
+    );
+    await page.keyboard.press("Escape");
+    await search.fill("Tammy Duckworth");
+    await expect(card.locator(".liang-index-badge strong")).toHaveText("2/5");
+    await card.locator("a.politician-card").click();
+    await expect(dialog.locator(".liang-index-details")).toContainText(
+      "−1 point",
+    );
+    await expect(dialog.locator(".timeline-entry time")).toHaveAttribute(
+      "datetime",
+      "2026-12-05T14:17:42.000Z",
+    );
     expect(
       await page.evaluate(
         () => document.documentElement.scrollWidth <= innerWidth,
@@ -166,13 +199,19 @@ for (const width of [390, 1280]) {
     await page.goto("./");
     const search = page.getByLabel("Search politicians or offices");
     for (const person of [
-      { name: "Dan Koh", district: "MA-06", slug: "Dan-Koh" },
+      { name: "Dan Koh", district: "MA-06", slug: "Dan-Koh", earlier: true },
       {
         name: "Leila Bhatti Migliorelli",
         district: "32nd Middlesex",
         slug: "Leila-Bhatti-Migliorelli",
+        earlier: false,
       },
-      { name: "Ravi Simon", district: "13th Middlesex", slug: "Ravi-Simon" },
+      {
+        name: "Ravi Simon",
+        district: "13th Middlesex",
+        slug: "Ravi-Simon",
+        earlier: false,
+      },
     ]) {
       await search.fill(person.name);
       const card = page.locator(".politician-row");
@@ -182,21 +221,29 @@ for (const width of [390, 1280]) {
         person.district,
       );
       await expect(card.locator(".liang-index-badge strong")).toHaveText(
-        "2/5*",
+        person.earlier ? "3/5*" : "2/5*",
       );
       await expect(card.locator("time")).toHaveText(
-        "8 days after Liang’s death",
+        person.earlier
+          ? "3 days after Liang’s death"
+          : "8 days after Liang’s death",
       );
       await card.locator("a.politician-card").click();
       const dialog = page.getByRole("dialog");
-      await expect(dialog.locator(".timeline-entry")).toHaveCount(1);
-      await expect(dialog.locator(".timeline-entry time")).toHaveAttribute(
+      await expect(dialog.locator(".timeline-entry")).toHaveCount(
+        person.earlier ? 2 : 1,
+      );
+      const attendance = dialog.locator(".timeline-entry").filter({
+        has: page.getByRole("heading", {
+          name: "Attended the completed Boston memorial vigil",
+          exact: true,
+        }),
+      });
+      await expect(attendance.locator("time")).toHaveAttribute(
         "datetime",
         "2026-12-12",
       );
-      await expect(
-        dialog.locator(".timeline-entry .statement-note"),
-      ).toHaveCount(0);
+      await expect(attendance.locator(".statement-note")).toHaveCount(0);
       await dialog.locator(".office-details summary").click();
       await expect(dialog.locator(".office-record")).toContainText(
         "Elected, not yet seated",
@@ -207,7 +254,7 @@ for (const width of [390, 1280]) {
         ),
       ).toHaveCount(1);
       await expect(dialog.locator(".liang-index-details")).toContainText(
-        "+0 points",
+        person.earlier ? "+1 point" : "+0 points",
       );
       await expect(dialog.locator(".liang-index-details")).toContainText(
         "No deduction",
@@ -225,10 +272,13 @@ for (const width of [390, 1280]) {
         await page
           .getByTestId("state-map")
           .locator("path[data-statement-count]")
-          .evaluateAll((paths) =>
-            paths.every(
-              (path) => path.getAttribute("data-statement-count") === "0",
-            ),
+          .evaluateAll(
+            (paths, maximum) =>
+              paths.every(
+                (path) =>
+                  Number(path.getAttribute("data-statement-count")) <= maximum,
+              ),
+            person.earlier ? 1 : 0,
           ),
       ).toBe(true);
     }

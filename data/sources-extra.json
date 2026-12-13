@@ -2534,5 +2534,947 @@
     "accessedOn": "2026-12-13",
     "publishedOn": "2026-11-03",
     "note": "Actual selected article body and November 3 date read after the long navigation list, not just its title or search snippet. It expressly identifies Koh as congressman-elect for MA-06. Only relevant role facts are retained; family/children and unrelated campaign promises are omitted."
+  },
+  {
+    "id": "dec12-native-kirsten-gillibrand-599f8f5d55",
+    "title": "Recovered authentic original for Kirsten Gillibrand",
+    "publisher": "Public office account: Kirsten Gillibrand",
+    "url": "https://x.com/gillibrandny/status/2128963080646426957",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-04",
+    "note": "Actual complete relevant own text was read; source-specific access/media/history limitations remain in the audit. No other author, commenter or shared account is treated as this politician's wording. Native publication metadata is 2026-12-04T21:22:07.000Z; it is not an attack clock, speech time, earlier edited-version time or definitive first response anywhere."
+  },
+  {
+    "id": "dec12-native-tammy-duckworth-91d5ed209e",
+    "title": "Recovered authentic original for Tammy Duckworth",
+    "publisher": "Public office account: Tammy Duckworth",
+    "url": "https://x.com/SenDuckworth/status/2129218660300730525",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-05",
+    "note": "Actual complete relevant own text was read; source-specific access/media/history limitations remain in the audit. No other author, commenter or shared account is treated as this politician's wording. Native publication metadata is 2026-12-05T14:17:42.000Z; it is not an attack clock, speech time, earlier edited-version time or definitive first response anywhere."
+  },
+  {
+    "id": "dec12-native-pat-fallon-6f10b6e3bb",
+    "title": "Recovered authentic original for Pat Fallon",
+    "publisher": "Public office account: Pat Fallon",
+    "url": "https://x.com/RepPatFallon/status/2130001960774611165",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-07",
+    "note": "Actual complete relevant own text was read; source-specific access/media/history limitations remain in the audit. No other author, commenter or shared account is treated as this politician's wording. Native publication metadata is 2026-12-07T18:10:15.000Z; it is not an attack clock, speech time, earlier edited-version time or definitive first response anywhere."
+  },
+  {
+    "id": "dec12-native-chuck-schumer-91c659cbe1",
+    "title": "Recovered authentic original for Chuck Schumer",
+    "publisher": "Public office account: Chuck Schumer",
+    "url": "https://x.com/SenSchumer/status/2128904153137094901",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-04",
+    "note": "Actual complete relevant own text was read; source-specific access/media/history limitations remain in the audit. No other author, commenter or shared account is treated as this politician's wording. Native publication metadata is 2026-12-04T17:27:57.000Z; it is not an attack clock, speech time, earlier edited-version time or definitive first response anywhere. This matching X copy is later than the already verified Bluesky root at 17:27:42.849 UTC, which remains the earliest publication clock. Casework start is unknown."
+  },
+  {
+    "id": "dec12-native-ayanna-pressley-65bb5f3089",
+    "title": "Recovered authentic original for Ayanna Pressley",
+    "publisher": "Public office account: Ayanna Pressley",
+    "url": "https://x.com/RepPressley/status/2130128757751005500",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-07",
+    "note": "Actual complete relevant own text was read; source-specific access/media/history limitations remain in the audit. No other author, commenter or shared account is treated as this politician's wording. Native publication metadata is 2026-12-08T02:34:06.000Z; it is not an attack clock, speech time, earlier edited-version time or definitive first response anywhere."
+  },
+  {
+    "id": "dec12-native-kathy-hochul-8622c86a5d",
+    "title": "Condemned the assault and demanded accountability — original",
+    "publisher": "Office of Governor Kathy Hochul",
+    "url": "https://x.com/GovKathyHochul/status/2128219559706628557",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-02",
+    "note": "Actual complete relevant own text was read; source-specific access/media/history limitations remain in the audit. No other author, commenter or shared account is treated as this politician's wording. Native publication metadata is 2026-12-02T20:07:38.000Z; it is not an attack clock, speech time, earlier edited-version time or definitive first response anywhere."
+  },
+  {
+    "id": "dec12-bsky-dan-koh-3n44e5n7wd225",
+    "title": "Called for an investigation and justice — original",
+    "publisher": "Dan Koh, campaign-linked public Bluesky account",
+    "url": "https://bsky.app/profile/hawkkoh.bsky.social/post/3n44e5n7wd225",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-07",
+    "note": "Actual complete native own root and same-author continuation read. Exact createdAt is 2026-12-07T22:12:57.459Z. A same-author continuation/crosspost is not a new physical appearance. Attached media and complete platform history are not implicitly inspected."
+  },
+  {
+    "id": "dec12-milwaukee-ayanna-pressley-native",
+    "title": "Milwaukee mosque-shooting response by Ayanna Pressley",
+    "publisher": "Public office account: Ayanna Pressley",
+    "url": "https://x.com/RepPressley/status/2131556810569949398",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-11",
+    "note": "Complete relevant own original text was read; native article:published_time is 2026-12-12T01:08:40.000Z. The displayed X clock is not assumed to be local. Exact post time is not the incident time, an earlier version time or proof of a first response anywhere. No full media/history inspection claimed."
+  },
+  {
+    "id": "dec12-milwaukee-chuck-schumer-native",
+    "title": "Milwaukee mosque-shooting response by Chuck Schumer",
+    "publisher": "Public office account: Chuck Schumer",
+    "url": "https://x.com/SenSchumer/status/2131518645797114007",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-11",
+    "note": "Complete relevant own original text was read; native article:published_time is 2026-12-11T22:37:01.000Z. The displayed X clock is not assumed to be local. Exact post time is not the incident time, an earlier version time or proof of a first response anywhere. No full media/history inspection claimed. This matching X copy is later than the already verified Bluesky root at 17:27:42.849 UTC, which remains the earliest publication clock. Casework start is unknown."
+  },
+  {
+    "id": "dec12-milwaukee-kathy-hochul-native",
+    "title": "Milwaukee mosque-shooting response by kathy hochul",
+    "publisher": "Office of Governor Kathy Hochul",
+    "url": "https://x.com/GovKathyHochul/status/2131510527264489853",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-11",
+    "note": "Complete relevant own original text was read; native article:published_time is 2026-12-11T22:04:45.000Z. The displayed X clock is not assumed to be local. Exact post time is not the incident time, an earlier version time or proof of a first response anywhere. No full media/history inspection claimed."
+  },
+  {
+    "id": "dec12-milwaukee-kirsten-gillibrand-native",
+    "title": "Milwaukee mosque-shooting response by Kirsten Gillibrand",
+    "publisher": "Public office account: Kirsten Gillibrand",
+    "url": "https://x.com/gillibrandny/status/2131526624093073541",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-11",
+    "note": "Complete relevant own original text was read; native article:published_time is 2026-12-11T23:08:43.000Z. The displayed X clock is not assumed to be local. Exact post time is not the incident time, an earlier version time or proof of a first response anywhere. No full media/history inspection claimed."
+  },
+  {
+    "id": "dec12-milwaukee-tammy-duckworth-native",
+    "title": "Milwaukee mosque-shooting response by Tammy Duckworth",
+    "publisher": "Public office account: Tammy Duckworth",
+    "url": "https://x.com/SenDuckworth/status/2131564973599965676",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-11",
+    "note": "Complete relevant own original text was read; native article:published_time is 2026-12-12T01:41:06.000Z. The displayed X clock is not assumed to be local. Exact post time is not the incident time, an earlier version time or proof of a first response anywhere. No full media/history inspection claimed."
+  },
+  {
+    "id": "dec12-bsky-tammy-duckworth-3n4grmy6n422d",
+    "title": "Duckworth's same Milwaukee message — earlier native source",
+    "publisher": "Public office account: Tammy Duckworth",
+    "url": "https://bsky.app/profile/duckworth.senate.gov/post/3n4grmy6n422d",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-11",
+    "note": "Actual complete native own root and same-author continuation read. Exact createdAt is 2026-12-12T01:40:48.295Z. A same-author continuation/crosspost is not a new physical appearance. Attached media and complete platform history are not implicitly inspected."
+  },
+  {
+    "id": "dec12-mikie-sherrill-current-official-role",
+    "title": "Mikie Sherrill — Governor of New Jersey",
+    "publisher": "State of New Jersey",
+    "url": "https://www.nj.gov/governor/",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "note": "The current official governor homepage names Mikie Sherrill in its 'About the Governor' section and carries her current official gubernatorial actions. The linked official biography was also readable. No term-start date is projected."
+  },
+  {
+    "id": "dec12-ned-lamont-current-official-role",
+    "title": "Ned Lamont — Governor of Connecticut",
+    "publisher": "State of Connecticut",
+    "url": "https://portal.ct.gov/governor",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "note": "The current official page is headed 'Welcome to the Office of Governor Ned Lamont' and identifies the 89th Governor of Connecticut."
+  },
+  {
+    "id": "dec12-thomas-koch-verified-current-role",
+    "title": "Thomas P. Koch — Mayor of Quincy",
+    "publisher": "City of Quincy",
+    "url": "https://www.quincyma.gov/government/elected_officials/mayor_s_office/index.php",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "note": "The current Mayor's Office contact and role fields name Thomas P. Koch, 'Mayor; City of Quincy', with a Quincy, MA office address. This directly supports the proposed current mayor role."
+  },
+  {
+    "id": "dec12-marian-ryan-verified-current-role",
+    "title": "Marian Ryan — Middlesex District Attorney",
+    "publisher": "Middlesex District Attorney's Office",
+    "url": "https://www.middlesexda.com/1217/Meet-the-District-Attorney",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "note": "The current official biography is headed 'Middlesex District Attorney Marian Ryan' and lists the office in Woburn, MA. No exact appointment or term-start date is inferred."
+  },
+  {
+    "id": "dec12-brooke-jenkins-verified-current-role",
+    "title": "Brooke Jenkins — San Francisco District Attorney",
+    "publisher": "City and County of San Francisco",
+    "url": "https://www.sf.gov/fil/profile--brooke-jenkins",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "note": "The current official profile names Brooke Jenkins and displays the English role 'District Attorney' beneath the Filipino heading. It establishes the role, not election or tenure dates."
+  },
+  {
+    "id": "dec12-comparison-katie-wilson-official-role",
+    "title": "Katie B. Wilson — Mayor of Seattle",
+    "publisher": "City of Seattle",
+    "url": "https://www.seattle.gov/mayor",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "note": "The current official mayor page is signed 'Mayor Katie B. Wilson' and contains her statement that she serves as mayor. This is current office evidence, not a campaign slogan or mayor-elect claim."
+  },
+  {
+    "id": "dec12-comparison-cavalier-johnson-official-role",
+    "title": "Cavalier Johnson — Mayor of Milwaukee",
+    "publisher": "City of Milwaukee",
+    "url": "https://city.milwaukee.gov/mayor",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "note": "The current Office of the Mayor page identifies Mayor Cavalier Johnson and lists its Milwaukee, WI office address."
+  },
+  {
+    "id": "dec12-comparison-karen-bass-official-role",
+    "title": "Karen Bass — Mayor of Los Angeles",
+    "publisher": "City of Los Angeles",
+    "url": "https://mayor.lacity.gov/",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "note": "The current City of Los Angeles Mayor Karen Bass homepage names her as Mayor and carries her message to the people of Los Angeles."
+  },
+  {
+    "id": "dec12-comparison-brandon-johnson-official-role",
+    "title": "Brandon Johnson — Mayor of Chicago",
+    "publisher": "City of Chicago",
+    "url": "https://www.chicago.gov/city/en/depts/mayor.html",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "note": "The current Office of the Mayor page identifies Mayor Brandon Johnson and describes the Johnson administration since taking office."
+  },
+  {
+    "id": "dec12-comparison-cherelle-parker-official-role",
+    "title": "Cherelle L. Parker — Mayor of Philadelphia",
+    "publisher": "City of Philadelphia",
+    "url": "https://www.phila.gov/departments/mayor/",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "note": "The current official mayor biography identifies Mayor Cherelle L. Parker and her administration as Philadelphia's 100th mayor. No exact term dates are added to the profile."
+  },
+  {
+    "id": "dec12-comparison-muriel-bowser-official-role",
+    "title": "Muriel Bowser — Mayor of Washington, DC",
+    "publisher": "Executive Office of the Mayor, District of Columbia",
+    "url": "https://mayor.dc.gov/biography/muriel-bowser",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "note": "The biography linked by the current mayor homepage identifies Muriel Bowser's position/title as Mayor and her jurisdiction as Washington, DC. The complete homepage also identifies the serving mayor; its initial simplified rendering omitted that header."
+  },
+  {
+    "id": "dec12-comparison-brandon-scott-official-role",
+    "title": "Brandon M. Scott — Mayor of Baltimore",
+    "publisher": "City of Baltimore",
+    "url": "https://www.baltimorecity.gov/mayor",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "note": "The forwarded mayor.baltimorecity.gov address redirects to this current official page, which identifies Brandon M. Scott as the 52nd Mayor of Baltimore and lists its Baltimore, MD office."
+  },
+  {
+    "id": "dec12-comparison-eric-johnson-official-role",
+    "title": "Eric L. Johnson — Mayor of Dallas",
+    "publisher": "City of Dallas",
+    "url": "https://dallascityhall.com/government/citymayor/Pages/default.aspx",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "note": "The current City Mayor page identifies Eric L. Johnson as the 60th Mayor of Dallas, Texas."
+  },
+  {
+    "id": "dec12-comparison-mary-sheffield-official-role",
+    "title": "Mary Sheffield — Mayor of Detroit",
+    "publisher": "City of Detroit",
+    "url": "https://detroitmi.gov/government/mayors-office",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "note": "The current Mayor's Office page names Mayor Mary Sheffield and Detroit's 76th Mayor, with the Sheffield administration's current initiatives and executive orders."
+  },
+  {
+    "id": "dec12-comparison-todd-gloria-official-role",
+    "title": "Todd Gloria — Mayor of San Diego",
+    "publisher": "City of San Diego",
+    "url": "https://www.sandiego.gov/mayor",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "note": "The current official page identifies 'San Diego Mayor Todd Gloria' and lists the mayor's office in San Diego, CA."
+  },
+  {
+    "id": "dec12-comparison-tony-evers-official-role",
+    "title": "Tony Evers — Governor of Wisconsin",
+    "publisher": "Office of the Governor of Wisconsin",
+    "url": "https://evers.wi.gov/Pages/About/About_Tony.aspx",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "note": "The biography linked by the current official governor homepage identifies Governor Tony Evers and his current administration. The homepage's letter also explicitly describes his work 'now as governor'; an old image alt-text reference to governor-elect is not used as status evidence."
+  },
+  {
+    "id": "dec12-comparison-david-crowley-official-role",
+    "title": "David Crowley — Milwaukee County Executive",
+    "publisher": "Milwaukee County",
+    "url": "https://county.milwaukee.gov/EN/County-Executive",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "note": "The current 'Meet Your County Executive' section identifies David Crowley and records his 2024 reelection as County Executive. This validates only his current county office, not a governor or governor-elect role."
+  },
+  {
+    "id": "dec12-comparison-jb-pritzker-official-role",
+    "title": "JB Pritzker — Governor of Illinois",
+    "publisher": "State of Illinois",
+    "url": "https://gov.illinois.gov/",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "note": "The current Office of the Governor homepage identifies Governor JB Pritzker and states, 'As Governor, JB Pritzker is thinking big for all of Illinois'."
+  },
+  {
+    "id": "dec12-baldwin-milwaukee-original",
+    "title": "Baldwin Statement on Milwaukee IslamicCenter Shooting",
+    "publisher": "Office of Senator Tammy Baldwin",
+    "url": "https://www.baldwin.senate.gov/news/press-releases/baldwin-statement-on-milwaukee-islamic-center-shooting",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-11",
+    "note": "Complete actual official statement read; the own press index expressly dates it December 11. Condolences, condemnation, recognition of first responders and offered support. Exact publication instant still unverified; no exact-hours comparison."
+  },
+  {
+    "id": "dec12-fox6-milwaukee-leaders",
+    "title": "Milwaukee Islamic Dawah Center shooting: City and state leaders react",
+    "publisher": "FOX6 Milwaukee",
+    "url": "https://www.fox6now.com/news/milwaukee-islamic-dawah-center-shooting-city-state-leaders-react",
+    "type": "reporting",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-11",
+    "note": "Actual complete relevant report read; publishedDecember 11 17:13CST. Individually quotes CavalierJohnson,TonyEvers,DavidCrowley,TammyBaldwin,GwenMoore and county officials. Its article clock is not an exact time of each person's response; named officials' statements/participation require separate role/actor mapping."
+  },
+  {
+    "id": "dec12-native-claudia-tenney-24fca48d0c",
+    "title": "Called for stronger criminal consequences — original",
+    "publisher": "Source-authenticated official or established political account for claudia tenney",
+    "url": "https://x.com/RepTenney/status/2128895280737050896",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-04",
+    "note": "Actual complete relevant own text was read; source-specific access/media/history limitations remain in the audit. No other author, commenter or shared account is treated as this politician's wording. Native publication metadata is 2026-12-04T16:52:42.000Z; it is not an attack clock, speech time, earlier edited-version time or definitive first response anywhere."
+  },
+  {
+    "id": "dec12-native-pat-ryan-0746048950",
+    "title": "Mourned Liang and affirmed community safety — original",
+    "publisher": "Source-authenticated official or established political account for pat ryan",
+    "url": "https://x.com/PatRyanUC/status/2129026728773255514",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-04",
+    "note": "Actual complete relevant own text was read; source-specific access/media/history limitations remain in the audit. No other author, commenter or shared account is treated as this politician's wording. Native publication metadata is 2026-12-05T01:35:02.000Z; it is not an attack clock, speech time, earlier edited-version time or definitive first response anywhere."
+  },
+  {
+    "id": "dec12-native-tom-suozzi-57bc805b3f",
+    "title": "Called for criminal accountability — original",
+    "publisher": "Source-authenticated official or established political account for tom suozzi",
+    "url": "https://x.com/RepTomSuozzi/status/2130011073977680280",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-07",
+    "note": "Actual complete relevant own text was read; source-specific access/media/history limitations remain in the audit. No other author, commenter or shared account is treated as this politician's wording. Native publication metadata is 2026-12-07T18:46:28.000Z; it is not an attack clock, speech time, earlier edited-version time or definitive first response anywhere."
+  },
+  {
+    "id": "dec12-native-tom-suozzi-e19695c3e1",
+    "title": "Added separate authored punishment commentary — original",
+    "publisher": "Source-authenticated official or established political account for tom suozzi",
+    "url": "https://x.com/Tom_Suozzi/status/2130012131361788242",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-07",
+    "note": "Actual complete relevant own text was read; source-specific access/media/history limitations remain in the audit. No other author, commenter or shared account is treated as this politician's wording. Native publication metadata is 2026-12-07T18:50:40.000Z; it is not an attack clock, speech time, earlier edited-version time or definitive first response anywhere."
+  },
+  {
+    "id": "dec12-native-laura-gillen-cb10e114f1",
+    "title": "Published condolences and a tribute-participation account — original",
+    "publisher": "Source-authenticated official or established political account for laura gillen",
+    "url": "https://x.com/RepLauraGillen/status/2130702803492593772",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-09",
+    "note": "Actual complete relevant own text was read; source-specific access/media/history limitations remain in the audit. No other author, commenter or shared account is treated as this politician's wording. Native publication metadata is 2026-12-09T16:35:09.000Z; it is not an attack clock, speech time, earlier edited-version time or definitive first response anywhere."
+  },
+  {
+    "id": "dec12-native-mike-lawler-5d85805c9e",
+    "title": "Requested justice and accountability — original",
+    "publisher": "Source-authenticated official or established political account for mike lawler",
+    "url": "https://x.com/lawler4ny/status/2130068544012374075",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-07",
+    "note": "Actual complete relevant own text was read; source-specific access/media/history limitations remain in the audit. No other author, commenter or shared account is treated as this politician's wording. Native publication metadata is 2026-12-07T22:34:50.000Z; it is not an attack clock, speech time, earlier edited-version time or definitive first response anywhere."
+  },
+  {
+    "id": "dec12-native-william-timmons-fc01518779",
+    "title": "Criticized the governor's policy response — original",
+    "publisher": "Source-authenticated official or established political account for william timmons",
+    "url": "https://x.com/RepTimmons/status/2129361078824095909",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-05",
+    "note": "Actual complete relevant own text was read; source-specific access/media/history limitations remain in the audit. No other author, commenter or shared account is treated as this politician's wording. Native publication metadata is 2026-12-05T23:43:37.000Z; it is not an attack clock, speech time, earlier edited-version time or definitive first response anywhere."
+  },
+  {
+    "id": "dec12-native-william-timmons-6cdbaad2df",
+    "title": "Added separate criminal-justice criticism — original",
+    "publisher": "Source-authenticated official or established political account for william timmons",
+    "url": "https://x.com/RepTimmons/status/2130048522221215792",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-07",
+    "note": "Actual complete relevant own text was read; source-specific access/media/history limitations remain in the audit. No other author, commenter or shared account is treated as this politician's wording. Native publication metadata is 2026-12-07T21:15:16.000Z; it is not an attack clock, speech time, earlier edited-version time or definitive first response anywhere."
+  },
+  {
+    "id": "dec12-bsky-becca-balint-3n3zd3csozs2m",
+    "title": "Expressed grief and solidarity — original",
+    "publisher": "Actual authentic source-linked account balint.house.gov",
+    "url": "https://bsky.app/profile/balint.house.gov/post/3n3zd3csozs2m",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-06",
+    "note": "Actual complete native own root and same-author continuation read. Exact createdAt is 2026-12-06T17:15:46.475Z. A same-author continuation/crosspost is not a new physical appearance. Attached media and complete platform history are not implicitly inspected."
+  },
+  {
+    "id": "dec12-native-catherine-cortez-masto-a06fbacab5",
+    "title": "Called for full accountability — original",
+    "publisher": "Source-authenticated official or established political account for catherine cortez masto",
+    "url": "https://x.com/SenCortezMasto/status/2130117397923115256",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-07",
+    "note": "Actual complete relevant own text was read; source-specific access/media/history limitations remain in the audit. No other author, commenter or shared account is treated as this politician's wording. Native publication metadata is 2026-12-08T01:48:57.000Z; it is not an attack clock, speech time, earlier edited-version time or definitive first response anywhere."
+  },
+  {
+    "id": "dec12-native-jonathan-jackson-3b57a0e0c4",
+    "title": "Joined a demand for justice — original",
+    "publisher": "Source-authenticated official or established political account for jonathan jackson",
+    "url": "https://x.com/rep_jackson/status/2129662652553302284",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-06",
+    "note": "Actual complete relevant own text was read; source-specific access/media/history limitations remain in the audit. No other author, commenter or shared account is treated as this politician's wording. Native publication metadata is 2026-12-06T19:41:58.000Z; it is not an attack clock, speech time, earlier edited-version time or definitive first response anywhere."
+  },
+  {
+    "id": "dec12-native-jonathan-jackson-3df316009a",
+    "title": "Self-reported joining the House tribute — original",
+    "publisher": "Source-authenticated official or established political account for jonathan jackson",
+    "url": "https://x.com/rep_jackson/status/2130483479515217955",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-08",
+    "note": "Actual complete relevant own text was read; source-specific access/media/history limitations remain in the audit. No other author, commenter or shared account is treated as this politician's wording. Native publication metadata is 2026-12-09T02:03:38.000Z; it is not an attack clock, speech time, earlier edited-version time or definitive first response anywhere."
+  },
+  {
+    "id": "dec12-tokuda-dec10-official-record",
+    "title": "Tokuda's as-delivered December 10 House remarks",
+    "publisher": "U.S. Government Publishing Office · Congressional Record",
+    "url": "https://www.govinfo.gov/content/pkg/CREC-2026-12-10/html/CREC-2026-12-10-pt1-PgH6850-4.htm",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-10",
+    "note": "Complete actual official text and named speaker read. December 10 is the legislative proceeding date, not an invented speech/upload clock. Requests are not passage or a completed investigation."
+  },
+  {
+    "id": "dec12-bsky-jill-tokuda-3n4g7kgdy2s2a",
+    "title": "Published a later personal justice message — original",
+    "publisher": "Actual authentic source-linked account tokuda.house.gov",
+    "url": "https://bsky.app/profile/tokuda.house.gov/post/3n4g7kgdy2s2a",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-11",
+    "note": "Actual complete native own root and same-author continuation read. Exact createdAt is 2026-12-11T20:17:15.133Z. A same-author continuation/crosspost is not a new physical appearance. Attached media and complete platform history are not implicitly inspected."
+  },
+  {
+    "id": "dec12-bsky-april-mcclain-delaney-3n4ib25a5pk2z",
+    "title": "Published condolences and prevention advocacy — original",
+    "publisher": "Actual authentic source-linked account repaprildelaney.bsky.social",
+    "url": "https://bsky.app/profile/repaprildelaney.bsky.social/post/3n4ib25a5pk2z",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-12",
+    "note": "Actual complete native own root and same-author continuation read. Exact createdAt is 2026-12-12T15:49:15.661Z. A same-author continuation/crosspost is not a new physical appearance. Attached media and complete platform history are not implicitly inspected."
+  },
+  {
+    "id": "dec12-native-mikie-sherrill-969d13cab0",
+    "title": "Joined a call for justice — original",
+    "publisher": "Source-authenticated official or established political account for mikie sherrill",
+    "url": "https://x.com/GovSherrillNJ/status/2131792159183388947",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-12",
+    "note": "Actual complete relevant own text was read; source-specific access/media/history limitations remain in the audit. No other author, commenter or shared account is treated as this politician's wording. Native publication metadata is 2026-12-12T16:43:52.000Z; it is not an attack clock, speech time, earlier edited-version time or definitive first response anywhere."
+  },
+  {
+    "id": "dec12-native-ned-lamont-105947361f",
+    "title": "Expressed support for the family and marchers — original",
+    "publisher": "Source-authenticated official or established political account for ned lamont",
+    "url": "https://x.com/GovNedLamont/status/2131828285571268934",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-12",
+    "note": "Actual complete relevant own text was read; source-specific access/media/history limitations remain in the audit. No other author, commenter or shared account is treated as this politician's wording. Native publication metadata is 2026-12-12T19:07:25.000Z; it is not an attack clock, speech time, earlier edited-version time or definitive first response anywhere."
+  },
+  {
+    "id": "dec12-native-andy-kim-7c0a66f9ea",
+    "title": "Started a later personal reflection thread — original",
+    "publisher": "Source-authenticated official or established political account for andy kim",
+    "url": "https://x.com/AndyKimNJ/status/2129591686107926759",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-06",
+    "note": "Actual complete relevant own text was read; source-specific access/media/history limitations remain in the audit. No other author, commenter or shared account is treated as this politician's wording. Native publication metadata is 2026-12-06T14:59:58.000Z; it is not an attack clock, speech time, earlier edited-version time or definitive first response anywhere."
+  },
+  {
+    "id": "dec12-native-nancy-mace-2fd29fb312",
+    "title": "Added a later authored criminal-justice comment — original",
+    "publisher": "Source-authenticated official or established political account for nancy mace",
+    "url": "https://x.com/RepNancyMace/status/2131109195068129591",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-10",
+    "note": "Actual complete relevant own text was read; source-specific access/media/history limitations remain in the audit. No other author, commenter or shared account is treated as this politician's wording. Native publication metadata is 2026-12-10T19:30:00.000Z; it is not an attack clock, speech time, earlier edited-version time or definitive first response anywhere."
+  },
+  {
+    "id": "dec12-nbc-arrivals-and-agency-followthrough",
+    "title": "Mayor's family-arrival update and agency-reported subway implementation",
+    "publisher": "NBC News · An Phung",
+    "url": "https://www.nbcnews.com/news/us-news/national-jacky-liang-day-rallies-nationwide-rcna614087",
+    "type": "reporting",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-11",
+    "note": "Complete actual original report read: it attributes to Mamdani that traveling relatives had arrived before Saturday and quotes an NYPD official saying 100 officers had been added since the attack. Displayed publication December 11 2:10 PM EST/update2:17 PM is not an arrival, speaking or deployment clock. This is reported completion/agency implementation, not independent inspection or sole-office causation."
+  },
+  {
+    "id": "dec12-milwaukee-ami-bera-native",
+    "title": "Milwaukee mosque-shooting response by ami bera",
+    "publisher": "Source-authenticated official or established political account",
+    "url": "https://x.com/RepBera/status/2131571174597358079",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-11",
+    "note": "Complete relevant own original text was read; native article:published_time is 2026-12-12T02:05:45.000Z. The displayed X clock is not assumed to be local. Exact post time is not the incident time, an earlier version time or proof of a first response anywhere. No full media/history inspection claimed."
+  },
+  {
+    "id": "dec12-milwaukee-andrew-gounardes-native",
+    "title": "Milwaukee mosque-shooting response by andrew gounardes",
+    "publisher": "Source-authenticated official or established political account",
+    "url": "https://x.com/Sen_Gounardes/status/2131774442455867679",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-12",
+    "note": "Complete relevant own original text was read; native article:published_time is 2026-12-12T15:33:28.000Z. The displayed X clock is not assumed to be local. Exact post time is not the incident time, an earlier version time or proof of a first response anywhere. No full media/history inspection claimed."
+  },
+  {
+    "id": "dec12-milwaukee-dave-min-native",
+    "title": "Milwaukee mosque-shooting response by dave min",
+    "publisher": "Source-authenticated official or established political account",
+    "url": "https://x.com/CongressMin/status/2131764476999327993",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-12",
+    "note": "Complete relevant own original text was read; native article:published_time is 2026-12-12T14:53:52.000Z. The displayed X clock is not assumed to be local. Exact post time is not the incident time, an earlier version time or proof of a first response anywhere. No full media/history inspection claimed."
+  },
+  {
+    "id": "dec12-milwaukee-derek-tran-native",
+    "title": "Milwaukee mosque-shooting response by derek tran",
+    "publisher": "Source-authenticated official or established political account",
+    "url": "https://x.com/RepDerekTranCA/status/2131503381890085059",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-11",
+    "note": "Complete relevant own original text was read; native article:published_time is 2026-12-11T21:36:22.000Z. The displayed X clock is not assumed to be local. Exact post time is not the incident time, an earlier version time or proof of a first response anywhere. No full media/history inspection claimed."
+  },
+  {
+    "id": "dec12-milwaukee-doris-matsui-native",
+    "title": "Milwaukee mosque-shooting response by doris matsui",
+    "publisher": "Source-authenticated official or established political account",
+    "url": "https://x.com/DorisMatsui/status/2131567231670829400",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-11",
+    "note": "Complete relevant own original text was read; native article:published_time is 2026-12-12T01:50:05.000Z. The displayed X clock is not assumed to be local. Exact post time is not the incident time, an earlier version time or proof of a first response anywhere. No full media/history inspection claimed."
+  },
+  {
+    "id": "dec12-milwaukee-grace-meng-native",
+    "title": "Milwaukee mosque-shooting response by grace meng",
+    "publisher": "Source-authenticated official or established political account",
+    "url": "https://x.com/RepGraceMeng/status/2131504376187429203",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-11",
+    "note": "Complete relevant own original text was read; native article:published_time is 2026-12-11T21:40:19.000Z. The displayed X clock is not assumed to be local. Exact post time is not the incident time, an earlier version time or proof of a first response anywhere. No full media/history inspection claimed."
+  },
+  {
+    "id": "dec12-milwaukee-hakeem-jeffries-native",
+    "title": "Milwaukee mosque-shooting response by hakeem jeffries",
+    "publisher": "Source-authenticated official or established political account",
+    "url": "https://x.com/RepJeffries/status/2131501101342187573",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-11",
+    "note": "Complete relevant own original text was read; native article:published_time is 2026-12-11T21:27:18.000Z. The displayed X clock is not assumed to be local. Exact post time is not the incident time, an earlier version time or proof of a first response anywhere. No full media/history inspection claimed."
+  },
+  {
+    "id": "dec12-milwaukee-jumaane-williams-native",
+    "title": "Milwaukee mosque-shooting response by jumaane williams",
+    "publisher": "Source-authenticated official or established political account",
+    "url": "https://x.com/nycpa/status/2131545325693538632",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-11",
+    "note": "Complete relevant own original text was read; native article:published_time is 2026-12-12T00:23:02.000Z. The displayed X clock is not assumed to be local. Exact post time is not the incident time, an earlier version time or proof of a first response anywhere. No full media/history inspection claimed."
+  },
+  {
+    "id": "dec12-milwaukee-julie-menin-native",
+    "title": "Milwaukee mosque-shooting response by julie menin",
+    "publisher": "Source-authenticated official or established political account",
+    "url": "https://x.com/SpeakerMenin/status/2131493229862461645",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-11",
+    "note": "Complete relevant own original text was read; native article:published_time is 2026-12-11T20:56:01.000Z. The displayed X clock is not assumed to be local. Exact post time is not the incident time, an earlier version time or proof of a first response anywhere. No full media/history inspection claimed."
+  },
+  {
+    "id": "dec12-milwaukee-linda-lee-native",
+    "title": "Milwaukee mosque-shooting response by linda lee",
+    "publisher": "Source-authenticated official or established political account",
+    "url": "https://x.com/CMLindaLee/status/2131850131934785992",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-12",
+    "note": "Complete relevant own original text was read; native article:published_time is 2026-12-12T20:34:13.000Z. The displayed X clock is not assumed to be local. Exact post time is not the incident time, an earlier version time or proof of a first response anywhere. No full media/history inspection claimed."
+  },
+  {
+    "id": "dec12-milwaukee-pramila-jayapal-native",
+    "title": "Milwaukee mosque-shooting response by pramila jayapal",
+    "publisher": "Source-authenticated official or established political account",
+    "url": "https://x.com/RepJayapal/status/2131490870176174239",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-11",
+    "note": "Complete relevant own original text was read; native article:published_time is 2026-12-11T20:46:39.000Z. The displayed X clock is not assumed to be local. Exact post time is not the incident time, an earlier version time or proof of a first response anywhere. No full media/history inspection claimed."
+  },
+  {
+    "id": "dec12-milwaukee-raja-krishnamoorthi-native",
+    "title": "Milwaukee mosque-shooting response by raja krishnamoorthi",
+    "publisher": "Source-authenticated official or established political account",
+    "url": "https://x.com/CongressmanRaja/status/2131518857655308336",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-11",
+    "note": "Complete relevant own original text was read; native article:published_time is 2026-12-11T22:37:52.000Z. The displayed X clock is not assumed to be local. Exact post time is not the incident time, an earlier version time or proof of a first response anywhere. No full media/history inspection claimed."
+  },
+  {
+    "id": "dec12-milwaukee-ritchie-torres-native",
+    "title": "Milwaukee mosque-shooting response by ritchie torres",
+    "publisher": "Source-authenticated official or established political account",
+    "url": "https://x.com/RepRitchie/status/2131786634282623288",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-12",
+    "note": "Complete relevant own original text was read; native article:published_time is 2026-12-12T16:21:54.000Z. The displayed X clock is not assumed to be local. Exact post time is not the incident time, an earlier version time or proof of a first response anywhere. No full media/history inspection claimed."
+  },
+  {
+    "id": "dec12-milwaukee-shahana-hanif-native",
+    "title": "Milwaukee mosque-shooting response by shahana hanif",
+    "publisher": "Source-authenticated official or established political account",
+    "url": "https://x.com/CMShahanaHanif/status/2131918179500699831",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-12",
+    "note": "Complete relevant own original text was read; native article:published_time is 2026-12-13T01:04:37.000Z. The displayed X clock is not assumed to be local. Exact post time is not the incident time, an earlier version time or proof of a first response anywhere. No full media/history inspection claimed."
+  },
+  {
+    "id": "dec12-milwaukee-suhas-subramanyam-native",
+    "title": "Milwaukee mosque-shooting response by suhas subramanyam",
+    "publisher": "Source-authenticated official or established political account",
+    "url": "https://x.com/RepSuhas/status/2131530971489141184",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-11",
+    "note": "Complete relevant own original text was read; native article:published_time is 2026-12-11T23:26:00.000Z. The displayed X clock is not assumed to be local. Exact post time is not the incident time, an earlier version time or proof of a first response anywhere. No full media/history inspection claimed."
+  },
+  {
+    "id": "dec12-milwaukee-susan-zhuang-native",
+    "title": "Milwaukee mosque-shooting response by susan zhuang",
+    "publisher": "Source-authenticated official or established political account",
+    "url": "https://x.com/susanzhuangnyc/status/2131522261568172264",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-11",
+    "note": "Complete relevant own original text was read; native article:published_time is 2026-12-11T22:51:23.000Z. The displayed X clock is not assumed to be local. Exact post time is not the incident time, an earlier version time or proof of a first response anywhere. No full media/history inspection claimed."
+  },
+  {
+    "id": "dec12-milwaukee-thomas-dinapoli-native",
+    "title": "Milwaukee mosque-shooting response by thomas dinapoli",
+    "publisher": "Source-authenticated official or established political account",
+    "url": "https://x.com/NYSComptroller/status/2131543334732562900",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-11",
+    "note": "Complete relevant own original text was read; native article:published_time is 2026-12-12T00:15:07.000Z. The displayed X clock is not assumed to be local. Exact post time is not the incident time, an earlier version time or proof of a first response anywhere. No full media/history inspection claimed."
+  },
+  {
+    "id": "dec12-milwaukee-zohran-kwame-mamdani-native",
+    "title": "Milwaukee mosque-shooting response by zohran kwame mamdani",
+    "publisher": "Source-authenticated official or established political account",
+    "url": "https://x.com/NYCMayor/status/2131509665754206311",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-11",
+    "note": "Complete relevant own original text was read; native article:published_time is 2026-12-11T22:01:20.000Z. The displayed X clock is not assumed to be local. Exact post time is not the incident time, an earlier version time or proof of a first response anywhere. No full media/history inspection claimed."
+  },
+  {
+    "id": "dec12-milwaukee-katie-wilson-native",
+    "title": "Milwaukee mosque-shooting response by katie wilson",
+    "publisher": "Source-authenticated official or established political account",
+    "url": "https://x.com/MayorofSeattle/status/2131793629760877047",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-12",
+    "note": "Complete relevant own original text was read; native article:published_time is 2026-12-12T16:49:42.000Z. The displayed X clock is not assumed to be local. Exact post time is not the incident time, an earlier version time or proof of a first response anywhere. No full media/history inspection claimed."
+  },
+  {
+    "id": "dec12-milwaukee-karen-bass-native",
+    "title": "Milwaukee mosque-shooting response by karen bass",
+    "publisher": "Source-authenticated official or established political account",
+    "url": "https://x.com/MayorOfLA/status/2131529955607798055",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-11",
+    "note": "Complete relevant own original text was read; native article:published_time is 2026-12-11T23:21:57.000Z. The displayed X clock is not assumed to be local. Exact post time is not the incident time, an earlier version time or proof of a first response anywhere. No full media/history inspection claimed."
+  },
+  {
+    "id": "dec12-milwaukee-brandon-johnson-native",
+    "title": "Milwaukee mosque-shooting response by brandon johnson",
+    "publisher": "Source-authenticated official or established political account",
+    "url": "https://x.com/ChicagosMayor/status/2131612361177887060",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-11",
+    "note": "Complete relevant own original text was read; native article:published_time is 2026-12-12T04:49:25.000Z. The displayed X clock is not assumed to be local. Exact post time is not the incident time, an earlier version time or proof of a first response anywhere. No full media/history inspection claimed."
+  },
+  {
+    "id": "dec12-milwaukee-maura-healey-native",
+    "title": "Milwaukee mosque-shooting response by maura healey",
+    "publisher": "Source-authenticated official or established political account",
+    "url": "https://x.com/MassGovernor/status/2131537611810337092",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-11",
+    "note": "Complete relevant own original text was read; native article:published_time is 2026-12-11T23:52:23.000Z. The displayed X clock is not assumed to be local. Exact post time is not the incident time, an earlier version time or proof of a first response anywhere. No full media/history inspection claimed."
+  },
+  {
+    "id": "dec12-milwaukee-ron-johnson-native",
+    "title": "Milwaukee mosque-shooting response by ron johnson",
+    "publisher": "Source-authenticated official or established political account",
+    "url": "https://x.com/SenRonJohnson/status/2131499817008542095",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-11",
+    "note": "Complete relevant own original text was read; native article:published_time is 2026-12-11T21:22:12.000Z. The displayed X clock is not assumed to be local. Exact post time is not the incident time, an earlier version time or proof of a first response anywhere. No full media/history inspection claimed."
+  },
+  {
+    "id": "dec12-milwaukee-tammy-baldwin-native",
+    "title": "Milwaukee mosque-shooting response by tammy baldwin",
+    "publisher": "Source-authenticated official or established political account",
+    "url": "https://x.com/SenatorBaldwin/status/2131494551273513365",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-11",
+    "note": "Complete relevant own original text was read; native article:published_time is 2026-12-11T21:01:16.000Z. The displayed X clock is not assumed to be local. Exact post time is not the incident time, an earlier version time or proof of a first response anywhere. No full media/history inspection claimed."
+  },
+  {
+    "id": "dec12-milwaukee-gwen-moore-native",
+    "title": "Milwaukee mosque-shooting response by gwen moore",
+    "publisher": "Source-authenticated official or established political account",
+    "url": "https://x.com/RepGwenMoore/status/2131486376503730612",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-11",
+    "note": "Complete relevant own original text was read; native article:published_time is 2026-12-11T20:28:47.000Z. The displayed X clock is not assumed to be local. Exact post time is not the incident time, an earlier version time or proof of a first response anywhere. No full media/history inspection claimed."
+  },
+  {
+    "id": "dec12-milwaukee-mark-pocan-native",
+    "title": "Milwaukee mosque-shooting response by mark pocan",
+    "publisher": "Source-authenticated official or established political account",
+    "url": "https://x.com/RepMarkPocan/status/2131513867154968788",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-11",
+    "note": "Complete relevant own original text was read; native article:published_time is 2026-12-11T22:18:02.000Z. The displayed X clock is not assumed to be local. Exact post time is not the incident time, an earlier version time or proof of a first response anywhere. No full media/history inspection claimed."
+  },
+  {
+    "id": "dec12-milwaukee-tony-evers-native",
+    "title": "Milwaukee mosque-shooting response by tony evers",
+    "publisher": "Source-authenticated official or established political account",
+    "url": "https://x.com/GovEvers/status/2131494379508445548",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-11",
+    "note": "Complete relevant own original text was read; native article:published_time is 2026-12-11T21:00:35.000Z. The displayed X clock is not assumed to be local. Exact post time is not the incident time, an earlier version time or proof of a first response anywhere. No full media/history inspection claimed."
+  },
+  {
+    "id": "dec12-milwaukee-bob-ferguson-native",
+    "title": "Milwaukee shooting response from bob ferguson",
+    "publisher": "Current official governor's source-linked account",
+    "url": "https://bsky.app/profile/governorferguson.bsky.social/post/3n4gfmc6oms26",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-11",
+    "note": "Actual full native own post read through the publicly linked official feed/thread. Exact createdAt is 2026-12-11T22:05:40.327Z. Not a whole-platform-history or definitive-first-response claim."
+  },
+  {
+    "id": "dec12-milwaukee-jb-pritzker-native",
+    "title": "Milwaukee shooting response from jb pritzker",
+    "publisher": "Current official governor's source-linked account",
+    "url": "https://bsky.app/profile/govpritzker.illinois.gov/post/3n4gdvn4dts2z",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-11",
+    "note": "Actual full native own post read through the publicly linked official feed/thread. Exact createdAt is 2026-12-11T21:35:06.292Z. Not a whole-platform-history or definitive-first-response claim."
+  },
+  {
+    "id": "dec12-meng-formal-milwaukee",
+    "title": "grace meng official Milwaukee shooting statement",
+    "publisher": "Office or official caucus publication with explicit author attribution",
+    "url": "https://capac.house.gov/press-release/capac-chair-meng-condemns-deadly-shooting-milwaukee-islamic-center",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-12",
+    "note": "Actual complete official source text read. Date explicitly established; exact original-publication instant unknown. Request/statement not equated to completed implementation."
+  },
+  {
+    "id": "dec12-moore-formal-milwaukee",
+    "title": "gwen moore official Milwaukee shooting statement",
+    "publisher": "Office or official caucus publication with explicit author attribution",
+    "url": "https://gwenmoore.house.gov/news/documentsingle.aspx?DocumentID=6009",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-11",
+    "note": "Actual complete official source text read. Date explicitly established; exact original-publication instant unknown. Request/statement not equated to completed implementation."
+  },
+  {
+    "id": "dec12-native-catherine-cortez-masto-8d334acc1d",
+    "title": "Expressed sympathy and affirmed safe worship — original",
+    "publisher": "Source-authenticated official or established political account for catherine cortez masto",
+    "url": "https://x.com/SenCortezMasto/status/2131524592657215950",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-11",
+    "note": "Actual complete relevant own text was read; source-specific access/media/history limitations remain in the audit. No other author, commenter or shared account is treated as this politician's wording. Native publication metadata is 2026-12-11T23:00:39.000Z; it is not an attack clock, speech time, earlier edited-version time or definitive first response anywhere."
+  },
+  {
+    "id": "dec12-native-laura-gillen-7ac4dcda49",
+    "title": "Offered prayers and condemned the Milwaukee shooting — original",
+    "publisher": "Source-authenticated official or established political account for laura gillen",
+    "url": "https://x.com/RepLauraGillen/status/2131512967921287551",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-11",
+    "note": "Actual complete relevant own text was read; source-specific access/media/history limitations remain in the audit. No other author, commenter or shared account is treated as this politician's wording. Native publication metadata is 2026-12-11T22:14:27.000Z; it is not an attack clock, speech time, earlier edited-version time or definitive first response anywhere."
+  },
+  {
+    "id": "dec12-native-mike-lawler-9587a564a0",
+    "title": "Mourned the Milwaukee attack — original",
+    "publisher": "Source-authenticated official or established political account for mike lawler",
+    "url": "https://x.com/RepMikeLawler/status/2131566245388451937",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-11",
+    "note": "Actual complete relevant own text was read; source-specific access/media/history limitations remain in the audit. No other author, commenter or shared account is treated as this politician's wording. Native publication metadata is 2026-12-12T01:46:10.000Z; it is not an attack clock, speech time, earlier edited-version time or definitive first response anywhere."
+  },
+  {
+    "id": "dec12-native-mikie-sherrill-b6db3540c1",
+    "title": "Condemned the shooting and supported Muslim communities — original",
+    "publisher": "Source-authenticated official or established political account for mikie sherrill",
+    "url": "https://x.com/GovSherrillNJ/status/2131541018260426924",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-11",
+    "note": "Actual complete relevant own text was read; source-specific access/media/history limitations remain in the audit. No other author, commenter or shared account is treated as this politician's wording. Native publication metadata is 2026-12-12T00:05:55.000Z; it is not an attack clock, speech time, earlier edited-version time or definitive first response anywhere."
+  },
+  {
+    "id": "dec12-native-ned-lamont-3911bce802",
+    "title": "Published sympathy and solidarity after the shooting — original",
+    "publisher": "Source-authenticated official or established political account for ned lamont",
+    "url": "https://x.com/GovNedLamont/status/2131844689879765486",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-12",
+    "note": "Actual complete relevant own text was read; source-specific access/media/history limitations remain in the audit. No other author, commenter or shared account is treated as this politician's wording. Native publication metadata is 2026-12-12T20:12:36.000Z; it is not an attack clock, speech time, earlier edited-version time or definitive first response anywhere."
+  },
+  {
+    "id": "dec12-bsky-april-mcclain-delaney-3n4gxxlwjkc2x",
+    "title": "Condemned the shooting and requested gun-safety action — original",
+    "publisher": "Actual authentic source-linked account repaprildelaney.bsky.social",
+    "url": "https://bsky.app/profile/repaprildelaney.bsky.social/post/3n4gxxlwjkc2x",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-11",
+    "note": "Actual complete native own root and same-author continuation read. Exact createdAt is 2026-12-12T03:34:06.995Z. A same-author continuation/crosspost is not a new physical appearance. Attached media and complete platform history are not implicitly inspected."
+  },
+  {
+    "id": "dec12-native-april-mcclain-delaney-0e6dc29b5b",
+    "title": "Delaney's same Milwaukee message — X crosspost",
+    "publisher": "Source-authenticated official or established political account for april mcclain delaney",
+    "url": "https://x.com/RepAprilDelaney/status/2131594641048789440",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-11",
+    "note": "Actual complete relevant own text was read; source-specific access/media/history limitations remain in the audit. No other author, commenter or shared account is treated as this politician's wording. Native publication metadata is 2026-12-12T03:39:00.000Z; it is not an attack clock, speech time, earlier edited-version time or definitive first response anywhere."
+  },
+  {
+    "id": "dec12-bsky-becca-balint-3n4iacnvy422z",
+    "title": "Expressed sympathy in personally authored case commentary — original",
+    "publisher": "Actual authentic source-linked account balint.house.gov",
+    "url": "https://bsky.app/profile/balint.house.gov/post/3n4iacnvy422z",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-12",
+    "note": "Actual complete native own root and same-author continuation read. Exact createdAt is 2026-12-12T15:36:07.845Z. A same-author continuation/crosspost is not a new physical appearance. Attached media and complete platform history are not implicitly inspected."
+  },
+  {
+    "id": "dec12-anadolu-friday-milwaukee-quoted-reactions",
+    "title": "Specifically attributed Friday Milwaukee responses",
+    "publisher": "Middle East Monitor · attributed Anadolu reporting",
+    "url": "https://www.middleeastmonitor.com/20261212-us-lawmakers-condemn-milwaukee-mosque-shooting-denounce-anti-muslim-hate/",
+    "type": "reporting",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-12",
+    "note": "Complete actual original syndication text read. Its opening expressly places the individually quoted public reactions on Friday; it names Markey, Gloria and Ansari and quotes their personal posts. The original Anadolu URL was located but timed out. Native originals not retrieved for Markey/Ansari; these remain reported/indirect, not primary-verified or immediate/24-hour claims. Other named officials outside the finite cohort remain discovery backlog, not automatic profiles."
+  },
+  {
+    "id": "dec12-native-todd-gloria-014915ad15",
+    "title": "Condemned the Milwaukee attack — original",
+    "publisher": "Source-authenticated official or established political account for todd gloria",
+    "url": "https://x.com/MayorToddGloria/status/2131534515655065744",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-11",
+    "note": "Actual complete relevant own text was read; source-specific access/media/history limitations remain in the audit. No other author, commenter or shared account is treated as this politician's wording. Native publication metadata is 2026-12-11T23:40:05.000Z; it is not an attack clock, speech time, earlier edited-version time or definitive first response anywhere."
+  },
+  {
+    "id": "dec12-native-tammy-baldwin-e6013f86e8",
+    "title": "Added a separate next-day reflection — original",
+    "publisher": "Source-authenticated official or established political account for tammy baldwin",
+    "url": "https://x.com/SenatorBaldwin/status/2131827681322762565",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-12",
+    "note": "Actual complete relevant own text was read; source-specific access/media/history limitations remain in the audit. No other author, commenter or shared account is treated as this politician's wording. Native publication metadata is 2026-12-12T19:05:01.000Z; it is not an attack clock, speech time, earlier edited-version time or definitive first response anywhere."
+  },
+  {
+    "id": "dec12-spectrum-friday-milwaukee-followups",
+    "title": "Specific later Friday statements and press remarks",
+    "publisher": "Spectrum News 1 · contemporaneous Milwaukee/AP reporting",
+    "url": "https://spectrumnews1.com/wi/milwaukee/news/2026/12/11/milwaukee-islamic-center-shooting-victims",
+    "type": "reporting",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-12-11",
+    "note": "Actual complete relevant reporting read, including its explicitly later-Friday-night Crowley statement and Evers's longer statement. Neither article/broadcast clocks nor unrelated White House briefing is a politician's personal response timestamp. No graphic/minor/private-contact content retained."
   }
 ]

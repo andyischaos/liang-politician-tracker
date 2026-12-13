@@ -171,6 +171,7 @@ describe("partial public update checkpoint", () => {
       "ap-dec5",
       "gothamist-rally",
       "update-dec8-schumer-bluesky-thread",
+      "dec12-native-chuck-schumer-91c659cbe1",
     ]);
     expect(schumer.occurredAt).toBeUndefined();
     expect(schumer.dateNote).toContain("predates Liang's death");
@@ -227,12 +228,12 @@ describe("partial public update checkpoint", () => {
     expect(batch.responsePersonIds).not.toContain("tammy-duckworth");
     expect(dataset.meta.researchAsOf).toBe("2026-12-07");
     expect(summarize(dataset)).toMatchObject({
-      people: 126,
-      documented: 121,
-      events: 250,
-      researchIncomplete: 5,
+      people: 159,
+      documented: 137,
+      events: 275,
+      researchIncomplete: 21,
     });
-    expect(dataset.people).toHaveLength(139);
+    expect(dataset.people).toHaveLength(172);
   });
 });
 
@@ -282,12 +283,12 @@ describe("completed finite public update review", () => {
     expect(new Set(dataset.sources.map((source) => source.url)).size).toBe(
       dataset.sources.length,
     );
-    expect(dataset.people).toHaveLength(139);
+    expect(dataset.people).toHaveLength(172);
     expect(summarize(dataset)).toMatchObject({
-      people: 126,
-      documented: 121,
-      events: 250,
-      researchIncomplete: 5,
+      people: 159,
+      documented: 137,
+      events: 275,
+      researchIncomplete: 21,
     });
   });
 
@@ -552,7 +553,7 @@ describe("completed finite public update review", () => {
     expect(latestSearch("tammy-duckworth", historicalReviews)!.outcome).toBe(
       "research-incomplete",
     );
-    expect(latestSearch("ted-lieu", dataset.reviews)!.notes).toContain(
+    expect(latestSearch("ted-lieu", historicalReviews)!.notes).toContain(
       "separate public overlay",
     );
     expect(eventsFor("ted-lieu", dataset.events)).toEqual([]);

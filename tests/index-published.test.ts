@@ -10,6 +10,11 @@ const sourceUrl = "https://example.org/test-only-admitted-response";
 const person = dataset.people.find((person) => person.id === "ted-lieu")!;
 const data = {
   ...dataset,
+  reviews: dataset.reviews.map((review) =>
+    review.personId === person.id
+      ? { ...review, checkedUrls: [...review.checkedUrls, sourceUrl] }
+      : review,
+  ),
   indexEvidence: {
     ...dataset.indexEvidence!,
     publishedResponseRefs: [
@@ -21,7 +26,9 @@ const data = {
       },
     ],
     contentReviews: [
-      ...dataset.indexEvidence!.contentReviews,
+      ...dataset.indexEvidence!.contentReviews.filter(
+        (review) => !review.eventId.startsWith("community-"),
+      ),
       {
         eventId: `community-${recordId}`,
         supportsJusticeOrAccountability: true,

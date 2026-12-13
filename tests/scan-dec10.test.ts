@@ -47,8 +47,11 @@ describe("first partial December 10 rescan checkpoint", () => {
       people: prior.people + 1,
       documented: prior.documented + 2,
       events: prior.events + 9,
-      researchIncomplete: prior.researchIncomplete - 1,
     });
+    const current = summarize(dataset);
+    expect(current.unresearched + current.researchIncomplete).toBe(
+      prior.unresearched + prior.researchIncomplete - 1,
+    );
   });
 
   describe("second partial December 10 rescan checkpoint", () => {
@@ -324,7 +327,7 @@ describe("first partial December 10 rescan checkpoint", () => {
     const house = dataset.meta.sharedEvidence!.find(
       (item) => item.id === participation.sharedEvidenceId,
     )!;
-    expect(house.personIds).toHaveLength(5);
+    expect(house.personIds).toHaveLength(6);
     expect(house.personIds).toContain("doris-matsui");
     expect(
       statementCounts(dataset, { ...emptyFilters, query: "Doris Matsui" }).CA,

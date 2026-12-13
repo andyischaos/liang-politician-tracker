@@ -2,7 +2,11 @@ import { expect, test, devices, type Page } from "@playwright/test";
 import AxeBuilder from "@axe-core/playwright";
 import { mkdir } from "node:fs/promises";
 import { readFileSync } from "node:fs";
-import { eventSchema, personSchema } from "../src/lib/schema";
+import {
+  eventSchema,
+  indexEvidenceSchema,
+  personSchema,
+} from "../src/lib/schema";
 import {
   emptyFilters,
   filterPeople,
@@ -27,13 +31,19 @@ const starterEvents = eventSchema.array().parse(
     return rows;
   }),
 );
-const starterCount = starterPeople.filter((person) =>
-  isInPublicDirectory(person, { events: starterEvents }),
-).length;
-const starterOrdered = filterPeople(starterPeople, emptyFilters, {
+const starterContext = {
   events: starterEvents,
   reviews: [],
-});
+  indexEvidence: indexEvidenceSchema.parse(readData("index-evidence.json")),
+};
+const starterCount = starterPeople.filter((person) =>
+  isInPublicDirectory(person, starterContext),
+).length;
+const starterOrdered = filterPeople(
+  starterPeople,
+  emptyFilters,
+  starterContext,
+);
 const starterNYStatements = starterOrdered.filter(
   (person) =>
     person.offices.some((office) => office.region === "NY") &&
@@ -46,7 +56,7 @@ const starterNYStatements = starterOrdered.filter(
 ).length;
 const starterUnrecorded = starterPeople.filter(
   (person) =>
-    isInPublicDirectory(person, { events: starterEvents }) &&
+    isInPublicDirectory(person, starterContext) &&
     !hasDocumentedResponse(person.id, { events: starterEvents }),
 );
 async function twoCardGeometry(page: Page) {
@@ -290,8 +300,11 @@ test("map zoom, keyboard state alternative, reset, filters and deep-linked sourc
   await page
     .getByLabel("Choose a state or jurisdiction", { exact: true })
     .selectOption("HI");
-  await expect(page.locator(".politician-row")).toHaveCount(1);
-  await expect(page.locator(".politician-row")).toContainText("Mazie Hirono");
+  await expect(page.locator(".politician-row")).toHaveCount(2);
+  await expect(page.locator(".politician-row")).toContainText([
+    "Jill Tokuda",
+    "Mazie Hirono",
+  ]);
   await page
     .getByRole("button", { name: "Reset map and state selection" })
     .click();

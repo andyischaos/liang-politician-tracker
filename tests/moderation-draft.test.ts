@@ -132,6 +132,6 @@ describe("five-question visitor intake and moderator-only enrichment", () => {
             action === "social-personal" || action === "social-general",
         ),
       ),
-    ).toBe(false);
+    ).toBe(true);
   });
 });

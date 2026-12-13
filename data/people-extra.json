@@ -2424,5 +2424,848 @@
     ],
     "inclusion": "Incoming elected legislator expressly named as an attendee at the completed December 12 Boston Liang memorial.",
     "website": "https://www.ravisimon.com/"
+  },
+  {
+    "id": "claudia-tenney",
+    "name": "Claudia Tenney",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet separately verified by this project",
+      "sourceIds": [],
+      "note": "Biographical ancestry evidence has not been separately verified for this profile."
+    },
+    "offices": [
+      {
+        "title": "U.S. Representative · NY-24",
+        "region": "NY",
+        "level": "federal",
+        "status": "current",
+        "asOf": "2026-12-13",
+        "sourceIds": [
+          "house-2026"
+        ],
+        "note": "The House Clerk's current member roster lists Claudia Tenney, bioguide T000478, for NY24."
+      }
+    ],
+    "inclusion": "Public official included in the sourced Jacky Jie Cai Liang response record.",
+    "website": "https://tenney.house.gov"
+  },
+  {
+    "id": "pat-ryan",
+    "name": "Pat Ryan",
+    "aliases": [
+      "Patrick Ryan"
+    ],
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet separately verified by this project",
+      "sourceIds": [],
+      "note": "Biographical ancestry evidence has not been separately verified for this profile."
+    },
+    "offices": [
+      {
+        "title": "U.S. Representative · NY-18",
+        "region": "NY",
+        "level": "federal",
+        "status": "current",
+        "asOf": "2026-12-13",
+        "sourceIds": [
+          "house-2026"
+        ],
+        "note": "The House Clerk's current member roster lists Patrick Ryan, bioguide R000579, for NY18."
+      }
+    ],
+    "inclusion": "Public official included in the sourced Jacky Jie Cai Liang response record.",
+    "website": "https://patryan.house.gov"
+  },
+  {
+    "id": "tom-suozzi",
+    "name": "Tom Suozzi",
+    "aliases": [
+      "Thomas R. Suozzi"
+    ],
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet separately verified by this project",
+      "sourceIds": [],
+      "note": "Biographical ancestry evidence has not been separately verified for this profile."
+    },
+    "offices": [
+      {
+        "title": "U.S. Representative · NY-03",
+        "region": "NY",
+        "level": "federal",
+        "status": "current",
+        "asOf": "2026-12-13",
+        "sourceIds": [
+          "house-2026"
+        ],
+        "note": "The House Clerk's current member roster lists Thomas R. Suozzi, bioguide S001201, for NY03."
+      }
+    ],
+    "inclusion": "Public official included in the sourced Jacky Jie Cai Liang response record.",
+    "website": "https://suozzi.house.gov"
+  },
+  {
+    "id": "laura-gillen",
+    "name": "Laura Gillen",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet separately verified by this project",
+      "sourceIds": [],
+      "note": "Biographical ancestry evidence has not been separately verified for this profile."
+    },
+    "offices": [
+      {
+        "title": "U.S. Representative · NY-04",
+        "region": "NY",
+        "level": "federal",
+        "status": "current",
+        "asOf": "2026-12-13",
+        "sourceIds": [
+          "house-2026"
+        ],
+        "note": "The House Clerk's current member roster lists Laura Gillen, bioguide G000602, for NY04."
+      }
+    ],
+    "inclusion": "Public official included in the sourced Jacky Jie Cai Liang response record.",
+    "website": "https://gillen.house.gov"
+  },
+  {
+    "id": "mike-lawler",
+    "name": "Mike Lawler",
+    "aliases": [
+      "Michael Lawler"
+    ],
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet separately verified by this project",
+      "sourceIds": [],
+      "note": "Biographical ancestry evidence has not been separately verified for this profile."
+    },
+    "offices": [
+      {
+        "title": "U.S. Representative · NY-17",
+        "region": "NY",
+        "level": "federal",
+        "status": "current",
+        "asOf": "2026-12-13",
+        "sourceIds": [
+          "house-2026"
+        ],
+        "note": "The House Clerk's current member roster lists Michael Lawler, bioguide L000599, for NY17."
+      }
+    ],
+    "inclusion": "Public official included in the sourced Jacky Jie Cai Liang response record.",
+    "website": "https://lawler.house.gov"
+  },
+  {
+    "id": "william-timmons",
+    "name": "William Timmons",
+    "aliases": [
+      "William R. Timmons IV"
+    ],
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet separately verified by this project",
+      "sourceIds": [],
+      "note": "Biographical ancestry evidence has not been separately verified for this profile."
+    },
+    "offices": [
+      {
+        "title": "U.S. Representative · SC-04",
+        "region": "SC",
+        "level": "federal",
+        "status": "current",
+        "asOf": "2026-12-13",
+        "sourceIds": [
+          "house-2026"
+        ],
+        "note": "The House Clerk's current member roster lists William R. Timmons IV, bioguide T000480, for SC04."
+      }
+    ],
+    "inclusion": "Public official included in the sourced Jacky Jie Cai Liang response record.",
+    "website": "https://timmons.house.gov"
+  },
+  {
+    "id": "becca-balint",
+    "name": "Becca Balint",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet separately verified by this project",
+      "sourceIds": [],
+      "note": "Biographical ancestry evidence has not been separately verified for this profile."
+    },
+    "offices": [
+      {
+        "title": "U.S. Representative · Vermont (at-large)",
+        "region": "VT",
+        "level": "federal",
+        "status": "current",
+        "asOf": "2026-12-13",
+        "sourceIds": [
+          "house-2026"
+        ],
+        "note": "The House Clerk's current member roster lists Becca Balint, bioguide B001318, for VT00, with district 'At Large'."
+      }
+    ],
+    "inclusion": "Public official included in the sourced Jacky Jie Cai Liang response record.",
+    "website": "https://balint.house.gov"
+  },
+  {
+    "id": "catherine-cortez-masto",
+    "name": "Catherine Cortez Masto",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet separately verified by this project",
+      "sourceIds": [],
+      "note": "Biographical ancestry evidence has not been separately verified for this profile."
+    },
+    "offices": [
+      {
+        "title": "U.S. Senator · Nevada",
+        "region": "NV",
+        "level": "federal",
+        "status": "current",
+        "asOf": "2026-12-13",
+        "sourceIds": [
+          "senate-2026"
+        ],
+        "note": "The current Senate directory lists Catherine Cortez Masto, bioguide C001113, with state NV."
+      }
+    ],
+    "inclusion": "Public official included in the sourced Jacky Jie Cai Liang response record.",
+    "website": "https://www.cortezmasto.senate.gov"
+  },
+  {
+    "id": "jonathan-jackson",
+    "name": "Jonathan Jackson",
+    "aliases": [
+      "Jonathan L. Jackson"
+    ],
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet separately verified by this project",
+      "sourceIds": [],
+      "note": "Biographical ancestry evidence has not been separately verified for this profile."
+    },
+    "offices": [
+      {
+        "title": "U.S. Representative · IL-01",
+        "region": "IL",
+        "level": "federal",
+        "status": "current",
+        "asOf": "2026-12-13",
+        "sourceIds": [
+          "house-2026"
+        ],
+        "note": "The House Clerk's current member roster lists Jonathan L. Jackson, bioguide J000309, for IL01."
+      }
+    ],
+    "inclusion": "Public official included in the sourced Jacky Jie Cai Liang response record.",
+    "website": "https://jonathanjackson.house.gov"
+  },
+  {
+    "id": "jill-tokuda",
+    "name": "Jill Tokuda",
+    "aliases": [
+      "Jill N. Tokuda"
+    ],
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet separately verified by this project",
+      "sourceIds": [],
+      "note": "Biographical ancestry evidence has not been separately verified for this profile."
+    },
+    "offices": [
+      {
+        "title": "U.S. Representative · HI-02",
+        "region": "HI",
+        "level": "federal",
+        "status": "current",
+        "asOf": "2026-12-13",
+        "sourceIds": [
+          "house-2026"
+        ],
+        "note": "The House Clerk's current member roster lists Jill N. Tokuda, bioguide T000487, for HI02."
+      }
+    ],
+    "inclusion": "Public official included in the sourced Jacky Jie Cai Liang response record.",
+    "website": "https://tokuda.house.gov"
+  },
+  {
+    "id": "april-mcclain-delaney",
+    "name": "April McClain Delaney",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet separately verified by this project",
+      "sourceIds": [],
+      "note": "Biographical ancestry evidence has not been separately verified for this profile."
+    },
+    "offices": [
+      {
+        "title": "U.S. Representative · MD-06",
+        "region": "MD",
+        "level": "federal",
+        "status": "current",
+        "asOf": "2026-12-13",
+        "sourceIds": [
+          "house-2026"
+        ],
+        "note": "The House Clerk's current member roster lists April McClain Delaney, bioguide M001232, for MD06."
+      }
+    ],
+    "inclusion": "Public official included in the sourced Jacky Jie Cai Liang response record.",
+    "website": "https://mcclaindelaney.house.gov"
+  },
+  {
+    "id": "mikie-sherrill",
+    "name": "Mikie Sherrill",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet separately verified by this project",
+      "sourceIds": [],
+      "note": "Biographical ancestry evidence has not been separately verified for this profile."
+    },
+    "offices": [
+      {
+        "title": "Governor of New Jersey",
+        "region": "NJ",
+        "level": "state",
+        "status": "current",
+        "asOf": "2026-12-13",
+        "sourceIds": [
+          "dec12-mikie-sherrill-current-official-role"
+        ],
+        "note": "New Jersey's current governor homepage names Mikie Sherrill under 'About the Governor' and carries current official gubernatorial actions in her name."
+      }
+    ],
+    "inclusion": "Public official included in the sourced Jacky Jie Cai Liang response record.",
+    "website": "https://www.nj.gov/governor/"
+  },
+  {
+    "id": "ned-lamont",
+    "name": "Ned Lamont",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet separately verified by this project",
+      "sourceIds": [],
+      "note": "Biographical ancestry evidence has not been separately verified for this profile."
+    },
+    "offices": [
+      {
+        "title": "Governor of Connecticut",
+        "region": "CT",
+        "level": "state",
+        "status": "current",
+        "asOf": "2026-12-13",
+        "sourceIds": [
+          "dec12-ned-lamont-current-official-role"
+        ],
+        "note": "Connecticut's current governor page identifies the Office of Governor Ned Lamont and the 89th Governor of Connecticut."
+      }
+    ],
+    "inclusion": "Public official included in the sourced Jacky Jie Cai Liang response record.",
+    "website": "https://portal.ct.gov/governor"
+  },
+  {
+    "id": "thomas-koch",
+    "name": "Thomas P. Koch",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet separately verified by this project",
+      "sourceIds": [],
+      "note": "Biographical ancestry evidence has not been separately verified for this profile."
+    },
+    "offices": [
+      {
+        "title": "Mayor of Quincy",
+        "region": "MA",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-13",
+        "sourceIds": [
+          "dec12-thomas-koch-verified-current-role"
+        ],
+        "note": "Quincy's current Mayor's Office page lists Thomas P. Koch with the title 'Mayor; City of Quincy' and a Quincy, MA office address."
+      }
+    ],
+    "inclusion": "Public official named in sourced reporting on a Jacky Jie Cai Liang memorial observance.",
+    "website": "https://www.quincyma.gov/government/elected_officials/mayor_s_office/index.php"
+  },
+  {
+    "id": "marian-ryan",
+    "name": "Marian Ryan",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet separately verified by this project",
+      "sourceIds": [],
+      "note": "Biographical ancestry evidence has not been separately verified for this profile."
+    },
+    "offices": [
+      {
+        "title": "Middlesex District Attorney",
+        "region": "MA",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-13",
+        "sourceIds": [
+          "dec12-marian-ryan-verified-current-role"
+        ],
+        "note": "The current Middlesex District Attorney's Office biography identifies 'Middlesex District Attorney Marian Ryan' and lists its Woburn, MA office."
+      }
+    ],
+    "inclusion": "Public official named in sourced reporting on a Jacky Jie Cai Liang memorial observance.",
+    "website": "https://www.middlesexda.com/1217/Meet-the-District-Attorney"
+  },
+  {
+    "id": "brooke-jenkins",
+    "name": "Brooke Jenkins",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet separately verified by this project",
+      "sourceIds": [],
+      "note": "Biographical ancestry evidence has not been separately verified for this profile."
+    },
+    "offices": [
+      {
+        "title": "District Attorney of San Francisco",
+        "region": "CA",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-13",
+        "sourceIds": [
+          "dec12-brooke-jenkins-verified-current-role"
+        ],
+        "note": "The City and County of San Francisco's current official profile names Brooke Jenkins and supplies the English role field 'District Attorney'."
+      }
+    ],
+    "inclusion": "Public official named in sourced reporting on a Jacky Jie Cai Liang memorial observance.",
+    "website": "https://www.sf.gov/fil/profile--brooke-jenkins"
+  },
+  {
+    "id": "katie-wilson",
+    "name": "Katie B. Wilson",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet separately verified by this project",
+      "sourceIds": [],
+      "note": "Biographical ancestry evidence has not been separately verified for this profile."
+    },
+    "offices": [
+      {
+        "title": "Mayor of Seattle",
+        "region": "WA",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-13",
+        "sourceIds": [
+          "dec12-comparison-katie-wilson-official-role"
+        ],
+        "note": "Seattle's current mayor page is signed 'Mayor Katie B. Wilson' and states, 'I'm delighted to serve as your mayor'."
+      }
+    ],
+    "inclusion": "Public official included in the separate Milwaukee comparison cohort.",
+    "website": "https://www.seattle.gov/mayor"
+  },
+  {
+    "id": "cavalier-johnson",
+    "name": "Cavalier Johnson",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet separately verified by this project",
+      "sourceIds": [],
+      "note": "Biographical ancestry evidence has not been separately verified for this profile."
+    },
+    "offices": [
+      {
+        "title": "Mayor of Milwaukee",
+        "region": "WI",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-13",
+        "sourceIds": [
+          "dec12-comparison-cavalier-johnson-official-role"
+        ],
+        "note": "Milwaukee's current Office of the Mayor page identifies Mayor Cavalier Johnson and lists its Milwaukee, WI office address."
+      }
+    ],
+    "inclusion": "Public official included in the separate Milwaukee comparison cohort.",
+    "website": "https://city.milwaukee.gov/mayor"
+  },
+  {
+    "id": "karen-bass",
+    "name": "Karen Bass",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet separately verified by this project",
+      "sourceIds": [],
+      "note": "Biographical ancestry evidence has not been separately verified for this profile."
+    },
+    "offices": [
+      {
+        "title": "Mayor of Los Angeles",
+        "region": "CA",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-13",
+        "sourceIds": [
+          "dec12-comparison-karen-bass-official-role"
+        ],
+        "note": "The current City of Los Angeles mayor homepage names Karen Bass as Mayor and contains her message to the people of Los Angeles."
+      }
+    ],
+    "inclusion": "Public official included in the separate Milwaukee comparison cohort.",
+    "website": "https://mayor.lacity.gov/"
+  },
+  {
+    "id": "brandon-johnson",
+    "name": "Brandon Johnson",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet separately verified by this project",
+      "sourceIds": [],
+      "note": "Biographical ancestry evidence has not been separately verified for this profile."
+    },
+    "offices": [
+      {
+        "title": "Mayor of Chicago",
+        "region": "IL",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-13",
+        "sourceIds": [
+          "dec12-comparison-brandon-johnson-official-role"
+        ],
+        "note": "Chicago's current Office of the Mayor page identifies Mayor Brandon Johnson and describes his administration since taking office."
+      }
+    ],
+    "inclusion": "Public official included in the separate Milwaukee comparison cohort.",
+    "website": "https://www.chicago.gov/city/en/depts/mayor.html"
+  },
+  {
+    "id": "cherelle-parker",
+    "name": "Cherelle L. Parker",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet separately verified by this project",
+      "sourceIds": [],
+      "note": "Biographical ancestry evidence has not been separately verified for this profile."
+    },
+    "offices": [
+      {
+        "title": "Mayor of Philadelphia",
+        "region": "PA",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-13",
+        "sourceIds": [
+          "dec12-comparison-cherelle-parker-official-role"
+        ],
+        "note": "Philadelphia's current mayor biography identifies Mayor Cherelle L. Parker and her mayoral administration."
+      }
+    ],
+    "inclusion": "Public official included in the separate Milwaukee comparison cohort.",
+    "website": "https://www.phila.gov/departments/mayor/"
+  },
+  {
+    "id": "muriel-bowser",
+    "name": "Muriel Bowser",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet separately verified by this project",
+      "sourceIds": [],
+      "note": "Biographical ancestry evidence has not been separately verified for this profile."
+    },
+    "offices": [
+      {
+        "title": "Mayor of Washington, DC",
+        "region": "DC",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-13",
+        "sourceIds": [
+          "dec12-comparison-muriel-bowser-official-role"
+        ],
+        "note": "The current Executive Office of the Mayor biography lists Muriel Bowser's position as Mayor and identifies Washington, DC as her jurisdiction."
+      }
+    ],
+    "inclusion": "Public official included in the separate Milwaukee comparison cohort.",
+    "website": "https://mayor.dc.gov/"
+  },
+  {
+    "id": "brandon-scott",
+    "name": "Brandon M. Scott",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet separately verified by this project",
+      "sourceIds": [],
+      "note": "Biographical ancestry evidence has not been separately verified for this profile."
+    },
+    "offices": [
+      {
+        "title": "Mayor of Baltimore",
+        "region": "MD",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-13",
+        "sourceIds": [
+          "dec12-comparison-brandon-scott-official-role"
+        ],
+        "note": "Baltimore's current official mayor page identifies Brandon M. Scott as the 52nd Mayor of Baltimore and lists a Baltimore, MD office."
+      }
+    ],
+    "inclusion": "Public official included in the separate Milwaukee comparison cohort.",
+    "website": "https://www.baltimorecity.gov/mayor"
+  },
+  {
+    "id": "eric-johnson",
+    "name": "Eric Johnson",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet separately verified by this project",
+      "sourceIds": [],
+      "note": "Biographical ancestry evidence has not been separately verified for this profile."
+    },
+    "offices": [
+      {
+        "title": "Mayor of Dallas",
+        "region": "TX",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-13",
+        "sourceIds": [
+          "dec12-comparison-eric-johnson-official-role"
+        ],
+        "note": "Dallas's current City Mayor page names Eric L. Johnson as the 60th Mayor of Dallas, Texas."
+      }
+    ],
+    "inclusion": "Public official included in the separate Milwaukee comparison cohort.",
+    "website": "https://dallascityhall.com/government/citymayor/Pages/default.aspx"
+  },
+  {
+    "id": "mary-sheffield",
+    "name": "Mary Sheffield",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet separately verified by this project",
+      "sourceIds": [],
+      "note": "Biographical ancestry evidence has not been separately verified for this profile."
+    },
+    "offices": [
+      {
+        "title": "Mayor of Detroit",
+        "region": "MI",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-13",
+        "sourceIds": [
+          "dec12-comparison-mary-sheffield-official-role"
+        ],
+        "note": "Detroit's current Mayor's Office page identifies Mayor Mary Sheffield and Detroit's 76th Mayor, with her administration's current initiatives."
+      }
+    ],
+    "inclusion": "Public official included in the separate Milwaukee comparison cohort.",
+    "website": "https://detroitmi.gov/government/mayors-office"
+  },
+  {
+    "id": "todd-gloria",
+    "name": "Todd Gloria",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet separately verified by this project",
+      "sourceIds": [],
+      "note": "Biographical ancestry evidence has not been separately verified for this profile."
+    },
+    "offices": [
+      {
+        "title": "Mayor of San Diego",
+        "region": "CA",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-13",
+        "sourceIds": [
+          "dec12-comparison-todd-gloria-official-role"
+        ],
+        "note": "The current City of San Diego mayor page identifies 'San Diego Mayor Todd Gloria' and lists a San Diego, CA office."
+      }
+    ],
+    "inclusion": "Public official included in the separate Milwaukee comparison cohort.",
+    "website": "https://www.sandiego.gov/mayor"
+  },
+  {
+    "id": "tony-evers",
+    "name": "Tony Evers",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet separately verified by this project",
+      "sourceIds": [],
+      "note": "Biographical ancestry evidence has not been separately verified for this profile."
+    },
+    "offices": [
+      {
+        "title": "Governor of Wisconsin",
+        "region": "WI",
+        "level": "state",
+        "status": "current",
+        "asOf": "2026-12-13",
+        "sourceIds": [
+          "dec12-comparison-tony-evers-official-role"
+        ],
+        "note": "The current Wisconsin governor website and its linked official biography identify Governor Tony Evers and his administration."
+      }
+    ],
+    "inclusion": "Public official included in the separate Milwaukee comparison cohort.",
+    "website": "https://evers.wi.gov/Pages/Home.aspx"
+  },
+  {
+    "id": "david-crowley",
+    "name": "David Crowley",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet separately verified by this project",
+      "sourceIds": [],
+      "note": "Biographical ancestry evidence has not been separately verified for this profile."
+    },
+    "offices": [
+      {
+        "title": "Milwaukee County Executive",
+        "region": "WI",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-13",
+        "sourceIds": [
+          "dec12-comparison-david-crowley-official-role"
+        ],
+        "note": "Milwaukee County's current County Executive page identifies David Crowley and states that County Executive Crowley was reelected to a second term in 2024. No governor or governor-elect role is projected."
+      }
+    ],
+    "inclusion": "Public official included in the separate Milwaukee comparison cohort.",
+    "website": "https://county.milwaukee.gov/EN/County-Executive"
+  },
+  {
+    "id": "jb-pritzker",
+    "name": "JB Pritzker",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet separately verified by this project",
+      "sourceIds": [],
+      "note": "Biographical ancestry evidence has not been separately verified for this profile."
+    },
+    "offices": [
+      {
+        "title": "Governor of Illinois",
+        "region": "IL",
+        "level": "state",
+        "status": "current",
+        "asOf": "2026-12-13",
+        "sourceIds": [
+          "dec12-comparison-jb-pritzker-official-role"
+        ],
+        "note": "Illinois's current Office of the Governor homepage names Governor JB Pritzker and describes his service as governor of Illinois."
+      }
+    ],
+    "inclusion": "Public official included in the separate Milwaukee comparison cohort.",
+    "website": "https://gov.illinois.gov/"
+  },
+  {
+    "id": "tammy-baldwin",
+    "name": "Tammy Baldwin",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet separately verified by this project",
+      "sourceIds": [],
+      "note": "Biographical ancestry evidence has not been separately verified for this profile."
+    },
+    "offices": [
+      {
+        "title": "U.S. Senator · Wisconsin",
+        "region": "WI",
+        "level": "federal",
+        "status": "current",
+        "asOf": "2026-12-13",
+        "sourceIds": [
+          "senate-2026"
+        ],
+        "note": "The current Senate directory lists Tammy Baldwin, bioguide B001230, with state WI."
+      }
+    ],
+    "inclusion": "Public official included in the separate Milwaukee comparison cohort.",
+    "website": "https://www.baldwin.senate.gov/"
+  },
+  {
+    "id": "ron-johnson",
+    "name": "Ron Johnson",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet separately verified by this project",
+      "sourceIds": [],
+      "note": "Biographical ancestry evidence has not been separately verified for this profile."
+    },
+    "offices": [
+      {
+        "title": "U.S. Senator · Wisconsin",
+        "region": "WI",
+        "level": "federal",
+        "status": "current",
+        "asOf": "2026-12-13",
+        "sourceIds": [
+          "senate-2026"
+        ],
+        "note": "The current Senate directory lists Ron Johnson, bioguide J000293, with state WI."
+      }
+    ],
+    "inclusion": "Public official included in the separate Milwaukee comparison cohort.",
+    "website": "https://www.ronjohnson.senate.gov/"
+  },
+  {
+    "id": "gwen-moore",
+    "name": "Gwen Moore",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet separately verified by this project",
+      "sourceIds": [],
+      "note": "Biographical ancestry evidence has not been separately verified for this profile."
+    },
+    "offices": [
+      {
+        "title": "U.S. Representative · WI-04",
+        "region": "WI",
+        "level": "federal",
+        "status": "current",
+        "asOf": "2026-12-13",
+        "sourceIds": [
+          "house-2026"
+        ],
+        "note": "The House Clerk's current member roster lists Gwen Moore, bioguide M001160, for WI04."
+      }
+    ],
+    "inclusion": "Public official included in the separate Milwaukee comparison cohort.",
+    "website": "https://gwenmoore.house.gov/"
+  },
+  {
+    "id": "mark-pocan",
+    "name": "Mark Pocan",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet separately verified by this project",
+      "sourceIds": [],
+      "note": "Biographical ancestry evidence has not been separately verified for this profile."
+    },
+    "offices": [
+      {
+        "title": "U.S. Representative · WI-02",
+        "region": "WI",
+        "level": "federal",
+        "status": "current",
+        "asOf": "2026-12-13",
+        "sourceIds": [
+          "house-2026"
+        ],
+        "note": "The House Clerk's current member roster lists Mark Pocan, bioguide P000607, for WI02."
+      }
+    ],
+    "inclusion": "Public official included in the separate Milwaukee comparison cohort.",
+    "website": "https://pocan.house.gov/"
   }
 ]

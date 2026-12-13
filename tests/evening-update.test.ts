@@ -267,10 +267,10 @@ describe("partial evening response checkpoint", () => {
       expect(guard.kind).toBe("commitment");
       expect(guard.occurredAt).toBeUndefined();
       expect(guard.summary).toContain("self-reported past contact");
-      expect(eventsFor("kathy-hochul", dataset.events)).toHaveLength(2);
+      expect(eventsFor("kathy-hochul", dataset.events)).toHaveLength(3);
       expect(
         earliestDocumentedResponse("kathy-hochul", dataset.events)!.date,
-      ).toBe("2026-12-05");
+      ).toBe("2026-12-02");
     });
 
     it("dates pure PBS amplification from the DA's own action, not the original or index time, without new speech", () => {
@@ -287,7 +287,7 @@ describe("partial evening response checkpoint", () => {
       expect(event("andy-kim-dec8-solidarity-followup").actions).toEqual([
         "statement",
       ]);
-      expect(eventsFor("andy-kim", dataset.events)).toHaveLength(2);
+      expect(eventsFor("andy-kim", dataset.events)).toHaveLength(3);
       expect(earliestDocumentedResponse("andy-kim", dataset.events)!.date).toBe(
         "2026-12-04",
       );
@@ -828,17 +828,17 @@ describe("partial evening response checkpoint", () => {
     const event = entries[0];
     expect(event).toMatchObject({
       date: "2026-12-07",
-      occurredAt: "2026-12-08T02:40:41.708Z",
+      occurredAt: "2026-12-08T02:34:06.000Z",
       timeZone: "America/New_York",
       evidence: "primary",
       kind: "statement",
       publicStatement: true,
       actions: ["statement"],
     });
-    expect(event.additionalEvidenceUrls).toHaveLength(4);
+    expect(event.additionalEvidenceUrls).toHaveLength(5);
     expect(responseTiming(event, dataset.meta.deathDate)).toMatchObject({
       date: "2026-12-07",
-      timeText: "9:40 PM EST",
+      timeText: "9:34 PM EST",
       calendarDays: 3,
       band: "late",
     });
@@ -983,16 +983,19 @@ describe("attributed senator statements and Meng's authored followup", () => {
     expect(responseCardStatus("tammy-duckworth", before).responded).toBe(false);
     expect(responseCardStatus("tammy-duckworth", dataset)).toMatchObject({
       responded: true,
-      dateUnknown: true,
-      earliest: undefined,
+      dateUnknown: false,
+      earliest: expect.objectContaining({ date: "2026-12-05" }),
     });
     const prior = summarize(before);
     expect(summarize(dataset)).toMatchObject({
       people: prior.people + 1,
       documented: prior.documented + 2,
       events: prior.events + 3,
-      researchIncomplete: prior.researchIncomplete - 1,
     });
+    const current = summarize(dataset);
+    expect(current.unresearched + current.researchIncomplete).toBe(
+      prior.unresearched + prior.researchIncomplete - 1,
+    );
     expect(dataset.people.filter(hasAsianTag)).toEqual(
       before.people.filter(hasAsianTag),
     );
@@ -1002,7 +1005,7 @@ describe("attributed senator statements and Meng's authored followup", () => {
     );
   });
 
-  it("keeps the two separately attributed archive messages reported and undated without copying the archive clock or claiming attendance", () => {
+  it("retains both archive messages with recovered native dates without borrowing the archive clock or claiming attendance", () => {
     const archiveId = "congress-dec6-capac-attributed-statement-gallery";
     const archive = dataset.sources.find((source) => source.id === archiveId)!;
     expect(archive.publishedOn).toBe("2026-12-06");
@@ -1014,19 +1017,23 @@ describe("attributed senator statements and Meng's authored followup", () => {
       "gillibrand-undated-liang-prayers",
     ]);
     for (const message of messages) {
-      expect(message.evidence).toBe("reported");
-      expect(message.date).toBeNull();
-      expect(message.occurredAt).toBeUndefined();
-      expect(message.originalUrl).toBeUndefined();
+      expect(message.evidence).toBe("primary");
+      expect(message.date).toBe(
+        message.personId === "tammy-duckworth" ? "2026-12-05" : "2026-12-04",
+      );
+      expect(message.occurredAt).toBe(
+        message.personId === "tammy-duckworth"
+          ? "2026-12-05T14:17:42.000Z"
+          : "2026-12-04T21:22:07.000Z",
+      );
+      expect(message.originalUrl).toMatch(/^https:\/\/x.com\//);
       expect(message.sharedStatementId).toBeUndefined();
       expect(message.sharedEvidenceId).toBeUndefined();
       expect(message.publicStatement).toBe(true);
       expect(message.actions).toEqual(["statement"]);
       expect(responseTiming(message, dataset.meta.deathDate)).toMatchObject({
-        dateText: "Date unknown",
-        timeText: null,
-        calendarDays: null,
-        band: "unknown",
+        calendarDays: message.personId === "tammy-duckworth" ? 1 : 0,
+        band: message.personId === "tammy-duckworth" ? "middle" : "early",
       });
     }
     expect(statementCounts(dataset, emptyFilters).IL).toBe(

@@ -127,7 +127,7 @@ for (const width of [390, 1280]) {
       .selectOption("HI");
     await expect(
       page.getByRole("button", {
-        name: "Select Hawaii, 1 politician with a sourced public statement",
+        name: "Select Hawaii, 2 politicians with a sourced public statement",
         exact: true,
       }),
     ).toBeVisible();
@@ -146,7 +146,7 @@ for (const width of [390, 1280]) {
       { name: "Ed Flynn", delay: "1 day after Liang’s death" },
       { name: "Erin J. Murphy", delay: "2 days after Liang’s death" },
       { name: "Randy Fine", delay: "Date unknown" },
-      { name: "Pat Fallon", delay: "Date unknown" },
+      { name: "Pat Fallon", delay: "3 days after Liang’s death" },
     ]) {
       await search.fill(person.name);
       const card = page.locator(".politician-row");
@@ -202,13 +202,13 @@ for (const width of [390, 1280]) {
     await search.fill("");
     await expect(
       page.getByRole("button", {
-        name: "Select Massachusetts, 11 politicians with a sourced public statement",
+        name: "Select Massachusetts, 12 politicians with a sourced public statement",
         exact: true,
       }),
     ).toHaveCount(1);
     await expect(
       page.getByRole("button", {
-        name: "Select New York, 52 politicians with a sourced public statement",
+        name: "Select New York, 57 politicians with a sourced public statement",
         exact: true,
       }),
     ).toHaveCount(1);

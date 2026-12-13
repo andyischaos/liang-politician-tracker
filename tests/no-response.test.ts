@@ -24,7 +24,8 @@ describe("personal response correction and missing-response filter", () => {
       ),
       reviews: dataset.reviews.filter(
         (review) =>
-          review.id !== "dec12-checkpoint-1-michelle-wu-response-review",
+          review.id !== "dec12-checkpoint-1-michelle-wu-response-review" &&
+          review.checkedOn <= "2026-12-12",
       ),
     };
     const correction = dataset.meta.responseCorrections!.find(

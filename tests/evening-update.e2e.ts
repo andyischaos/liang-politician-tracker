@@ -51,11 +51,11 @@ for (const width of [390, 1280]) {
     await card.locator("a.politician-card").click();
     await expect(entries).toHaveCount(1);
     await expect(entries.locator("time")).toHaveText(
-      "Dec 7, 2026 · 9:40 PM EST",
+      "Dec 7, 2026 · 9:34 PM EST",
     );
     await expect(entries.locator("time")).toHaveAttribute(
       "datetime",
-      "2026-12-08T02:40:41.708Z",
+      "2026-12-08T02:34:06.000Z",
     );
     await page.keyboard.press("Escape");
 
@@ -343,8 +343,20 @@ for (const width of [390, 1280]) {
     const card = page.locator(".politician-row");
     const dialog = page.getByRole("dialog");
     for (const person of [
-      { name: "Tammy Duckworth", marked: true, state: "Illinois" },
-      { name: "Kirsten Gillibrand", marked: false, state: "New York" },
+      {
+        name: "Tammy Duckworth",
+        marked: true,
+        state: "Illinois",
+        delay: "1 day after Liang’s death",
+        date: "2026-12-05T14:17:42.000Z",
+      },
+      {
+        name: "Kirsten Gillibrand",
+        marked: false,
+        state: "New York",
+        delay: "Same day as Liang’s death",
+        date: "2026-12-04T21:22:07.000Z",
+      },
     ]) {
       await search.fill(person.name);
       await expect(card).toHaveCount(1);
@@ -352,10 +364,7 @@ for (const width of [390, 1280]) {
       await expect(card.locator(".asian-marker")).toHaveCount(
         person.marked ? 1 : 0,
       );
-      await expect(card.locator(".timing-unknown")).toContainText(
-        "Date unknown",
-      );
-      await expect(card.locator("time")).toHaveCount(0);
+      await expect(card.locator("time")).toHaveText(person.delay);
       await expect(
         page
           .getByTestId("state-map")
@@ -364,16 +373,20 @@ for (const width of [390, 1280]) {
       await card.locator("a.politician-card").click();
       const entries = dialog.locator(".timeline-entry");
       await expect(entries).toHaveCount(1);
-      await expect(entries.locator(".event-date")).toHaveText("Date unknown");
-      await expect(entries.locator("time")).toHaveCount(0);
+      await expect(entries.locator("time")).toHaveAttribute(
+        "datetime",
+        person.date,
+      );
       await expect(
         entries.locator(
           'a[href="https://bsky.app/profile/capac.house.gov/post/3n3zw5j74jc2r"]',
         ),
       ).toHaveCount(1);
       await entries.getByText("Evidence & date notes", { exact: true }).click();
-      await expect(entries).toContainText("Attributed news reporting");
-      await expect(entries).toContainText("December 6 dates the archive");
+      await expect(entries).toContainText("Primary source read");
+      await expect(entries).toContainText(
+        "Earlier archive/reported sources remain",
+      );
       await page.keyboard.press("Escape");
     }
     await search.fill("Grace Meng");

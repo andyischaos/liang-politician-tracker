@@ -538,6 +538,12 @@ export function integrityErrors(data: Dataset): string[] {
         (correction) =>
           correction.event.personId === review.personId &&
           correction.supersededReviewIds.includes(review.id),
+      ) &&
+      !data.indexEvidence?.publishedResponseRefs?.some(
+        (record) =>
+          record.personId === review.personId &&
+          record.admittedOn <= review.checkedOn &&
+          review.checkedUrls.includes(record.sourceUrl),
       )
     ) {
       errors.push(

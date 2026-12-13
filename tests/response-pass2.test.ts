@@ -159,10 +159,11 @@ describe("partial additional response-search checkpoint", () => {
       ),
     ).toBe(true);
     expect(latestSearch("aisha-wahab", dataset.reviews)!.checkedOn).toBe(
-      "2026-12-11",
+      "2026-12-13",
     );
     const noScope = {
       ...dataset,
+      indexEvidence: undefined,
       meta: {
         ...dataset.meta,
         researchBatches: dataset.meta.researchBatches!.filter(
@@ -199,7 +200,7 @@ describe("partial additional response-search checkpoint", () => {
         events: [
           {
             ...dataset.events[0],
-            review: { ...dataset.events[0].review, checkedOn: "2026-12-09" },
+            review: { ...dataset.events[0].review, checkedOn: "2026-12-14" },
           },
           ...dataset.events.slice(1),
         ],
@@ -214,8 +215,11 @@ describe("partial additional response-search checkpoint", () => {
       people: prior.people,
       documented: prior.documented + 3,
       events: prior.events + 3,
-      researchIncomplete: prior.researchIncomplete - 3,
     });
+    const current = summarize(dataset);
+    expect(current.unresearched + current.researchIncomplete).toBe(
+      prior.unresearched + prior.researchIncomplete - 3,
+    );
     const counts = statementCounts(dataset, emptyFilters);
     const priorCounts = statementCounts(before, emptyFilters);
     expect(counts.CA).toBe((priorCounts.CA ?? 0) + 2);

@@ -78,18 +78,37 @@ describe("sourced starter data", () => {
         "lester-chang",
         "maura-healey",
         "michael-novakhov",
+        "dan-koh",
+        "kathy-hochul",
+        "kirsten-gillibrand",
+        "tammy-duckworth",
+        "pat-fallon",
+        "claudia-tenney",
+        "pat-ryan",
+        "tom-suozzi",
+        "laura-gillen",
+        "mike-lawler",
+        "william-timmons",
+        "becca-balint",
+        "catherine-cortez-masto",
+        "jonathan-jackson",
+        "jill-tokuda",
+        "april-mcclain-delaney",
+        "mikie-sherrill",
+        "ned-lamont",
+        "nancy-mace",
       ]),
     );
   });
   it("derives totals from data rather than treating missing records as silence", () => {
     const totals = summarize(dataset);
-    expect(dataset.people).toHaveLength(139);
+    expect(dataset.people).toHaveLength(172);
     expect(totals).toMatchObject({
-      people: 126,
-      documented: 121,
-      unresearched: 0,
-      researchIncomplete: 5,
-      events: 250,
+      people: 159,
+      documented: 137,
+      unresearched: 1,
+      researchIncomplete: 21,
+      events: 275,
     });
     expect(
       totals.documented + totals.unresearched + totals.researchIncomplete,
@@ -347,11 +366,11 @@ describe("individual display flags and public membership", () => {
 describe("map and GitHub fallback", () => {
   it("counts distinct politicians with sourced statements, not posts, actions or all profiles", () => {
     const counts = statementCounts(dataset, emptyFilters);
-    expect(counts.NY).toBe(52);
-    expect(counts.NJ).toBe(1);
+    expect(counts.NY).toBe(57);
+    expect(counts.NJ).toBe(2);
     expect(counts.US).toBe(1);
     expect(counts.CA).toBe(14);
-    expect(counts.HI).toBe(1);
+    expect(counts.HI).toBe(2);
     expect(
       statementCounts(dataset, { ...emptyFilters, query: "Mamdani" }).NY,
     ).toBe(1);

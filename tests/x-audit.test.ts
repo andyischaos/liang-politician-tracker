@@ -223,7 +223,12 @@ describe("bounded finite-roster X audit", () => {
         (review) => review.id === "ny-review-letitia-james-2026-12-07",
       ),
     ).toBe(true);
-    expect(latestSearch("tammy-duckworth", dataset.reviews)).toMatchObject({
+    expect(
+      latestSearch(
+        "tammy-duckworth",
+        dataset.reviews.filter((review) => review.checkedOn <= "2026-12-11"),
+      ),
+    ).toMatchObject({
       checkedOn: "2026-12-11",
       outcome: "research-incomplete",
     });

@@ -17,6 +17,85 @@ const index = (personId: string) =>
   calculateLiangIndex(personId, dataset, dataset.indexEvidence!.rules!);
 
 describe("first source-verified December 12 rally checkpoint", () => {
+  it("keeps recovered originals on stable records and applies source-based blue/yellow comparison rules", () => {
+    expect(event("gillibrand-undated-liang-prayers")).toMatchObject({
+      date: "2026-12-04",
+      occurredAt: "2026-12-04T21:22:07.000Z",
+      evidence: "primary",
+    });
+    expect(index("kirsten-gillibrand")).toMatchObject({
+      score: 4,
+      dimensions: { comparison: { deduction: 0, established: true } },
+    });
+    expect(event("duckworth-undated-liang-condolences")).toMatchObject({
+      date: "2026-12-05",
+      occurredAt: "2026-12-05T14:17:42.000Z",
+      evidence: "primary",
+    });
+    expect(index("tammy-duckworth")).toMatchObject({
+      score: 2,
+      dimensions: {
+        speed: { points: 3 },
+        content: { points: 0 },
+        comparison: { deduction: 1 },
+      },
+    });
+    expect(eventsFor("dan-koh", dataset.events)).toHaveLength(2);
+    expect(index("dan-koh")).toMatchObject({
+      score: 3,
+      dimensions: {
+        speed: { eventId: "dan-koh-dec7-authored-liang-thread" },
+        content: { points: 1 },
+      },
+    });
+    expect(index("kathy-hochul")).toMatchObject({
+      score: 5,
+      dimensions: {
+        speed: { eventId: "hochul-dec2-original-assault-response" },
+        comparison: { deduction: 0, established: true },
+      },
+    });
+    expect(event("schumer-dec4-casework").occurredAt).toBeUndefined();
+    expect(event("schumer-dec4-casework").dateNote).toContain("17:27:42.849");
+    expect(event("schumer-dec4-casework").dateNote).toContain("17:27:57");
+    expect(index("alexandria-ocasio-cortez").score).toBe(1);
+  });
+
+  it("includes only the researched comparison cohort without making Milwaukee-only evidence a Liang response", () => {
+    expect(dataset.indexEvidence!.rules!.id).toBe("liang-index-v2");
+    expect(dataset.indexEvidence!.cohort).toHaveLength(24);
+    expect(dataset.indexEvidence!.comparison!.responses).toHaveLength(56);
+    expect(
+      new Set(
+        dataset.indexEvidence!.comparison!.responses.map(
+          (record) => record.personId,
+        ),
+      ).size,
+    ).toBe(50);
+    expect(responseCardStatus("katie-wilson", dataset).responded).toBe(false);
+    expect(index("katie-wilson")).toMatchObject({
+      score: 1,
+      provisional: true,
+    });
+    expect(eventsFor("katie-wilson", dataset.events)).toEqual([]);
+    expect(
+      statementCounts(dataset, { ...emptyFilters, query: "Katie" }),
+    ).toEqual({});
+    expect(index("brandon-scott")).toMatchObject({
+      status: "no-record",
+      score: null,
+    });
+    expect(
+      dataset.events.some((record) => record.personId === "ted-lieu"),
+    ).toBe(false);
+    expect(dataset.indexEvidence!.publishedResponseRefs).toEqual([
+      expect.objectContaining({
+        personId: "ted-lieu",
+        id: "f943d540-2526-4553-8943-2374d98e4943",
+      }),
+    ]);
+  });
+
   it("adds six distinct dated records and three current-office profiles without rescoping the earlier research or assigning markers", () => {
     expect(integrityErrors(dataset)).toEqual([]);
     expect(batch.stage).toBe("partial-checkpoint");
@@ -65,10 +144,13 @@ describe("first source-verified December 12 rally checkpoint", () => {
       const group = dataset.meta.sharedEvidence!.find(
         (record) => record.id === "boston-dec12-liang-vigil",
       )!;
-      expect(group.personIds).toHaveLength(19);
+      expect(group.personIds).toHaveLength(21);
       for (const id of incoming.profileIds) {
         const person = dataset.people.find((person) => person.id === id)!;
-        const entries = eventsFor(id, dataset.events);
+        const entries = eventsFor(id, dataset.events).filter((event) =>
+          incoming.eventIds.includes(event.id),
+        );
+        const attendanceOnly = { ...dataset, events: entries };
         expect(person.offices[0]).toMatchObject({
           status: "elected",
           region: "MA",
@@ -96,7 +178,13 @@ describe("first source-verified December 12 rally checkpoint", () => {
           group.personIds.filter((personId) => personId === id),
         ).toHaveLength(1);
         expect(responseCardStatus(id, dataset).responded).toBe(true);
-        expect(index(id)).toMatchObject({
+        expect(
+          calculateLiangIndex(
+            id,
+            attendanceOnly,
+            dataset.indexEvidence!.rules!,
+          ),
+        ).toMatchObject({
           score: 2,
           provisional: true,
           dimensions: {
@@ -105,7 +193,10 @@ describe("first source-verified December 12 rally checkpoint", () => {
           },
         });
         expect(
-          statementCounts(dataset, { ...emptyFilters, query: person.name }),
+          statementCounts(attendanceOnly, {
+            ...emptyFilters,
+            query: person.name,
+          }),
         ).toEqual({});
         expect(person.showAsianTag).toBeUndefined();
         const resolution = dataset.meta.researchHoldResolutions!.find(
@@ -245,7 +336,7 @@ describe("first source-verified December 12 rally checkpoint", () => {
     expect(comparison.incident.date).toBe("2026-12-11");
     expect(
       comparison.responses.filter((response) =>
-        batch.responsePersonIds!.includes(response.personId),
+        ["katherine-clark", "elizabeth-warren"].includes(response.personId),
       ),
     ).toHaveLength(2);
     const warren = comparison.responses.find(
@@ -263,9 +354,7 @@ describe("first source-verified December 12 rally checkpoint", () => {
         comparison: { deduction: 1 },
       },
     });
-    expect(dataset.people.some((person) => person.id === "tammy-baldwin")).toBe(
-      false,
-    );
+    expect(batch.profileIds).not.toContain("tammy-baldwin");
   });
 
   it("retains first-checkpoint source precision while Houston gains a later supported multi-actor group", () => {
