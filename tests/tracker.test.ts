@@ -83,13 +83,13 @@ describe("sourced starter data", () => {
   });
   it("derives totals from data rather than treating missing records as silence", () => {
     const totals = summarize(dataset);
-    expect(dataset.people).toHaveLength(136);
+    expect(dataset.people).toHaveLength(139);
     expect(totals).toMatchObject({
-      people: 123,
-      documented: 118,
+      people: 126,
+      documented: 121,
       unresearched: 0,
       researchIncomplete: 5,
-      events: 247,
+      events: 250,
     });
     expect(
       totals.documented + totals.unresearched + totals.researchIncomplete,

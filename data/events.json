@@ -5520,5 +5520,80 @@
       "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
       "humanReviewed": false
     }
+  },
+  {
+    "id": "dan-koh-dec12-boston-liang-vigil",
+    "personId": "dan-koh",
+    "date": "2026-12-12",
+    "dateNote": "The already-verified completed-event report explicitly describes Saturday December 12 in Boston and names this attendee. Exact arrival/speaking time is unknown. Election-status verification is separate from attendance verification.",
+    "kind": "action",
+    "publicStatement": false,
+    "actions": [
+      "rally"
+    ],
+    "dateBasis": "new-york",
+    "sharedEvidenceId": "boston-dec12-liang-vigil",
+    "title": "Attended the completed Boston memorial vigil",
+    "summary": "The organizer's completed report expressly names this incoming legislator among attendees. This supports reported personal attendance, not an attributed oral speech, an explicit justice request or attendance inferred from an office roster.",
+    "evidence": "reported",
+    "sourceIds": [
+      "dec12-necaa-boston-actual-vigil"
+    ],
+    "originalUrl": "https://necaa.net/2026/12/thousands-gather-on-boston-common-to-honor-jacky-liang-and-call-for-justice-and-safety/",
+    "review": {
+      "checkedOn": "2026-12-13",
+      "reviewer": "Copilot-assisted complete source-text and official election-record review; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "leila-migliorelli-dec12-boston-liang-vigil",
+    "personId": "leila-migliorelli",
+    "date": "2026-12-12",
+    "dateNote": "The already-verified completed-event report explicitly describes Saturday December 12 in Boston and names this attendee. Exact arrival/speaking time is unknown. Election-status verification is separate from attendance verification.",
+    "kind": "action",
+    "publicStatement": false,
+    "actions": [
+      "rally"
+    ],
+    "dateBasis": "new-york",
+    "sharedEvidenceId": "boston-dec12-liang-vigil",
+    "title": "Attended the completed Boston memorial vigil",
+    "summary": "The organizer's completed report expressly names this incoming legislator among attendees. This supports reported personal attendance, not an attributed oral speech, an explicit justice request or attendance inferred from an office roster.",
+    "evidence": "reported",
+    "sourceIds": [
+      "dec12-necaa-boston-actual-vigil"
+    ],
+    "originalUrl": "https://necaa.net/2026/12/thousands-gather-on-boston-common-to-honor-jacky-liang-and-call-for-justice-and-safety/",
+    "review": {
+      "checkedOn": "2026-12-13",
+      "reviewer": "Copilot-assisted complete source-text and official election-record review; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "ravi-simon-dec12-boston-liang-vigil",
+    "personId": "ravi-simon",
+    "date": "2026-12-12",
+    "dateNote": "The already-verified completed-event report explicitly describes Saturday December 12 in Boston and names this attendee. Exact arrival/speaking time is unknown. Election-status verification is separate from attendance verification.",
+    "kind": "action",
+    "publicStatement": false,
+    "actions": [
+      "rally"
+    ],
+    "dateBasis": "new-york",
+    "sharedEvidenceId": "boston-dec12-liang-vigil",
+    "title": "Attended the completed Boston memorial vigil",
+    "summary": "The organizer's completed report expressly names this incoming legislator among attendees. This supports reported personal attendance, not an attributed oral speech, an explicit justice request or attendance inferred from an office roster.",
+    "evidence": "reported",
+    "sourceIds": [
+      "dec12-necaa-boston-actual-vigil"
+    ],
+    "originalUrl": "https://necaa.net/2026/12/thousands-gather-on-boston-common-to-honor-jacky-liang-and-call-for-justice-and-safety/",
+    "review": {
+      "checkedOn": "2026-12-13",
+      "reviewer": "Copilot-assisted complete source-text and official election-record review; maintainer review pending",
+      "humanReviewed": false
+    }
   }
 ]

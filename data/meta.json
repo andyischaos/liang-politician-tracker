@@ -2225,6 +2225,47 @@
       ],
       "note": "One scoped partial checkpoint of exactly the 46 remaining v3 and 14 additional v4 Liang records, not a complete national or 105/153-person paired scan. All 28 new profiles have corroborated current roles and default unverified ancestry with no marker flags set. Boston expands the existing occurrence for named, role-verified actors; attendance alone is not speech. Houston adds two actors and enriches the original Whitmire record instead of duplicating it. The ten NAACP coauthor entries refer to one December 11 document. San Francisco segment IDs may describe linked stages of one broader remembrance, not two independently established whole-day events. Unsupported park attribution, untranscribed clips, final cancellation, amended/passed law, incoming-election proof, unverified leadership titles and primary travel verification remain held. Singleton group IDs are omitted. All older events, facts, optional markers, reviews, Wu's withdrawn office-only forecast and the first six entries are preserved except the explicit Whitmire group/source enrichment and Boston shared-source enrichment. Only one coordinator-verified AOC Milwaukee source row is appended as ancillary source support; it adds no Liang event or AOC scan coverage. Index content annotations are a separate session delta, no numeric scores or Index-file edits are made, and Ted remains solely the existing GET /v1/public admission.",
       "projectionSha256": "b7a7bf61409b7e31601909682f5babd6dfba70f52ea935c9aa50acf3c585c849"
+    },
+    {
+      "id": "public-rescan-2026-12-12-boston-incoming-v5",
+      "stage": "partial-checkpoint",
+      "researchedOn": "2026-12-13",
+      "cutoff": "2026-12-13T08:38:13.638Z",
+      "packetSha256": "526f2a14703367c2432c3912e9eb91f9b6703e2089a03dc13451f5e3767c1d49",
+      "projectionSha256": "4cf77b297e8e70fc520673e0c2ffc3edb7291ada1668a740b0927c4e1a92b77d",
+      "profileIds": [
+        "dan-koh",
+        "leila-migliorelli",
+        "ravi-simon"
+      ],
+      "eventIds": [
+        "dan-koh-dec12-boston-liang-vigil",
+        "leila-migliorelli-dec12-boston-liang-vigil",
+        "ravi-simon-dec12-boston-liang-vigil"
+      ],
+      "upgradedEventIds": [],
+      "sourceIds": [
+        "dec12-dan-koh-official-general-election-record",
+        "dec12-dan-koh-political-identity",
+        "dec12-leila-migliorelli-official-general-election-record",
+        "dec12-leila-migliorelli-political-identity",
+        "dec12-ravi-simon-official-general-election-record",
+        "dec12-ravi-simon-political-identity",
+        "dec12-dan-koh-wcvb-general-result",
+        "dec12-dan-koh-campaign-general-win",
+        "dec12-necaa-boston-actual-vigil"
+      ],
+      "reviewIds": [
+        "scan-dec12-incoming-dan-koh",
+        "scan-dec12-incoming-leila-migliorelli",
+        "scan-dec12-incoming-ravi-simon"
+      ],
+      "responsePersonIds": [
+        "dan-koh",
+        "leila-migliorelli",
+        "ravi-simon"
+      ],
+      "note": "Three previously named Boston attendees now have independently read official 2026 general-election winner rows: Dan Koh, U.S. House MA-06; Leila Bhatti Migliorelli, 32nd Middlesex; Ravi Simon, 13th Middlesex. Exactly one reported attendance record each joins the existing Boston occurrence. Original role-hold objects are retained verbatim in researchHoldResolutions; earlier batch held IDs remain historical. Offices are elected, not serving incumbents. Ancestry and optional markers remain unclassified; no speeches, individual requests, precise clocks or Milwaukee responses are invented. This resolves only these three holds, not the full nationwide paired-source scan."
     }
   ],
   "sharedStatements": [
@@ -2349,42 +2390,6 @@
       "reason": "Preliminary checks did not verify a case-specific response. This lead remains incomplete and is not an active profile or a finding of silence.",
       "sourceIds": [],
       "eventIds": []
-    },
-    {
-      "id": "dan-koh",
-      "name": "Dan Koh",
-      "reportedOffice": "U.S. Representative-elect · Massachusetts",
-      "reason": "The completed NECAA report explicitly names attendance. Proper independent incoming-election proof was not supplied in this bounded packet; district, seating and start dates are not inferred.",
-      "sourceIds": [
-        "dec12-necaa-boston-actual-vigil"
-      ],
-      "eventIds": [
-        "dan-koh-dec12-boston-liang-vigil"
-      ]
-    },
-    {
-      "id": "leila-migliorelli",
-      "name": "Leila Migliorelli",
-      "reportedOffice": "Massachusetts House member-elect",
-      "reason": "The completed NECAA report explicitly names attendance and newly elected status. The hold concerns proper independent incoming-election proof, not absence from the current House roster or doubt about named attendance.",
-      "sourceIds": [
-        "dec12-necaa-boston-actual-vigil"
-      ],
-      "eventIds": [
-        "leila-migliorelli-dec12-boston-liang-vigil"
-      ]
-    },
-    {
-      "id": "ravi-simon",
-      "name": "Ravi Simon",
-      "reportedOffice": "Massachusetts House member-elect",
-      "reason": "The completed NECAA report explicitly names attendance and newly elected status. The hold concerns proper independent incoming-election proof; district and seating are not guessed and roster absence is not used as an attendance doubt.",
-      "sourceIds": [
-        "dec12-necaa-boston-actual-vigil"
-      ],
-      "eventIds": [
-        "ravi-simon-dec12-boston-liang-vigil"
-      ]
     },
     {
       "id": "thomas-koch",
@@ -2797,9 +2802,12 @@
         "anne-mahoney",
         "ziqiang-yuan",
         "david-jacobs",
-        "walter-hubley"
+        "walter-hubley",
+        "dan-koh",
+        "leila-migliorelli",
+        "ravi-simon"
       ],
-      "note": "One completed December 12 Boston Common remembrance, expanded only for explicitly named officials whose current roles were independently corroborated. Wu and Clark have specifically attributed remarks; Flynn and the thirteen newly mapped attendees have attendance-only records. Markey and Warren's written messages remain separate documents. Incoming-election and current-role holds do not imply absence, and appointed managers, commission officials and faith or community leaders are not added as politicians."
+      "note": "One completed December 12 Boston Common remembrance. Wu and Clark have specifically attributed remarks; Flynn, thirteen current-role-verified officials and three separately general-election-verified incoming legislators have attendance-only records. Markey and Warren's written messages remain separate documents. Incoming legislators are elected, not seated; neither a participant list nor the organizers' demands establish individual speeches or explicit requests. Remaining role holds do not imply absence, and appointed managers, commission officials and faith or community leaders are not added as politicians."
     },
     {
       "id": "houston-dec12-liang-rally",
@@ -2850,6 +2858,70 @@
         "fiona-ma"
       ],
       "note": "The City Hall-to-waterfront location-specific segment has these individually sourced participants and remarks. Mission Local specifically quotes Wong and Ma, and the other report names Wiener marching. This may be linked to sf-dec12-ccba-liang-remembrance within one broader remembrance; the two segment IDs do not assert two independent whole-day events. Ma's current Treasurer office and every actor's older timeline are preserved."
+    }
+  ],
+  "researchHoldResolutions": [
+    {
+      "hold": {
+        "id": "dan-koh",
+        "name": "Dan Koh",
+        "reportedOffice": "U.S. Representative-elect · Massachusetts",
+        "reason": "The completed NECAA report explicitly names attendance. Proper independent incoming-election proof was not supplied in this bounded packet; district, seating and start dates are not inferred.",
+        "sourceIds": [
+          "dec12-necaa-boston-actual-vigil"
+        ],
+        "eventIds": [
+          "dan-koh-dec12-boston-liang-vigil"
+        ]
+      },
+      "resolvedOn": "2026-12-13",
+      "sourceIds": [
+        "dec12-dan-koh-official-general-election-record",
+        "dec12-dan-koh-political-identity",
+        "dec12-dan-koh-wcvb-general-result",
+        "dec12-dan-koh-campaign-general-win"
+      ],
+      "note": "The actual official 2026 general-election winner row now supports the stated incoming office. Reported personal attendance was already documented separately. Elected-not-seated status is used; no formal certificate inspection, swearing-in date, oral speech or individual justice request is inferred."
+    },
+    {
+      "hold": {
+        "id": "leila-migliorelli",
+        "name": "Leila Migliorelli",
+        "reportedOffice": "Massachusetts House member-elect",
+        "reason": "The completed NECAA report explicitly names attendance and newly elected status. The hold concerns proper independent incoming-election proof, not absence from the current House roster or doubt about named attendance.",
+        "sourceIds": [
+          "dec12-necaa-boston-actual-vigil"
+        ],
+        "eventIds": [
+          "leila-migliorelli-dec12-boston-liang-vigil"
+        ]
+      },
+      "resolvedOn": "2026-12-13",
+      "sourceIds": [
+        "dec12-leila-migliorelli-official-general-election-record",
+        "dec12-leila-migliorelli-political-identity"
+      ],
+      "note": "The actual official 2026 general-election winner row now supports the stated incoming office. Reported personal attendance was already documented separately. Elected-not-seated status is used; no formal certificate inspection, swearing-in date, oral speech or individual justice request is inferred."
+    },
+    {
+      "hold": {
+        "id": "ravi-simon",
+        "name": "Ravi Simon",
+        "reportedOffice": "Massachusetts House member-elect",
+        "reason": "The completed NECAA report explicitly names attendance and newly elected status. The hold concerns proper independent incoming-election proof; district and seating are not guessed and roster absence is not used as an attendance doubt.",
+        "sourceIds": [
+          "dec12-necaa-boston-actual-vigil"
+        ],
+        "eventIds": [
+          "ravi-simon-dec12-boston-liang-vigil"
+        ]
+      },
+      "resolvedOn": "2026-12-13",
+      "sourceIds": [
+        "dec12-ravi-simon-official-general-election-record",
+        "dec12-ravi-simon-political-identity"
+      ],
+      "note": "The actual official 2026 general-election winner row now supports the stated incoming office. Reported personal attendance was already documented separately. Elected-not-seated status is used; no formal certificate inspection, swearing-in date, oral speech or individual justice request is inferred."
     }
   ]
 }

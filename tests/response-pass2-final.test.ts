@@ -312,11 +312,11 @@ describe("completed additional response-search batch", () => {
   });
 
   it("derives current directory and distinct-speaker totals while preserving all individual display choices", () => {
-    expect(dataset.people).toHaveLength(136);
+    expect(dataset.people).toHaveLength(139);
     expect(summarize(dataset)).toMatchObject({
-      people: 123,
-      documented: 118,
-      events: 247,
+      people: 126,
+      documented: 121,
+      events: 250,
       researchIncomplete: 5,
     });
     expect(statementCounts(dataset, emptyFilters)).toEqual({

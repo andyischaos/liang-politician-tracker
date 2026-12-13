@@ -154,3 +154,83 @@ for (const width of [360, 390]) {
     ).toBe(true);
   });
 }
+
+for (const width of [390, 1280]) {
+  test(`Boston incoming officials retain elected status and attendance-only Index evidence at ${width}px`, async ({
+    page,
+  }) => {
+    await page.setViewportSize({ width, height: 900 });
+    await page.route("http://127.0.0.1:8787/v1/public", (route) =>
+      route.fulfill({ json: { records: [], suppressedStarterIds: [] } }),
+    );
+    await page.goto("./");
+    const search = page.getByLabel("Search politicians or offices");
+    for (const person of [
+      { name: "Dan Koh", district: "MA-06", slug: "Dan-Koh" },
+      {
+        name: "Leila Bhatti Migliorelli",
+        district: "32nd Middlesex",
+        slug: "Leila-Bhatti-Migliorelli",
+      },
+      { name: "Ravi Simon", district: "13th Middlesex", slug: "Ravi-Simon" },
+    ]) {
+      await search.fill(person.name);
+      const card = page.locator(".politician-row");
+      await expect(card).toHaveCount(1);
+      await expect(card.locator(".response-badge")).toHaveText("Responded");
+      await expect(card.locator(".person-office")).toContainText(
+        person.district,
+      );
+      await expect(card.locator(".liang-index-badge strong")).toHaveText(
+        "2/5*",
+      );
+      await expect(card.locator("time")).toHaveText(
+        "8 days after Liang’s death",
+      );
+      await card.locator("a.politician-card").click();
+      const dialog = page.getByRole("dialog");
+      await expect(dialog.locator(".timeline-entry")).toHaveCount(1);
+      await expect(dialog.locator(".timeline-entry time")).toHaveAttribute(
+        "datetime",
+        "2026-12-12",
+      );
+      await expect(
+        dialog.locator(".timeline-entry .statement-note"),
+      ).toHaveCount(0);
+      await dialog.locator(".office-details summary").click();
+      await expect(dialog.locator(".office-record")).toContainText(
+        "Elected, not yet seated",
+      );
+      await expect(
+        dialog.locator(
+          `.office-record a[href="https://electionstats.state.ma.us/candidates/view/${person.slug}"]`,
+        ),
+      ).toHaveCount(1);
+      await expect(dialog.locator(".liang-index-details")).toContainText(
+        "+0 points",
+      );
+      await expect(dialog.locator(".liang-index-details")).toContainText(
+        "No deduction",
+      );
+      await expect(dialog.locator(".liang-index-details")).toContainText(
+        "*Provisional",
+      );
+      expect(
+        await page.evaluate(
+          () => document.documentElement.scrollWidth <= innerWidth,
+        ),
+      ).toBe(true);
+      await page.keyboard.press("Escape");
+      expect(
+        await page
+          .getByTestId("state-map")
+          .locator("path[data-statement-count]")
+          .evaluateAll((paths) =>
+            paths.every(
+              (path) => path.getAttribute("data-statement-count") === "0",
+            ),
+          ),
+      ).toBe(true);
+    }
+  });
+}

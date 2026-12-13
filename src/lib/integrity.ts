@@ -393,6 +393,35 @@ export function integrityErrors(data: Dataset): string[] {
       if (events.has(eventId))
         errors.push(`${hold.id}: held candidate has an active response entry`);
   }
+  unique(
+    "research hold resolution",
+    (data.meta.researchHoldResolutions ?? []).map((record) => record.hold),
+  );
+  for (const resolution of data.meta.researchHoldResolutions ?? []) {
+    const { hold } = resolution;
+    refs(hold.id, [...hold.sourceIds, ...resolution.sourceIds]);
+    notFuture(
+      hold.id,
+      resolution.resolvedOn,
+      responseProfileCutoffs.get(hold.id),
+    );
+    const person = data.people.find((person) => person.id === hold.id);
+    if (
+      !person ||
+      data.meta.researchHolds?.some((record) => record.id === hold.id) ||
+      !resolution.sourceIds.some((id) =>
+        person.offices.some((office) => office.sourceIds.includes(id)),
+      )
+    )
+      errors.push(`${hold.id}: resolved hold needs a supported active profile`);
+    for (const eventId of hold.eventIds)
+      if (
+        !data.events.some(
+          (event) => event.id === eventId && event.personId === hold.id,
+        )
+      )
+        errors.push(`${hold.id}: resolved hold needs its own active response`);
+  }
   for (const source of data.sources) {
     notFuture(
       source.id,

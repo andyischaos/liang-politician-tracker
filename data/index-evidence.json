@@ -1049,6 +1049,45 @@
         "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
         "humanReviewed": false
       }
+    },
+    {
+      "eventId": "dan-koh-dec12-boston-liang-vigil",
+      "supportsJusticeOrAccountability": false,
+      "sourceIds": [
+        "dec12-necaa-boston-actual-vigil"
+      ],
+      "rationale": "The complete participating-officials section names this politician as attending the memorial without attributing an individual speech or explicit justice/accountability/investigation request. Organizers' general demands are not assigned to every attendee.",
+      "review": {
+        "checkedOn": "2026-12-13",
+        "reviewer": "Copilot-assisted complete source-text and official election-record review; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "leila-migliorelli-dec12-boston-liang-vigil",
+      "supportsJusticeOrAccountability": false,
+      "sourceIds": [
+        "dec12-necaa-boston-actual-vigil"
+      ],
+      "rationale": "The complete participating-officials section names this politician as attending the memorial without attributing an individual speech or explicit justice/accountability/investigation request. Organizers' general demands are not assigned to every attendee.",
+      "review": {
+        "checkedOn": "2026-12-13",
+        "reviewer": "Copilot-assisted complete source-text and official election-record review; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "ravi-simon-dec12-boston-liang-vigil",
+      "supportsJusticeOrAccountability": false,
+      "sourceIds": [
+        "dec12-necaa-boston-actual-vigil"
+      ],
+      "rationale": "The complete participating-officials section names this politician as attending the memorial without attributing an individual speech or explicit justice/accountability/investigation request. Organizers' general demands are not assigned to every attendee.",
+      "review": {
+        "checkedOn": "2026-12-13",
+        "reviewer": "Copilot-assisted complete source-text and official election-record review; maintainer review pending",
+        "humanReviewed": false
+      }
     }
   ]
 }

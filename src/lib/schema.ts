@@ -299,6 +299,16 @@ export const indexEvidenceSchema = z
     ),
   })
   .strict();
+const researchHoldSchema = z
+  .object({
+    id,
+    name: z.string().min(1),
+    reportedOffice: z.string().min(1),
+    reason: z.string().min(1),
+    sourceIds: z.array(id),
+    eventIds: z.array(id),
+  })
+  .strict();
 export const metaSchema = z
   .object({
     schemaVersion: z.literal(1),
@@ -394,16 +404,15 @@ export const metaSchema = z
           .strict(),
       )
       .optional(),
-    researchHolds: z
+    researchHolds: researchHoldSchema.array().optional(),
+    researchHoldResolutions: z
       .array(
         z
           .object({
-            id,
-            name: z.string().min(1),
-            reportedOffice: z.string().min(1),
-            reason: z.string().min(1),
-            sourceIds: z.array(id),
-            eventIds: z.array(id),
+            hold: researchHoldSchema,
+            resolvedOn: isoDate,
+            sourceIds,
+            note: z.string().min(1),
           })
           .strict(),
       )

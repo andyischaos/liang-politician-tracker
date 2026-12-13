@@ -14925,5 +14925,93 @@
     "notes": "The listed source subset establishes positive evidence only. Existing events, profile facts, marker choices and review history remain intact; exact publication clocks are not physical speech clocks. Human review is pending.",
     "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
     "humanReviewed": false
+  },
+  {
+    "id": "scan-dec12-incoming-dan-koh",
+    "personId": "dan-koh",
+    "checkedOn": "2026-12-13",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-12",
+    "scope": "Positive-only review of the full completed Boston memorial report and the actual official 2026 general-election row for this named incoming legislator. This is not a full-platform response search.",
+    "queries": [],
+    "checkedUrls": [
+      "https://necaa.net/2026/12/thousands-gather-on-boston-common-to-honor-jacky-liang-and-call-for-justice-and-safety/",
+      "https://electionstats.state.ma.us/candidates/view/Dan-Koh",
+      "https://www.kohforcongress.com/",
+      "https://www.wcvb.com/article/massachusetts-congress-election-results-2026/74263612",
+      "https://www.kohforcongress.com/news/dan-koh-wins-general-election-for-massachusetts-6th-congressional-district"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec12-necaa-boston-actual-vigil",
+      "dec12-dan-koh-official-general-election-record",
+      "dec12-dan-koh-political-identity",
+      "dec12-dan-koh-wcvb-general-result",
+      "dec12-dan-koh-campaign-general-win"
+    ],
+    "checkedAt": "2026-12-13T08:38:13.638Z",
+    "discovery": "Read the organizer's complete participating-officials section and the official general-election winner row; separately checked the linked public political page. Koh's general-election outcome is corroborated by WCVB/AP and his dated campaign victory announcement.",
+    "accessGaps": [
+      "Other personal channels and full response histories are not covered by this narrow attendance/office review. Milwaukee comparison coverage remains incomplete."
+    ],
+    "notes": "Reported personal attendance is documented. No individual speech, explicit request, exact arrival time or swearing-in date is inferred.",
+    "reviewer": "Copilot-assisted complete source-text and official election-record review; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "scan-dec12-incoming-leila-migliorelli",
+    "personId": "leila-migliorelli",
+    "checkedOn": "2026-12-13",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-12",
+    "scope": "Positive-only review of the full completed Boston memorial report and the actual official 2026 general-election row for this named incoming legislator. This is not a full-platform response search.",
+    "queries": [],
+    "checkedUrls": [
+      "https://necaa.net/2026/12/thousands-gather-on-boston-common-to-honor-jacky-liang-and-call-for-justice-and-safety/",
+      "https://electionstats.state.ma.us/candidates/view/Leila-Bhatti-Migliorelli",
+      "https://leilaforrep.com/"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec12-necaa-boston-actual-vigil",
+      "dec12-leila-migliorelli-official-general-election-record",
+      "dec12-leila-migliorelli-political-identity"
+    ],
+    "checkedAt": "2026-12-13T08:38:13.638Z",
+    "discovery": "Read the organizer's complete participating-officials section and the official general-election winner row; separately checked the linked public political page. Koh's general-election outcome is corroborated by WCVB/AP and his dated campaign victory announcement.",
+    "accessGaps": [
+      "Other personal channels and full response histories are not covered by this narrow attendance/office review. Milwaukee comparison coverage remains incomplete."
+    ],
+    "notes": "Reported personal attendance is documented. No individual speech, explicit request, exact arrival time or swearing-in date is inferred.",
+    "reviewer": "Copilot-assisted complete source-text and official election-record review; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "scan-dec12-incoming-ravi-simon",
+    "personId": "ravi-simon",
+    "checkedOn": "2026-12-13",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-12",
+    "scope": "Positive-only review of the full completed Boston memorial report and the actual official 2026 general-election row for this named incoming legislator. This is not a full-platform response search.",
+    "queries": [],
+    "checkedUrls": [
+      "https://necaa.net/2026/12/thousands-gather-on-boston-common-to-honor-jacky-liang-and-call-for-justice-and-safety/",
+      "https://electionstats.state.ma.us/candidates/view/Ravi-Simon",
+      "https://www.ravisimon.com/"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec12-necaa-boston-actual-vigil",
+      "dec12-ravi-simon-official-general-election-record",
+      "dec12-ravi-simon-political-identity"
+    ],
+    "checkedAt": "2026-12-13T08:38:13.638Z",
+    "discovery": "Read the organizer's complete participating-officials section and the official general-election winner row; separately checked the linked public political page. Koh's general-election outcome is corroborated by WCVB/AP and his dated campaign victory announcement.",
+    "accessGaps": [
+      "Other personal channels and full response histories are not covered by this narrow attendance/office review. Milwaukee comparison coverage remains incomplete."
+    ],
+    "notes": "Reported personal attendance is documented. No individual speech, explicit request, exact arrival time or swearing-in date is inferred.",
+    "reviewer": "Copilot-assisted complete source-text and official election-record review; maintainer review pending",
+    "humanReviewed": false
   }
 ]

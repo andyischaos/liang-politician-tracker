@@ -52,6 +52,118 @@ describe("first source-verified December 12 rally checkpoint", () => {
     ).toEqual(["senate-2026"]);
   });
 
+  describe("Boston incoming-official election resolution", () => {
+    it("uses general-election evidence for three elected-not-seated participants without inventing remarks or another vigil", () => {
+      const incoming = researchBatch(
+        "public-rescan-2026-12-12-boston-incoming-v5",
+      );
+      expect(incoming.profileIds).toEqual([
+        "dan-koh",
+        "leila-migliorelli",
+        "ravi-simon",
+      ]);
+      const group = dataset.meta.sharedEvidence!.find(
+        (record) => record.id === "boston-dec12-liang-vigil",
+      )!;
+      expect(group.personIds).toHaveLength(19);
+      for (const id of incoming.profileIds) {
+        const person = dataset.people.find((person) => person.id === id)!;
+        const entries = eventsFor(id, dataset.events);
+        expect(person.offices[0]).toMatchObject({
+          status: "elected",
+          region: "MA",
+        });
+        expect(person.offices[0].start).toBeUndefined();
+        expect(
+          person.offices[0].sourceIds.some((sourceId) =>
+            dataset.sources
+              .find((source) => source.id === sourceId)
+              ?.url.startsWith(
+                "https://electionstats.state.ma.us/candidates/view/",
+              ),
+          ),
+        ).toBe(true);
+        expect(entries).toHaveLength(1);
+        expect(entries[0]).toMatchObject({
+          sharedEvidenceId: group.id,
+          date: "2026-12-12",
+          kind: "action",
+          publicStatement: false,
+          evidence: "reported",
+        });
+        expect(entries[0].occurredAt).toBeUndefined();
+        expect(
+          group.personIds.filter((personId) => personId === id),
+        ).toHaveLength(1);
+        expect(responseCardStatus(id, dataset).responded).toBe(true);
+        expect(index(id)).toMatchObject({
+          score: 2,
+          provisional: true,
+          dimensions: {
+            content: { points: 0 },
+            comparison: { deduction: 0, established: false },
+          },
+        });
+        expect(
+          statementCounts(dataset, { ...emptyFilters, query: person.name }),
+        ).toEqual({});
+        expect(person.showAsianTag).toBeUndefined();
+        const resolution = dataset.meta.researchHoldResolutions!.find(
+          (record) => record.hold.id === id,
+        )!;
+        expect(resolution.hold.sourceIds).toEqual([
+          "dec12-necaa-boston-actual-vigil",
+        ]);
+        expect(resolution.hold.eventIds).toEqual([entries[0].id]);
+        expect(resolution.hold.reason).toContain("completed NECAA report");
+        expect(dataset.meta.researchHolds!.some((hold) => hold.id === id)).toBe(
+          false,
+        );
+        expect(
+          researchBatch("public-rescan-2026-12-12-remaining-v3-v4")
+            .heldProfileIds,
+        ).toContain(id);
+      }
+      expect(
+        dataset.people.find((person) => person.id === "leila-migliorelli")!
+          .offices[0].title,
+      ).toContain("32nd Middlesex");
+      expect(
+        dataset.people.find((person) => person.id === "ravi-simon")!.offices[0]
+          .title,
+      ).toContain("13th Middlesex");
+      expect(
+        dataset.people.find((person) => person.id === "dan-koh")!.offices[0]
+          .title,
+      ).toContain("MA-06");
+      expect(index("alexandria-ocasio-cortez").score).toBe(1);
+    });
+
+    it("rejects a duplicated resolution or a resolution missing its own active response", () => {
+      const resolutions = dataset.meta.researchHoldResolutions!;
+      const first = resolutions[0];
+      expect(
+        integrityErrors({
+          ...dataset,
+          meta: {
+            ...dataset.meta,
+            researchHoldResolutions: [...resolutions, first],
+          },
+        }),
+      ).toContain(`Duplicate research hold resolution ID: ${first.hold.id}`);
+      expect(
+        integrityErrors({
+          ...dataset,
+          events: dataset.events.filter(
+            (event) => !first.hold.eventIds.includes(event.id),
+          ),
+        }),
+      ).toContain(
+        `${first.hold.id}: resolved hold needs its own active response`,
+      );
+    });
+  });
+
   it("restores Wu only through new personal remarks while preserving the withdrawn office-only record and one shared Boston occurrence", () => {
     const old = dataset.meta.responseCorrections!.find(
       (correction) => correction.event.personId === "michelle-wu",

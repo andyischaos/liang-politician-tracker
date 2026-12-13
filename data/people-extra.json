@@ -2341,5 +2341,88 @@
       }
     ],
     "inclusion": "Current public official with a specifically sourced public response or named participation concerning Liang."
+  },
+  {
+    "id": "dan-koh",
+    "name": "Dan Koh",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet separately verified by this project",
+      "sourceIds": [],
+      "note": "Biographical ancestry evidence has not been separately verified for this profile."
+    },
+    "offices": [
+      {
+        "title": "U.S. Representative-elect · MA-06",
+        "region": "MA",
+        "level": "federal",
+        "status": "elected",
+        "asOf": "2026-12-13",
+        "sourceIds": [
+          "dec12-dan-koh-official-general-election-record",
+          "dec12-dan-koh-political-identity",
+          "dec12-dan-koh-wcvb-general-result",
+          "dec12-dan-koh-campaign-general-win"
+        ],
+        "note": "General-election victory and district are independently supported by the actual official 2026 record. Elected to the forthcoming term, not a serving incumbent as of this review. No individual swearing-in/start date is invented."
+      }
+    ],
+    "inclusion": "Incoming elected legislator expressly named as an attendee at the completed December 12 Boston Liang memorial.",
+    "website": "https://www.kohforcongress.com/"
+  },
+  {
+    "id": "leila-migliorelli",
+    "name": "Leila Bhatti Migliorelli",
+    "aliases": [
+      "Leila Migliorelli"
+    ],
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet separately verified by this project",
+      "sourceIds": [],
+      "note": "Biographical ancestry evidence has not been separately verified for this profile."
+    },
+    "offices": [
+      {
+        "title": "Massachusetts State Representative-elect · 32nd Middlesex",
+        "region": "MA",
+        "level": "state",
+        "status": "elected",
+        "asOf": "2026-12-13",
+        "sourceIds": [
+          "dec12-leila-migliorelli-official-general-election-record",
+          "dec12-leila-migliorelli-political-identity"
+        ],
+        "note": "General-election victory and district are independently supported by the actual official 2026 record. Elected to the forthcoming term, not a serving incumbent as of this review. No individual swearing-in/start date is invented."
+      }
+    ],
+    "inclusion": "Incoming elected legislator expressly named as an attendee at the completed December 12 Boston Liang memorial.",
+    "website": "https://leilaforrep.com/"
+  },
+  {
+    "id": "ravi-simon",
+    "name": "Ravi Simon",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet separately verified by this project",
+      "sourceIds": [],
+      "note": "Biographical ancestry evidence has not been separately verified for this profile."
+    },
+    "offices": [
+      {
+        "title": "Massachusetts State Representative-elect · 13th Middlesex",
+        "region": "MA",
+        "level": "state",
+        "status": "elected",
+        "asOf": "2026-12-13",
+        "sourceIds": [
+          "dec12-ravi-simon-official-general-election-record",
+          "dec12-ravi-simon-political-identity"
+        ],
+        "note": "General-election victory and district are independently supported by the actual official 2026 record. Elected to the forthcoming term, not a serving incumbent as of this review. No individual swearing-in/start date is invented."
+      }
+    ],
+    "inclusion": "Incoming elected legislator expressly named as an attendee at the completed December 12 Boston Liang memorial.",
+    "website": "https://www.ravisimon.com/"
   }
 ]

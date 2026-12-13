@@ -2460,5 +2460,79 @@
     "accessedOn": "2026-12-13",
     "publishedOn": "2026-12-12",
     "note": "The complete regional report was read. It separately describes Bellevue Downtown Park and Seattle's Hing Hay Park and personally quotes Nieuwenhuis and Saldaña. The report does not anchor either quoted remark to a precise park or individual clock, so neither actor is forced into a venue-specific shared occurrence. No Seattle mayor attendance is inferred."
+  },
+  {
+    "id": "dec12-dan-koh-official-general-election-record",
+    "title": "Dan Koh official 2026 general-election record",
+    "publisher": "Massachusetts Secretary of the Commonwealth · PD43+",
+    "url": "https://electionstats.state.ma.us/candidates/view/Dan-Koh",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "note": "Actual current official candidate page retrieved by ordinary anonymous HTTPS and read. Its 2026 General Election row explicitly names the winner and the stated district. Older indexed primary-only snapshots are not used as current results. The database's 'Current Office' label is not evidence of swearing-in; this profile uses elected, not seated. No individual term-start date or formal certificate inspection is claimed."
+  },
+  {
+    "id": "dec12-dan-koh-political-identity",
+    "title": "Dan Koh current established political page",
+    "publisher": "Dan Koh political campaign",
+    "url": "https://www.kohforcongress.com/",
+    "type": "biography",
+    "accessedOn": "2026-12-13",
+    "note": "The public campaign page identifies Dan Koh and MA-06. Its running-for-Congress wording is separate from the official general-election result and dated victory announcement."
+  },
+  {
+    "id": "dec12-leila-migliorelli-official-general-election-record",
+    "title": "Leila Bhatti Migliorelli official 2026 general-election record",
+    "publisher": "Massachusetts Secretary of the Commonwealth · PD43+",
+    "url": "https://electionstats.state.ma.us/candidates/view/Leila-Bhatti-Migliorelli",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "note": "Actual current official candidate page retrieved by ordinary anonymous HTTPS and read. Its 2026 General Election row explicitly names the winner and the stated district. Older indexed primary-only snapshots are not used as current results. The database's 'Current Office' label is not evidence of swearing-in; this profile uses elected, not seated. No individual term-start date or formal certificate inspection is claimed."
+  },
+  {
+    "id": "dec12-leila-migliorelli-political-identity",
+    "title": "Leila Bhatti Migliorelli current established political page",
+    "publisher": "Leila Bhatti Migliorelli political campaign",
+    "url": "https://leilaforrep.com/",
+    "type": "biography",
+    "accessedOn": "2026-12-13",
+    "note": "The public homepage expressly identifies Leila Bhatti Migliorelli as State Representative-elect for the 32nd Middlesex District. This is not evidence of a current municipal presidency or swearing-in."
+  },
+  {
+    "id": "dec12-ravi-simon-official-general-election-record",
+    "title": "Ravi Simon official 2026 general-election record",
+    "publisher": "Massachusetts Secretary of the Commonwealth · PD43+",
+    "url": "https://electionstats.state.ma.us/candidates/view/Ravi-Simon",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "note": "Actual current official candidate page retrieved by ordinary anonymous HTTPS and read. Its 2026 General Election row explicitly names the winner and the stated district. Older indexed primary-only snapshots are not used as current results. The database's 'Current Office' label is not evidence of swearing-in; this profile uses elected, not seated. No individual term-start date or formal certificate inspection is claimed."
+  },
+  {
+    "id": "dec12-ravi-simon-political-identity",
+    "title": "Ravi Simon current established political page",
+    "publisher": "Ravi Simon political campaign",
+    "url": "https://www.ravisimon.com/",
+    "type": "biography",
+    "accessedOn": "2026-12-13",
+    "note": "The political page identifies Ravi Simon and the 13th Middlesex campaign. Unchanged running-for-office wording does not override the separately verified official general-election result."
+  },
+  {
+    "id": "dec12-dan-koh-wcvb-general-result",
+    "title": "Massachusetts congressional general-election results",
+    "publisher": "WCVB · Phil Tenser and Imani Clement; AP race projection",
+    "url": "https://www.wcvb.com/article/massachusetts-congress-election-results-2026/74263612",
+    "type": "reporting",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-11-04",
+    "note": "Complete actual report read, updated November 4 at 12:28 AM EST. Explicitly says Dan Koh won District 6 against the Republican opponent, as projected by AP. This independently corroborates the official election record; it is not proof he is already seated."
+  },
+  {
+    "id": "dec12-dan-koh-campaign-general-win",
+    "title": "Dan Koh announces the MA-06 general-election win",
+    "publisher": "Dan Koh political campaign",
+    "url": "https://www.kohforcongress.com/news/dan-koh-wins-general-election-for-massachusetts-6th-congressional-district",
+    "type": "official",
+    "accessedOn": "2026-12-13",
+    "publishedOn": "2026-11-03",
+    "note": "Actual selected article body and November 3 date read after the long navigation list, not just its title or search snippet. It expressly identifies Koh as congressman-elect for MA-06. Only relevant role facts are retained; family/children and unrelated campaign promises are omitted."
   }
 ]
