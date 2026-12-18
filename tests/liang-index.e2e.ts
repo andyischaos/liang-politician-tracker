@@ -20,9 +20,7 @@ for (const width of [390, 1280]) {
     );
     await expect(details).toContainText("separately timed local supplement");
     await page.keyboard.press("Escape");
-    await page
-      .getByLabel("Search politicians or offices")
-      .fill("Parker");
+    await page.getByLabel("Search politicians or offices").fill("Parker");
     const card = page.locator(".politician-row");
     await expect(card.locator(".response-badge")).toHaveText(
       "No response recorded",
@@ -64,25 +62,34 @@ for (const width of [390, 1280]) {
       "−1 point",
     );
     await page.keyboard.press("Escape");
+    await expect(dialog).toHaveCount(0);
     const search = page.getByLabel("Search politicians or offices");
     await search.fill("Karen Bass");
     await page.locator("a.politician-card").click();
+    await expect(dialog.locator("#profile-name")).toHaveText("Karen Bass");
     await expect(dialog).toContainText("Former office");
     await expect(dialog.locator(".timeline-entry")).toHaveCount(0);
     await expect(
       dialog.locator(".liang-index-details .record-heading strong"),
     ).toHaveText("1/5");
     await page.keyboard.press("Escape");
+    await expect(dialog).toHaveCount(0);
     await search.fill("Nithya Raman");
     await expect(page.locator(".liang-index-badge strong")).toHaveText(
       "No record",
     );
     await page.locator("a.politician-card").click();
+    await expect(dialog.locator("#profile-name")).toHaveText("Nithya Raman");
     await expect(dialog.locator(".timeline-entry")).toHaveCount(0);
     await page.keyboard.press("Escape");
+    await expect(dialog).toHaveCount(0);
     await search.fill("Michelle Wu");
+    await expect(page.locator(".politician-row h3")).toContainText(
+      "Michelle Wu",
+    );
     await expect(page.locator(".liang-index-badge strong")).toHaveText("2/5");
     await page.locator("a.politician-card").click();
+    await expect(dialog.locator("#profile-name")).toContainText("Michelle Wu");
     await expect(dialog.locator(".timeline-entry")).toHaveCount(1);
     await expect(dialog.locator(".timeline-entry")).toContainText(
       "not a specific prosecutorial demand",
