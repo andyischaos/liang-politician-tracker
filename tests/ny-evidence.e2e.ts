@@ -22,6 +22,7 @@ for (const width of [390, 1280]) {
       "Dec 5, 2026",
       "Dec 8, 2026",
       "Dec 12, 2026",
+      "Dec 15, 2026",
     ]);
     await page.keyboard.press("Escape");
     await search.fill("Joyce Xie");
