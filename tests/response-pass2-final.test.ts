@@ -321,32 +321,33 @@ describe("completed additional response-search batch", () => {
   });
 
   it("derives current directory and distinct-speaker totals while preserving all individual display choices", () => {
-    expect(dataset.people).toHaveLength(181);
+    expect(dataset.people).toHaveLength(198);
     expect(summarize(dataset)).toMatchObject({
-      people: 168,
-      documented: 146,
-      events: 297,
-      researchIncomplete: 21,
+      people: 185,
+      documented: 163,
+      events: 332,
+      researchIncomplete: 22,
     });
     expect(statementCounts(dataset, emptyFilters)).toEqual({
-      NY: 58,
+      NY: 61,
       OH: 1,
-      NJ: 2,
-      CA: 15,
-      US: 1,
+      NJ: 3,
+      CA: 18,
+      US: 2,
+      DC: 1,
       MA: 12,
       HI: 2,
-      TX: 4,
-      WA: 4,
+      TX: 5,
+      WA: 8,
       FL: 1,
       CT: 2,
-      AZ: 1,
+      AZ: 2,
       IL: 2,
       MI: 1,
-      SC: 2,
-      MD: 1,
+      SC: 3,
+      MD: 2,
       VT: 1,
-      NV: 1,
+      NV: 2,
     });
     expect(dataset.people.filter(hasAsianTag)).toHaveLength(28);
     expect(

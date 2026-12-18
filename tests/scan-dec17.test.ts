@@ -187,7 +187,7 @@ describe("December 17 selected-source refresh", () => {
         comparison: { established: true, deduction: 1 },
       },
     });
-    expect(index("katie-wilson")).toMatchObject({
+    expect(index("karen-bass")).toMatchObject({
       score: 1,
       provisional: true,
     });

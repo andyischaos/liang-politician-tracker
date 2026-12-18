@@ -159,7 +159,10 @@ describe("partial additional response-search checkpoint", () => {
       ),
     ).toBe(true);
     expect(latestSearch("aisha-wahab", dataset.reviews)!.checkedOn).toBe(
-      "2026-12-13",
+      "2026-12-18",
+    );
+    expect(latestSearch("aisha-wahab", dataset.reviews)!.id).toBe(
+      "dec17-liang-fresh-review-aisha-wahab",
     );
     const noScope = {
       ...dataset,

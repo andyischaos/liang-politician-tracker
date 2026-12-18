@@ -109,12 +109,13 @@ export function integrityErrors(data: Dataset): string[] {
         !member.sourceIds.some((id) =>
           person.offices.some(
             (office) =>
-              office.status === "current" && office.sourceIds.includes(id),
+              (office.status === "current" || office.status === "former") &&
+              office.sourceIds.includes(id),
           ),
         )
       )
         errors.push(
-          `${member.personId}: Index cohort needs current-office evidence`,
+          `${member.personId}: Index cohort needs current or former-office evidence`,
         );
       indexRefs(member.personId, member.sourceIds);
     }
@@ -279,7 +280,10 @@ export function integrityErrors(data: Dataset): string[] {
       for (const id of scope)
         if (!people.has(id))
           errors.push(`${batch.id}: unknown response-scope profile ${id}`);
-      for (const id of batch.profileIds) {
+      for (const id of [
+        ...batch.profileIds,
+        ...(batch.updatedProfileIds ?? []),
+      ]) {
         if (!scope.has(id))
           errors.push(
             `${batch.id}: office profile outside its checked scope ${id}`,

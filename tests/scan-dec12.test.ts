@@ -63,7 +63,7 @@ describe("first source-verified December 12 rally checkpoint", () => {
 
   it("includes only the researched comparison cohort without making Milwaukee-only evidence a Liang response", () => {
     expect(dataset.indexEvidence!.rules!.id).toBe("liang-index-v2");
-    expect(dataset.indexEvidence!.cohort).toHaveLength(24);
+    expect(dataset.indexEvidence!.cohort).toHaveLength(25);
     const checkpointDate = researchBatch(
       "public-rescan-2026-12-13-paired-v6",
     ).researchedOn;
@@ -75,14 +75,14 @@ describe("first source-verified December 12 rally checkpoint", () => {
     expect(
       new Set(checkpointResponses.map((record) => record.personId)).size,
     ).toBe(50);
-    expect(responseCardStatus("katie-wilson", dataset).responded).toBe(false);
-    expect(index("katie-wilson")).toMatchObject({
+    expect(responseCardStatus("karen-bass", dataset).responded).toBe(false);
+    expect(index("karen-bass")).toMatchObject({
       score: 1,
       provisional: true,
     });
-    expect(eventsFor("katie-wilson", dataset.events)).toEqual([]);
+    expect(eventsFor("karen-bass", dataset.events)).toEqual([]);
     expect(
-      statementCounts(dataset, { ...emptyFilters, query: "Katie" }),
+      statementCounts(dataset, { ...emptyFilters, query: "Karen Bass" }),
     ).toEqual({});
     expect(index("brandon-scott")).toMatchObject({
       status: "no-record",
@@ -283,8 +283,11 @@ describe("first source-verified December 12 rally checkpoint", () => {
     ).toBe("2026-12-12");
     expect(index("michelle-wu")).toMatchObject({
       score: 2,
-      provisional: true,
-      dimensions: { content: { points: 0 } },
+      provisional: false,
+      dimensions: {
+        content: { points: 1 },
+        comparison: { deduction: 1 },
+      },
     });
     const group = dataset.meta.sharedEvidence!.find(
       (group) => group.id === "boston-dec12-liang-vigil",

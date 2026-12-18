@@ -1,6 +1,64 @@
 import { expect, test } from "@playwright/test";
 
 for (const width of [390, 1280]) {
+  test(`native follow-ups retain source precision and mayoral authorship at ${width}px`, async ({
+    page,
+  }) => {
+    await page.setViewportSize({ width, height: 900 });
+    await page.route("http://127.0.0.1:8787/v1/public", (route) =>
+      route.fulfill({ json: { records: [], suppressedStarterIds: [] } }),
+    );
+    await page.goto("./#person=katie-wilson");
+    const dialog = page.getByRole("dialog");
+    await expect(dialog.locator(".timeline-entry")).toHaveCount(1);
+    await expect(dialog.locator(".timeline-entry")).toContainText(
+      "do not establish her attendance",
+    );
+    await expect(
+      dialog.locator(".liang-index-details .record-heading strong"),
+    ).toHaveText("2/5");
+    await expect(dialog.locator(".liang-index-details")).toContainText(
+      "+1 point",
+    );
+    await expect(dialog.locator(".liang-index-details")).toContainText(
+      "−1 point",
+    );
+    await page.keyboard.press("Escape");
+    const search = page.getByLabel("Search politicians or offices");
+    await search.fill("Karen Bass");
+    await page.locator("a.politician-card").click();
+    await expect(dialog).toContainText("Former office");
+    await expect(dialog.locator(".timeline-entry")).toHaveCount(0);
+    await expect(
+      dialog.locator(".liang-index-details .record-heading strong"),
+    ).toHaveText("1/5");
+    await page.keyboard.press("Escape");
+    await search.fill("Nithya Raman");
+    await expect(page.locator(".liang-index-badge strong")).toHaveText(
+      "No record",
+    );
+    await page.locator("a.politician-card").click();
+    await expect(dialog.locator(".timeline-entry")).toHaveCount(0);
+    await page.keyboard.press("Escape");
+    await search.fill("Michelle Wu");
+    await expect(page.locator(".liang-index-badge strong")).toHaveText("2/5");
+    await page.locator("a.politician-card").click();
+    await expect(dialog.locator(".timeline-entry")).toHaveCount(1);
+    await expect(dialog.locator(".timeline-entry")).toContainText(
+      "not a specific prosecutorial demand",
+    );
+    await expect(dialog.locator(".liang-index-details")).toContainText(
+      "NBC Boston directly quotes Wu",
+    );
+    expect(
+      await page.evaluate(
+        () => document.documentElement.scrollWidth <= innerWidth,
+      ),
+    ).toBe(true);
+  });
+}
+
+for (const width of [390, 1280]) {
   test(`SF legislation distinguishes a vote from sponsorship and preserves both introduction contexts at ${width}px`, async ({
     page,
   }) => {
@@ -168,7 +226,7 @@ for (const width of [390, 1280]) {
       "Only blue is exempt",
     );
     await page.keyboard.press("Escape");
-    await search.fill("Katie B. Wilson");
+    await search.fill("Karen Bass");
     await expect(card.locator(".response-badge")).toHaveText(
       "No response recorded",
     );

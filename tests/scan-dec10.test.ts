@@ -327,7 +327,7 @@ describe("first partial December 10 rescan checkpoint", () => {
     const house = dataset.meta.sharedEvidence!.find(
       (item) => item.id === participation.sharedEvidenceId,
     )!;
-    expect(house.personIds).toHaveLength(6);
+    expect(house.personIds).toHaveLength(8);
     expect(house.personIds).toContain("doris-matsui");
     expect(
       statementCounts(dataset, { ...emptyFilters, query: "Doris Matsui" }).CA,

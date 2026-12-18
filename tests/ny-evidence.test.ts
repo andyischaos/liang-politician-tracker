@@ -117,17 +117,17 @@ describe("partial New York evidence checkpoint", () => {
       ).toBe(0);
     }
     const counts = statementCounts(dataset, emptyFilters);
-    expect(counts.NY).toBe(58);
-    expect(counts.CA).toBe(15);
+    expect(counts.NY).toBe(61);
+    expect(counts.CA).toBe(18);
     expect(Object.values(counts).reduce((sum, count) => sum + count, 0)).toBe(
-      111,
+      129,
     );
     const totals = summarize(dataset);
-    expect(totals.people).toBe(168);
-    expect(totals.documented).toBe(146);
-    expect(totals.unresearched).toBe(1);
-    expect(totals.researchIncomplete).toBe(21);
-    expect(totals.events).toBe(297);
+    expect(totals.people).toBe(185);
+    expect(totals.documented).toBe(163);
+    expect(totals.unresearched).toBe(0);
+    expect(totals.researchIncomplete).toBe(22);
+    expect(totals.events).toBe(332);
   });
 });
 
@@ -368,9 +368,9 @@ describe("completed bounded New York evidence batch", () => {
             dataset,
           ).map((person) => person.id),
         ).toEqual(expect.arrayContaining(batch.updatedMarkerIds));
-        expect(dataset.events).toHaveLength(297);
-        expect(summarize(dataset).people).toBe(168);
-        expect(statementCounts(dataset, emptyFilters).NY).toBe(58);
+        expect(dataset.events).toHaveLength(332);
+        expect(summarize(dataset).people).toBe(185);
+        expect(statementCounts(dataset, emptyFilters).NY).toBe(61);
       });
       it("records Chan's explicit self-identification without adding a release as a Liang response or particular ancestry", () => {
         const person = dataset.people.find(
@@ -493,11 +493,11 @@ describe("final bounded respondent biography review", () => {
       ),
     ).toHaveLength(28);
     expect(summarize(dataset)).toMatchObject({
-      people: 168,
-      documented: 146,
-      events: 297,
+      people: 185,
+      documented: 163,
+      events: 332,
     });
-    expect(statementCounts(dataset, emptyFilters).NY).toBe(58);
+    expect(statementCounts(dataset, emptyFilters).NY).toBe(61);
   });
   it("records completion of the finite review without duplicating the earlier checkpoint or claiming human approval", () => {
     const batch = dataset.meta.biographyBatches!.find(

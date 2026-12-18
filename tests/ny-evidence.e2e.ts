@@ -105,11 +105,16 @@ for (const width of [390, 1280]) {
     await page.keyboard.press("Escape");
     await search.fill("Dave Min");
     await card.locator("a.politician-card").click();
-    await expect(dialog.locator(".timeline-entry")).toHaveCount(1);
-    await expect(dialog.locator(".timeline-entry time")).toHaveText(
+    await expect(dialog.locator(".timeline-entry")).toHaveCount(2);
+    await expect(dialog.locator(".timeline-entry time")).toHaveText([
       "Dec 8, 2026",
-    );
-    await dialog.getByText("Evidence & date notes", { exact: true }).click();
+      "Dec 12, 2026",
+    ]);
+    await dialog
+      .locator(".timeline-entry")
+      .first()
+      .getByText("Evidence & date notes", { exact: true })
+      .click();
     await expect(dialog).toContainText("7:21:51 PM New York");
     await expect(dialog).toContainText("remain unknown");
     await page.keyboard.press("Escape");
@@ -306,7 +311,7 @@ for (const width of [390, 1280]) {
     );
     await page.getByRole("link", { name: "Grace Meng", exact: true }).click();
     const dialog = page.getByRole("dialog");
-    await expect(dialog.locator(".timeline-entry")).toHaveCount(10);
+    await expect(dialog.locator(".timeline-entry")).toHaveCount(12);
     await expect(dialog.locator(".timeline-entry time")).toHaveText([
       "Dec 1, 2026 · 12:43 PM EST",
       "Dec 4, 2026 · 7:31 PM EST",
@@ -318,6 +323,8 @@ for (const width of [390, 1280]) {
       "Dec 10, 2026 · 11:32 AM EST",
       "Dec 12, 2026",
       "Dec 12, 2026",
+      "Dec 13, 2026 · 6:08 PM EST",
+      "Dec 14, 2026 · 9:55 AM EST",
     ]);
     await expect(dialog.locator(".event-timing-note").nth(1)).toContainText(
       "Same day as Liang’s death",
@@ -340,7 +347,7 @@ for (const width of [390, 1280]) {
     await page
       .getByRole("link", { name: "Nicole Malliotakis", exact: true })
       .click();
-    await expect(dialog.locator(".timeline-entry")).toHaveCount(4);
+    await expect(dialog.locator(".timeline-entry")).toHaveCount(5);
     const column = dialog.locator(".timeline-entry").filter({
       has: page.getByRole("heading", {
         name: "Published an authored column calling for federal review",
@@ -380,7 +387,7 @@ for (const width of [390, 1280]) {
         query: "Susan Zhuang",
         delay: "4 days before Liang’s death",
         date: "Nov 30, 2026",
-        entries: 16,
+        entries: 17,
       },
       {
         query: "Hakeem Jeffries",

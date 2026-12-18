@@ -287,7 +287,7 @@ describe("partial evening response checkpoint", () => {
       expect(event("andy-kim-dec8-solidarity-followup").actions).toEqual([
         "statement",
       ]);
-      expect(eventsFor("andy-kim", dataset.events)).toHaveLength(3);
+      expect(eventsFor("andy-kim", dataset.events)).toHaveLength(5);
       expect(earliestDocumentedResponse("andy-kim", dataset.events)!.date).toBe(
         "2026-12-04",
       );

@@ -2907,15 +2907,17 @@
         "title": "Mayor of Los Angeles",
         "region": "CA",
         "level": "local",
-        "status": "current",
-        "asOf": "2026-12-13",
+        "status": "former",
+        "asOf": "2026-12-17",
         "sourceIds": [
-          "dec12-comparison-karen-bass-official-role"
+          "dec12-comparison-karen-bass-official-role",
+          "dec17-la-current-mayor-official",
+          "dec17-la-dec14-transition"
         ],
-        "note": "The current City of Los Angeles mayor homepage names Karen Bass as Mayor and contains her message to the people of Los Angeles."
+        "note": "Bass's earlier mayoral service is retained as former following the documented December 14 transition to Nithya Raman. Her verified December 11 Milwaukee response remains attributed to Bass as the then-officeholder. Today's renamed mayoral page or inherited handle is not proof of historical authorship; no exact term-end instant is invented."
       }
     ],
-    "inclusion": "Public official included in the separate Milwaukee comparison cohort.",
+    "inclusion": "Former Los Angeles mayor retained in the explicit comparison cohort after a documented transition; her earlier personal response remains in its own record.",
     "website": "https://mayor.lacity.gov/"
   },
   {
@@ -3495,5 +3497,478 @@
     ],
     "inclusion": "San Francisco supervisor named in the official Liang resolution sponsorship or recorded adoption vote.",
     "website": "https://www.sf.gov/departments--board-supervisors"
+  },
+  {
+    "id": "hillary-clinton",
+    "name": "Hillary Clinton",
+    "aliases": [
+      "Hillary Rodham Clinton"
+    ],
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet separately reviewed by this project",
+      "sourceIds": [],
+      "note": "Identity classification was not part of this response-source review. Unknown identity is not a non-Asian classification."
+    },
+    "offices": [
+      {
+        "title": "U.S. Secretary of State",
+        "region": "US",
+        "level": "federal",
+        "status": "former",
+        "asOf": "2026-12-17",
+        "sourceIds": [
+          "dec17-hillary-official-former-role",
+          "dec17-hillary-current-office-biography"
+        ],
+        "note": "The linked official biography, directory or corroborating public record supports this dated office and jurisdiction. No unsupported term dates or future seating are inferred."
+      },
+      {
+        "title": "U.S. Senator · New York",
+        "region": "NY",
+        "level": "federal",
+        "status": "former",
+        "asOf": "2026-12-17",
+        "sourceIds": [
+          "dec17-hillary-official-former-role",
+          "dec17-hillary-current-office-biography"
+        ],
+        "note": "The linked official biography, directory or corroborating public record supports this dated office and jurisdiction. No unsupported term dates or future seating are inferred."
+      }
+    ],
+    "inclusion": "Prominent former New York senator and U.S. secretary of state with a verified personal statement about Liang.",
+    "website": "https://www.hillaryclinton.com/"
+  },
+  {
+    "id": "lynne-robinson",
+    "name": "Lynne Robinson",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet separately reviewed by this project",
+      "sourceIds": [],
+      "note": "Identity classification was not part of this response-source review. Unknown identity is not a non-Asian classification."
+    },
+    "offices": [
+      {
+        "title": "Bellevue City Councilmember",
+        "region": "WA",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-17",
+        "sourceIds": [
+          "dec17-lynne-robinson-current-role"
+        ],
+        "note": "The linked official biography, directory or corroborating public record supports this dated office and jurisdiction. No unsupported term dates or future seating are inferred."
+      }
+    ],
+    "inclusion": "Public officeholder individually supported by a personal statement or named participation in the Liang record.",
+    "website": "https://bellevuewa.gov/city-government/city-council/councilmembers/lynne-robinson"
+  },
+  {
+    "id": "julie-hsieh",
+    "name": "Julie Hsieh",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet separately reviewed by this project",
+      "sourceIds": [],
+      "note": "Identity classification was not part of this response-source review. Unknown identity is not a non-Asian classification."
+    },
+    "offices": [
+      {
+        "title": "Mercer Island City Councilmember · Position 7",
+        "region": "WA",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-17",
+        "sourceIds": [
+          "dec17-julie-hsieh-current-role"
+        ],
+        "note": "The linked official biography, directory or corroborating public record supports this dated office and jurisdiction. No unsupported term dates or future seating are inferred."
+      }
+    ],
+    "inclusion": "Public officeholder individually supported by a personal statement or named participation in the Liang record.",
+    "website": "https://www.mercerisland.gov/m/directory/employee?eid=221"
+  },
+  {
+    "id": "eddie-lin",
+    "name": "Eddie Lin",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet separately reviewed by this project",
+      "sourceIds": [],
+      "note": "Identity classification was not part of this response-source review. Unknown identity is not a non-Asian classification."
+    },
+    "offices": [
+      {
+        "title": "Seattle City Councilmember · District 2",
+        "region": "WA",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-17",
+        "sourceIds": [
+          "dec17-eddie-lin-current-role"
+        ],
+        "note": "The linked official biography, directory or corroborating public record supports this dated office and jurisdiction. No unsupported term dates or future seating are inferred."
+      }
+    ],
+    "inclusion": "Public officeholder individually supported by a personal statement or named participation in the Liang record.",
+    "website": "https://www.seattle.gov/council/members/eddie-lin/about-eddie-lin"
+  },
+  {
+    "id": "matt-haney",
+    "name": "Matt Haney",
+    "aliases": [
+      "楊馳馬"
+    ],
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet separately reviewed by this project",
+      "sourceIds": [],
+      "note": "Identity classification was not part of this response-source review. Unknown identity is not a non-Asian classification."
+    },
+    "offices": [
+      {
+        "title": "California State Assemblymember · District 17",
+        "region": "CA",
+        "level": "state",
+        "status": "current",
+        "asOf": "2026-12-17",
+        "sourceIds": [
+          "dec17-haney-current-role",
+          "dec17-haney-official-chinese-alias"
+        ],
+        "note": "The linked official biography, directory or corroborating public record supports this dated office and jurisdiction. No unsupported term dates or future seating are inferred."
+      }
+    ],
+    "inclusion": "Public officeholder individually supported by a personal statement or named participation in the Liang record.",
+    "website": "https://haney.asmdc.org/biography"
+  },
+  {
+    "id": "emily-ann-ramos",
+    "name": "Emily Ann Ramos",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet separately reviewed by this project",
+      "sourceIds": [],
+      "note": "Identity classification was not part of this response-source review. Unknown identity is not a non-Asian classification."
+    },
+    "offices": [
+      {
+        "title": "Mayor of Mountain View",
+        "region": "CA",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-17",
+        "sourceIds": [
+          "dec17-mountainview-dec15-official-captions",
+          "dec17-mountainview-role-corroboration",
+          "dec17-mvvoice-current-outgoing-council-context"
+        ],
+        "note": "The official December 15 meeting identifies this role; the typed leadership directory and election reporting corroborate the full name and office. New successors or school-board terms are not seated early."
+      }
+    ],
+    "inclusion": "Public officeholder individually supported by a personal statement or named participation in the Liang record.",
+    "website": "https://www.mountainview.gov/our-city/city-council/councilmembers"
+  },
+  {
+    "id": "ellen-kamei",
+    "name": "Ellen Kamei",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet separately reviewed by this project",
+      "sourceIds": [],
+      "note": "Identity classification was not part of this response-source review. Unknown identity is not a non-Asian classification."
+    },
+    "offices": [
+      {
+        "title": "Mountain View City Councilmember",
+        "region": "CA",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-17",
+        "sourceIds": [
+          "dec17-mountainview-dec15-official-captions",
+          "dec17-mountainview-role-corroboration",
+          "dec17-mvvoice-current-outgoing-council-context"
+        ],
+        "note": "The official December 15 meeting identifies this role; the typed leadership directory and election reporting corroborate the full name and office. New successors or school-board terms are not seated early."
+      }
+    ],
+    "inclusion": "Public officeholder individually supported by a personal statement or named participation in the Liang record.",
+    "website": "https://www.mountainview.gov/our-city/city-council/councilmembers"
+  },
+  {
+    "id": "nithya-raman",
+    "name": "Nithya Raman",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet separately reviewed by this project",
+      "sourceIds": [],
+      "note": "Identity classification was not part of this response-source review. Unknown identity is not a non-Asian classification."
+    },
+    "offices": [
+      {
+        "title": "Mayor of Los Angeles",
+        "region": "CA",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-17",
+        "sourceIds": [
+          "dec17-la-current-mayor-official",
+          "dec17-la-dec14-transition"
+        ],
+        "note": "The current official biography and dated transition report identify Raman as mayor from December 14. The December 13 ceremonial oath is separate from the Monday start of her term.",
+        "start": "2026-12-14"
+      }
+    ],
+    "inclusion": "Current Los Angeles mayor included in the explicit leadership comparison cohort. A predecessor's posts are not attributed to her.",
+    "website": "https://mayor.lacity.gov/"
+  },
+  {
+    "id": "jacky-rosen",
+    "name": "Jacky Rosen",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet separately reviewed by this project",
+      "sourceIds": [],
+      "note": "Identity classification was not part of this response-source review. Unknown identity is not a non-Asian classification."
+    },
+    "offices": [
+      {
+        "title": "U.S. Senator · Nevada",
+        "region": "NV",
+        "level": "federal",
+        "status": "current",
+        "asOf": "2026-12-17",
+        "sourceIds": [
+          "dec17-national-jacky-rosen-current-office",
+          "senate-2026"
+        ],
+        "note": "The linked official biography, directory or corroborating public record supports this dated office and jurisdiction. No unsupported term dates or future seating are inferred."
+      }
+    ],
+    "inclusion": "Public officeholder individually supported by a personal statement or named participation in the Liang record.",
+    "website": "https://www.rosen.senate.gov"
+  },
+  {
+    "id": "greg-stanton",
+    "name": "Greg Stanton",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet separately reviewed by this project",
+      "sourceIds": [],
+      "note": "Identity classification was not part of this response-source review. Unknown identity is not a non-Asian classification."
+    },
+    "offices": [
+      {
+        "title": "U.S. Representative · AZ-04",
+        "region": "AZ",
+        "level": "federal",
+        "status": "current",
+        "asOf": "2026-12-17",
+        "sourceIds": [
+          "dec17-national-greg-stanton-current-office",
+          "house-2026"
+        ],
+        "note": "The linked official biography, directory or corroborating public record supports this dated office and jurisdiction. No unsupported term dates or future seating are inferred."
+      }
+    ],
+    "inclusion": "Public officeholder individually supported by a personal statement or named participation in the Liang record.",
+    "website": "https://stanton.house.gov"
+  },
+  {
+    "id": "analilia-mejia",
+    "name": "Analilia Mejia",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet separately reviewed by this project",
+      "sourceIds": [],
+      "note": "Identity classification was not part of this response-source review. Unknown identity is not a non-Asian classification."
+    },
+    "offices": [
+      {
+        "title": "U.S. Representative · NJ-11",
+        "region": "NJ",
+        "level": "federal",
+        "status": "current",
+        "asOf": "2026-12-17",
+        "sourceIds": [
+          "dec17-national-analilia-mejia-current-office",
+          "house-2026"
+        ],
+        "note": "The linked official biography, directory or corroborating public record supports this dated office and jurisdiction. No unsupported term dates or future seating are inferred."
+      }
+    ],
+    "inclusion": "Public officeholder individually supported by a personal statement or named participation in the Liang record.",
+    "website": "https://mejia.house.gov"
+  },
+  {
+    "id": "jamie-raskin",
+    "name": "Jamie Raskin",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet separately reviewed by this project",
+      "sourceIds": [],
+      "note": "Identity classification was not part of this response-source review. Unknown identity is not a non-Asian classification."
+    },
+    "offices": [
+      {
+        "title": "U.S. Representative · MD-08",
+        "region": "MD",
+        "level": "federal",
+        "status": "current",
+        "asOf": "2026-12-17",
+        "sourceIds": [
+          "dec17-national-jamie-raskin-current-office",
+          "house-2026"
+        ],
+        "note": "The linked official biography, directory or corroborating public record supports this dated office and jurisdiction. No unsupported term dates or future seating are inferred."
+      }
+    ],
+    "inclusion": "Public officeholder individually supported by a personal statement or named participation in the Liang record.",
+    "website": "https://raskin.house.gov"
+  },
+  {
+    "id": "lance-gooden",
+    "name": "Lance Gooden",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet separately reviewed by this project",
+      "sourceIds": [],
+      "note": "Identity classification was not part of this response-source review. Unknown identity is not a non-Asian classification."
+    },
+    "offices": [
+      {
+        "title": "U.S. Representative · TX-05",
+        "region": "TX",
+        "level": "federal",
+        "status": "current",
+        "asOf": "2026-12-17",
+        "sourceIds": [
+          "dec17-national-lance-gooden-current-office",
+          "house-2026"
+        ],
+        "note": "The linked official biography, directory or corroborating public record supports this dated office and jurisdiction. No unsupported term dates or future seating are inferred."
+      }
+    ],
+    "inclusion": "Public officeholder individually supported by a personal statement or named participation in the Liang record.",
+    "website": "https://gooden.house.gov"
+  },
+  {
+    "id": "russell-fry",
+    "name": "Russell Fry",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet separately reviewed by this project",
+      "sourceIds": [],
+      "note": "Identity classification was not part of this response-source review. Unknown identity is not a non-Asian classification."
+    },
+    "offices": [
+      {
+        "title": "U.S. Representative · SC-07",
+        "region": "SC",
+        "level": "federal",
+        "status": "current",
+        "asOf": "2026-12-17",
+        "sourceIds": [
+          "dec17-national-russell-fry-current-office",
+          "house-2026"
+        ],
+        "note": "The linked official biography, directory or corroborating public record supports this dated office and jurisdiction. No unsupported term dates or future seating are inferred."
+      }
+    ],
+    "inclusion": "Public officeholder individually supported by a personal statement or named participation in the Liang record.",
+    "website": "https://fry.house.gov"
+  },
+  {
+    "id": "lateefah-simon",
+    "name": "Lateefah Simon",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet separately reviewed by this project",
+      "sourceIds": [],
+      "note": "Identity classification was not part of this response-source review. Unknown identity is not a non-Asian classification."
+    },
+    "offices": [
+      {
+        "title": "U.S. Representative · CA-12",
+        "region": "CA",
+        "level": "federal",
+        "status": "current",
+        "asOf": "2026-12-17",
+        "sourceIds": [
+          "dec17-national-lateefah-simon-current-office",
+          "house-2026"
+        ],
+        "note": "The linked official biography, directory or corroborating public record supports this dated office and jurisdiction. No unsupported term dates or future seating are inferred."
+      }
+    ],
+    "inclusion": "Public officeholder individually supported by a personal statement or named participation in the Liang record.",
+    "website": "https://simon.house.gov"
+  },
+  {
+    "id": "nick-lalota",
+    "name": "Nick LaLota",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet separately reviewed by this project",
+      "sourceIds": [],
+      "note": "Identity classification was not part of this response-source review. Unknown identity is not a non-Asian classification."
+    },
+    "offices": [
+      {
+        "title": "U.S. Representative · NY-01",
+        "region": "NY",
+        "level": "federal",
+        "status": "current",
+        "asOf": "2026-12-17",
+        "sourceIds": [
+          "dec17-national-nick-lalota-current-office",
+          "house-2026"
+        ],
+        "note": "The linked official biography, directory or corroborating public record supports this dated office and jurisdiction. No unsupported term dates or future seating are inferred."
+      }
+    ],
+    "inclusion": "Public officeholder individually supported by a personal statement or named participation in the Liang record.",
+    "website": "https://lalota.house.gov"
+  },
+  {
+    "id": "jeanine-pirro",
+    "name": "Jeanine Pirro",
+    "aliases": [
+      "Jeanine Ferris Pirro"
+    ],
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet separately reviewed by this project",
+      "sourceIds": [],
+      "note": "Identity classification was not part of this response-source review. Unknown identity is not a non-Asian classification."
+    },
+    "offices": [
+      {
+        "title": "U.S. Attorney for the District of Columbia",
+        "region": "DC",
+        "level": "federal",
+        "status": "current",
+        "asOf": "2026-12-17",
+        "sourceIds": [
+          "dec17-pirro-official-current-former-role"
+        ],
+        "note": "The official Justice Department biography supports the current appointed federal prosecutorial office in the District of Columbia."
+      },
+      {
+        "title": "Westchester County District Attorney",
+        "region": "NY",
+        "level": "local",
+        "status": "former",
+        "asOf": "2026-12-17",
+        "sourceIds": [
+          "dec17-pirro-official-current-former-role"
+        ],
+        "note": "The official biography supports the earlier elected Westchester County office, not a current New York position."
+      }
+    ],
+    "inclusion": "Former elected county prosecutor and current appointed federal prosecutor with specifically documented public responses.",
+    "website": "https://www.justice.gov/usao-dc/staff-profile/meet-us-attorney"
   }
 ]

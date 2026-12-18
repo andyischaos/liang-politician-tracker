@@ -111,7 +111,7 @@ describe("third partial native rescan checkpoint", () => {
 
   it("enriches three exact-copy statement bundles, retaining Instagram uncertainty and the earliest established native copy", () => {
     const min = event("dave-min-dec8-liang-statement");
-    expect(eventsFor("dave-min", dataset.events)).toHaveLength(1);
+    expect(eventsFor("dave-min", dataset.events)).toHaveLength(2);
     expect(min.occurredAt).toBeUndefined();
     expect(min.dateBasis).toBe("source-date");
     expect(min.sourceIds).toContain("dec10-min-native-crosspost");

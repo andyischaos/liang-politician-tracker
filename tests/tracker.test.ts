@@ -97,18 +97,28 @@ describe("sourced starter data", () => {
         "mikie-sherrill",
         "ned-lamont",
         "nancy-mace",
+        "analilia-mejia",
+        "greg-stanton",
+        "jacky-rosen",
+        "jamie-raskin",
+        "judy-chu",
+        "katie-wilson",
+        "lance-gooden",
+        "lateefah-simon",
+        "nick-lalota",
+        "russell-fry",
       ]),
     );
   });
   it("derives totals from data rather than treating missing records as silence", () => {
     const totals = summarize(dataset);
-    expect(dataset.people).toHaveLength(181);
+    expect(dataset.people).toHaveLength(198);
     expect(totals).toMatchObject({
-      people: 168,
-      documented: 146,
-      unresearched: 1,
-      researchIncomplete: 21,
-      events: 297,
+      people: 185,
+      documented: 163,
+      unresearched: 0,
+      researchIncomplete: 22,
+      events: 332,
     });
     expect(
       totals.documented + totals.unresearched + totals.researchIncomplete,
@@ -366,10 +376,10 @@ describe("individual display flags and public membership", () => {
 describe("map and GitHub fallback", () => {
   it("counts distinct politicians with sourced statements, not posts, actions or all profiles", () => {
     const counts = statementCounts(dataset, emptyFilters);
-    expect(counts.NY).toBe(58);
-    expect(counts.NJ).toBe(2);
-    expect(counts.US).toBe(1);
-    expect(counts.CA).toBe(15);
+    expect(counts.NY).toBe(61);
+    expect(counts.NJ).toBe(3);
+    expect(counts.US).toBe(2);
+    expect(counts.CA).toBe(18);
     expect(counts.HI).toBe(2);
     expect(
       statementCounts(dataset, { ...emptyFilters, query: "Mamdani" }).NY,
@@ -377,7 +387,7 @@ describe("map and GitHub fallback", () => {
     expect(
       statementCounts(dataset, { ...emptyFilters, officeStatus: "former" })
         .NY ?? 0,
-    ).toBe(0);
+    ).toBe(2);
     expect(statementColor(0, 5)).toBe("rgb(210, 210, 210)");
     expect(statementColor(5, 5)).toBe("rgb(255, 219, 58)");
     expect(statementColor(1, 5)).not.toBe(statementColor(5, 5));

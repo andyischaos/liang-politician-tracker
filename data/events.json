@@ -737,24 +737,25 @@
     "id": "chan-undated-jacky-bill-intent",
     "personId": "stephen-t-chan",
     "date": null,
-    "dateNote": "Actual December 7 report describes a plan to amend/rename legislation but supplies no native post date or evidence of completed amendment/filing. The existing bill's April 16 introduction is before the incident and is not this response date.",
+    "dateNote": "Actual December 7 report describes a plan to amend/rename legislation but supplies no native post date or evidence of completed amendment/filing. The existing bill's April 16 introduction is before the incident and is not this response date. The later S9938A amendment is its own December 16 record and does not backdate this earlier proposal.",
     "kind": "commitment",
     "publicStatement": false,
     "actions": [
       "policy"
     ],
     "title": "Reportedly planned a Liang-related bill amendment",
-    "summary": "Local reporting says Chan planned to expand his earlier transit-crime bill to cover juvenile offending and rename it for Jacky. The actual S9938 history shows a pre-incident April referral and no verified completed Liang amendment or passage; this record is an undated reported commitment, not a new law.",
+    "summary": "Local reporting says Chan planned to expand his earlier transit-crime bill to cover juvenile offending and rename it for Jacky. The actual S9938 history shows a pre-incident April referral and no verified completed Liang amendment or passage; this record is an undated reported commitment, not a new law. A separately documented Senate amendment followed on December 16; this earlier intention retains its unresolved original date.",
     "evidence": "reported",
     "sourceIds": [
       "pass2-chan-chang-novakhov-reported-dec7",
       "pass2-chan-preexisting-bill-s9938"
     ],
     "review": {
-      "checkedOn": "2026-12-08",
-      "reviewer": "Copilot-assisted actual attributed-intent report and official bill-history reading; maintainer review pending",
+      "checkedOn": "2026-12-17",
+      "reviewer": "Copilot-assisted actual complete own source text/native metadata, full relevant statement image and official-record review; maintainer review pending",
       "humanReviewed": false
-    }
+    },
+    "additionalEvidenceUrls": []
   },
   {
     "id": "larry-he-dec5-primary-statement",
@@ -3809,7 +3810,7 @@
     "id": "michelle-wu-dec12-boston-liang-vigil",
     "personId": "michelle-wu",
     "date": "2026-12-12",
-    "dateNote": "The completed-event report explicitly places this Boston remembrance on Saturday, December 12. The December 13 web publication is not the event date. Exact individual arrival and speaking times are unknown.",
+    "dateNote": "The Boston remembrance was December 12. The official YouTube and TikTok publication clocks date matching December 13 text, not the earlier speech. NBC Boston's separately attributed spoken Milwaukee passage is mapped only to that comparison record; the authored captions are not its proof.",
     "kind": "action",
     "publicStatement": true,
     "actions": [
@@ -3819,18 +3820,26 @@
     "dateBasis": "new-york",
     "sharedEvidenceId": "boston-dec12-liang-vigil",
     "title": "Spoke at the completed Boston memorial vigil",
-    "summary": "Wu spoke at the December 12 Boston Common remembrance, mourned Liang and urged solidarity and action against violence. Both the completed-event organizer report and independent reporting quote her own remarks. This is new personal participation, not the earlier office-only announcement.",
+    "summary": "Completed-event reporting documents Wu's personal December 12 Boston remarks. Matching official authored descriptions published the next day express a broad appeal for safety, justice and belonging, not a specific prosecutorial demand. This enriches the existing vigil, not the withdrawn office-only plan or another appearance.",
     "evidence": "reported",
     "sourceIds": [
       "dec12-necaa-boston-actual-vigil",
-      "dec12-aljazeera-nationwide-vigils"
+      "dec12-aljazeera-nationwide-vigils",
+      "dec17-nbcboston-wu-dec12-full-quoted-passage",
+      "dec17-wu-complete-authored-youtube",
+      "dec17-wu-complete-authored-tiktok"
     ],
     "originalUrl": "https://necaa.net/2026/12/thousands-gather-on-boston-common-to-honor-jacky-liang-and-call-for-justice-and-safety/",
     "review": {
-      "checkedOn": "2026-12-13",
-      "reviewer": "Copilot-assisted selected original/report and current-office verification; maintainer review pending",
+      "checkedOn": "2026-12-17",
+      "reviewer": "Copilot-assisted actual original text, native publication metadata, official current-role and specific quoted-source review; maintainer review pending",
       "humanReviewed": false
-    }
+    },
+    "additionalEvidenceUrls": [
+      "https://www.nbcboston.com/news/local/national-jacky-liang-day-boston-common/4063588/",
+      "https://www.youtube.com/watch?v=VOKa4I8dUwA",
+      "https://www.tiktok.com/@officeofmayorwu/video/7718825994127281438"
+    ]
   },
   {
     "id": "katherine-clark-dec12-boston-liang-vigil",
@@ -4684,25 +4693,31 @@
     "personId": "chyanne-chen",
     "date": "2026-12-12",
     "dateBasis": "source-date",
-    "dateNote": "The cited source explicitly places this completed gathering on December 12. Exact individual arrival and speaking times are unknown; article and post publication clocks are not assigned to the physical appearance.",
+    "dateNote": "The named gathering is December 12. The later full report adds specifically attributed remarks; exact arrival and speaking times are unknown. The existing Chinatown occurrence and its original source anchor remain intact.",
     "kind": "action",
-    "publicStatement": false,
+    "publicStatement": true,
     "actions": [
-      "rally"
+      "rally",
+      "statement",
+      "accountability"
     ],
-    "title": "Attended the Chinatown remembrance for Liang",
-    "summary": "The event-specific report expressly names Chen attending the Chinatown CCBA remembrance and march toward City Hall. This new December 12 participation supplements her earlier vigil and Board remarks; no additional speech is inferred.",
+    "title": "Attended and offered remarks at the Chinatown remembrance",
+    "summary": "The completed report individually attributes Chinatown remarks to Chen about accountability and preventing another tragedy. This enriches her existing December 12 participation without creating another whole-day appearance or assuming attendance at every march stage.",
     "evidence": "reported",
     "sourceIds": [
-      "dec12-sf-ccba-named-report"
+      "dec12-sf-ccba-named-report",
+      "dec17-singtao-sf-dec12-locations-named"
     ],
     "originalUrl": "https://www.singtaousa.com/2026/12/12/opinion/dozens-of-cities-across-the-united-states-held-rallies-to-mourn-liang-jiechai-on-the-same-day/",
     "review": {
-      "checkedOn": "2026-12-13",
-      "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+      "checkedOn": "2026-12-17",
+      "reviewer": "Copilot-assisted actual complete own source text/native metadata, full relevant statement image and official-record review; maintainer review pending",
       "humanReviewed": false
     },
-    "sharedEvidenceId": "sf-dec12-ccba-liang-remembrance"
+    "sharedEvidenceId": "sf-dec12-ccba-liang-remembrance",
+    "additionalEvidenceUrls": [
+      "https://www.singtaousa.com/2026/12/13/news/usa/bay-area-chinese-justice-for-jacky/"
+    ]
   },
   {
     "id": "scott-wiener-dec12-sf-remembrance-march",
@@ -5518,50 +5533,60 @@
     "personId": "jared-nieuwenhuis",
     "date": "2026-12-12",
     "dateBasis": "source-date",
-    "dateNote": "KOMO reports the Saturday, December 12 regional remembrances and personally attributes the remarks. The exact park and individual speaking clock are unresolved; article clocks are not physical speech times.",
+    "dateNote": "The completed gathering is December 12. The organizer's location-specific report resolves the earlier uncertainty to Bellevue Downtown Park, not Seattle's Hing Hay Park. Exact speaking time remains unknown.",
     "kind": "action",
     "publicStatement": true,
     "actions": [
       "rally",
       "statement"
     ],
-    "title": "Offered remarks at a Puget Sound remembrance",
-    "summary": "KOMO specifically quotes Nieuwenhuis on solidarity, awareness and action during the December 12 regional remembrances. His current Bellevue Council role is independently verified; no precise park or individual speech clock is assigned from the regional report.",
+    "title": "Spoke at the Bellevue Downtown Park remembrance",
+    "summary": "Earlier regional reporting quoted Nieuwenhuis without resolving the park. The completed organizer report now independently names him offering words of support at Bellevue Downtown Park. This enriches one appearance rather than adding a second event.",
     "evidence": "reported",
     "sourceIds": [
-      "dec12-komo-seattle-bellevue"
+      "dec12-komo-seattle-bellevue",
+      "dec17-uhub-completed-regional-report"
     ],
     "originalUrl": "https://komonews.com/news/local/thousands-gather-across-seattle-and-bellevue-to-honor-jacky-liangs-life-demand-justice-new-york-city-attack-asian-community-justice-crime",
     "review": {
-      "checkedOn": "2026-12-13",
-      "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+      "checkedOn": "2026-12-17",
+      "reviewer": "Copilot-assisted actual complete own source text/native metadata, full relevant statement image and official-record review; maintainer review pending",
       "humanReviewed": false
-    }
+    },
+    "sharedEvidenceId": "bellevue-dec12-liang-remembrance",
+    "additionalEvidenceUrls": [
+      "https://www.uhub.ngo/post/jackyliangreport"
+    ]
   },
   {
     "id": "rebecca-saldana-dec12-regional-liang-remembrance",
     "personId": "rebecca-saldana",
     "date": "2026-12-12",
     "dateBasis": "source-date",
-    "dateNote": "KOMO reports the Saturday, December 12 regional remembrances and personally attributes the remarks. The exact park and individual speaking clock are unresolved; article clocks are not physical speech times.",
+    "dateNote": "The completed gathering is December 12. The later location-specific report resolves the earlier venue uncertainty to Seattle's Hing Hay Park, not Bellevue. Exact arrival and speaking times remain unknown.",
     "kind": "action",
     "publicStatement": true,
     "actions": [
       "rally",
       "statement"
     ],
-    "title": "Offered remarks at a Puget Sound remembrance",
-    "summary": "KOMO specifically quotes Saldaña saying everyone should be able to finish work and get home safely. The current official page identifies her as King County District 2 councilmember. The report does not establish which local park hosted her remarks or an exact speaking time.",
+    "title": "Spoke at Seattle's Hing Hay Park remembrance",
+    "summary": "Earlier regional reporting quoted Saldaña but left the venue unresolved. The complete location-specific report now places her remarks at Seattle's Hing Hay Park. Her independently sourced King County office is unchanged; no exact speaking clock is established.",
     "evidence": "reported",
     "sourceIds": [
-      "dec12-komo-seattle-bellevue"
+      "dec12-komo-seattle-bellevue",
+      "dec17-emerald-seattle-dec12-completed-report"
     ],
     "originalUrl": "https://komonews.com/news/local/thousands-gather-across-seattle-and-bellevue-to-honor-jacky-liangs-life-demand-justice-new-york-city-attack-asian-community-justice-crime",
     "review": {
-      "checkedOn": "2026-12-13",
-      "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+      "checkedOn": "2026-12-17",
+      "reviewer": "Copilot-assisted actual complete own source text/native metadata, full relevant statement image and official-record review; maintainer review pending",
       "humanReviewed": false
-    }
+    },
+    "sharedEvidenceId": "seattle-dec12-hing-hay-liang-remembrance",
+    "additionalEvidenceUrls": [
+      "https://southseattleemerald.org/news/2026/12/14/hundreds-rally-in-seattles-cid-to-honor-jacky-liang-call-for-an-end-to-anti-asian-hate"
+    ]
   },
   {
     "id": "dan-koh-dec12-boston-liang-vigil",
@@ -6930,6 +6955,938 @@
     "review": {
       "checkedOn": "2026-12-18",
       "reviewer": "Copilot-assisted official document, named sponsorship, roll-call and current-roster review; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "katie-wilson-dec15-original-liang-thread",
+    "personId": "katie-wilson",
+    "date": "2026-12-15",
+    "dateNote": "The native publication timestamp is retained and converted to New York time. Matching copies and same-author continuations form one publication; the post clock is not a physical attendance or speaking clock.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement"
+    ],
+    "dateBasis": "new-york",
+    "title": "Mourned Liang and explicitly called for justice",
+    "summary": "Wilson mourned Liang and explicitly said his family deserves justice. Her same-author continuation called for safer public spaces and transit. The matching posts form one statement; they do not establish her attendance at the December 12 gatherings.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec17-katie-wilson-bsky-3n4pyhbkt322f",
+      "dec17-katie-wilson-x-2132893508008907210"
+    ],
+    "originalUrl": "https://bsky.app/profile/mayor.seattle.gov/post/3n4pyhbkt322f",
+    "occurredAt": "2026-12-15T17:36:50.643Z",
+    "timeZone": "America/New_York",
+    "additionalEvidenceUrls": [
+      "https://x.com/MayorofSeattle/status/2132893508008907210"
+    ],
+    "review": {
+      "checkedOn": "2026-12-17",
+      "reviewer": "Copilot-assisted actual complete own source text/native metadata, full relevant statement image and official-record review; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "dave-min-dec12-irvine-remembrance",
+    "personId": "dave-min",
+    "date": "2026-12-12",
+    "dateNote": "The December 13 recap expressly describes the previous day's Irvine gathering, establishing December 12 participation. The X copy was published December 13 at 19:09:25 UTC and Bluesky at 19:10:26.404 UTC. Those are publication clocks, not an arrival or podium-speech time. Only one independently supported participant is recorded; no shared occurrence is invented.",
+    "kind": "action",
+    "publicStatement": true,
+    "actions": [
+      "rally",
+      "statement",
+      "accountability"
+    ],
+    "dateBasis": "source-date",
+    "title": "Reported joining the Irvine remembrance and demanded justice",
+    "summary": "Min's December 13 recap says he joined the previous day's gathering outside Irvine City Hall to demand justice. His written continuation calls for accountability and safety. This records self-reported December 12 participation, not a separately verified podium speech.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec17-dave-min-bsky-3n4l4qsaulc2b",
+      "dec17-dave-min-x-2132191177395024234"
+    ],
+    "originalUrl": "https://x.com/CongressMin/status/2132191177395024234",
+    "additionalEvidenceUrls": [
+      "https://bsky.app/profile/congressmin.bsky.social/post/3n4l4qsaulc2b"
+    ],
+    "review": {
+      "checkedOn": "2026-12-17",
+      "reviewer": "Copilot-assisted actual complete own source text/native metadata, full relevant statement image and official-record review; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "meng-dec13-forest-hills-remembrance-recap",
+    "personId": "grace-meng",
+    "date": "2026-12-13",
+    "dateNote": "The native publication timestamp is retained and converted to New York time. Matching copies and same-author continuations form one publication; the post clock is not a physical attendance or speaking clock.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement"
+    ],
+    "dateBasis": "new-york",
+    "title": "Published a separate Forest Hills remembrance recap",
+    "summary": "Meng published a later recap of the Forest Hills remembrance and discussed public safety and community resources. This authored post is separate from earlier participation. Relevant attached media remains unreviewed, so no additional words or request are inferred.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec17-grace-meng-bsky-3n4lk2fcrl222"
+    ],
+    "originalUrl": "https://bsky.app/profile/meng.house.gov/post/3n4lk2fcrl222",
+    "occurredAt": "2026-12-13T23:08:27.003Z",
+    "timeZone": "America/New_York",
+    "review": {
+      "checkedOn": "2026-12-17",
+      "reviewer": "Copilot-assisted actual complete own source text/native metadata, full relevant statement image and official-record review; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "meng-dec14-accountability-prevention-thread",
+    "personId": "grace-meng",
+    "date": "2026-12-14",
+    "dateNote": "The native publication timestamp is retained and converted to New York time. Matching copies and same-author continuations form one publication; the post clock is not a physical attendance or speaking clock.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement"
+    ],
+    "dateBasis": "new-york",
+    "title": "Published a new accountability and prevention message",
+    "summary": "Meng's three-part statement called for accountability and prevention funding and quoted Liang's family separately. Her own request is not inferred solely from the family's words; proposed funding is not completed spending.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec17-grace-meng-bsky-3n4n6wxqjp22p"
+    ],
+    "originalUrl": "https://bsky.app/profile/meng.house.gov/post/3n4n6wxqjp22p",
+    "occurredAt": "2026-12-14T14:55:00.452Z",
+    "timeZone": "America/New_York",
+    "review": {
+      "checkedOn": "2026-12-17",
+      "reviewer": "Copilot-assisted actual complete own source text/native metadata, full relevant statement image and official-record review; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "chu-dec14-remembrance-accountability-followup",
+    "personId": "judy-chu",
+    "date": "2026-12-14",
+    "dateNote": "The native publication timestamp is retained and converted to New York time. Matching copies and same-author continuations form one publication; the post clock is not a physical attendance or speaking clock.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement"
+    ],
+    "dateBasis": "new-york",
+    "title": "Issued a later personal justice and investigation request",
+    "summary": "Chu mourned Liang and described the national remembrance, then explicitly pledged to keep demanding a thorough investigation and full accountability. The same-author continuation is part of one statement, not a separate appearance.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec17-judy-chu-bsky-3n4n5kwcg4k2m"
+    ],
+    "originalUrl": "https://bsky.app/profile/chu.house.gov/post/3n4n5kwcg4k2m",
+    "occurredAt": "2026-12-14T14:30:22.514Z",
+    "timeZone": "America/New_York",
+    "review": {
+      "checkedOn": "2026-12-17",
+      "reviewer": "Copilot-assisted actual complete own source text/native metadata, full relevant statement image and official-record review; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "andy-kim-dec13-team-vigil-recap",
+    "personId": "andy-kim",
+    "date": "2026-12-13",
+    "dateNote": "The native publication timestamp is retained and converted to New York time. Matching copies and same-author continuations form one publication; the post clock is not a physical attendance or speaking clock.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement"
+    ],
+    "dateBasis": "new-york",
+    "title": "Published an account of his team's vigil outreach",
+    "summary": "Kim said his team attended several New Jersey vigils and expressed mourning and support for community safety. This is his own written account of staff outreach, not evidence that Kim personally attended. Relevant attached media remains unreviewed.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec17-andy-kim-bsky-3n4ldqsuqkc26"
+    ],
+    "originalUrl": "https://bsky.app/profile/kim.senate.gov/post/3n4ldqsuqkc26",
+    "occurredAt": "2026-12-13T21:15:43.253Z",
+    "timeZone": "America/New_York",
+    "review": {
+      "checkedOn": "2026-12-17",
+      "reviewer": "Copilot-assisted actual complete own source text/native metadata, full relevant statement image and official-record review; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "andy-kim-dec16-personal-liang-caption",
+    "personId": "andy-kim",
+    "date": "2026-12-16",
+    "dateNote": "The native publication timestamp is retained and converted to New York time. Matching copies and same-author continuations form one publication; the post clock is not a physical attendance or speaking clock.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement"
+    ],
+    "dateBasis": "new-york",
+    "title": "Published another personal message mourning Liang",
+    "summary": "Kim published a short message mourning Liang. The linked video has not been fully reviewed; its additional words and any explicit request remain unknown rather than being inferred from the caption.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec17-andy-kim-bsky-3n4s55j6gh22x"
+    ],
+    "originalUrl": "https://bsky.app/profile/kim.senate.gov/post/3n4s55j6gh22x",
+    "occurredAt": "2026-12-16T14:06:11.266Z",
+    "timeZone": "America/New_York",
+    "review": {
+      "checkedOn": "2026-12-17",
+      "reviewer": "Copilot-assisted actual complete own source text/native metadata, full relevant statement image and official-record review; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "tenney-dec15-liang-policy-commentary",
+    "personId": "claudia-tenney",
+    "date": "2026-12-15",
+    "dateNote": "The native publication timestamp is retained and converted to New York time. Matching copies and same-author continuations form one publication; the post clock is not a physical attendance or speaking clock.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement"
+    ],
+    "dateBasis": "new-york",
+    "title": "Added a later criticism of state criminal-justice policy",
+    "summary": "Tenney criticized New York criminal-justice policy in connection with Liang's death. Her political and causal claims remain attributed views. The inspected caption does not establish an explicit justice, accountability or investigation request.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec17-claudia-tenney-x-2132842926392725641"
+    ],
+    "originalUrl": "https://x.com/RepTenney/status/2132842926392725641",
+    "occurredAt": "2026-12-15T14:19:14.000Z",
+    "timeZone": "America/New_York",
+    "review": {
+      "checkedOn": "2026-12-17",
+      "reviewer": "Copilot-assisted actual complete own source text/native metadata, full relevant statement image and official-record review; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "zhuang-dec16-intercommunity-solidarity-caption",
+    "personId": "susan-zhuang",
+    "date": "2026-12-16",
+    "dateNote": "The native publication timestamp is retained and converted to New York time. Matching copies and same-author continuations form one publication; the post clock is not a physical attendance or speaking clock.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement"
+    ],
+    "dateBasis": "new-york",
+    "title": "Published an intercommunity solidarity message",
+    "summary": "Zhuang published a message about community solidarity following Liang's death. The relevant attached video has not been fully inspected, so no additional speech, meeting or request is inferred.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec17-susan-zhuang-x-2133358310413697173"
+    ],
+    "originalUrl": "https://x.com/CMSusanZhuang/status/2133358310413697173",
+    "occurredAt": "2026-12-17T00:27:11.000Z",
+    "timeZone": "America/New_York",
+    "review": {
+      "checkedOn": "2026-12-17",
+      "reviewer": "Copilot-assisted actual complete own source text/native metadata, full relevant statement image and official-record review; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "vernikov-dec14-case-commentary",
+    "personId": "inna-vernikov",
+    "date": "2026-12-14",
+    "dateNote": "The native publication timestamp is retained and converted to New York time. Matching copies and same-author continuations form one publication; the post clock is not a physical attendance or speaking clock.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement"
+    ],
+    "dateBasis": "new-york",
+    "title": "Added new commentary on the case and adult-court proceedings",
+    "summary": "Vernikov added commentary on the case and adult-court proceedings. These are her attributed political and legal views, not findings by this project. The relevant attached video remains unreviewed.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec17-inna-vernikov-x-2132672596302774576"
+    ],
+    "originalUrl": "https://x.com/InnaVernikov/status/2132672596302774576",
+    "occurredAt": "2026-12-15T03:02:24.000Z",
+    "timeZone": "America/New_York",
+    "review": {
+      "checkedOn": "2026-12-17",
+      "reviewer": "Copilot-assisted actual complete own source text/native metadata, full relevant statement image and official-record review; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "gonzalez-dec14-adult-court-update",
+    "personId": "eric-gonzalez",
+    "date": "2026-12-14",
+    "dateNote": "The cited source establishes this calendar date. Exact individual arrival, speaking or original publication time is unknown; no report or upload clock is substituted for it.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement"
+    ],
+    "dateBasis": "source-date",
+    "title": "Issued a new case update and accountability commitment",
+    "summary": "Gonzalez's office announced an adult-court prosecution update and quoted his commitment to prosecute the case vigorously and seek accountability. Charges and prosecutorial positions are not findings of guilt. A later matching post corroborates the same update rather than creating another response.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec17-gonzalez-dec14-official-case-update",
+      "dec17-eric-gonzalez-bsky-3n4s673bans2a"
+    ],
+    "originalUrl": "https://www.brooklynda.org/2026/12/14/brooklyn-teenager-to-be-prosecuted-as-an-adult-for-murder-and-other-charges-in-fatal-beating-of-subway-passenger/",
+    "additionalEvidenceUrls": [
+      "https://bsky.app/profile/brooklynda.org/post/3n4s673bans2a"
+    ],
+    "review": {
+      "checkedOn": "2026-12-17",
+      "reviewer": "Copilot-assisted actual complete own source text/native metadata, full relevant statement image and official-record review; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "malliotakis-dec16-operation-safe-passage-response",
+    "personId": "nicole-malliotakis",
+    "date": "2026-12-16",
+    "dateNote": "The cited source establishes this calendar date. Exact individual arrival, speaking or original publication time is unknown; no report or upload clock is substituted for it.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement"
+    ],
+    "dateBasis": "source-date",
+    "title": "Responded to federal transit action and reiterated her investigation request",
+    "summary": "Malliotakis welcomed the announced federal transit initiative and reiterated her investigation request and earlier letter. This is her response to the announcement, not independent proof of completed implementation or a newly filed charge.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec17-malliotakis-dec16-official-response",
+      "dec17-nicole-malliotakis-x-2133322946680946876"
+    ],
+    "originalUrl": "https://malliotakis.house.gov/media/press-releases/malliotakis-applauds-launch-operation-safe-passage-and-federal-action-combat",
+    "additionalEvidenceUrls": [
+      "https://x.com/RepNicole/status/2133322946680946876"
+    ],
+    "review": {
+      "checkedOn": "2026-12-17",
+      "reviewer": "Copilot-assisted actual complete own source text/native metadata, full relevant statement image and official-record review; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "chan-dec16-s9938a-formal-amendment",
+    "personId": "stephen-t-chan",
+    "date": "2026-12-16",
+    "dateNote": "The cited source establishes this calendar date. Exact individual arrival, speaking or original publication time is unknown; no report or upload clock is substituted for it.",
+    "kind": "action",
+    "publicStatement": false,
+    "actions": [
+      "official-action",
+      "policy",
+      "accountability"
+    ],
+    "dateBasis": "source-date",
+    "title": "Formally amended the transit bill as Jacky's Law",
+    "summary": "The Senate action history records amendment, reprinting as S9938A and recommittal to Codes on December 16. The active memo links the changes to Liang and stronger accountability. This is amendment follow-through, not passage, enactment or an Assembly action.",
+    "evidence": "primary",
+    "sourceIds": [
+      "pass2-chan-preexisting-bill-s9938",
+      "dec17-chan-amended-s9938a-print"
+    ],
+    "originalUrl": "https://www.nysenate.gov/legislation/bills/2025/S9938",
+    "review": {
+      "checkedOn": "2026-12-17",
+      "reviewer": "Copilot-assisted actual complete own source text/native metadata, full relevant statement image and official-record review; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "hillary-clinton-dec15-liang-statement-image",
+    "personId": "hillary-clinton",
+    "date": "2026-12-15",
+    "dateNote": "The cited source establishes this calendar date. Exact individual arrival, speaking or original publication time is unknown; no report or upload clock is substituted for it.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement"
+    ],
+    "dateBasis": "source-date",
+    "title": "Mourned Liang and urged opposition to hate",
+    "summary": "Clinton's complete original statement image offers condolences, affirms safety and calls for renewed opposition to anti-Asian hate. No explicit justice, accountability or investigation request is verified in that statement. The full image, not a cropped preview, was reviewed.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec17-hillary-dec15-full-original-image"
+    ],
+    "originalUrl": "https://www.instagram.com/hillaryclinton/p/Dg-oZT-xFlC/",
+    "review": {
+      "checkedOn": "2026-12-17",
+      "reviewer": "Copilot-assisted actual complete own source text/native metadata, full relevant statement image and official-record review; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "lynne-robinson-dec12-reported-liang-remembrance",
+    "personId": "lynne-robinson",
+    "date": "2026-12-12",
+    "dateNote": "The cited source establishes this calendar date. Exact individual arrival, speaking or original publication time is unknown; no report or upload clock is substituted for it.",
+    "kind": "action",
+    "publicStatement": true,
+    "actions": [
+      "rally",
+      "statement"
+    ],
+    "dateBasis": "source-date",
+    "sharedEvidenceId": "bellevue-dec12-liang-remembrance",
+    "title": "Named at the completed Liang remembrance",
+    "summary": "The completed organizer report names Robinson at Bellevue Downtown Park and attributes words of support to her. It does not provide her complete remarks, so explicit-request content remains unverified.",
+    "evidence": "reported",
+    "sourceIds": [
+      "dec17-uhub-completed-regional-report"
+    ],
+    "originalUrl": "https://www.uhub.ngo/post/jackyliangreport",
+    "review": {
+      "checkedOn": "2026-12-17",
+      "reviewer": "Copilot-assisted actual complete own source text/native metadata, full relevant statement image and official-record review; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "julie-hsieh-dec12-reported-liang-remembrance",
+    "personId": "julie-hsieh",
+    "date": "2026-12-12",
+    "dateNote": "The cited source establishes this calendar date. Exact individual arrival, speaking or original publication time is unknown; no report or upload clock is substituted for it.",
+    "kind": "action",
+    "publicStatement": true,
+    "actions": [
+      "rally",
+      "statement"
+    ],
+    "dateBasis": "source-date",
+    "sharedEvidenceId": "bellevue-dec12-liang-remembrance",
+    "title": "Named at the completed Liang remembrance",
+    "summary": "The completed organizer report names Hsieh performing Amazing Grace and offering remarks at Bellevue Downtown Park. Her complete remarks are not supplied; no specific justice request is inferred from the event's theme.",
+    "evidence": "reported",
+    "sourceIds": [
+      "dec17-uhub-completed-regional-report"
+    ],
+    "originalUrl": "https://www.uhub.ngo/post/jackyliangreport",
+    "review": {
+      "checkedOn": "2026-12-17",
+      "reviewer": "Copilot-assisted actual complete own source text/native metadata, full relevant statement image and official-record review; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "eddie-lin-dec12-reported-liang-remembrance",
+    "personId": "eddie-lin",
+    "date": "2026-12-12",
+    "dateNote": "The cited source establishes this calendar date. Exact individual arrival, speaking or original publication time is unknown; no report or upload clock is substituted for it.",
+    "kind": "action",
+    "publicStatement": true,
+    "actions": [
+      "rally",
+      "statement"
+    ],
+    "dateBasis": "source-date",
+    "sharedEvidenceId": "seattle-dec12-hing-hay-liang-remembrance",
+    "title": "Named at the completed Liang remembrance",
+    "summary": "The location-specific report individually names Lin speaking at Seattle's Hing Hay Park remembrance. This is not Bellevue attendance or a complete transcript of his remarks; explicit-request content remains unverified.",
+    "evidence": "reported",
+    "sourceIds": [
+      "dec17-emerald-seattle-dec12-completed-report"
+    ],
+    "originalUrl": "https://southseattleemerald.org/news/2026/12/14/hundreds-rally-in-seattles-cid-to-honor-jacky-liang-call-for-an-end-to-anti-asian-hate",
+    "review": {
+      "checkedOn": "2026-12-17",
+      "reviewer": "Copilot-assisted actual complete own source text/native metadata, full relevant statement image and official-record review; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "matt-haney-dec12-reported-liang-remembrance",
+    "personId": "matt-haney",
+    "date": "2026-12-12",
+    "dateNote": "The cited source establishes this calendar date. Exact individual arrival, speaking or original publication time is unknown; no report or upload clock is substituted for it. The older shared source supplies event context only; Haney's named participation is supported by the later specific report and his independently verified official Chinese alias.",
+    "kind": "action",
+    "publicStatement": false,
+    "actions": [
+      "rally"
+    ],
+    "dateBasis": "source-date",
+    "sharedEvidenceId": "sf-dec12-ccba-liang-remembrance",
+    "title": "Named at the completed Liang remembrance",
+    "summary": "The report names Haney at the Chinatown remembrance using the Chinese name independently matched to his official biography. This supports attendance, not a podium speech or an explicit personal justice request.",
+    "evidence": "reported",
+    "sourceIds": [
+      "dec17-singtao-sf-dec12-locations-named",
+      "dec12-sf-ccba-named-report"
+    ],
+    "originalUrl": "https://www.singtaousa.com/2026/12/13/news/usa/bay-area-chinese-justice-for-jacky/",
+    "review": {
+      "checkedOn": "2026-12-17",
+      "reviewer": "Copilot-assisted actual complete own source text/native metadata, full relevant statement image and official-record review; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "emily-ann-ramos-dec15-mountainview-liang-memorial",
+    "personId": "emily-ann-ramos",
+    "date": "2026-12-15",
+    "dateNote": "The cited source establishes this calendar date. Exact individual arrival, speaking or original publication time is unknown; no report or upload clock is substituted for it.",
+    "kind": "action",
+    "publicStatement": true,
+    "actions": [
+      "official-action",
+      "statement"
+    ],
+    "dateBasis": "source-date",
+    "sharedEvidenceId": "mountainview-dec15-liang-memorial",
+    "title": "Spoke during the official Liang memorial",
+    "summary": "The official meeting records Mayor Ramos leading a tribute and moment of silence for Liang. Her identified remarks expressed condolences and solidarity. This is one memorial, not a new program or a speech by every councilmember.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec17-mountainview-dec15-official-captions"
+    ],
+    "originalUrl": "https://mountainview.granicus.com/MediaPlayer.php?view_id=6&clip_id=5522",
+    "review": {
+      "checkedOn": "2026-12-17",
+      "reviewer": "Copilot-assisted actual complete own source text/native metadata, full relevant statement image and official-record review; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "ellen-kamei-dec15-mountainview-liang-memorial",
+    "personId": "ellen-kamei",
+    "date": "2026-12-15",
+    "dateNote": "The cited source establishes this calendar date. Exact individual arrival, speaking or original publication time is unknown; no report or upload clock is substituted for it.",
+    "kind": "action",
+    "publicStatement": true,
+    "actions": [
+      "official-action",
+      "statement"
+    ],
+    "dateBasis": "source-date",
+    "sharedEvidenceId": "mountainview-dec15-liang-memorial",
+    "title": "Spoke during the official Liang memorial",
+    "summary": "The official meeting individually calls on Kamei, who offered condolences and discussed workers' transit safety and community outreach. Earlier outreach programs are not presented as newly implemented responses.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec17-mountainview-dec15-official-captions"
+    ],
+    "originalUrl": "https://mountainview.granicus.com/MediaPlayer.php?view_id=6&clip_id=5522",
+    "review": {
+      "checkedOn": "2026-12-17",
+      "reviewer": "Copilot-assisted actual complete own source text/native metadata, full relevant statement image and official-record review; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "jacky-rosen-original-liang-2130070055241081283",
+    "personId": "jacky-rosen",
+    "date": "2026-12-07",
+    "dateNote": "The native publication timestamp is retained and converted to New York time. Matching copies and same-author continuations form one publication; the post clock is not a physical attendance or speaking clock.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement"
+    ],
+    "dateBasis": "new-york",
+    "title": "Called for investigation and accountability",
+    "summary": "Rosen mourned Liang and explicitly called for an immediate, thorough investigation and accountability. Her request is recorded without adopting a finding about motive or guilt.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec17-national-jacky-rosen-2130070055241081283"
+    ],
+    "originalUrl": "https://x.com/SenJackyRosen/status/2130070055241081283",
+    "occurredAt": "2026-12-07T22:40:50.000Z",
+    "timeZone": "America/New_York",
+    "review": {
+      "checkedOn": "2026-12-17",
+      "reviewer": "Copilot-assisted actual original text, native publication metadata, official current-role and specific quoted-source review; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "analilia-mejia-original-liang-2130391959839633806",
+    "personId": "analilia-mejia",
+    "date": "2026-12-08",
+    "dateNote": "The native publication timestamp is retained and converted to New York time. Matching copies and same-author continuations form one publication; the post clock is not a physical attendance or speaking clock.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement"
+    ],
+    "dateBasis": "new-york",
+    "title": "Mourned Liang and affirmed community safety",
+    "summary": "Mejia's own caption offers condolences, condemns violence and affirms community safety. The relevant attached image was inaccessible, so its wording and any additional request remain unknown.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec17-national-analilia-mejia-2130391959839633806"
+    ],
+    "originalUrl": "https://x.com/RepAnalilia/status/2130391959839633806",
+    "occurredAt": "2026-12-08T19:59:58.000Z",
+    "timeZone": "America/New_York",
+    "review": {
+      "checkedOn": "2026-12-17",
+      "reviewer": "Copilot-assisted actual original text, native publication metadata, official current-role and specific quoted-source review; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "lance-gooden-original-liang-2130711777256321383",
+    "personId": "lance-gooden",
+    "date": "2026-12-09",
+    "dateNote": "The native publication timestamp is retained and converted to New York time. Matching copies and same-author continuations form one publication; the post clock is not a physical attendance or speaking clock.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement"
+    ],
+    "dateBasis": "new-york",
+    "title": "Published personal political commentary on the case",
+    "summary": "Gooden criticized news coverage and New York policy in connection with Liang. The established political account is the authored source; its partisan and causal claims are not adopted as this project's findings.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec17-national-lance-gooden-2130711777256321383"
+    ],
+    "originalUrl": "https://x.com/Lancegooden/status/2130711777256321383",
+    "occurredAt": "2026-12-09T17:10:49.000Z",
+    "timeZone": "America/New_York",
+    "review": {
+      "checkedOn": "2026-12-17",
+      "reviewer": "Copilot-assisted actual original text, native publication metadata, official current-role and specific quoted-source review; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "lateefah-simon-original-liang-3n4bpiuwn6s2y",
+    "personId": "lateefah-simon",
+    "date": "2026-12-09",
+    "dateNote": "The native publication timestamp is retained and converted to New York time. Matching copies and same-author continuations form one publication; the post clock is not a physical attendance or speaking clock.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement"
+    ],
+    "dateBasis": "new-york",
+    "title": "Issued a complete written statement calling for accountability",
+    "summary": "Simon's complete two-page statement mourned Liang, discussed cross-community support and called for confronting violence and building accountability. Her policy preferences are recorded neutrally, without a judgment about sincerity.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec17-national-lateefah-simon-3n4bpiuwn6s2y"
+    ],
+    "originalUrl": "https://bsky.app/profile/replsimon.bsky.social/post/3n4bpiuwn6s2y",
+    "occurredAt": "2026-12-10T01:19:24.480Z",
+    "timeZone": "America/New_York",
+    "review": {
+      "checkedOn": "2026-12-17",
+      "reviewer": "Copilot-assisted actual original text, native publication metadata, official current-role and specific quoted-source review; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "russell-fry-original-liang-2130790341762744482",
+    "personId": "russell-fry",
+    "date": "2026-12-09",
+    "dateNote": "The native publication timestamp is retained and converted to New York time. Matching copies and same-author continuations form one publication; the post clock is not a physical attendance or speaking clock.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement"
+    ],
+    "dateBasis": "new-york",
+    "title": "Criticized the potential juvenile-law outcome",
+    "summary": "Fry mourned Liang and criticized the potential juvenile-law outcome. His political and legal assertions remain attributed commentary, not an actual sentence, finding of guilt or completed reform.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec17-national-russell-fry-2130790341762744482"
+    ],
+    "originalUrl": "https://x.com/RepRussellFry/status/2130790341762744482",
+    "occurredAt": "2026-12-09T22:23:00.000Z",
+    "timeZone": "America/New_York",
+    "review": {
+      "checkedOn": "2026-12-17",
+      "reviewer": "Copilot-assisted actual original text, native publication metadata, official current-role and specific quoted-source review; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "jamie-raskin-original-liang-2131750755228934209",
+    "personId": "jamie-raskin",
+    "date": "2026-12-12",
+    "dateNote": "The native publication timestamp is retained and converted to New York time. Matching copies and same-author continuations form one publication; the post clock is not a physical attendance or speaking clock.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement"
+    ],
+    "dateBasis": "new-york",
+    "title": "Published condolences and discussed demands for justice",
+    "summary": "Raskin expressed condolences, described people gathering at the Lincoln Memorial and referred to demands for justice and accountability. The caption does not establish his attendance, implemented policy or an unambiguous personal request.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec17-national-jamie-raskin-2131750755228934209"
+    ],
+    "originalUrl": "https://x.com/RepRaskin/status/2131750755228934209",
+    "occurredAt": "2026-12-12T13:59:20.000Z",
+    "timeZone": "America/New_York",
+    "review": {
+      "checkedOn": "2026-12-17",
+      "reviewer": "Copilot-assisted actual original text, native publication metadata, official current-role and specific quoted-source review; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "greg-stanton-dec8-house-liang-moment-of-silence",
+    "personId": "greg-stanton",
+    "date": "2026-12-08",
+    "dateNote": "Stanton's New York December 8 post says he joined the tribute that night. The specific Clerk's floor log corroborates the shared December 8 action; its clock is not his individual arrival or speaking time.",
+    "kind": "action",
+    "publicStatement": false,
+    "actions": [
+      "official-action"
+    ],
+    "dateBasis": "new-york",
+    "sharedEvidenceId": "house-dec8-liang-moment-of-silence",
+    "title": "Self-attested joining the House tribute",
+    "summary": "Stanton's own post says he joined colleagues on the House floor to honor Liang. The Clerk's record corroborates the shared December 8 tribute, not an individual speech or attendance inferred from caucus membership.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec17-national-greg-stanton-2130463594697662644",
+      "dec17-national-greg-stanton-3n47bqwlx2u24",
+      "congress-dec8-clerk-floor-log"
+    ],
+    "originalUrl": "https://x.com/RepGregStanton/status/2130463594697662644",
+    "review": {
+      "checkedOn": "2026-12-17",
+      "reviewer": "Copilot-assisted actual original text, native publication metadata, official current-role and specific quoted-source review; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "greg-stanton-house-liang-personal-message",
+    "personId": "greg-stanton",
+    "date": "2026-12-08",
+    "dateNote": "The native publication timestamp is retained and converted to New York time. Matching copies and same-author continuations form one publication; the post clock is not a physical attendance or speaking clock.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "accountability"
+    ],
+    "dateBasis": "new-york",
+    "title": "Published a personal justice and accountability message",
+    "summary": "Stanton's authored message honored Liang and expressly called for justice and accountability. His public statement is separate from the earlier House participation; matching copies and continuations form one publication.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec17-national-greg-stanton-2130463594697662644",
+      "dec17-national-greg-stanton-3n47bqwlx2u24"
+    ],
+    "originalUrl": "https://x.com/RepGregStanton/status/2130463594697662644",
+    "occurredAt": "2026-12-09T00:44:37.000Z",
+    "timeZone": "America/New_York",
+    "additionalEvidenceUrls": [
+      "https://bsky.app/profile/repgregstanton.bsky.social/post/3n47bqwlx2u24"
+    ],
+    "review": {
+      "checkedOn": "2026-12-17",
+      "reviewer": "Copilot-assisted actual original text, native publication metadata, official current-role and specific quoted-source review; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "nick-lalota-dec8-house-liang-moment-of-silence",
+    "personId": "nick-lalota",
+    "date": "2026-12-08",
+    "dateNote": "LaLota's New York December 9 post says he joined the tribute the previous night. The specific Clerk's floor log corroborates December 8, not his individual arrival or speaking time.",
+    "kind": "action",
+    "publicStatement": false,
+    "actions": [
+      "official-action"
+    ],
+    "dateBasis": "new-york",
+    "sharedEvidenceId": "house-dec8-liang-moment-of-silence",
+    "title": "Self-attested joining the House tribute",
+    "summary": "LaLota's own next-day post says he joined colleagues on the House floor the previous night. The Clerk's log corroborates the December 8 tribute, not an individual oral speech or a complete room roll.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec17-national-nick-lalota-2130739303286194260",
+      "congress-dec8-clerk-floor-log"
+    ],
+    "originalUrl": "https://x.com/RepLaLota/status/2130739303286194260",
+    "review": {
+      "checkedOn": "2026-12-17",
+      "reviewer": "Copilot-assisted actual original text, native publication metadata, official current-role and specific quoted-source review; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "nick-lalota-house-liang-personal-message",
+    "personId": "nick-lalota",
+    "date": "2026-12-09",
+    "dateNote": "The native publication timestamp is retained and converted to New York time. Matching copies and same-author continuations form one publication; the post clock is not a physical attendance or speaking clock.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "accountability"
+    ],
+    "dateBasis": "new-york",
+    "title": "Published a personal justice and accountability message",
+    "summary": "LaLota published his own message honoring Liang and calling for justice and accountability. The December 9 publication is separate from his self-reported December 8 participation.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec17-national-nick-lalota-2130739303286194260"
+    ],
+    "originalUrl": "https://x.com/RepLaLota/status/2130739303286194260",
+    "occurredAt": "2026-12-09T19:00:11.000Z",
+    "timeZone": "America/New_York",
+    "additionalEvidenceUrls": [],
+    "review": {
+      "checkedOn": "2026-12-17",
+      "reviewer": "Copilot-assisted actual original text, native publication metadata, official current-role and specific quoted-source review; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "pirro-dec12-saturday-juvenile-law-interview",
+    "personId": "jeanine-pirro",
+    "date": "2026-12-12",
+    "dateNote": "The cited source establishes this calendar date. Exact individual arrival, speaking or original publication time is unknown; no report or upload clock is substituted for it.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "accountability",
+      "policy"
+    ],
+    "dateBasis": "source-date",
+    "title": "Advocated changing juvenile prosecution policy in a dated interview",
+    "summary": "In a specifically dated Saturday interview, Pirro advocated changing age-based prosecution rules following Liang's death. Her policy demands are attributed positions, not enacted reform or findings of guilt.",
+    "evidence": "reported",
+    "sourceIds": [
+      "dec17-hill-pirro-and-trump-dec12"
+    ],
+    "originalUrl": "https://thehill.com/homenews/administration/6277429-pirro-calls-juvenile-crime-reform/",
+    "review": {
+      "checkedOn": "2026-12-17",
+      "reviewer": "Copilot-assisted actual original text, native publication metadata, official current-role and specific quoted-source review; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "pirro-dec14-fox-accountability-interview",
+    "personId": "jeanine-pirro",
+    "date": "2026-12-14",
+    "dateNote": "The cited source establishes this calendar date. Exact individual arrival, speaking or original publication time is unknown; no report or upload clock is substituted for it.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "accountability",
+      "policy"
+    ],
+    "dateBasis": "source-date",
+    "title": "Added a separate criminal-accountability interview",
+    "summary": "In a separate Monday Fox appearance, Pirro discussed criminal accountability and criticized the city's response. Broader partisan, statistical and causal assertions are not adopted; a later clip is not counted as another interview.",
+    "evidence": "reported",
+    "sourceIds": [
+      "dec17-pirro-dec14-fox-archived-caption",
+      "dec17-pirro-dec14-fox-publisher"
+    ],
+    "originalUrl": "https://www.foxnews.com/video/6409714043112",
+    "review": {
+      "checkedOn": "2026-12-17",
+      "reviewer": "Copilot-assisted actual original text, native publication metadata, official current-role and specific quoted-source review; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "pirro-dec14-newsnation-responsibility-interview",
+    "personId": "jeanine-pirro",
+    "date": "2026-12-14",
+    "dateNote": "The cited source establishes this calendar date. Exact individual arrival, speaking or original publication time is unknown; no report or upload clock is substituted for it.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "accountability",
+      "policy"
+    ],
+    "dateBasis": "source-date",
+    "title": "Made a distinct NewsNation policy/accountability appeal",
+    "summary": "In a distinct NewsNation appearance, Pirro advocated changes to how age and violent conduct affect criminal responsibility and criticized the mayor's response. This is not a new law or a prosecution result.",
+    "evidence": "reported",
+    "sourceIds": [
+      "dec17-pirro-dec14-newsnation-specific-report",
+      "dec17-pirro-newsnation-publisher"
+    ],
+    "originalUrl": "https://www.newsnationnow.com/latest-video/pirro-rips-mamdani-on-subway-safety-doesnt-know-what-hes-talking-about-katie-pavlich-tonight-6jgeutlyo-a/",
+    "review": {
+      "checkedOn": "2026-12-17",
+      "reviewer": "Copilot-assisted actual original text, native publication metadata, official current-role and specific quoted-source review; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "trump-dec12-juvenile-law-policy-post",
+    "personId": "donald-trump",
+    "date": "2026-12-12",
+    "dateNote": "The cited source establishes this calendar date. Exact individual arrival, speaking or original publication time is unknown; no report or upload clock is substituted for it.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "accountability",
+      "policy"
+    ],
+    "dateBasis": "source-date",
+    "title": "Advocated juvenile-law changes in a separate post",
+    "summary": "Specific reporting quotes a separate Saturday post in which Trump urged juvenile-law changes in the Liang case. Its linked post ID differs from the earlier family-arrival message. Derogatory language and unverified legal conclusions are not repeated.",
+    "evidence": "reported",
+    "sourceIds": [
+      "dec17-hill-pirro-and-trump-dec12"
+    ],
+    "originalUrl": "https://truthsocial.com/@realDonaldTrump/posts/117774791707247913",
+    "review": {
+      "checkedOn": "2026-12-17",
+      "reviewer": "Copilot-assisted actual original text, native publication metadata, official current-role and specific quoted-source review; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "mamdani-dec14-separate-press-qa",
+    "personId": "zohran-kwame-mamdani",
+    "date": "2026-12-14",
+    "dateNote": "The cited source establishes this calendar date. Exact individual arrival, speaking or original publication time is unknown; no report or upload clock is substituted for it.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "accountability",
+      "policy"
+    ],
+    "dateBasis": "source-date",
+    "title": "Discussed justice and stated his intention to attend the funeral",
+    "summary": "In a new Monday press question-and-answer session, Mamdani discussed pursuing justice within existing law, recounted family reunification and said he intended to attend a future funeral. This is not completed funeral attendance or new visa issuance.",
+    "evidence": "reported",
+    "sourceIds": [
+      "dec17-mamdani-dec14-press-qa-archive",
+      "dec17-qiaobao-mayor-dec14-stated-intent"
+    ],
+    "originalUrl": "https://archive.org/details/CSPAN2_20261215_041300_NYC_Mayor_Zohran_Mamdani_Makes_Small_Business_Announcement",
+    "review": {
+      "checkedOn": "2026-12-17",
+      "reviewer": "Copilot-assisted actual original text, native publication metadata, official current-role and specific quoted-source review; maintainer review pending",
       "humanReviewed": false
     }
   }
