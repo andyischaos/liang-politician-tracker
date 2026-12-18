@@ -117,17 +117,17 @@ describe("partial New York evidence checkpoint", () => {
       ).toBe(0);
     }
     const counts = statementCounts(dataset, emptyFilters);
-    expect(counts.NY).toBe(57);
-    expect(counts.CA).toBe(14);
+    expect(counts.NY).toBe(58);
+    expect(counts.CA).toBe(15);
     expect(Object.values(counts).reduce((sum, count) => sum + count, 0)).toBe(
-      109,
+      111,
     );
     const totals = summarize(dataset);
-    expect(totals.people).toBe(159);
-    expect(totals.documented).toBe(137);
+    expect(totals.people).toBe(162);
+    expect(totals.documented).toBe(140);
     expect(totals.unresearched).toBe(1);
     expect(totals.researchIncomplete).toBe(21);
-    expect(totals.events).toBe(275);
+    expect(totals.events).toBe(279);
   });
 });
 
@@ -368,9 +368,9 @@ describe("completed bounded New York evidence batch", () => {
             dataset,
           ).map((person) => person.id),
         ).toEqual(expect.arrayContaining(batch.updatedMarkerIds));
-        expect(dataset.events).toHaveLength(275);
-        expect(summarize(dataset).people).toBe(159);
-        expect(statementCounts(dataset, emptyFilters).NY).toBe(57);
+        expect(dataset.events).toHaveLength(279);
+        expect(summarize(dataset).people).toBe(162);
+        expect(statementCounts(dataset, emptyFilters).NY).toBe(58);
       });
       it("records Chan's explicit self-identification without adding a release as a Liang response or particular ancestry", () => {
         const person = dataset.people.find(
@@ -493,11 +493,11 @@ describe("final bounded respondent biography review", () => {
       ),
     ).toHaveLength(28);
     expect(summarize(dataset)).toMatchObject({
-      people: 159,
-      documented: 137,
-      events: 275,
+      people: 162,
+      documented: 140,
+      events: 279,
     });
-    expect(statementCounts(dataset, emptyFilters).NY).toBe(57);
+    expect(statementCounts(dataset, emptyFilters).NY).toBe(58);
   });
   it("records completion of the finite review without duplicating the earlier checkpoint or claiming human approval", () => {
     const batch = dataset.meta.biographyBatches!.find(

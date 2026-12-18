@@ -3267,5 +3267,83 @@
     ],
     "inclusion": "Public official included in the separate Milwaukee comparison cohort.",
     "website": "https://pocan.house.gov/"
+  },
+  {
+    "id": "toby-ann-stavisky",
+    "name": "Toby Ann Stavisky",
+    "aliases": [
+      "Toby Stavisky"
+    ],
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified by this project",
+      "sourceIds": [],
+      "note": "Ancestry has not yet been verified. No identity or optional Asian marker is inferred from this person's name, appearance or office."
+    },
+    "offices": [
+      {
+        "title": "New York State Senator · District 11",
+        "region": "NY",
+        "level": "state",
+        "status": "current",
+        "asOf": "2026-12-18",
+        "sourceIds": [
+          "dec17-stavisky-current-official-bio"
+        ],
+        "note": "The linked current official biography identifies this office and jurisdiction. No future seating or exact term-start date is inferred."
+      }
+    ],
+    "inclusion": "New York State Senator with a sourced statement about Liang.",
+    "website": "https://www.nysenate.gov/senators/toby-ann-stavisky"
+  },
+  {
+    "id": "catherine-stefani",
+    "name": "Catherine Stefani",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified by this project",
+      "sourceIds": [],
+      "note": "Ancestry has not yet been verified. No identity or optional Asian marker is inferred from this person's name, appearance or office."
+    },
+    "offices": [
+      {
+        "title": "California State Assemblymember · District 19",
+        "region": "CA",
+        "level": "state",
+        "status": "current",
+        "asOf": "2026-12-18",
+        "sourceIds": [
+          "dec17-catherine-stefani-current-official-bio"
+        ],
+        "note": "The linked current official biography identifies this office and jurisdiction. No future seating or exact term-start date is inferred."
+      }
+    ],
+    "inclusion": "Current California official explicitly named at the completed San Francisco remembrance.",
+    "website": "https://stefani.asmdc.org/biography"
+  },
+  {
+    "id": "rafael-mandelman",
+    "name": "Rafael Mandelman",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified by this project",
+      "sourceIds": [],
+      "note": "Ancestry has not yet been verified. No identity or optional Asian marker is inferred from this person's name, appearance or office."
+    },
+    "offices": [
+      {
+        "title": "San Francisco Supervisor · District 8",
+        "region": "CA",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-18",
+        "sourceIds": [
+          "dec17-rafael-mandelman-current-official-bio"
+        ],
+        "note": "The linked current official biography identifies this office and jurisdiction. No future seating or exact term-start date is inferred."
+      }
+    ],
+    "inclusion": "Current California official explicitly named at the completed San Francisco remembrance.",
+    "website": "https://www.sf.gov/district-8-supervisor-rafael-mandelman"
   }
 ]

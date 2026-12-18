@@ -1,10 +1,10 @@
 {
-  "checkedOn": "2026-12-13",
+  "checkedOn": "2026-12-18",
   "rules": {
     "id": "liang-index-v2",
-    "cutoff": "2026-12-13T09:05:22.330891+00:00"
+    "cutoff": "2026-12-18T02:03:44.322364+00:00"
   },
-  "note": "The validated v9 bounded source handoff is reconciled with the current public record. Existing responses, dates, sources, comparison evidence and scores are unchanged; individual source-review clocks and gaps remain explicit. This completes the scoped handoff, not nationwide coverage or complete public-platform histories. Only blue is exempt under rule v2; No record is nonnumeric, and incomplete evidence remains provisional.",
+  "note": "The December 17 refresh has begun with selected positive-source checks, including later justice requests, named San Francisco participation and separate Milwaukee remarks. These checks do not complete the retained-roster rescan or public-platform histories. Earlier review dates and unresolved gaps remain explicit; missing evidence stays provisional, not proof of silence.",
   "cohort": [
     {
       "personId": "katie-wilson",
@@ -5489,6 +5489,62 @@
       ],
       "reviewer": "Copilot-assisted actual source-content review; maintainer review pending",
       "humanReviewed": false
+    },
+    {
+      "id": "scan-dec17-checkpoint-1-milwaukee-zohran-kwame-mamdani",
+      "personId": "zohran-kwame-mamdani",
+      "checkedOn": "2026-12-18",
+      "searchedFrom": "2026-12-11",
+      "searchedThrough": "2026-12-17",
+      "scope": "Positive-only review of the specifically attributed personal Milwaukee response in the full public interview transcript or report. This does not complete all comparison sources or any public-platform history.",
+      "queries": [],
+      "checkedUrls": [
+        "https://www.nbcnews.com/meet-the-press/transcripts/meet-press-december-13-2026-rcna614234"
+      ],
+      "outcome": "response-found",
+      "sourceIds": [
+        "dec17-nbc-mamdani-dec13-interview"
+      ],
+      "discovery": "Read the actual relevant NBC transcript or WISC-TV report and its explicit event-day context; a staff briefing announcement alone is not credited as personal speech.",
+      "visits": [
+        {
+          "url": "https://www.nbcnews.com/meet-the-press/transcripts/meet-press-december-13-2026-rcna614234",
+          "access": "Complete relevant public text retrieved with HTTP 200 over ordinary anonymous HTTPS."
+        }
+      ],
+      "accessGaps": [
+        "Only this selected positive evidence is resolved. No complete public-platform history or negative-response conclusion is claimed."
+      ],
+      "reviewer": "Copilot-assisted selected public-source and office review; maintainer review pending",
+      "humanReviewed": false
+    },
+    {
+      "id": "scan-dec17-checkpoint-1-milwaukee-donald-trump",
+      "personId": "donald-trump",
+      "checkedOn": "2026-12-18",
+      "searchedFrom": "2026-12-11",
+      "searchedThrough": "2026-12-17",
+      "scope": "Positive-only review of the specifically attributed personal Milwaukee response in the full public interview transcript or report. This does not complete all comparison sources or any public-platform history.",
+      "queries": [],
+      "checkedUrls": [
+        "https://www.channel3000.com/news/trump-wisconsin-leaders-condemn-milwaukee-islamic-center-shooting/article_46e3c38a-1b75-4a43-a64b-67c206fc6a25.html"
+      ],
+      "outcome": "response-found",
+      "sourceIds": [
+        "dec17-wisc-trump-dec12-milwaukee-remarks"
+      ],
+      "discovery": "Read the actual relevant NBC transcript or WISC-TV report and its explicit event-day context; a staff briefing announcement alone is not credited as personal speech.",
+      "visits": [
+        {
+          "url": "https://www.channel3000.com/news/trump-wisconsin-leaders-condemn-milwaukee-islamic-center-shooting/article_46e3c38a-1b75-4a43-a64b-67c206fc6a25.html",
+          "access": "Complete relevant public text retrieved with HTTP 200 over ordinary anonymous HTTPS."
+        }
+      ],
+      "accessGaps": [
+        "Only this selected positive evidence is resolved. No complete public-platform history or negative-response conclusion is claimed."
+      ],
+      "reviewer": "Copilot-assisted selected public-source and office review; maintainer review pending",
+      "humanReviewed": false
     }
   ],
   "comparison": {
@@ -6673,6 +6729,47 @@
           "reviewer": "Copilot-assisted actual source-content review; maintainer review pending",
           "humanReviewed": false
         }
+      },
+      {
+        "id": "mamdani-dec13-meet-the-press-milwaukee",
+        "personId": "zohran-kwame-mamdani",
+        "date": "2026-12-13",
+        "dateBasis": "source-date",
+        "windowVerified": true,
+        "sharedDocumentId": "mamdani-dec13-meet-the-press-interview",
+        "dateNote": "NBC identifies the Sunday, December 13 interview. Exact speaking time is unknown. The source-publication clock is separate; no within-24-hours claim is made.",
+        "kind": "statement",
+        "title": "Discussed the Milwaukee shooting in an interview",
+        "summary": "NBC's transcript records Mamdani expressing horror, grief and concern for Muslim communities following the Milwaukee attack. His political and causal characterizations remain attributed views, not findings by this project.",
+        "evidence": "reported",
+        "sourceIds": [
+          "dec17-nbc-mamdani-dec13-interview"
+        ],
+        "review": {
+          "checkedOn": "2026-12-18",
+          "reviewer": "Copilot-assisted selected public-source and office review; maintainer review pending",
+          "humanReviewed": false
+        }
+      },
+      {
+        "id": "trump-dec12-reported-milwaukee-remarks",
+        "personId": "donald-trump",
+        "date": "2026-12-12",
+        "dateBasis": "source-date",
+        "windowVerified": true,
+        "dateNote": "The December 13 report explicitly places his own remarks to reporters on Saturday afternoon, December 12. Exact time and timezone are unknown; the article's publication clock is not substituted.",
+        "kind": "statement",
+        "title": "Personally addressed the Milwaukee shooting",
+        "summary": "WISC-TV directly quotes Trump's Saturday remarks calling the shooting terrible and praising the person who intervened. This is personal reported speech, separate from a briefing announcement and from his Liang timeline.",
+        "evidence": "reported",
+        "sourceIds": [
+          "dec17-wisc-trump-dec12-milwaukee-remarks"
+        ],
+        "review": {
+          "checkedOn": "2026-12-18",
+          "reviewer": "Copilot-assisted selected public-source and office review; maintainer review pending",
+          "humanReviewed": false
+        }
       }
     ]
   },
@@ -7102,12 +7199,13 @@
       "supportsJusticeOrAccountability": false,
       "sourceIds": [
         "dec12-sf-ccba-named-report",
-        "dec12-sf-la-specific-report"
+        "dec12-sf-la-specific-report",
+        "dec17-voice-sf-dec12-named-participation"
       ],
-      "rationale": "The inspected sources establish named attendance and a separately attributed solidarity and safety statement, without an explicit justice or accountability request.",
+      "rationale": "The available quoted City Hall remarks concern transit safety, staffing and checking on neighbors, without an explicit justice, accountability or investigation request. This finding is limited to these remarks; the separate undated statement stays separate.",
       "review": {
-        "checkedOn": "2026-12-13",
-        "reviewer": "Copilot-assisted scoped public-source verification; maintainer review pending",
+        "checkedOn": "2026-12-18",
+        "reviewer": "Copilot-assisted selected public-source and office review; maintainer review pending",
         "humanReviewed": false
       }
     },
@@ -8904,14 +9002,67 @@
     },
     {
       "eventId": "brooke-jenkins-dec12-sf-remembrance",
+      "supportsJusticeOrAccountability": true,
+      "sourceIds": [
+        "dec12-missionlocal-sf-rally",
+        "dec17-voice-sf-dec12-named-participation"
+      ],
+      "rationale": "The Voice directly quotes Jenkins criticizing the available criminal consequence in Liang's case and urging action in state capitals to change laws. These specifically attributed criminal-accountability remarks support the point; the earlier named-attendance caption alone did not.",
+      "review": {
+        "checkedOn": "2026-12-18",
+        "reviewer": "Copilot-assisted selected public-source and office review; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "stavisky-dec15-original-liang-statement",
+      "supportsJusticeOrAccountability": true,
+      "sourceIds": [
+        "dec17-stavisky-dec15-liang-statement"
+      ],
+      "rationale": "The actual full official statement explicitly says, 'Accountability is necessary, but it is not enough.' This is a source-reviewed accountability requirement, not a score or sincerity finding.",
+      "review": {
+        "checkedOn": "2026-12-18",
+        "reviewer": "Copilot-assisted selected public-source and office review; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "mamdani-dec13-meet-the-press-liang",
+      "supportsJusticeOrAccountability": true,
+      "sourceIds": [
+        "dec17-nbc-mamdani-dec13-interview"
+      ],
+      "rationale": "The actual transcript explicitly records: 'My job is to ensure that we are pursuing justice to the fullest availability that the law provides us.' This later authored/spoken response is independent of any earlier content assessment.",
+      "review": {
+        "checkedOn": "2026-12-18",
+        "reviewer": "Copilot-assisted selected public-source and office review; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "catherine-stefani-dec12-reported-sf-remembrance",
       "supportsJusticeOrAccountability": false,
       "sourceIds": [
-        "dec12-missionlocal-sf-rally"
+        "dec17-voice-sf-dec12-named-participation"
       ],
-      "rationale": "The actual named participation/documented action record supplies no attributed justice/accountability/investigation request. Attendance, role, a meeting title or a room list does not earn the point; no speech-ever conclusion is drawn.",
+      "rationale": "The actual named caption supports attendance only and supplies no personal request. This is not a claim that the official never spoke or only used empty words.",
       "review": {
-        "checkedOn": "2026-12-13",
-        "reviewer": "Copilot-assisted actual source-content review; maintainer review pending",
+        "checkedOn": "2026-12-18",
+        "reviewer": "Copilot-assisted selected public-source and office review; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "rafael-mandelman-dec12-reported-sf-remembrance",
+      "supportsJusticeOrAccountability": false,
+      "sourceIds": [
+        "dec17-voice-sf-dec12-named-participation"
+      ],
+      "rationale": "The actual named caption supports attendance only and supplies no personal request. This is not a claim that the official never spoke or only used empty words.",
+      "review": {
+        "checkedOn": "2026-12-18",
+        "reviewer": "Copilot-assisted selected public-source and office review; maintainer review pending",
         "humanReviewed": false
       }
     }

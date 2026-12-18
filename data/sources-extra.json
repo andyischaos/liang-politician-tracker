@@ -3476,5 +3476,72 @@
     "accessedOn": "2026-12-13",
     "publishedOn": "2026-12-11",
     "note": "Actual complete relevant reporting read, including its explicitly later-Friday-night Crowley statement and Evers's longer statement. Neither article/broadcast clocks nor unrelated White House briefing is a politician's personal response timestamp. No graphic/minor/private-contact content retained."
+  },
+  {
+    "id": "dec17-stavisky-dec15-liang-statement",
+    "title": "Stavisky's original statement on Liang's death",
+    "publisher": "New York State Senate",
+    "url": "https://www.nysenate.gov/newsroom/press-releases/2026/toby-ann-stavisky/senator-stavisky-issues-statement-death-jie-cai-0",
+    "type": "official",
+    "accessedOn": "2026-12-18",
+    "publishedOn": "2026-12-15",
+    "note": "The complete official statement and its own newsroom listing both date this publication December 15. Exact time is not established. Web-page retrieval initially returned 403; ordinary anonymous HTTPS later returned the complete statement."
+  },
+  {
+    "id": "dec17-stavisky-current-official-bio",
+    "title": "Current official District 11 biography",
+    "publisher": "New York State Senate",
+    "url": "https://www.nysenate.gov/senators/toby-ann-stavisky/about",
+    "type": "official",
+    "accessedOn": "2026-12-18",
+    "note": "The current official biography identifies Stavisky as New York State Senator for District 11. It supports the office and jurisdiction, not ancestry or a future term. Ordinary anonymous HTTPS returned the complete biography after an initial retrieval error."
+  },
+  {
+    "id": "dec17-nbc-mamdani-dec13-interview",
+    "title": "Actual December 13 Meet the Press transcript",
+    "publisher": "NBC News",
+    "url": "https://www.nbcnews.com/meet-the-press/transcripts/meet-press-december-13-2026-rcna614234",
+    "type": "reporting",
+    "accessedOn": "2026-12-18",
+    "publishedOn": "2026-12-13",
+    "note": "NBC's full December 13 Meet the Press transcript directly attributes the interview remarks to Mamdani. The displayed 12:01 PM EST publication time is not his speaking time. Separate passages address Liang and Milwaukee; the interview is not new proof that recounted casework or plans were completed. No full video or accessible government transcript was reviewed."
+  },
+  {
+    "id": "dec17-voice-sf-dec12-named-participation",
+    "title": "Named December 12 San Francisco participants and remarks",
+    "publisher": "The Voice of San Francisco",
+    "url": "https://thevoicesf.org/san-francisco-rallies-for-jacky-liang-but-political-speeches-miss-the-mark/",
+    "type": "reporting",
+    "accessedOn": "2026-12-18",
+    "publishedOn": "2026-12-13",
+    "note": "The December 13 article explicitly captions Stefani and Mandelman at the December 12 City Hall rally, quotes Lurie's City Hall remarks, and attributes Jenkins's later remarks at Embarcadero Plaza. Captions establish named presence, not face-based identification or speech by every attendee. The author's judgments and private attendees' comments are not adopted."
+  },
+  {
+    "id": "dec17-catherine-stefani-current-official-bio",
+    "title": "Catherine Stefani current official office",
+    "publisher": "California Assembly",
+    "url": "https://stefani.asmdc.org/biography",
+    "type": "official",
+    "accessedOn": "2026-12-18",
+    "note": "The current California Assembly biography identifies Stefani as Assemblymember for District 19. It supports current office and jurisdiction, not ancestry, future seating or an inferred term date."
+  },
+  {
+    "id": "dec17-rafael-mandelman-current-official-bio",
+    "title": "Rafael Mandelman current official office",
+    "publisher": "City and County of San Francisco",
+    "url": "https://www.sf.gov/district-8-supervisor-rafael-mandelman",
+    "type": "official",
+    "accessedOn": "2026-12-18",
+    "note": "The current San Francisco government page identifies Mandelman as District 8 Supervisor. The profile does not infer a future office or term end from the report's description of an outgoing Board president."
+  },
+  {
+    "id": "dec17-wisc-trump-dec12-milwaukee-remarks",
+    "title": "Specific Saturday personal Milwaukee remarks and local reactions",
+    "publisher": "WISC-TV / Channel 3000",
+    "url": "https://www.channel3000.com/news/trump-wisconsin-leaders-condemn-milwaukee-islamic-center-shooting/article_46e3c38a-1b75-4a43-a64b-67c206fc6a25.html",
+    "type": "reporting",
+    "accessedOn": "2026-12-18",
+    "publishedOn": "2026-12-13",
+    "note": "WISC-TV's December 13 report directly quotes Trump's personal remarks to reporters on Saturday afternoon, December 12. This is separate from an earlier White House briefing announcement. Exact speaking time is unknown; quoted praise is attributed, not an endorsement or legal finding by this project."
   }
 ]

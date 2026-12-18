@@ -3380,6 +3380,54 @@
         "zohran-kwame-mamdani"
       ],
       "note": "The final validated v9 research handoff was reconciled against the actually published 09c5588 release, not its older caeebd3 baseline. All eight named artifact hashes and current references were verified. The 33 proposed profiles, 25 new-record references, 11 stable-entry upgrades, 111 source pointers, 167 content annotations, 56 separate Milwaukee records and 24-official cohort are already present; no new profiles, responses, comparison records, source-review logs or numeric score changes are introduced. Existing SF/House occurrence IDs, native-copy/date repairs, eight resolved-hold archives, individual marker choices, correction history and Ted's single immutable public admission are preserved. Completion concerns this bounded source handoff and reconciliation, not complete US coverage, complete public-platform histories or a finding of silence. The discovery inventory contains 1,253 role rows, with 234 attempted and 1,019 unattempted rows; these are role rows, not 1,253 reviewed politicians. The actual attempted-person scope remains 172. Individual request/review clocks and access gaps stay unchanged; the final collection cutoff is not a common last-feed time. Human review is pending."
+    },
+    {
+      "id": "public-rescan-2026-12-17-checkpoint-1",
+      "stage": "partial-checkpoint",
+      "researchedOn": "2026-12-18",
+      "cutoff": "2026-12-18T02:03:44.322364+00:00",
+      "packetSha256": "904ab37d8d6b3df82b6905b85c3a6a4c1f2e9a30ffee82835100003507cab527",
+      "profileIds": [
+        "toby-ann-stavisky",
+        "catherine-stefani",
+        "rafael-mandelman"
+      ],
+      "eventIds": [
+        "stavisky-dec15-original-liang-statement",
+        "mamdani-dec13-meet-the-press-liang",
+        "catherine-stefani-dec12-reported-sf-remembrance",
+        "rafael-mandelman-dec12-reported-sf-remembrance"
+      ],
+      "upgradedEventIds": [
+        "daniel-lurie-dec12-sf-chinatown-remembrance",
+        "brooke-jenkins-dec12-sf-remembrance"
+      ],
+      "sourceIds": [
+        "dec17-stavisky-dec15-liang-statement",
+        "dec17-stavisky-current-official-bio",
+        "dec17-nbc-mamdani-dec13-interview",
+        "dec17-voice-sf-dec12-named-participation",
+        "dec17-catherine-stefani-current-official-bio",
+        "dec17-rafael-mandelman-current-official-bio",
+        "dec17-wisc-trump-dec12-milwaukee-remarks"
+      ],
+      "reviewIds": [
+        "scan-dec17-checkpoint-1-toby-ann-stavisky",
+        "scan-dec17-checkpoint-1-zohran-kwame-mamdani",
+        "scan-dec17-checkpoint-1-catherine-stefani",
+        "scan-dec17-checkpoint-1-rafael-mandelman",
+        "scan-dec17-checkpoint-1-daniel-lurie",
+        "scan-dec17-checkpoint-1-brooke-jenkins"
+      ],
+      "responsePersonIds": [
+        "toby-ann-stavisky",
+        "zohran-kwame-mamdani",
+        "catherine-stefani",
+        "rafael-mandelman",
+        "daniel-lurie",
+        "brooke-jenkins"
+      ],
+      "note": "First selected positive-evidence checkpoint of the December 17 refresh, against 7386eb4: three new current-office profiles, four Liang records, two existing San Francisco event upgrades and two separate Milwaukee responses. Stavisky's original statement is December 15. Mamdani's December 13 interview adds an explicit justice request without duplicating earlier casework; the same interview's Milwaukee passage is recorded only in the comparison dataset. Newly named Stefani and Mandelman join the existing City Hall occurrence as attendees, not speakers. Lurie's Chinatown record gains separately attributed City Hall context without dating his distinct undated quotation; Jenkins's existing entry gains specifically quoted Embarcadero remarks. The reporter's opinions are not adopted. Positive checks cover only six Liang actors and two comparison actors, not all 172 previously retained politicians or complete platform histories. Original review clocks, source anchors, eight hold archives, markers, corrections and Ted's real single admission remain preserved. The supplied collection cutoff is not a common last-feed time; selected original confirmations occurred later on the same UTC date. Human review remains pending."
     }
   ],
   "sharedStatements": [
@@ -3921,9 +3969,11 @@
         "scott-wiener",
         "alan-wong",
         "fiona-ma",
-        "brooke-jenkins"
+        "brooke-jenkins",
+        "catherine-stefani",
+        "rafael-mandelman"
       ],
-      "note": "The City Hall-to-waterfront location-specific segment has these individually sourced participants and remarks. Mission Local specifically quotes Wong and Ma, and the other report names Wiener marching. This may be linked to sf-dec12-ccba-liang-remembrance within one broader remembrance; the two segment IDs do not assert two independent whole-day events. Ma's current Treasurer office and every actor's older timeline are preserved. A later v6 source review adds explicitly named participants only; no speech or personal request is inferred from attendance."
+      "note": "The City Hall-to-waterfront location-specific segment has these individually sourced participants and remarks. Mission Local specifically quotes Wong and Ma, and the other report names Wiener marching. This may be linked to sf-dec12-ccba-liang-remembrance within one broader remembrance; the two segment IDs do not assert two independent whole-day events. Ma's current Treasurer office and every actor's older timeline are preserved. A later v6 source review adds explicitly named participants only; no speech or personal request is inferred from attendance. The Voice's December 13 captions additionally name Stefani and Mandelman at City Hall; its quoted Jenkins remarks are at Embarcadero Plaza. These are additions to the same location-specific occurrence, not another whole-day rally or speeches inferred from attendance."
     }
   ],
   "researchHoldResolutions": [

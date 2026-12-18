@@ -28,6 +28,13 @@ import {
 
 const personId = "michelle-wu";
 const sourceId = dataset.sources[0].id;
+const fixturePerson = dataset.people.find((person) => person.id === personId)!;
+const fixtureSourceIds = new Set([
+  sourceId,
+  ...fixturePerson.identity.sourceIds,
+  ...fixturePerson.offices.flatMap((office) => office.sourceIds),
+  ...(fixturePerson.rosterSourceId ? [fixturePerson.rosterSourceId] : []),
+]);
 const rules = indexRulesSchema.parse({
   id: "liang-index-v2",
   cutoff: "2026-12-13T05:00:00Z",
@@ -38,7 +45,8 @@ const fixture = (
   milwaukee = false,
 ): Dataset => ({
   ...dataset,
-  people: [dataset.people.find((person) => person.id === personId)!],
+  people: [fixturePerson],
+  sources: dataset.sources.filter((source) => fixtureSourceIds.has(source.id)),
   events:
     date === undefined
       ? []

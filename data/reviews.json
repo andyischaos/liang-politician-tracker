@@ -20435,5 +20435,197 @@
     ],
     "reviewer": "Copilot-assisted actual source-content review; maintainer review pending",
     "humanReviewed": false
+  },
+  {
+    "id": "scan-dec17-checkpoint-1-toby-ann-stavisky",
+    "personId": "toby-ann-stavisky",
+    "checkedOn": "2026-12-18",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-17",
+    "scope": "Selected positive-source review of the supplied complete statement, transcript or specifically named event report, plus current official role text for new profiles. This is not a complete incident-period website or social-platform history search.",
+    "queries": [],
+    "checkedUrls": [
+      "https://www.nysenate.gov/newsroom/press-releases/2026/toby-ann-stavisky/senator-stavisky-issues-statement-death-jie-cai-0",
+      "https://www.nysenate.gov/senators/toby-ann-stavisky/about"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec17-stavisky-dec15-liang-statement",
+      "dec17-stavisky-current-official-bio"
+    ],
+    "discovery": "Followed the reviewed source packet's exact public permalinks. Read the complete relevant text/captions and current official role pages. Ordinary anonymous HTTPS captures confirm each selected source; initially blocked NY Senate retrievals later succeeded without credentials or bypass.",
+    "visits": [
+      {
+        "url": "https://www.nysenate.gov/newsroom/press-releases/2026/toby-ann-stavisky/senator-stavisky-issues-statement-death-jie-cai-0",
+        "access": "Complete relevant public text retrieved with HTTP 200 over ordinary anonymous HTTPS."
+      },
+      {
+        "url": "https://www.nysenate.gov/senators/toby-ann-stavisky/about",
+        "access": "Complete relevant public text retrieved with HTTP 200 over ordinary anonymous HTTPS."
+      }
+    ],
+    "accessGaps": [
+      "This positive-source checkpoint does not complete the retained-roster rescan or any social-platform history. Unchecked sources and missing-response evidence remain unresolved."
+    ],
+    "notes": "The packet fixes the evidence-collection window at December 18, 02:03:44 UTC. Selected originals were confirmed later on the same UTC date; that confirmation does not extend negative-search coverage or imply a common last-feed time.",
+    "reviewer": "Copilot-assisted selected public-source and office review; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "scan-dec17-checkpoint-1-zohran-kwame-mamdani",
+    "personId": "zohran-kwame-mamdani",
+    "checkedOn": "2026-12-18",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-17",
+    "scope": "Selected positive-source review of the supplied complete statement, transcript or specifically named event report, plus current official role text for new profiles. This is not a complete incident-period website or social-platform history search.",
+    "queries": [],
+    "checkedUrls": [
+      "https://www.nbcnews.com/meet-the-press/transcripts/meet-press-december-13-2026-rcna614234"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec17-nbc-mamdani-dec13-interview"
+    ],
+    "discovery": "Followed the reviewed source packet's exact public permalinks. Read the complete relevant text/captions and current official role pages. Ordinary anonymous HTTPS captures confirm each selected source; initially blocked NY Senate retrievals later succeeded without credentials or bypass.",
+    "visits": [
+      {
+        "url": "https://www.nbcnews.com/meet-the-press/transcripts/meet-press-december-13-2026-rcna614234",
+        "access": "Complete relevant public text retrieved with HTTP 200 over ordinary anonymous HTTPS."
+      }
+    ],
+    "accessGaps": [
+      "This positive-source checkpoint does not complete the retained-roster rescan or any social-platform history. Unchecked sources and missing-response evidence remain unresolved."
+    ],
+    "notes": "The packet fixes the evidence-collection window at December 18, 02:03:44 UTC. Selected originals were confirmed later on the same UTC date; that confirmation does not extend negative-search coverage or imply a common last-feed time.",
+    "reviewer": "Copilot-assisted selected public-source and office review; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "scan-dec17-checkpoint-1-catherine-stefani",
+    "personId": "catherine-stefani",
+    "checkedOn": "2026-12-18",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-17",
+    "scope": "Selected positive-source review of the supplied complete statement, transcript or specifically named event report, plus current official role text for new profiles. This is not a complete incident-period website or social-platform history search.",
+    "queries": [],
+    "checkedUrls": [
+      "https://thevoicesf.org/san-francisco-rallies-for-jacky-liang-but-political-speeches-miss-the-mark/",
+      "https://stefani.asmdc.org/biography"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec17-voice-sf-dec12-named-participation",
+      "dec17-catherine-stefani-current-official-bio"
+    ],
+    "discovery": "Followed the reviewed source packet's exact public permalinks. Read the complete relevant text/captions and current official role pages. Ordinary anonymous HTTPS captures confirm each selected source; initially blocked NY Senate retrievals later succeeded without credentials or bypass.",
+    "visits": [
+      {
+        "url": "https://thevoicesf.org/san-francisco-rallies-for-jacky-liang-but-political-speeches-miss-the-mark/",
+        "access": "Complete relevant public text retrieved with HTTP 200 over ordinary anonymous HTTPS."
+      },
+      {
+        "url": "https://stefani.asmdc.org/biography",
+        "access": "Complete relevant public text retrieved with HTTP 200 over ordinary anonymous HTTPS."
+      }
+    ],
+    "accessGaps": [
+      "This positive-source checkpoint does not complete the retained-roster rescan or any social-platform history. Unchecked sources and missing-response evidence remain unresolved."
+    ],
+    "notes": "The packet fixes the evidence-collection window at December 18, 02:03:44 UTC. Selected originals were confirmed later on the same UTC date; that confirmation does not extend negative-search coverage or imply a common last-feed time.",
+    "reviewer": "Copilot-assisted selected public-source and office review; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "scan-dec17-checkpoint-1-rafael-mandelman",
+    "personId": "rafael-mandelman",
+    "checkedOn": "2026-12-18",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-17",
+    "scope": "Selected positive-source review of the supplied complete statement, transcript or specifically named event report, plus current official role text for new profiles. This is not a complete incident-period website or social-platform history search.",
+    "queries": [],
+    "checkedUrls": [
+      "https://thevoicesf.org/san-francisco-rallies-for-jacky-liang-but-political-speeches-miss-the-mark/",
+      "https://www.sf.gov/district-8-supervisor-rafael-mandelman"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec17-voice-sf-dec12-named-participation",
+      "dec17-rafael-mandelman-current-official-bio"
+    ],
+    "discovery": "Followed the reviewed source packet's exact public permalinks. Read the complete relevant text/captions and current official role pages. Ordinary anonymous HTTPS captures confirm each selected source; initially blocked NY Senate retrievals later succeeded without credentials or bypass.",
+    "visits": [
+      {
+        "url": "https://thevoicesf.org/san-francisco-rallies-for-jacky-liang-but-political-speeches-miss-the-mark/",
+        "access": "Complete relevant public text retrieved with HTTP 200 over ordinary anonymous HTTPS."
+      },
+      {
+        "url": "https://www.sf.gov/district-8-supervisor-rafael-mandelman",
+        "access": "Complete relevant public text retrieved with HTTP 200 over ordinary anonymous HTTPS."
+      }
+    ],
+    "accessGaps": [
+      "This positive-source checkpoint does not complete the retained-roster rescan or any social-platform history. Unchecked sources and missing-response evidence remain unresolved."
+    ],
+    "notes": "The packet fixes the evidence-collection window at December 18, 02:03:44 UTC. Selected originals were confirmed later on the same UTC date; that confirmation does not extend negative-search coverage or imply a common last-feed time.",
+    "reviewer": "Copilot-assisted selected public-source and office review; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "scan-dec17-checkpoint-1-daniel-lurie",
+    "personId": "daniel-lurie",
+    "checkedOn": "2026-12-18",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-17",
+    "scope": "Selected positive-source review of the supplied complete statement, transcript or specifically named event report, plus current official role text for new profiles. This is not a complete incident-period website or social-platform history search.",
+    "queries": [],
+    "checkedUrls": [
+      "https://thevoicesf.org/san-francisco-rallies-for-jacky-liang-but-political-speeches-miss-the-mark/"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec17-voice-sf-dec12-named-participation"
+    ],
+    "discovery": "Followed the reviewed source packet's exact public permalinks. Read the complete relevant text/captions and current official role pages. Ordinary anonymous HTTPS captures confirm each selected source; initially blocked NY Senate retrievals later succeeded without credentials or bypass.",
+    "visits": [
+      {
+        "url": "https://thevoicesf.org/san-francisco-rallies-for-jacky-liang-but-political-speeches-miss-the-mark/",
+        "access": "Complete relevant public text retrieved with HTTP 200 over ordinary anonymous HTTPS."
+      }
+    ],
+    "accessGaps": [
+      "This positive-source checkpoint does not complete the retained-roster rescan or any social-platform history. Unchecked sources and missing-response evidence remain unresolved."
+    ],
+    "notes": "The packet fixes the evidence-collection window at December 18, 02:03:44 UTC. Selected originals were confirmed later on the same UTC date; that confirmation does not extend negative-search coverage or imply a common last-feed time.",
+    "reviewer": "Copilot-assisted selected public-source and office review; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "scan-dec17-checkpoint-1-brooke-jenkins",
+    "personId": "brooke-jenkins",
+    "checkedOn": "2026-12-18",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-17",
+    "scope": "Selected positive-source review of the supplied complete statement, transcript or specifically named event report, plus current official role text for new profiles. This is not a complete incident-period website or social-platform history search.",
+    "queries": [],
+    "checkedUrls": [
+      "https://thevoicesf.org/san-francisco-rallies-for-jacky-liang-but-political-speeches-miss-the-mark/"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec17-voice-sf-dec12-named-participation"
+    ],
+    "discovery": "Followed the reviewed source packet's exact public permalinks. Read the complete relevant text/captions and current official role pages. Ordinary anonymous HTTPS captures confirm each selected source; initially blocked NY Senate retrievals later succeeded without credentials or bypass.",
+    "visits": [
+      {
+        "url": "https://thevoicesf.org/san-francisco-rallies-for-jacky-liang-but-political-speeches-miss-the-mark/",
+        "access": "Complete relevant public text retrieved with HTTP 200 over ordinary anonymous HTTPS."
+      }
+    ],
+    "accessGaps": [
+      "This positive-source checkpoint does not complete the retained-roster rescan or any social-platform history. Unchecked sources and missing-response evidence remain unresolved."
+    ],
+    "notes": "The packet fixes the evidence-collection window at December 18, 02:03:44 UTC. Selected originals were confirmed later on the same UTC date; that confirmation does not extend negative-search coverage or imply a common last-feed time.",
+    "reviewer": "Copilot-assisted selected public-source and office review; maintainer review pending",
+    "humanReviewed": false
   }
 ]

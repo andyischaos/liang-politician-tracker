@@ -64,13 +64,16 @@ describe("first source-verified December 12 rally checkpoint", () => {
   it("includes only the researched comparison cohort without making Milwaukee-only evidence a Liang response", () => {
     expect(dataset.indexEvidence!.rules!.id).toBe("liang-index-v2");
     expect(dataset.indexEvidence!.cohort).toHaveLength(24);
-    expect(dataset.indexEvidence!.comparison!.responses).toHaveLength(56);
+    const checkpointDate = researchBatch(
+      "public-rescan-2026-12-13-paired-v6",
+    ).researchedOn;
+    const checkpointResponses =
+      dataset.indexEvidence!.comparison!.responses.filter(
+        (record) => record.review.checkedOn <= checkpointDate,
+      );
+    expect(checkpointResponses).toHaveLength(56);
     expect(
-      new Set(
-        dataset.indexEvidence!.comparison!.responses.map(
-          (record) => record.personId,
-        ),
-      ).size,
+      new Set(checkpointResponses.map((record) => record.personId)).size,
     ).toBe(50);
     expect(responseCardStatus("katie-wilson", dataset).responded).toBe(false);
     expect(index("katie-wilson")).toMatchObject({

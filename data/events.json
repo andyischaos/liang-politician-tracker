@@ -4622,26 +4622,31 @@
     "personId": "daniel-lurie",
     "date": "2026-12-12",
     "dateBasis": "source-date",
-    "dateNote": "Actual incident-specific source establishes this date; publication, physical participation and exact speaking times remain distinct. No unspecified earlier act is assigned a publication clock.",
+    "dateNote": "Actual incident-specific source establishes this date; publication, physical participation and exact speaking times remain distinct. No unspecified earlier act is assigned a publication clock. The Voice's December 13 report separately attributes December 12 remarks at City Hall. Exact speaking time and attendance at every linked stage remain unknown.",
     "kind": "action",
-    "publicStatement": false,
+    "publicStatement": true,
     "actions": [
-      "rally"
+      "rally",
+      "statement"
     ],
-    "title": "Attended the Chinatown remembrance and expressed solidarity",
-    "summary": "Specific completed reporting expressly names Lurie at the Chinatown/CCBA remembrance. This establishes reported attendance at that location, not an oral speech or presence at every related march stage.",
+    "title": "Attended the remembrance; City Hall remarks also reported",
+    "summary": "Earlier reporting places Lurie at the Chinatown remembrance. The Voice additionally quotes his City Hall remarks about transit safety, staffing and checking on neighbors. This enriches his December 12 participation without treating plans as completed hiring or dating his separate undated quotation.",
     "evidence": "reported",
     "sourceIds": [
       "dec12-sf-ccba-named-report",
-      "dec12-sf-la-specific-report"
+      "dec12-sf-la-specific-report",
+      "dec17-voice-sf-dec12-named-participation"
     ],
     "originalUrl": "https://www.singtaousa.com/2026/12/12/opinion/dozens-of-cities-across-the-united-states-held-rallies-to-mourn-liang-jiechai-on-the-same-day/",
     "review": {
-      "checkedOn": "2026-12-13",
-      "reviewer": "Copilot-assisted actual source-content review; maintainer review pending",
+      "checkedOn": "2026-12-18",
+      "reviewer": "Copilot-assisted selected public-source and office review; maintainer review pending",
       "humanReviewed": false
     },
-    "sharedEvidenceId": "sf-dec12-ccba-liang-remembrance"
+    "sharedEvidenceId": "sf-dec12-ccba-liang-remembrance",
+    "additionalEvidenceUrls": [
+      "https://thevoicesf.org/san-francisco-rallies-for-jacky-liang-but-political-speeches-miss-the-mark/"
+    ]
   },
   {
     "id": "david-chiu-dec12-sf-chinatown-remembrance",
@@ -6253,27 +6258,34 @@
     "id": "brooke-jenkins-dec12-sf-remembrance",
     "personId": "brooke-jenkins",
     "date": "2026-12-12",
-    "dateNote": "Specific completed Saturday December 12 event reporting; exact individual arrival/speaking clock unknown. Jenkins is named by the reporter's full caption, not identified from a face. The shared occurrence source supplies event context only; this politician's own post or specifically named caption supplies personal participation evidence.",
+    "dateNote": "Specific completed Saturday December 12 event reporting; exact individual arrival/speaking clock unknown. Jenkins is named by the reporter's full caption, not identified from a face. The shared occurrence source supplies event context only; this politician's own post or specifically named caption supplies personal participation evidence. The Voice's December 13 report separately attributes December 12 remarks at Embarcadero Plaza. Exact speaking time and attendance at every linked stage remain unknown.",
     "kind": "action",
-    "publicStatement": false,
+    "publicStatement": true,
     "actions": [
-      "rally"
+      "rally",
+      "statement",
+      "accountability",
+      "policy"
     ],
     "dateBasis": "new-york",
     "sharedEvidenceId": "sf-dec12-cityhall-waterfront-march",
-    "title": "Reported at the completed remembrance",
-    "summary": "The completed source explicitly names this official as present. This records reported attendance only, not a speech, an explicit justice request, every march stage, or a reaction inferred from an office roster.",
+    "title": "Spoke after the San Francisco march",
+    "summary": "The Voice quotes Jenkins at Embarcadero Plaza after the march, criticizing criminal-justice limits and urging changes to state laws. This adds specifically reported remarks to her existing attendance record, not another rally, an enacted law or a finding of guilt.",
     "evidence": "reported",
     "sourceIds": [
       "dec12-missionlocal-sf-rally",
-      "dec12-sf-la-specific-report"
+      "dec12-sf-la-specific-report",
+      "dec17-voice-sf-dec12-named-participation"
     ],
     "originalUrl": "https://missionlocal.org/2026/12/thousands-protest-death-jacky-liang/",
     "review": {
-      "checkedOn": "2026-12-13",
-      "reviewer": "Copilot-assisted actual source-content review; maintainer review pending",
+      "checkedOn": "2026-12-18",
+      "reviewer": "Copilot-assisted selected public-source and office review; maintainer review pending",
       "humanReviewed": false
-    }
+    },
+    "additionalEvidenceUrls": [
+      "https://thevoicesf.org/san-francisco-rallies-for-jacky-liang-but-political-speeches-miss-the-mark/"
+    ]
   },
   {
     "id": "daniel-lurie-undated-reported-solidarity",
@@ -6296,6 +6308,108 @@
     "review": {
       "checkedOn": "2026-12-13",
       "reviewer": "Copilot-assisted actual source-content review; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "stavisky-dec15-original-liang-statement",
+    "personId": "toby-ann-stavisky",
+    "date": "2026-12-15",
+    "dateNote": "The original official page's own newsroom entry dates the statement December 15. Exact instant remains unknown; source date is not a fabricated live-speaking time.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "accountability"
+    ],
+    "dateBasis": "source-date",
+    "title": "Mourned Liang and called for accountability",
+    "summary": "Stavisky's official statement mourned Liang, acknowledged community fear and said accountability was necessary alongside efforts to prevent youth violence. These are public positions, not a completed investigation or enacted measure.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec17-stavisky-dec15-liang-statement"
+    ],
+    "originalUrl": "https://www.nysenate.gov/newsroom/press-releases/2026/toby-ann-stavisky/senator-stavisky-issues-statement-death-jie-cai-0",
+    "review": {
+      "checkedOn": "2026-12-18",
+      "reviewer": "Copilot-assisted selected public-source and office review; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "mamdani-dec13-meet-the-press-liang",
+    "personId": "zohran-kwame-mamdani",
+    "date": "2026-12-13",
+    "dateNote": "NBC identifies the Sunday, December 13 program. Exact speaking time is unknown; the page's 12:01 PM EST publication time is not a speaking or action-start clock.",
+    "kind": "statement",
+    "publicStatement": true,
+    "actions": [
+      "statement",
+      "accountability"
+    ],
+    "dateBasis": "new-york",
+    "title": "Discussed justice, family visas and public safety in an interview",
+    "summary": "NBC's transcript quotes Mamdani saying his job is to pursue justice within the law. He also recounted family-visa assistance and arrival and discussed public-safety measures. This is a new interview, not a second record of the earlier casework or independent verification of his operational and investigative claims.",
+    "evidence": "reported",
+    "sourceIds": [
+      "dec17-nbc-mamdani-dec13-interview"
+    ],
+    "originalUrl": "https://www.nbcnews.com/meet-the-press/transcripts/meet-press-december-13-2026-rcna614234",
+    "review": {
+      "checkedOn": "2026-12-18",
+      "reviewer": "Copilot-assisted selected public-source and office review; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "catherine-stefani-dec12-reported-sf-remembrance",
+    "personId": "catherine-stefani",
+    "date": "2026-12-12",
+    "dateNote": "The reporter captions the December 12 San Francisco gathering; the article was published December 13. Exact arrival and speaking times are unknown. This joins the existing City Hall-to-waterfront occurrence, not a new whole-day event.",
+    "kind": "action",
+    "publicStatement": false,
+    "actions": [
+      "rally"
+    ],
+    "dateBasis": "source-date",
+    "sharedEvidenceId": "sf-dec12-cityhall-waterfront-march",
+    "title": "Attended the City Hall remembrance",
+    "summary": "The Voice's caption explicitly names Stefani at the December 12 City Hall rally and march. This supports reported presence, not a speech, an explicit justice request or attendance at every related location. The older shared source supplies event context only.",
+    "evidence": "reported",
+    "sourceIds": [
+      "dec17-voice-sf-dec12-named-participation",
+      "dec12-sf-la-specific-report"
+    ],
+    "originalUrl": "https://thevoicesf.org/san-francisco-rallies-for-jacky-liang-but-political-speeches-miss-the-mark/",
+    "review": {
+      "checkedOn": "2026-12-18",
+      "reviewer": "Copilot-assisted selected public-source and office review; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "rafael-mandelman-dec12-reported-sf-remembrance",
+    "personId": "rafael-mandelman",
+    "date": "2026-12-12",
+    "dateNote": "The reporter captions the December 12 San Francisco gathering; the article was published December 13. Exact arrival and speaking times are unknown. This joins the existing City Hall-to-waterfront occurrence, not a new whole-day event.",
+    "kind": "action",
+    "publicStatement": false,
+    "actions": [
+      "rally"
+    ],
+    "dateBasis": "source-date",
+    "sharedEvidenceId": "sf-dec12-cityhall-waterfront-march",
+    "title": "Attended the City Hall remembrance",
+    "summary": "The Voice's caption explicitly names Mandelman at the December 12 City Hall rally and march. This supports reported presence, not a speech, an explicit justice request or attendance at every related location. The older shared source supplies event context only.",
+    "evidence": "reported",
+    "sourceIds": [
+      "dec17-voice-sf-dec12-named-participation",
+      "dec12-sf-la-specific-report"
+    ],
+    "originalUrl": "https://thevoicesf.org/san-francisco-rallies-for-jacky-liang-but-political-speeches-miss-the-mark/",
+    "review": {
+      "checkedOn": "2026-12-18",
+      "reviewer": "Copilot-assisted selected public-source and office review; maintainer review pending",
       "humanReviewed": false
     }
   }

@@ -100,6 +100,7 @@ describe("per-politician card summaries", () => {
     ]);
     expect(summary.map((action) => action.id)).toEqual([
       "statement",
+      "accountability",
       "family-assistance",
       "meeting",
       "official-action",

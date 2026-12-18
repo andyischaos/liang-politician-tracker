@@ -321,18 +321,18 @@ describe("completed additional response-search batch", () => {
   });
 
   it("derives current directory and distinct-speaker totals while preserving all individual display choices", () => {
-    expect(dataset.people).toHaveLength(172);
+    expect(dataset.people).toHaveLength(175);
     expect(summarize(dataset)).toMatchObject({
-      people: 159,
-      documented: 137,
-      events: 275,
+      people: 162,
+      documented: 140,
+      events: 279,
       researchIncomplete: 21,
     });
     expect(statementCounts(dataset, emptyFilters)).toEqual({
-      NY: 57,
+      NY: 58,
       OH: 1,
       NJ: 2,
-      CA: 14,
+      CA: 15,
       US: 1,
       MA: 12,
       HI: 2,
