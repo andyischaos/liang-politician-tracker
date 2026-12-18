@@ -4,7 +4,7 @@
     "id": "liang-index-v2",
     "cutoff": "2026-12-18T03:11:01.621581+00:00"
   },
-  "note": "The December 17 refresh reconciles bounded checks for all 198 retained profiles: the original 172-person request scope and 26 narrower source-led additions. This is not a nationwide census, complete public-platform history or proof of silence. Ten new entries retain content gaps. Individual source, publication and request clocks remain distinct; the fixed collection cutoff is not the build or publication time.",
+  "note": "The December 17 refresh reconciles bounded checks for all 198 retained profiles: the original 172-person request scope and 26 narrower source-led additions. This is not a nationwide census, complete public-platform history or proof of silence. Ten new entries retain content gaps. Individual source, publication and request clocks remain distinct; the fixed collection cutoff is not the build or publication time. Two selected personal Milwaukee responses were confirmed in a separately timed local supplement after the sealed v7 handoff. Their actual request clocks are retained; Sheffield's exact response day remains unknown with a documented-by bound. These checks do not refresh anyone else's source scope or change the original collection cutoff.",
   "cohort": [
     {
       "personId": "katie-wilson",
@@ -11839,6 +11839,67 @@
       "notes": "Existing active personal comparison evidence is retained separately from new source checks; an inaccessible recheck does not erase it or prove no additional reaction. The dated review uses the UTC day of the logged request when a timestamp is available. That clock is not an invented separate manual-reading, full-media-inspection or complete-feed time. Grouped search descriptions are summaries, not exposed verbatim tool arguments.",
       "reviewer": "Copilot-assisted actual public-source review; maintainer review pending",
       "humanReviewed": false
+    },
+    {
+      "id": "dec17-supplement-milwaukee-cherelle-parker",
+      "personId": "cherelle-parker",
+      "checkedOn": "2026-12-18",
+      "searchedFrom": "2026-12-11",
+      "searchedThrough": "2026-12-17",
+      "scope": "Later selected positive-source supplement for this existing cohort politician only. This is a personal Milwaukee response check, not a new Liang search, recheck of all 198 people or extension of the sealed event-collection window.",
+      "queries": [],
+      "checkedUrls": [
+        "https://x.com/PhillyMayor/status/2131539594835345853"
+      ],
+      "outcome": "response-found",
+      "sourceIds": [
+        "dec17-supplement-parker-personal-milwaukee-original"
+      ],
+      "checkedAt": "2026-12-18T04:00:05.768175+00:00",
+      "discovery": "Read the full own original, actual native publication fields and separately linked corroborating reporting. The embedded police notice is not treated as the mayor's own authored words.",
+      "visits": [
+        {
+          "url": "https://x.com/PhillyMayor/status/2131539594835345853",
+          "access": "Ordinary anonymous HTTPS returned HTTP 200 at 2026-12-18T04:00:05.768175+00:00; complete relevant personal text read."
+        }
+      ],
+      "accessGaps": [
+        "No complete platform history, new negative Liang-response search or general absence of response is claimed."
+      ],
+      "notes": "This later source request is separate from the sealed v7 snapshot. Its event is inside the original collection window, whose cutoff remains unchanged. Other politicians' review timestamps are not refreshed.",
+      "reviewer": "Copilot-assisted supplemental original, attributed statement and date-bound review; maintainer review pending",
+      "humanReviewed": false
+    },
+    {
+      "id": "dec17-supplement-milwaukee-mary-sheffield",
+      "personId": "mary-sheffield",
+      "checkedOn": "2026-12-18",
+      "searchedFrom": "2026-12-11",
+      "searchedThrough": "2026-12-17",
+      "scope": "Later selected positive-source supplement for this existing cohort politician only. This is a personal Milwaukee response check, not a new Liang search, recheck of all 198 people or extension of the sealed event-collection window.",
+      "queries": [],
+      "checkedUrls": [
+        "https://www.clickondetroit.com/news/local/2026/12/13/police-increase-patrols-at-metro-detroit-mosques-after-deadly-milwaukee-attack/"
+      ],
+      "outcome": "response-found",
+      "sourceIds": [
+        "dec17-supplement-sheffield-attributed-milwaukee-statement"
+      ],
+      "checkedAt": "2026-12-18T04:00:06.244817+00:00",
+      "discovery": "Read WDIV's complete specifically attributed three-paragraph mayoral statement and the current official mayoral biography. The exact response day remains unknown; the source's by-date bound is retained.",
+      "visits": [
+        {
+          "url": "https://www.clickondetroit.com/news/local/2026/12/13/police-increase-patrols-at-metro-detroit-mosques-after-deadly-milwaukee-attack/",
+          "access": "Ordinary anonymous HTTPS returned HTTP 200 at 2026-12-18T04:00:06.244817+00:00; complete relevant personal text read."
+        }
+      ],
+      "accessGaps": [
+        "No complete platform history, new negative Liang-response search or general absence of response is claimed.",
+        "Original response day and time are unresolved; only the in-window documented-by bound is established."
+      ],
+      "notes": "This later source request is separate from the sealed v7 snapshot. Its event is inside the original collection window, whose cutoff remains unchanged. Other politicians' review timestamps are not refreshed.",
+      "reviewer": "Copilot-assisted supplemental original, attributed statement and date-bound review; maintainer review pending",
+      "humanReviewed": false
     }
   ],
   "comparison": {
@@ -13311,6 +13372,48 @@
         "review": {
           "checkedOn": "2026-12-17",
           "reviewer": "Copilot-assisted actual original text, native publication metadata, official current-role and specific quoted-source review; maintainer review pending",
+          "humanReviewed": false
+        }
+      },
+      {
+        "id": "cherelle-parker-dec11-own-milwaukee-response",
+        "personId": "cherelle-parker",
+        "date": "2026-12-11",
+        "dateBasis": "incident-local",
+        "occurredAt": "2026-12-12T00:00:16.000Z",
+        "windowVerified": true,
+        "dateNote": "The actual native publication field is December 12 at 00:00:16 UTC, December 11 at 6:00:16 PM Chicago. The selected original was checked later at the separately recorded supplemental request time; no attack-start or response-speed threshold is inferred.",
+        "kind": "statement",
+        "title": "Condemned the Milwaukee attack in her own post",
+        "summary": "Parker said she was consulting Philadelphia police, condemned Islamophobia and affirmed safety at places of worship. These are her own words, not the embedded police notice or independent proof of a new patrol deployment.",
+        "evidence": "primary",
+        "sourceIds": [
+          "dec17-supplement-parker-personal-milwaukee-original"
+        ],
+        "review": {
+          "checkedOn": "2026-12-18",
+          "reviewer": "Copilot-assisted supplemental original, attributed statement and date-bound review; maintainer review pending",
+          "humanReviewed": false
+        }
+      },
+      {
+        "id": "mary-sheffield-milwaukee-statement-documented-by-dec13",
+        "personId": "mary-sheffield",
+        "date": null,
+        "dateBasis": "source-date",
+        "documentedBy": "2026-12-13",
+        "windowVerified": true,
+        "dateNote": "The report was published December 12 and updated December 13. The inspected version documents her own statement by December 13, wholly inside the approved collection window; it does not establish an exact original response day or time.",
+        "kind": "statement",
+        "title": "Personal statement documented by December 13",
+        "summary": "WDIV expressly attributes Sheffield's condolences and solidarity statement to her. The exact response day and time are unknown: it addresses the December 11 attack and is documented by December 13. Separate police patrol statements are not credited to her.",
+        "evidence": "reported",
+        "sourceIds": [
+          "dec17-supplement-sheffield-attributed-milwaukee-statement"
+        ],
+        "review": {
+          "checkedOn": "2026-12-18",
+          "reviewer": "Copilot-assisted supplemental original, attributed statement and date-bound review; maintainer review pending",
           "humanReviewed": false
         }
       }

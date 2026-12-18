@@ -4307,5 +4307,25 @@
     "accessedOn": "2026-12-17",
     "publishedOn": "2026-12-11",
     "note": "Actual complete own original text read normally, with native article:published_time 2026-12-11T21:10:27.000Z. No source date is decoded from the post ID or assumed from displayed X local time. No uninspected-media/full-history/first-anywhere guarantee."
+  },
+  {
+    "id": "dec17-supplement-parker-personal-milwaukee-original",
+    "title": "Parker's own Milwaukee response",
+    "publisher": "Office of Mayor Cherelle L. Parker",
+    "url": "https://x.com/PhillyMayor/status/2131539594835345853",
+    "type": "official",
+    "accessedOn": "2026-12-18",
+    "publishedOn": "2026-12-12",
+    "note": "The complete personally authored original and its native article:published_time field were read. Publication at 00:00:16 UTC on December 12 is December 11 at 6:00:16 PM in Chicago. The police notice embedded below is a different author's statement. This selected source was confirmed at the separately recorded supplemental request time, not backdated into the sealed v7 snapshot."
+  },
+  {
+    "id": "dec17-supplement-sheffield-attributed-milwaukee-statement",
+    "title": "WDIV's specifically attributed Sheffield statement",
+    "publisher": "WDIV / ClickOnDetroit",
+    "url": "https://www.clickondetroit.com/news/local/2026/12/13/police-increase-patrols-at-metro-detroit-mosques-after-deadly-milwaukee-attack/",
+    "type": "reporting",
+    "accessedOn": "2026-12-18",
+    "publishedOn": "2026-12-12",
+    "note": "The full inspected report expressly identifies and quotes Sheffield's own three-paragraph statement, separately from Detroit and Dearborn police statements. Originally published December 12 at 8:52 PM ET and updated December 13 at 4:31 PM ET. This establishes a response after the December 11 attack and documented by December 13, not its exact response day or time. Police patrols are not credited to the mayor."
   }
 ]

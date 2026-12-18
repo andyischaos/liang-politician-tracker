@@ -136,6 +136,103 @@ const fixture = (
   }),
 });
 
+describe("documented-by comparison precision", () => {
+  const boundedRules = indexRulesSchema.parse({
+    id: "liang-index-v2",
+    cutoff: "2026-12-18T03:11:01.621581+00:00",
+  });
+  const bounded = (date: string | null | undefined, request: boolean) => {
+    const data = fixture(date, request, true);
+    data.indexEvidence!.rules = boundedRules;
+    data.indexEvidence!.checkedOn = "2026-12-18";
+    const response = data.indexEvidence!.comparison!.responses[0];
+    response.date = null;
+    response.dateBasis = "source-date";
+    response.documentedBy = "2026-12-13";
+    response.review.checkedOn = "2026-12-18";
+    return data;
+  };
+
+  it("uses a verified in-window source bound without inventing a response day or elapsed-day count", () => {
+    const data = bounded(undefined, false);
+    const comparison = data.indexEvidence!.comparison!;
+    expect(indexEvidenceSchema.safeParse(data.indexEvidence).success).toBe(
+      true,
+    );
+    expect(
+      comparisonTiming(comparison.responses[0], comparison.incident),
+    ).toEqual({ date: null, calendarDays: null });
+    expect(calculateLiangIndex(personId, data, boundedRules)).toMatchObject({
+      score: 1,
+      provisional: true,
+      dimensions: { comparison: { established: true, deduction: 1 } },
+    });
+  });
+
+  it("does not turn an unverified, out-of-window or missing bound into a deduction", () => {
+    const data = bounded(undefined, false);
+    const response = data.indexEvidence!.comparison!.responses[0];
+    response.windowVerified = false;
+    expect(calculateLiangIndex(personId, data, boundedRules).status).toBe(
+      "no-record",
+    );
+    response.windowVerified = true;
+    response.documentedBy = "2026-12-19";
+    expect(calculateLiangIndex(personId, data, boundedRules).status).toBe(
+      "no-record",
+    );
+    delete response.documentedBy;
+    expect(indexEvidenceSchema.safeParse(data.indexEvidence).success).toBe(
+      false,
+    );
+    expect(calculateLiangIndex(personId, data, boundedRules).status).toBe(
+      "no-record",
+    );
+  });
+
+  it("preserves blue immunity, yellow's once-only deduction and undated Liang timing", () => {
+    const data = bounded("2026-12-04", true);
+    expect(calculateLiangIndex(personId, data, boundedRules)).toMatchObject({
+      score: 5,
+      dimensions: { comparison: { deduction: 0 } },
+    });
+    data.events[0].date = "2026-12-05";
+    data.indexEvidence!.comparison!.responses.push({
+      ...data.indexEvidence!.comparison!.responses[0],
+      id: "test-second-documented-response",
+    });
+    expect(calculateLiangIndex(personId, data, boundedRules)).toMatchObject({
+      score: 3,
+      dimensions: { comparison: { deduction: 1 } },
+    });
+    data.events[0].date = null;
+    expect(calculateLiangIndex(personId, data, boundedRules)).toMatchObject({
+      status: "insufficient",
+      score: null,
+      dimensions: { comparison: { deduction: 0 } },
+    });
+  });
+
+  it("rejects a bound presented as an exact response date, clock or incident-local day", () => {
+    const data = bounded(undefined, false);
+    const response = data.indexEvidence!.comparison!.responses[0];
+    response.date = "2026-12-12";
+    expect(indexEvidenceSchema.safeParse(data.indexEvidence).success).toBe(
+      false,
+    );
+    response.date = null;
+    response.dateBasis = "incident-local";
+    expect(indexEvidenceSchema.safeParse(data.indexEvidence).success).toBe(
+      false,
+    );
+    response.dateBasis = "source-date";
+    response.occurredAt = "2026-12-12T18:00:00Z";
+    expect(indexEvidenceSchema.safeParse(data.indexEvidence).success).toBe(
+      false,
+    );
+  });
+});
+
 describe("approved Liang's Index rule", () => {
   it.each([
     ["2026-12-04", true, true, 5],

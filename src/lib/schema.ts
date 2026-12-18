@@ -215,6 +215,7 @@ const comparisonResponseSchema = z
     date: isoDate.nullable(),
     dateBasis: z.enum(["incident-local", "source-date"]),
     occurredAt: evidenceInstant.optional(),
+    documentedBy: isoDate.optional(),
     windowVerified: z.boolean(),
     sharedDocumentId: id.optional(),
     dateNote: z.string().min(1),
@@ -227,11 +228,28 @@ const comparisonResponseSchema = z
   })
   .strict()
   .superRefine((response, context) => {
-    if (response.date === null && response.windowVerified)
+    if (
+      response.date === null &&
+      response.windowVerified &&
+      !response.documentedBy
+    )
       context.addIssue({
         code: "custom",
         path: ["windowVerified"],
-        message: "A verified comparison window needs an established date.",
+        message:
+          "A verified comparison window needs a response date or documented-by bound.",
+      });
+    if (
+      response.documentedBy &&
+      (response.date !== null ||
+        response.occurredAt ||
+        response.dateBasis !== "source-date")
+    )
+      context.addIssue({
+        code: "custom",
+        path: ["documentedBy"],
+        message:
+          "A documented-by bound requires an unknown response day and clock with source-date precision.",
       });
     if (response.date === null && response.occurredAt)
       context.addIssue({

@@ -1,6 +1,46 @@
 import { expect, test } from "@playwright/test";
 
 for (const width of [390, 1280]) {
+  test(`supplemental personal comparisons preserve an unknown response day at ${width}px`, async ({
+    page,
+  }) => {
+    await page.setViewportSize({ width, height: 900 });
+    await page.route("http://127.0.0.1:8787/v1/public", (route) =>
+      route.fulfill({ json: { records: [], suppressedStarterIds: [] } }),
+    );
+    await page.goto("./#person=mary-sheffield");
+    const dialog = page.getByRole("dialog");
+    const details = dialog.locator(".liang-index-details");
+    await expect(details.locator(".record-heading strong")).toHaveText("1/5");
+    await expect(dialog.locator(".timeline-entry")).toHaveCount(0);
+    await expect(details).toContainText("Documented by Dec 13, 2026");
+    await expect(details).toContainText("Exact response day and time unknown");
+    await expect(details).toContainText(
+      "Separate police patrol statements are not credited to her",
+    );
+    await expect(details).toContainText("separately timed local supplement");
+    await page.keyboard.press("Escape");
+    await page
+      .getByLabel("Search politicians or offices")
+      .fill("Parker");
+    const card = page.locator(".politician-row");
+    await expect(card.locator(".response-badge")).toHaveText(
+      "No response recorded",
+    );
+    await expect(card.locator(".liang-index-badge strong")).toHaveText("1/5*");
+    await card.locator("a.politician-card").click();
+    await expect(dialog.locator(".timeline-entry")).toHaveCount(0);
+    await expect(details).toContainText("6:00 PM CST");
+    await expect(details).toContainText("Dec 17, 2026, 10:11 PM EST");
+    expect(
+      await page.evaluate(
+        () => document.documentElement.scrollWidth <= innerWidth,
+      ),
+    ).toBe(true);
+  });
+}
+
+for (const width of [390, 1280]) {
   test(`native follow-ups retain source precision and mayoral authorship at ${width}px`, async ({
     page,
   }) => {

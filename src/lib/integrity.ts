@@ -212,6 +212,17 @@ export function integrityErrors(data: Dataset): string[] {
           );
         notFuture(response.id, response.review.checkedOn, index.checkedOn);
         const timing = comparisonTiming(response, incident);
+        if (response.documentedBy) {
+          notFuture(response.id, response.documentedBy, index.checkedOn);
+          if (response.documentedBy < incident.date)
+            errors.push(
+              `${response.id}: comparison bound predates the incident`,
+            );
+          if (response.review.checkedOn < response.documentedBy)
+            errors.push(
+              `${response.id}: comparison checked before its source bound`,
+            );
+        }
         if (timing.date) {
           notFuture(response.id, timing.date, index.checkedOn);
           if (timing.date < incident.date)

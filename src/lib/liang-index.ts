@@ -141,11 +141,11 @@ export function calculateLiangIndex(
           Date.parse(response.occurredAt) > Date.parse(rules.cutoff)
         )
           return false;
+        const windowDate = timing.date ?? response.documentedBy ?? null;
         return (
-          timing.date !== null &&
-          timing.date >= comparison.incident.date &&
-          timing.date <=
-            localDate(rules.cutoff, comparison.incident.timeZone) &&
+          windowDate !== null &&
+          windowDate >= comparison.incident.date &&
+          windowDate <= localDate(rules.cutoff, comparison.incident.timeZone) &&
           response.windowVerified
         );
       })

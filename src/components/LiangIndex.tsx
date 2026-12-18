@@ -171,7 +171,12 @@ export function LiangIndexDetails({
               )
               .map((response) => (
                 <p className="small-note" key={response.id}>
-                  {response.date ? formatDate(response.date) : "Date unknown"} ·{" "}
+                  {response.date
+                    ? formatDate(response.date)
+                    : response.documentedBy
+                      ? `Documented by ${formatDate(response.documentedBy)}`
+                      : "Date unknown"}{" "}
+                  ·{" "}
                   {response.occurredAt
                     ? new Intl.DateTimeFormat("en-US", {
                         timeZone: "America/Chicago",
@@ -179,7 +184,9 @@ export function LiangIndexDetails({
                         minute: "2-digit",
                         timeZoneName: "short",
                       }).format(new Date(response.occurredAt))
-                    : "Date only; exact response time unknown"}
+                    : response.date
+                      ? "Date only; exact response time unknown"
+                      : "Exact response day and time unknown"}
                   . {response.summary}
                 </p>
               ))}
