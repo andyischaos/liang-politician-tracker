@@ -3345,5 +3345,155 @@
     ],
     "inclusion": "Current California official explicitly named at the completed San Francisco remembrance.",
     "website": "https://www.sf.gov/district-8-supervisor-rafael-mandelman"
+  },
+  {
+    "id": "connie-chan",
+    "name": "Connie Chan",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified by this project",
+      "sourceIds": [],
+      "note": "Ancestry has not yet been verified. No identity or optional Asian marker is inferred from this person's name, appearance or office."
+    },
+    "offices": [
+      {
+        "title": "San Francisco Supervisor · District 1",
+        "region": "CA",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-17",
+        "sourceIds": [
+          "dec17-sf-current-board-roster"
+        ],
+        "note": "The current government directory explicitly identifies this supervisor and district. No term-start, future role or ancestry is inferred."
+      }
+    ],
+    "inclusion": "San Francisco supervisor named in the official Liang resolution sponsorship or recorded adoption vote.",
+    "website": "https://www.sf.gov/departments--board-supervisors"
+  },
+  {
+    "id": "stephen-sherrill",
+    "name": "Stephen Sherrill",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified by this project",
+      "sourceIds": [],
+      "note": "Ancestry has not yet been verified. No identity or optional Asian marker is inferred from this person's name, appearance or office."
+    },
+    "offices": [
+      {
+        "title": "San Francisco Supervisor · District 2",
+        "region": "CA",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-17",
+        "sourceIds": [
+          "dec17-sf-current-board-roster"
+        ],
+        "note": "The current government directory explicitly identifies this supervisor and district. No term-start, future role or ancestry is inferred."
+      }
+    ],
+    "inclusion": "San Francisco supervisor named in the official Liang resolution sponsorship or recorded adoption vote.",
+    "website": "https://www.sf.gov/departments--board-supervisors"
+  },
+  {
+    "id": "danny-sauter",
+    "name": "Danny Sauter",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified by this project",
+      "sourceIds": [],
+      "note": "Ancestry has not yet been verified. No identity or optional Asian marker is inferred from this person's name, appearance or office."
+    },
+    "offices": [
+      {
+        "title": "San Francisco Supervisor · District 3",
+        "region": "CA",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-17",
+        "sourceIds": [
+          "dec17-sf-current-board-roster"
+        ],
+        "note": "The current government directory explicitly identifies this supervisor and district. No term-start, future role or ancestry is inferred."
+      }
+    ],
+    "inclusion": "San Francisco supervisor named in the official Liang resolution sponsorship or recorded adoption vote.",
+    "website": "https://www.sf.gov/departments--board-supervisors"
+  },
+  {
+    "id": "matt-dorsey",
+    "name": "Matt Dorsey",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified by this project",
+      "sourceIds": [],
+      "note": "Ancestry has not yet been verified. No identity or optional Asian marker is inferred from this person's name, appearance or office."
+    },
+    "offices": [
+      {
+        "title": "San Francisco Supervisor · District 6",
+        "region": "CA",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-17",
+        "sourceIds": [
+          "dec17-sf-current-board-roster"
+        ],
+        "note": "The current government directory explicitly identifies this supervisor and district. No term-start, future role or ancestry is inferred."
+      }
+    ],
+    "inclusion": "San Francisco supervisor named in the official Liang resolution sponsorship or recorded adoption vote.",
+    "website": "https://www.sf.gov/departments--board-supervisors"
+  },
+  {
+    "id": "myrna-melgar",
+    "name": "Myrna Melgar",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified by this project",
+      "sourceIds": [],
+      "note": "Ancestry has not yet been verified. No identity or optional Asian marker is inferred from this person's name, appearance or office."
+    },
+    "offices": [
+      {
+        "title": "San Francisco Supervisor · District 7",
+        "region": "CA",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-17",
+        "sourceIds": [
+          "dec17-sf-current-board-roster"
+        ],
+        "note": "The current government directory explicitly identifies this supervisor and district. No term-start, future role or ancestry is inferred."
+      }
+    ],
+    "inclusion": "San Francisco supervisor named in the official Liang resolution sponsorship or recorded adoption vote.",
+    "website": "https://www.sf.gov/departments--board-supervisors"
+  },
+  {
+    "id": "jackie-fielder",
+    "name": "Jackie Fielder",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Not yet verified by this project",
+      "sourceIds": [],
+      "note": "Ancestry has not yet been verified. No identity or optional Asian marker is inferred from this person's name, appearance or office."
+    },
+    "offices": [
+      {
+        "title": "San Francisco Supervisor · District 9",
+        "region": "CA",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-17",
+        "sourceIds": [
+          "dec17-sf-current-board-roster"
+        ],
+        "note": "The current government directory explicitly identifies this supervisor and district. No term-start, future role or ancestry is inferred."
+      }
+    ],
+    "inclusion": "San Francisco supervisor named in the official Liang resolution sponsorship or recorded adoption vote.",
+    "website": "https://www.sf.gov/departments--board-supervisors"
   }
 ]

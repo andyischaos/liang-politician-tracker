@@ -29,7 +29,7 @@ for (const width of [390, 1280]) {
     await expect(card.locator(".asian-marker")).toHaveCount(0);
     await expect(card.locator("time")).toHaveText("4 days after Liang’s death");
     await card.locator("a.politician-card").click();
-    await expect(dialog.locator(".timeline-entry")).toHaveCount(2);
+    await expect(dialog.locator(".timeline-entry")).toHaveCount(3);
     await expect(dialog).toContainText(
       "could not attend the earlier Liang vigil",
     );

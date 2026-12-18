@@ -3543,5 +3543,50 @@
     "accessedOn": "2026-12-18",
     "publishedOn": "2026-12-13",
     "note": "WISC-TV's December 13 report directly quotes Trump's personal remarks to reporters on Saturday afternoon, December 12. This is separate from an earlier White House briefing announcement. Exact speaking time is unknown; quoted praise is attributed, not an endorsement or legal finding by this project."
+  },
+  {
+    "id": "dec17-sf-dec8-official-introduced-list",
+    "title": "Legislation Introduced at Roll Call · December 8, 2026",
+    "publisher": "San Francisco Clerk of the Board of Supervisors",
+    "url": "https://www.sf.gov/documents/72909/LI120826.pdf",
+    "type": "official",
+    "accessedOn": "2026-12-17",
+    "note": "The Clerk's dated December 8 introduction list names eight sponsors of file 261368 and its accountability purpose on page 8. This establishes formal sponsorship on the document's stated day, not individual signing or speaking times. The exact public PDF matches the reviewed extraction's SHA-256."
+  },
+  {
+    "id": "dec17-sf-dec15-official-agenda",
+    "title": "December 15 Board agenda · item 88/file 261368",
+    "publisher": "San Francisco Clerk of the Board of Supervisors",
+    "url": "https://media.api.sf.gov/documents/bag121526_agenda.pdf",
+    "type": "official",
+    "accessedOn": "2026-12-17",
+    "note": "The December 15 agenda identifies file 261368 as item 88 and supplies the full named Board roster. Scheduling alone does not establish adoption; the actual called-items segment and recorded roll call provide that separate proof. The exact public PDF matches the reviewed extraction."
+  },
+  {
+    "id": "dec17-sf-liang-resolution-261368-text",
+    "title": "Full filed text of the Liang memorial/accountability resolution",
+    "publisher": "San Francisco Board of Supervisors",
+    "url": "https://media.api.sf.gov/documents/bag_121526_item88_261368.pdf",
+    "type": "official",
+    "accessedOn": "2026-12-17",
+    "note": "The full filed resolution names eight sponsors and explicitly calls for accountability and fair, evidence-based assessment of bias questions consistent with due process. It is not a hate-crime finding, independent statistics audit, new state law or proof of mayoral approval. The exact public PDF matches the reviewed extraction."
+  },
+  {
+    "id": "dec17-sf-dec15-official-recording-captions",
+    "title": "Official December 15 meeting · bundled adoption roll call",
+    "publisher": "San Francisco Government Television / Clerk of the Board",
+    "url": "https://sanfrancisco.granicus.com/videos/53799/captions.vtt",
+    "type": "official",
+    "accessedOn": "2026-12-17",
+    "note": "The official December 15 captions identify the meeting and the bundled call of items 56–86 and 88–91, then eleven affirmative votes and adoption. Item 88 is the Liang resolution. Elapsed positions around 04:53 are recording offsets, not local clock times. Automated name errors are resolved against the official eleven-member roster; no individual Liang speech is inferred."
+  },
+  {
+    "id": "dec17-sf-current-board-roster",
+    "title": "Actual current eleven-member Board with named districts",
+    "publisher": "City and County of San Francisco",
+    "url": "https://www.sf.gov/departments--board-supervisors",
+    "type": "registry",
+    "accessedOn": "2026-12-17",
+    "note": "The current typed government directory names all eleven supervisors and districts. It independently supports the six new current offices and corroborates the recorded roll call; membership alone is not used as proof of a vote or ancestry."
   }
 ]

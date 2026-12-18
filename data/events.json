@@ -2622,7 +2622,7 @@
     "personId": "alan-wong",
     "date": "2026-12-08",
     "dateBasis": "source-date",
-    "dateNote": "The official December 8 San Francisco meeting identifies these remarks at recording positions 00:06:11–00:07:43. These are relative offsets, not an absolute speaking instant or upload time. This segment does not establish a later legislative outcome.",
+    "dateNote": "The official December 8 San Francisco meeting identifies these remarks at recording positions 00:06:11–00:07:43. These are relative offsets, not an absolute speaking instant or upload time. This segment does not establish a later legislative outcome. The Clerk's separately dated December 8 introduction list now confirms named sponsorship of file 261368; individual signing time is unknown.",
     "kind": "statement",
     "publicStatement": true,
     "actions": [
@@ -2631,22 +2631,27 @@
       "policy"
     ],
     "title": "Proposed a Liang memorial resolution and requested support",
-    "summary": "Wong announced introduction and circulation of a proposed Liang memorial resolution, called for accountability and an evidence-based investigation, and urged support for a December 12 day of action. He explicitly said he could not attend the earlier Liang vigil. The December 8 remarks do not establish resolution adoption or future attendance.",
+    "summary": "Wong announced introduction and circulation of a proposed Liang memorial resolution, called for accountability and an evidence-based investigation, and urged support for a December 12 day of action. He explicitly said he could not attend the earlier Liang vigil. The December 8 remarks do not establish resolution adoption or future attendance. The official introduction list and filed text independently confirm his named sponsorship; completed adoption is recorded separately on December 15.",
     "evidence": "primary",
     "sourceIds": [
       "dec10-sf-dec8-official-proceeding",
-      "dec10-sf-dec8-official-captions"
+      "dec10-sf-dec8-official-captions",
+      "dec17-sf-dec8-official-introduced-list",
+      "dec17-sf-liang-resolution-261368-text"
     ],
     "originalUrl": "https://sanfrancisco.granicus.com/MediaPlayer.php?view_id=10&clip_id=53729",
     "additionalEvidenceUrls": [
-      "https://sanfrancisco.granicus.com/videos/53729/captions.vtt"
+      "https://sanfrancisco.granicus.com/videos/53729/captions.vtt",
+      "https://www.sf.gov/documents/72909/LI120826.pdf",
+      "https://media.api.sf.gov/documents/bag_121526_item88_261368.pdf"
     ],
     "review": {
-      "checkedOn": "2026-12-10",
-      "reviewer": "Copilot-assisted official captions, current-office and attributed-source reading; maintainer review pending",
+      "checkedOn": "2026-12-18",
+      "reviewer": "Copilot-assisted official document, named sponsorship, roll-call and current-roster review; maintainer review pending",
       "humanReviewed": false
     },
-    "sharedEvidenceId": "sf-dec8-liang-memorial-business"
+    "sharedEvidenceId": "sf-dec8-liang-memorial-business",
+    "sharedStatementId": "sf-dec8-liang-resolution-261368"
   },
   {
     "id": "chyanne-chen-dec8-sf-liang-remarks",
@@ -6410,6 +6415,521 @@
     "review": {
       "checkedOn": "2026-12-18",
       "reviewer": "Copilot-assisted selected public-source and office review; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "connie-chan-dec15-liang-resolution-adoption-vote",
+    "personId": "connie-chan",
+    "date": "2026-12-15",
+    "dateNote": "The December 15 agenda maps file 261368 to item 88. Official captions call items 56–86 and 88–91 together and record eleven ayes and adoption at elapsed positions 04:53:03–04:53:39. Those are recording offsets, not a clock time or individual speech.",
+    "kind": "action",
+    "publicStatement": false,
+    "actions": [
+      "official-action",
+      "policy"
+    ],
+    "dateBasis": "source-date",
+    "sharedEvidenceId": "sf-dec15-liang-resolution-adoption",
+    "title": "Voted to adopt the Liang resolution",
+    "summary": "The official recorded roll call names this supervisor among eleven affirmative votes on a bundle that included item 88, the Liang resolution. The Board adopted the resolution. A vote alone is not a personal speech or an explicit-request bonus, and later mayoral approval is not established.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec17-sf-dec15-official-agenda",
+      "dec17-sf-liang-resolution-261368-text",
+      "dec17-sf-dec15-official-recording-captions",
+      "dec17-sf-current-board-roster"
+    ],
+    "originalUrl": "https://sanfrancisco.granicus.com/MediaPlayer.php?view_id=10&clip_id=53799",
+    "review": {
+      "checkedOn": "2026-12-18",
+      "reviewer": "Copilot-assisted official document, named sponsorship, roll-call and current-roster review; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "stephen-sherrill-dec8-liang-resolution-cosponsorship",
+    "personId": "stephen-sherrill",
+    "date": "2026-12-08",
+    "dateNote": "The dated December 8 Clerk's introduction list names the sponsor for file 261368. Exact signing, publication and speaking times are unknown. This is distinct from any separately recorded remarks and the later adoption vote.",
+    "kind": "action",
+    "publicStatement": false,
+    "actions": [
+      "official-action",
+      "policy",
+      "accountability"
+    ],
+    "dateBasis": "source-date",
+    "sharedStatementId": "sf-dec8-liang-resolution-261368",
+    "title": "Co-sponsored the Liang accountability resolution",
+    "summary": "The Clerk's December 8 introduction list and filed resolution explicitly name this supervisor as a co-sponsor. The document honors Liang and calls for accountability and a fair, evidence-based investigation of possible bias. This is formal legislative advocacy, not a personal speech or a completed investigation.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec17-sf-dec8-official-introduced-list",
+      "dec17-sf-liang-resolution-261368-text"
+    ],
+    "originalUrl": "https://www.sf.gov/documents/72909/LI120826.pdf",
+    "review": {
+      "checkedOn": "2026-12-18",
+      "reviewer": "Copilot-assisted official document, named sponsorship, roll-call and current-roster review; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "stephen-sherrill-dec15-liang-resolution-adoption-vote",
+    "personId": "stephen-sherrill",
+    "date": "2026-12-15",
+    "dateNote": "The December 15 agenda maps file 261368 to item 88. Official captions call items 56–86 and 88–91 together and record eleven ayes and adoption at elapsed positions 04:53:03–04:53:39. Those are recording offsets, not a clock time or individual speech.",
+    "kind": "action",
+    "publicStatement": false,
+    "actions": [
+      "official-action",
+      "policy"
+    ],
+    "dateBasis": "source-date",
+    "sharedEvidenceId": "sf-dec15-liang-resolution-adoption",
+    "title": "Voted to adopt the Liang resolution",
+    "summary": "The official recorded roll call names this supervisor among eleven affirmative votes on a bundle that included item 88, the Liang resolution. The Board adopted the resolution. A vote alone is not a personal speech or an explicit-request bonus, and later mayoral approval is not established.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec17-sf-dec15-official-agenda",
+      "dec17-sf-liang-resolution-261368-text",
+      "dec17-sf-dec15-official-recording-captions",
+      "dec17-sf-current-board-roster"
+    ],
+    "originalUrl": "https://sanfrancisco.granicus.com/MediaPlayer.php?view_id=10&clip_id=53799",
+    "review": {
+      "checkedOn": "2026-12-18",
+      "reviewer": "Copilot-assisted official document, named sponsorship, roll-call and current-roster review; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "danny-sauter-dec8-liang-resolution-cosponsorship",
+    "personId": "danny-sauter",
+    "date": "2026-12-08",
+    "dateNote": "The dated December 8 Clerk's introduction list names the sponsor for file 261368. Exact signing, publication and speaking times are unknown. This is distinct from any separately recorded remarks and the later adoption vote.",
+    "kind": "action",
+    "publicStatement": false,
+    "actions": [
+      "official-action",
+      "policy",
+      "accountability"
+    ],
+    "dateBasis": "source-date",
+    "sharedStatementId": "sf-dec8-liang-resolution-261368",
+    "title": "Co-sponsored the Liang accountability resolution",
+    "summary": "The Clerk's December 8 introduction list and filed resolution explicitly name this supervisor as a co-sponsor. The document honors Liang and calls for accountability and a fair, evidence-based investigation of possible bias. This is formal legislative advocacy, not a personal speech or a completed investigation.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec17-sf-dec8-official-introduced-list",
+      "dec17-sf-liang-resolution-261368-text"
+    ],
+    "originalUrl": "https://www.sf.gov/documents/72909/LI120826.pdf",
+    "review": {
+      "checkedOn": "2026-12-18",
+      "reviewer": "Copilot-assisted official document, named sponsorship, roll-call and current-roster review; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "danny-sauter-dec15-liang-resolution-adoption-vote",
+    "personId": "danny-sauter",
+    "date": "2026-12-15",
+    "dateNote": "The December 15 agenda maps file 261368 to item 88. Official captions call items 56–86 and 88–91 together and record eleven ayes and adoption at elapsed positions 04:53:03–04:53:39. Those are recording offsets, not a clock time or individual speech.",
+    "kind": "action",
+    "publicStatement": false,
+    "actions": [
+      "official-action",
+      "policy"
+    ],
+    "dateBasis": "source-date",
+    "sharedEvidenceId": "sf-dec15-liang-resolution-adoption",
+    "title": "Voted to adopt the Liang resolution",
+    "summary": "The official recorded roll call names this supervisor among eleven affirmative votes on a bundle that included item 88, the Liang resolution. The Board adopted the resolution. A vote alone is not a personal speech or an explicit-request bonus, and later mayoral approval is not established.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec17-sf-dec15-official-agenda",
+      "dec17-sf-liang-resolution-261368-text",
+      "dec17-sf-dec15-official-recording-captions",
+      "dec17-sf-current-board-roster"
+    ],
+    "originalUrl": "https://sanfrancisco.granicus.com/MediaPlayer.php?view_id=10&clip_id=53799",
+    "review": {
+      "checkedOn": "2026-12-18",
+      "reviewer": "Copilot-assisted official document, named sponsorship, roll-call and current-roster review; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "alan-wong-dec15-liang-resolution-adoption-vote",
+    "personId": "alan-wong",
+    "date": "2026-12-15",
+    "dateNote": "The December 15 agenda maps file 261368 to item 88. Official captions call items 56–86 and 88–91 together and record eleven ayes and adoption at elapsed positions 04:53:03–04:53:39. Those are recording offsets, not a clock time or individual speech.",
+    "kind": "action",
+    "publicStatement": false,
+    "actions": [
+      "official-action",
+      "policy"
+    ],
+    "dateBasis": "source-date",
+    "sharedEvidenceId": "sf-dec15-liang-resolution-adoption",
+    "title": "Voted to adopt the Liang resolution",
+    "summary": "The official recorded roll call names this supervisor among eleven affirmative votes on a bundle that included item 88, the Liang resolution. The Board adopted the resolution. A vote alone is not a personal speech or an explicit-request bonus, and later mayoral approval is not established.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec17-sf-dec15-official-agenda",
+      "dec17-sf-liang-resolution-261368-text",
+      "dec17-sf-dec15-official-recording-captions",
+      "dec17-sf-current-board-roster"
+    ],
+    "originalUrl": "https://sanfrancisco.granicus.com/MediaPlayer.php?view_id=10&clip_id=53799",
+    "review": {
+      "checkedOn": "2026-12-18",
+      "reviewer": "Copilot-assisted official document, named sponsorship, roll-call and current-roster review; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "bilal-mahmood-dec8-liang-resolution-cosponsorship",
+    "personId": "bilal-mahmood",
+    "date": "2026-12-08",
+    "dateNote": "The dated December 8 Clerk's introduction list names the sponsor for file 261368. Exact signing, publication and speaking times are unknown. This is distinct from any separately recorded remarks and the later adoption vote.",
+    "kind": "action",
+    "publicStatement": false,
+    "actions": [
+      "official-action",
+      "policy",
+      "accountability"
+    ],
+    "dateBasis": "source-date",
+    "sharedStatementId": "sf-dec8-liang-resolution-261368",
+    "title": "Co-sponsored the Liang accountability resolution",
+    "summary": "The Clerk's December 8 introduction list and filed resolution explicitly name this supervisor as a co-sponsor. The document honors Liang and calls for accountability and a fair, evidence-based investigation of possible bias. This is formal legislative advocacy, not a personal speech or a completed investigation.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec17-sf-dec8-official-introduced-list",
+      "dec17-sf-liang-resolution-261368-text"
+    ],
+    "originalUrl": "https://www.sf.gov/documents/72909/LI120826.pdf",
+    "review": {
+      "checkedOn": "2026-12-18",
+      "reviewer": "Copilot-assisted official document, named sponsorship, roll-call and current-roster review; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "bilal-mahmood-dec15-liang-resolution-adoption-vote",
+    "personId": "bilal-mahmood",
+    "date": "2026-12-15",
+    "dateNote": "The December 15 agenda maps file 261368 to item 88. Official captions call items 56–86 and 88–91 together and record eleven ayes and adoption at elapsed positions 04:53:03–04:53:39. Those are recording offsets, not a clock time or individual speech.",
+    "kind": "action",
+    "publicStatement": false,
+    "actions": [
+      "official-action",
+      "policy"
+    ],
+    "dateBasis": "source-date",
+    "sharedEvidenceId": "sf-dec15-liang-resolution-adoption",
+    "title": "Voted to adopt the Liang resolution",
+    "summary": "The official recorded roll call names this supervisor among eleven affirmative votes on a bundle that included item 88, the Liang resolution. The Board adopted the resolution. A vote alone is not a personal speech or an explicit-request bonus, and later mayoral approval is not established.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec17-sf-dec15-official-agenda",
+      "dec17-sf-liang-resolution-261368-text",
+      "dec17-sf-dec15-official-recording-captions",
+      "dec17-sf-current-board-roster"
+    ],
+    "originalUrl": "https://sanfrancisco.granicus.com/MediaPlayer.php?view_id=10&clip_id=53799",
+    "review": {
+      "checkedOn": "2026-12-18",
+      "reviewer": "Copilot-assisted official document, named sponsorship, roll-call and current-roster review; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "matt-dorsey-dec8-liang-resolution-cosponsorship",
+    "personId": "matt-dorsey",
+    "date": "2026-12-08",
+    "dateNote": "The dated December 8 Clerk's introduction list names the sponsor for file 261368. Exact signing, publication and speaking times are unknown. This is distinct from any separately recorded remarks and the later adoption vote.",
+    "kind": "action",
+    "publicStatement": false,
+    "actions": [
+      "official-action",
+      "policy",
+      "accountability"
+    ],
+    "dateBasis": "source-date",
+    "sharedStatementId": "sf-dec8-liang-resolution-261368",
+    "title": "Co-sponsored the Liang accountability resolution",
+    "summary": "The Clerk's December 8 introduction list and filed resolution explicitly name this supervisor as a co-sponsor. The document honors Liang and calls for accountability and a fair, evidence-based investigation of possible bias. This is formal legislative advocacy, not a personal speech or a completed investigation.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec17-sf-dec8-official-introduced-list",
+      "dec17-sf-liang-resolution-261368-text"
+    ],
+    "originalUrl": "https://www.sf.gov/documents/72909/LI120826.pdf",
+    "review": {
+      "checkedOn": "2026-12-18",
+      "reviewer": "Copilot-assisted official document, named sponsorship, roll-call and current-roster review; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "matt-dorsey-dec15-liang-resolution-adoption-vote",
+    "personId": "matt-dorsey",
+    "date": "2026-12-15",
+    "dateNote": "The December 15 agenda maps file 261368 to item 88. Official captions call items 56–86 and 88–91 together and record eleven ayes and adoption at elapsed positions 04:53:03–04:53:39. Those are recording offsets, not a clock time or individual speech.",
+    "kind": "action",
+    "publicStatement": false,
+    "actions": [
+      "official-action",
+      "policy"
+    ],
+    "dateBasis": "source-date",
+    "sharedEvidenceId": "sf-dec15-liang-resolution-adoption",
+    "title": "Voted to adopt the Liang resolution",
+    "summary": "The official recorded roll call names this supervisor among eleven affirmative votes on a bundle that included item 88, the Liang resolution. The Board adopted the resolution. A vote alone is not a personal speech or an explicit-request bonus, and later mayoral approval is not established.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec17-sf-dec15-official-agenda",
+      "dec17-sf-liang-resolution-261368-text",
+      "dec17-sf-dec15-official-recording-captions",
+      "dec17-sf-current-board-roster"
+    ],
+    "originalUrl": "https://sanfrancisco.granicus.com/MediaPlayer.php?view_id=10&clip_id=53799",
+    "review": {
+      "checkedOn": "2026-12-18",
+      "reviewer": "Copilot-assisted official document, named sponsorship, roll-call and current-roster review; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "myrna-melgar-dec15-liang-resolution-adoption-vote",
+    "personId": "myrna-melgar",
+    "date": "2026-12-15",
+    "dateNote": "The December 15 agenda maps file 261368 to item 88. Official captions call items 56–86 and 88–91 together and record eleven ayes and adoption at elapsed positions 04:53:03–04:53:39. Those are recording offsets, not a clock time or individual speech.",
+    "kind": "action",
+    "publicStatement": false,
+    "actions": [
+      "official-action",
+      "policy"
+    ],
+    "dateBasis": "source-date",
+    "sharedEvidenceId": "sf-dec15-liang-resolution-adoption",
+    "title": "Voted to adopt the Liang resolution",
+    "summary": "The official recorded roll call names this supervisor among eleven affirmative votes on a bundle that included item 88, the Liang resolution. The Board adopted the resolution. A vote alone is not a personal speech or an explicit-request bonus, and later mayoral approval is not established.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec17-sf-dec15-official-agenda",
+      "dec17-sf-liang-resolution-261368-text",
+      "dec17-sf-dec15-official-recording-captions",
+      "dec17-sf-current-board-roster"
+    ],
+    "originalUrl": "https://sanfrancisco.granicus.com/MediaPlayer.php?view_id=10&clip_id=53799",
+    "review": {
+      "checkedOn": "2026-12-18",
+      "reviewer": "Copilot-assisted official document, named sponsorship, roll-call and current-roster review; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "rafael-mandelman-dec8-liang-resolution-cosponsorship",
+    "personId": "rafael-mandelman",
+    "date": "2026-12-08",
+    "dateNote": "The dated December 8 Clerk's introduction list names the sponsor for file 261368. Exact signing, publication and speaking times are unknown. This is distinct from any separately recorded remarks and the later adoption vote.",
+    "kind": "action",
+    "publicStatement": false,
+    "actions": [
+      "official-action",
+      "policy",
+      "accountability"
+    ],
+    "dateBasis": "source-date",
+    "sharedStatementId": "sf-dec8-liang-resolution-261368",
+    "title": "Co-sponsored the Liang accountability resolution",
+    "summary": "The Clerk's December 8 introduction list and filed resolution explicitly name this supervisor as a co-sponsor. The document honors Liang and calls for accountability and a fair, evidence-based investigation of possible bias. This is formal legislative advocacy, not a personal speech or a completed investigation.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec17-sf-dec8-official-introduced-list",
+      "dec17-sf-liang-resolution-261368-text"
+    ],
+    "originalUrl": "https://www.sf.gov/documents/72909/LI120826.pdf",
+    "review": {
+      "checkedOn": "2026-12-18",
+      "reviewer": "Copilot-assisted official document, named sponsorship, roll-call and current-roster review; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "rafael-mandelman-dec15-liang-resolution-adoption-vote",
+    "personId": "rafael-mandelman",
+    "date": "2026-12-15",
+    "dateNote": "The December 15 agenda maps file 261368 to item 88. Official captions call items 56–86 and 88–91 together and record eleven ayes and adoption at elapsed positions 04:53:03–04:53:39. Those are recording offsets, not a clock time or individual speech.",
+    "kind": "action",
+    "publicStatement": false,
+    "actions": [
+      "official-action",
+      "policy"
+    ],
+    "dateBasis": "source-date",
+    "sharedEvidenceId": "sf-dec15-liang-resolution-adoption",
+    "title": "Voted to adopt the Liang resolution",
+    "summary": "The official recorded roll call names this supervisor among eleven affirmative votes on a bundle that included item 88, the Liang resolution. The Board adopted the resolution. A vote alone is not a personal speech or an explicit-request bonus, and later mayoral approval is not established.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec17-sf-dec15-official-agenda",
+      "dec17-sf-liang-resolution-261368-text",
+      "dec17-sf-dec15-official-recording-captions",
+      "dec17-sf-current-board-roster"
+    ],
+    "originalUrl": "https://sanfrancisco.granicus.com/MediaPlayer.php?view_id=10&clip_id=53799",
+    "review": {
+      "checkedOn": "2026-12-18",
+      "reviewer": "Copilot-assisted official document, named sponsorship, roll-call and current-roster review; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "jackie-fielder-dec8-liang-resolution-cosponsorship",
+    "personId": "jackie-fielder",
+    "date": "2026-12-08",
+    "dateNote": "The dated December 8 Clerk's introduction list names the sponsor for file 261368. Exact signing, publication and speaking times are unknown. This is distinct from any separately recorded remarks and the later adoption vote.",
+    "kind": "action",
+    "publicStatement": false,
+    "actions": [
+      "official-action",
+      "policy",
+      "accountability"
+    ],
+    "dateBasis": "source-date",
+    "sharedStatementId": "sf-dec8-liang-resolution-261368",
+    "title": "Co-sponsored the Liang accountability resolution",
+    "summary": "The Clerk's December 8 introduction list and filed resolution explicitly name this supervisor as a co-sponsor. The document honors Liang and calls for accountability and a fair, evidence-based investigation of possible bias. This is formal legislative advocacy, not a personal speech or a completed investigation.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec17-sf-dec8-official-introduced-list",
+      "dec17-sf-liang-resolution-261368-text"
+    ],
+    "originalUrl": "https://www.sf.gov/documents/72909/LI120826.pdf",
+    "review": {
+      "checkedOn": "2026-12-18",
+      "reviewer": "Copilot-assisted official document, named sponsorship, roll-call and current-roster review; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "jackie-fielder-dec15-liang-resolution-adoption-vote",
+    "personId": "jackie-fielder",
+    "date": "2026-12-15",
+    "dateNote": "The December 15 agenda maps file 261368 to item 88. Official captions call items 56–86 and 88–91 together and record eleven ayes and adoption at elapsed positions 04:53:03–04:53:39. Those are recording offsets, not a clock time or individual speech.",
+    "kind": "action",
+    "publicStatement": false,
+    "actions": [
+      "official-action",
+      "policy"
+    ],
+    "dateBasis": "source-date",
+    "sharedEvidenceId": "sf-dec15-liang-resolution-adoption",
+    "title": "Voted to adopt the Liang resolution",
+    "summary": "The official recorded roll call names this supervisor among eleven affirmative votes on a bundle that included item 88, the Liang resolution. The Board adopted the resolution. A vote alone is not a personal speech or an explicit-request bonus, and later mayoral approval is not established.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec17-sf-dec15-official-agenda",
+      "dec17-sf-liang-resolution-261368-text",
+      "dec17-sf-dec15-official-recording-captions",
+      "dec17-sf-current-board-roster"
+    ],
+    "originalUrl": "https://sanfrancisco.granicus.com/MediaPlayer.php?view_id=10&clip_id=53799",
+    "review": {
+      "checkedOn": "2026-12-18",
+      "reviewer": "Copilot-assisted official document, named sponsorship, roll-call and current-roster review; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "shamann-walton-dec8-liang-resolution-cosponsorship",
+    "personId": "shamann-walton",
+    "date": "2026-12-08",
+    "dateNote": "The dated December 8 Clerk's introduction list names the sponsor for file 261368. Exact signing, publication and speaking times are unknown. This is distinct from any separately recorded remarks and the later adoption vote.",
+    "kind": "action",
+    "publicStatement": false,
+    "actions": [
+      "official-action",
+      "policy",
+      "accountability"
+    ],
+    "dateBasis": "source-date",
+    "sharedStatementId": "sf-dec8-liang-resolution-261368",
+    "title": "Co-sponsored the Liang accountability resolution",
+    "summary": "The Clerk's December 8 introduction list and filed resolution explicitly name this supervisor as a co-sponsor. The document honors Liang and calls for accountability and a fair, evidence-based investigation of possible bias. This is formal legislative advocacy, not a personal speech or a completed investigation.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec17-sf-dec8-official-introduced-list",
+      "dec17-sf-liang-resolution-261368-text"
+    ],
+    "originalUrl": "https://www.sf.gov/documents/72909/LI120826.pdf",
+    "review": {
+      "checkedOn": "2026-12-18",
+      "reviewer": "Copilot-assisted official document, named sponsorship, roll-call and current-roster review; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "shamann-walton-dec15-liang-resolution-adoption-vote",
+    "personId": "shamann-walton",
+    "date": "2026-12-15",
+    "dateNote": "The December 15 agenda maps file 261368 to item 88. Official captions call items 56–86 and 88–91 together and record eleven ayes and adoption at elapsed positions 04:53:03–04:53:39. Those are recording offsets, not a clock time or individual speech.",
+    "kind": "action",
+    "publicStatement": false,
+    "actions": [
+      "official-action",
+      "policy"
+    ],
+    "dateBasis": "source-date",
+    "sharedEvidenceId": "sf-dec15-liang-resolution-adoption",
+    "title": "Voted to adopt the Liang resolution",
+    "summary": "The official recorded roll call names this supervisor among eleven affirmative votes on a bundle that included item 88, the Liang resolution. The Board adopted the resolution. A vote alone is not a personal speech or an explicit-request bonus, and later mayoral approval is not established.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec17-sf-dec15-official-agenda",
+      "dec17-sf-liang-resolution-261368-text",
+      "dec17-sf-dec15-official-recording-captions",
+      "dec17-sf-current-board-roster"
+    ],
+    "originalUrl": "https://sanfrancisco.granicus.com/MediaPlayer.php?view_id=10&clip_id=53799",
+    "review": {
+      "checkedOn": "2026-12-18",
+      "reviewer": "Copilot-assisted official document, named sponsorship, roll-call and current-roster review; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "chyanne-chen-dec15-liang-resolution-adoption-vote",
+    "personId": "chyanne-chen",
+    "date": "2026-12-15",
+    "dateNote": "The December 15 agenda maps file 261368 to item 88. Official captions call items 56–86 and 88–91 together and record eleven ayes and adoption at elapsed positions 04:53:03–04:53:39. Those are recording offsets, not a clock time or individual speech.",
+    "kind": "action",
+    "publicStatement": false,
+    "actions": [
+      "official-action",
+      "policy"
+    ],
+    "dateBasis": "source-date",
+    "sharedEvidenceId": "sf-dec15-liang-resolution-adoption",
+    "title": "Voted to adopt the Liang resolution",
+    "summary": "The official recorded roll call names this supervisor among eleven affirmative votes on a bundle that included item 88, the Liang resolution. The Board adopted the resolution. A vote alone is not a personal speech or an explicit-request bonus, and later mayoral approval is not established.",
+    "evidence": "primary",
+    "sourceIds": [
+      "dec17-sf-dec15-official-agenda",
+      "dec17-sf-liang-resolution-261368-text",
+      "dec17-sf-dec15-official-recording-captions",
+      "dec17-sf-current-board-roster"
+    ],
+    "originalUrl": "https://sanfrancisco.granicus.com/MediaPlayer.php?view_id=10&clip_id=53799",
+    "review": {
+      "checkedOn": "2026-12-18",
+      "reviewer": "Copilot-assisted official document, named sponsorship, roll-call and current-roster review; maintainer review pending",
       "humanReviewed": false
     }
   }

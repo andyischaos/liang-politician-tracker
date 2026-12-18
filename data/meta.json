@@ -3428,6 +3428,78 @@
         "brooke-jenkins"
       ],
       "note": "First selected positive-evidence checkpoint of the December 17 refresh, against 7386eb4: three new current-office profiles, four Liang records, two existing San Francisco event upgrades and two separate Milwaukee responses. Stavisky's original statement is December 15. Mamdani's December 13 interview adds an explicit justice request without duplicating earlier casework; the same interview's Milwaukee passage is recorded only in the comparison dataset. Newly named Stefani and Mandelman join the existing City Hall occurrence as attendees, not speakers. Lurie's Chinatown record gains separately attributed City Hall context without dating his distinct undated quotation; Jenkins's existing entry gains specifically quoted Embarcadero remarks. The reporter's opinions are not adopted. Positive checks cover only six Liang actors and two comparison actors, not all 172 previously retained politicians or complete platform histories. Original review clocks, source anchors, eight hold archives, markers, corrections and Ted's real single admission remain preserved. The supplied collection cutoff is not a common last-feed time; selected original confirmations occurred later on the same UTC date. Human review remains pending."
+    },
+    {
+      "id": "public-rescan-2026-12-17-sf-legislation",
+      "stage": "partial-checkpoint",
+      "researchedOn": "2026-12-18",
+      "cutoff": "2026-12-18T02:28:25.909154+00:00",
+      "packetSha256": "db9cac279f9641c3f1a5d53ff8bc68a8672aaa15913cd3a3c7f9f7fa6d8131b6",
+      "profileIds": [
+        "connie-chan",
+        "stephen-sherrill",
+        "danny-sauter",
+        "matt-dorsey",
+        "myrna-melgar",
+        "jackie-fielder"
+      ],
+      "eventIds": [
+        "connie-chan-dec15-liang-resolution-adoption-vote",
+        "stephen-sherrill-dec8-liang-resolution-cosponsorship",
+        "stephen-sherrill-dec15-liang-resolution-adoption-vote",
+        "danny-sauter-dec8-liang-resolution-cosponsorship",
+        "danny-sauter-dec15-liang-resolution-adoption-vote",
+        "alan-wong-dec15-liang-resolution-adoption-vote",
+        "bilal-mahmood-dec8-liang-resolution-cosponsorship",
+        "bilal-mahmood-dec15-liang-resolution-adoption-vote",
+        "matt-dorsey-dec8-liang-resolution-cosponsorship",
+        "matt-dorsey-dec15-liang-resolution-adoption-vote",
+        "myrna-melgar-dec15-liang-resolution-adoption-vote",
+        "rafael-mandelman-dec8-liang-resolution-cosponsorship",
+        "rafael-mandelman-dec15-liang-resolution-adoption-vote",
+        "jackie-fielder-dec8-liang-resolution-cosponsorship",
+        "jackie-fielder-dec15-liang-resolution-adoption-vote",
+        "shamann-walton-dec8-liang-resolution-cosponsorship",
+        "shamann-walton-dec15-liang-resolution-adoption-vote",
+        "chyanne-chen-dec15-liang-resolution-adoption-vote"
+      ],
+      "upgradedEventIds": [
+        "alan-wong-dec8-sf-liang-remarks"
+      ],
+      "sourceIds": [
+        "dec17-sf-dec8-official-introduced-list",
+        "dec17-sf-dec15-official-agenda",
+        "dec17-sf-liang-resolution-261368-text",
+        "dec17-sf-dec15-official-recording-captions",
+        "dec17-sf-current-board-roster"
+      ],
+      "reviewIds": [
+        "scan-dec17-checkpoint-2-connie-chan",
+        "scan-dec17-checkpoint-2-stephen-sherrill",
+        "scan-dec17-checkpoint-2-danny-sauter",
+        "scan-dec17-checkpoint-2-alan-wong",
+        "scan-dec17-checkpoint-2-bilal-mahmood",
+        "scan-dec17-checkpoint-2-matt-dorsey",
+        "scan-dec17-checkpoint-2-myrna-melgar",
+        "scan-dec17-checkpoint-2-rafael-mandelman",
+        "scan-dec17-checkpoint-2-jackie-fielder",
+        "scan-dec17-checkpoint-2-shamann-walton",
+        "scan-dec17-checkpoint-2-chyanne-chen"
+      ],
+      "responsePersonIds": [
+        "connie-chan",
+        "stephen-sherrill",
+        "danny-sauter",
+        "alan-wong",
+        "bilal-mahmood",
+        "matt-dorsey",
+        "myrna-melgar",
+        "rafael-mandelman",
+        "jackie-fielder",
+        "shamann-walton",
+        "chyanne-chen"
+      ],
+      "note": "Official San Francisco legislative checkpoint, reconciled against the actually published ca48541 first increment rather than reimporting the older packet baseline. Six current-role-verified profiles, seven new named December 8 co-sponsorships and eleven December 15 affirmative vote records are added. Wong's existing introduction/remarks entry is source-enriched and linked to the same eight-sponsor document, not duplicated or stripped of its earlier meeting occurrence. One bundled roll-call/adoption occurrence includes item 88/file 261368. Named co-sponsorship supports the document's explicit accountability request; a vote alone supplies neither an oral speech nor an automatic content point. Board adoption does not prove later mayoral approval, a new state law or a completed investigation. Exact official PDF/caption hashes, relevant extracted pages and named districts were checked. Selected positive reviews cover these eleven actors only, not the full retained roster or complete platform histories. Earlier speeches, source anchors, historical review clocks, markers, corrections, all hold archives and Ted's real single admission remain preserved. Human review remains pending."
     }
   ],
   "sharedStatements": [
@@ -3486,6 +3558,22 @@
         "jumaane-williams"
       ],
       "note": "One original December 11 NAACP New York State Conference open letter, with ten explicitly named and independently role-verified political coauthors. The ten participation records are not ten speeches, meetings or publications. The letter mourns Liang, protects due process and seeks accountability, prevention and unity without a guilt or motive finding. Other signatories are not imported and its generic description of Black leaders is not ancestry evidence."
+    },
+    {
+      "id": "sf-dec8-liang-resolution-261368",
+      "sourceId": "dec17-sf-dec8-official-introduced-list",
+      "date": "2026-12-08",
+      "signerPersonIds": [
+        "alan-wong",
+        "bilal-mahmood",
+        "danny-sauter",
+        "jackie-fielder",
+        "matt-dorsey",
+        "rafael-mandelman",
+        "shamann-walton",
+        "stephen-sherrill"
+      ],
+      "note": "The dated Clerk's introduction list explicitly names these eight co-sponsors of one resolution. The full filed text is separately linked. Wong's existing introduction/remarks record is retained, not duplicated. Named sponsorship is written legislative advocacy, not an individual signing clock or an oral statement by every sponsor."
     }
   ],
   "researchHolds": [
@@ -3974,6 +4062,26 @@
         "rafael-mandelman"
       ],
       "note": "The City Hall-to-waterfront location-specific segment has these individually sourced participants and remarks. Mission Local specifically quotes Wong and Ma, and the other report names Wiener marching. This may be linked to sf-dec12-ccba-liang-remembrance within one broader remembrance; the two segment IDs do not assert two independent whole-day events. Ma's current Treasurer office and every actor's older timeline are preserved. A later v6 source review adds explicitly named participants only; no speech or personal request is inferred from attendance. The Voice's December 13 captions additionally name Stefani and Mandelman at City Hall; its quoted Jenkins remarks are at Embarcadero Plaza. These are additions to the same location-specific occurrence, not another whole-day rally or speeches inferred from attendance."
+    },
+    {
+      "id": "sf-dec15-liang-resolution-adoption",
+      "kind": "occurrence",
+      "sourceId": "dec17-sf-dec15-official-recording-captions",
+      "date": "2026-12-15",
+      "personIds": [
+        "connie-chan",
+        "stephen-sherrill",
+        "danny-sauter",
+        "alan-wong",
+        "bilal-mahmood",
+        "matt-dorsey",
+        "myrna-melgar",
+        "rafael-mandelman",
+        "jackie-fielder",
+        "shamann-walton",
+        "chyanne-chen"
+      ],
+      "note": "One bundled roll-call/adoption occurrence on December 15. The agenda maps file 261368 to item 88; the called remaining items include 88, and the recording names eleven affirmative votes. This is not eleven separate meetings, an oral Liang speech by each voter or proof of later mayoral approval."
     }
   ],
   "researchHoldResolutions": [

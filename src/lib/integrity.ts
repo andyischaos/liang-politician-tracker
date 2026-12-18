@@ -506,12 +506,16 @@ export function integrityErrors(data: Dataset): string[] {
     }
     if (event.sharedEvidenceId) {
       const record = sharedEvidence.get(event.sharedEvidenceId);
+      const statement = event.sharedStatementId
+        ? sharedStatements.get(event.sharedStatementId)
+        : undefined;
       if (
         !record ||
         !record.personIds.includes(event.personId) ||
         !event.sourceIds.includes(record.sourceId) ||
         event.date !== record.date ||
-        event.sharedStatementId
+        (event.sharedStatementId &&
+          (record.kind !== "occurrence" || statement?.date !== record.date))
       )
         errors.push(`${event.id}: invalid shared-evidence attribution`);
     }

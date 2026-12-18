@@ -1,6 +1,64 @@
 import { expect, test } from "@playwright/test";
 
 for (const width of [390, 1280]) {
+  test(`SF legislation distinguishes a vote from sponsorship and preserves both introduction contexts at ${width}px`, async ({
+    page,
+  }) => {
+    await page.setViewportSize({ width, height: 900 });
+    await page.route("http://127.0.0.1:8787/v1/public", (route) =>
+      route.fulfill({ json: { records: [], suppressedStarterIds: [] } }),
+    );
+    await page.goto("./#person=connie-chan");
+    const dialog = page.getByRole("dialog");
+    await expect(dialog.locator(".timeline-entry")).toHaveCount(1);
+    await expect(dialog.locator(".timeline-entry .statement-note")).toHaveCount(
+      0,
+    );
+    await expect(
+      dialog.locator(".liang-index-details .record-heading strong"),
+    ).toHaveText("2/5");
+    await expect(dialog.locator(".liang-index-details")).toContainText(
+      "0 points",
+    );
+    await expect(dialog).toContainText(
+      "later mayoral approval is not established",
+    );
+    await page.keyboard.press("Escape");
+    await page.getByLabel("Search politicians or offices").fill("Matt Dorsey");
+    const card = page.locator(".politician-row");
+    await expect(card.locator(".liang-index-badge strong")).toHaveText("3/5*");
+    await card.locator("a.politician-card").click();
+    await expect(dialog.locator(".timeline-entry")).toHaveCount(2);
+    await expect(dialog.locator(".timeline-entry .statement-note")).toHaveCount(
+      0,
+    );
+    await expect(dialog.locator(".liang-index-details")).toContainText(
+      "+1 point",
+    );
+    await page.goto("./#person=alan-wong");
+    await expect(dialog.locator(".timeline-entry")).toHaveCount(3);
+    const introduction = dialog.locator(".timeline-entry").filter({
+      has: page.getByRole("heading", {
+        name: "Proposed a Liang memorial resolution and requested support",
+        exact: true,
+      }),
+    });
+    await expect(introduction.locator(":scope > p.small-note")).toHaveCount(2);
+    await expect(introduction).toContainText(
+      "Wong's existing introduction/remarks record is retained, not duplicated",
+    );
+    await expect(
+      introduction.locator('a[href$="53729/captions.vtt"]').first(),
+    ).toBeVisible();
+    expect(
+      await page.evaluate(
+        () => document.documentElement.scrollWidth <= innerWidth,
+      ),
+    ).toBe(true);
+  });
+}
+
+for (const width of [390, 1280]) {
   test(`Index uses reviewed evidence, a fixed cutoff and distinct missing/timing states at ${width}px`, async ({
     page,
   }) => {

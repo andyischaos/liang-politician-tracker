@@ -20627,5 +20627,588 @@
     "notes": "The packet fixes the evidence-collection window at December 18, 02:03:44 UTC. Selected originals were confirmed later on the same UTC date; that confirmation does not extend negative-search coverage or imply a common last-feed time.",
     "reviewer": "Copilot-assisted selected public-source and office review; maintainer review pending",
     "humanReviewed": false
+  },
+  {
+    "id": "scan-dec17-checkpoint-2-connie-chan",
+    "personId": "connie-chan",
+    "checkedOn": "2026-12-18",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-17",
+    "scope": "Positive-only review of the named sponsorship list, full filed resolution, agenda mapping, actual bundled roll call and typed current government roster. This verifies selected legislative participation, not complete source or public-platform histories.",
+    "queries": [],
+    "checkedUrls": [
+      "https://www.sf.gov/documents/72909/LI120826.pdf",
+      "https://media.api.sf.gov/documents/bag121526_agenda.pdf",
+      "https://media.api.sf.gov/documents/bag_121526_item88_261368.pdf",
+      "https://sanfrancisco.granicus.com/videos/53799/captions.vtt",
+      "https://www.sf.gov/departments--board-supervisors"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec17-sf-dec8-official-introduced-list",
+      "dec17-sf-dec15-official-agenda",
+      "dec17-sf-liang-resolution-261368-text",
+      "dec17-sf-dec15-official-recording-captions",
+      "dec17-sf-current-board-roster"
+    ],
+    "discovery": "Read the provided official page/caption extractions against exactly hash-matched public source snapshots, plus the full typed current Board directory. Jointly checked item 88, the remaining-items call, the eleven named ayes and adoption; membership alone does not establish a vote.",
+    "visits": [
+      {
+        "url": "https://www.sf.gov/documents/72909/LI120826.pdf",
+        "access": "Ordinary anonymous HTTPS returned HTTP 200; three PDF snapshots and the caption file exactly match the reviewed extraction hashes."
+      },
+      {
+        "url": "https://media.api.sf.gov/documents/bag121526_agenda.pdf",
+        "access": "Ordinary anonymous HTTPS returned HTTP 200; three PDF snapshots and the caption file exactly match the reviewed extraction hashes."
+      },
+      {
+        "url": "https://media.api.sf.gov/documents/bag_121526_item88_261368.pdf",
+        "access": "Ordinary anonymous HTTPS returned HTTP 200; three PDF snapshots and the caption file exactly match the reviewed extraction hashes."
+      },
+      {
+        "url": "https://sanfrancisco.granicus.com/videos/53799/captions.vtt",
+        "access": "Ordinary anonymous HTTPS returned HTTP 200; three PDF snapshots and the caption file exactly match the reviewed extraction hashes."
+      },
+      {
+        "url": "https://www.sf.gov/departments--board-supervisors",
+        "access": "Ordinary anonymous HTTPS returned HTTP 200; three PDF snapshots and the caption file exactly match the reviewed extraction hashes."
+      }
+    ],
+    "accessGaps": [
+      "No full video, complete platform history, unlisted individual speech, later mayoral approval or comprehensive negative-response search is claimed."
+    ],
+    "notes": "The supplied collection cutoff is retained. Later public-source confirmations do not extend negative-search coverage or create a common last-feed time. Recording offsets are not local speaking clocks.",
+    "reviewer": "Copilot-assisted official document, named sponsorship, roll-call and current-roster review; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "scan-dec17-checkpoint-2-stephen-sherrill",
+    "personId": "stephen-sherrill",
+    "checkedOn": "2026-12-18",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-17",
+    "scope": "Positive-only review of the named sponsorship list, full filed resolution, agenda mapping, actual bundled roll call and typed current government roster. This verifies selected legislative participation, not complete source or public-platform histories.",
+    "queries": [],
+    "checkedUrls": [
+      "https://www.sf.gov/documents/72909/LI120826.pdf",
+      "https://media.api.sf.gov/documents/bag121526_agenda.pdf",
+      "https://media.api.sf.gov/documents/bag_121526_item88_261368.pdf",
+      "https://sanfrancisco.granicus.com/videos/53799/captions.vtt",
+      "https://www.sf.gov/departments--board-supervisors"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec17-sf-dec8-official-introduced-list",
+      "dec17-sf-dec15-official-agenda",
+      "dec17-sf-liang-resolution-261368-text",
+      "dec17-sf-dec15-official-recording-captions",
+      "dec17-sf-current-board-roster"
+    ],
+    "discovery": "Read the provided official page/caption extractions against exactly hash-matched public source snapshots, plus the full typed current Board directory. Jointly checked item 88, the remaining-items call, the eleven named ayes and adoption; membership alone does not establish a vote.",
+    "visits": [
+      {
+        "url": "https://www.sf.gov/documents/72909/LI120826.pdf",
+        "access": "Ordinary anonymous HTTPS returned HTTP 200; three PDF snapshots and the caption file exactly match the reviewed extraction hashes."
+      },
+      {
+        "url": "https://media.api.sf.gov/documents/bag121526_agenda.pdf",
+        "access": "Ordinary anonymous HTTPS returned HTTP 200; three PDF snapshots and the caption file exactly match the reviewed extraction hashes."
+      },
+      {
+        "url": "https://media.api.sf.gov/documents/bag_121526_item88_261368.pdf",
+        "access": "Ordinary anonymous HTTPS returned HTTP 200; three PDF snapshots and the caption file exactly match the reviewed extraction hashes."
+      },
+      {
+        "url": "https://sanfrancisco.granicus.com/videos/53799/captions.vtt",
+        "access": "Ordinary anonymous HTTPS returned HTTP 200; three PDF snapshots and the caption file exactly match the reviewed extraction hashes."
+      },
+      {
+        "url": "https://www.sf.gov/departments--board-supervisors",
+        "access": "Ordinary anonymous HTTPS returned HTTP 200; three PDF snapshots and the caption file exactly match the reviewed extraction hashes."
+      }
+    ],
+    "accessGaps": [
+      "No full video, complete platform history, unlisted individual speech, later mayoral approval or comprehensive negative-response search is claimed."
+    ],
+    "notes": "The supplied collection cutoff is retained. Later public-source confirmations do not extend negative-search coverage or create a common last-feed time. Recording offsets are not local speaking clocks.",
+    "reviewer": "Copilot-assisted official document, named sponsorship, roll-call and current-roster review; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "scan-dec17-checkpoint-2-danny-sauter",
+    "personId": "danny-sauter",
+    "checkedOn": "2026-12-18",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-17",
+    "scope": "Positive-only review of the named sponsorship list, full filed resolution, agenda mapping, actual bundled roll call and typed current government roster. This verifies selected legislative participation, not complete source or public-platform histories.",
+    "queries": [],
+    "checkedUrls": [
+      "https://www.sf.gov/documents/72909/LI120826.pdf",
+      "https://media.api.sf.gov/documents/bag121526_agenda.pdf",
+      "https://media.api.sf.gov/documents/bag_121526_item88_261368.pdf",
+      "https://sanfrancisco.granicus.com/videos/53799/captions.vtt",
+      "https://www.sf.gov/departments--board-supervisors"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec17-sf-dec8-official-introduced-list",
+      "dec17-sf-dec15-official-agenda",
+      "dec17-sf-liang-resolution-261368-text",
+      "dec17-sf-dec15-official-recording-captions",
+      "dec17-sf-current-board-roster"
+    ],
+    "discovery": "Read the provided official page/caption extractions against exactly hash-matched public source snapshots, plus the full typed current Board directory. Jointly checked item 88, the remaining-items call, the eleven named ayes and adoption; membership alone does not establish a vote.",
+    "visits": [
+      {
+        "url": "https://www.sf.gov/documents/72909/LI120826.pdf",
+        "access": "Ordinary anonymous HTTPS returned HTTP 200; three PDF snapshots and the caption file exactly match the reviewed extraction hashes."
+      },
+      {
+        "url": "https://media.api.sf.gov/documents/bag121526_agenda.pdf",
+        "access": "Ordinary anonymous HTTPS returned HTTP 200; three PDF snapshots and the caption file exactly match the reviewed extraction hashes."
+      },
+      {
+        "url": "https://media.api.sf.gov/documents/bag_121526_item88_261368.pdf",
+        "access": "Ordinary anonymous HTTPS returned HTTP 200; three PDF snapshots and the caption file exactly match the reviewed extraction hashes."
+      },
+      {
+        "url": "https://sanfrancisco.granicus.com/videos/53799/captions.vtt",
+        "access": "Ordinary anonymous HTTPS returned HTTP 200; three PDF snapshots and the caption file exactly match the reviewed extraction hashes."
+      },
+      {
+        "url": "https://www.sf.gov/departments--board-supervisors",
+        "access": "Ordinary anonymous HTTPS returned HTTP 200; three PDF snapshots and the caption file exactly match the reviewed extraction hashes."
+      }
+    ],
+    "accessGaps": [
+      "No full video, complete platform history, unlisted individual speech, later mayoral approval or comprehensive negative-response search is claimed."
+    ],
+    "notes": "The supplied collection cutoff is retained. Later public-source confirmations do not extend negative-search coverage or create a common last-feed time. Recording offsets are not local speaking clocks.",
+    "reviewer": "Copilot-assisted official document, named sponsorship, roll-call and current-roster review; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "scan-dec17-checkpoint-2-alan-wong",
+    "personId": "alan-wong",
+    "checkedOn": "2026-12-18",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-17",
+    "scope": "Positive-only review of the named sponsorship list, full filed resolution, agenda mapping, actual bundled roll call and typed current government roster. This verifies selected legislative participation, not complete source or public-platform histories.",
+    "queries": [],
+    "checkedUrls": [
+      "https://www.sf.gov/documents/72909/LI120826.pdf",
+      "https://media.api.sf.gov/documents/bag121526_agenda.pdf",
+      "https://media.api.sf.gov/documents/bag_121526_item88_261368.pdf",
+      "https://sanfrancisco.granicus.com/videos/53799/captions.vtt",
+      "https://www.sf.gov/departments--board-supervisors"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec17-sf-dec8-official-introduced-list",
+      "dec17-sf-dec15-official-agenda",
+      "dec17-sf-liang-resolution-261368-text",
+      "dec17-sf-dec15-official-recording-captions",
+      "dec17-sf-current-board-roster"
+    ],
+    "discovery": "Read the provided official page/caption extractions against exactly hash-matched public source snapshots, plus the full typed current Board directory. Jointly checked item 88, the remaining-items call, the eleven named ayes and adoption; membership alone does not establish a vote.",
+    "visits": [
+      {
+        "url": "https://www.sf.gov/documents/72909/LI120826.pdf",
+        "access": "Ordinary anonymous HTTPS returned HTTP 200; three PDF snapshots and the caption file exactly match the reviewed extraction hashes."
+      },
+      {
+        "url": "https://media.api.sf.gov/documents/bag121526_agenda.pdf",
+        "access": "Ordinary anonymous HTTPS returned HTTP 200; three PDF snapshots and the caption file exactly match the reviewed extraction hashes."
+      },
+      {
+        "url": "https://media.api.sf.gov/documents/bag_121526_item88_261368.pdf",
+        "access": "Ordinary anonymous HTTPS returned HTTP 200; three PDF snapshots and the caption file exactly match the reviewed extraction hashes."
+      },
+      {
+        "url": "https://sanfrancisco.granicus.com/videos/53799/captions.vtt",
+        "access": "Ordinary anonymous HTTPS returned HTTP 200; three PDF snapshots and the caption file exactly match the reviewed extraction hashes."
+      },
+      {
+        "url": "https://www.sf.gov/departments--board-supervisors",
+        "access": "Ordinary anonymous HTTPS returned HTTP 200; three PDF snapshots and the caption file exactly match the reviewed extraction hashes."
+      }
+    ],
+    "accessGaps": [
+      "No full video, complete platform history, unlisted individual speech, later mayoral approval or comprehensive negative-response search is claimed."
+    ],
+    "notes": "The supplied collection cutoff is retained. Later public-source confirmations do not extend negative-search coverage or create a common last-feed time. Recording offsets are not local speaking clocks.",
+    "reviewer": "Copilot-assisted official document, named sponsorship, roll-call and current-roster review; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "scan-dec17-checkpoint-2-bilal-mahmood",
+    "personId": "bilal-mahmood",
+    "checkedOn": "2026-12-18",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-17",
+    "scope": "Positive-only review of the named sponsorship list, full filed resolution, agenda mapping, actual bundled roll call and typed current government roster. This verifies selected legislative participation, not complete source or public-platform histories.",
+    "queries": [],
+    "checkedUrls": [
+      "https://www.sf.gov/documents/72909/LI120826.pdf",
+      "https://media.api.sf.gov/documents/bag121526_agenda.pdf",
+      "https://media.api.sf.gov/documents/bag_121526_item88_261368.pdf",
+      "https://sanfrancisco.granicus.com/videos/53799/captions.vtt",
+      "https://www.sf.gov/departments--board-supervisors"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec17-sf-dec8-official-introduced-list",
+      "dec17-sf-dec15-official-agenda",
+      "dec17-sf-liang-resolution-261368-text",
+      "dec17-sf-dec15-official-recording-captions",
+      "dec17-sf-current-board-roster"
+    ],
+    "discovery": "Read the provided official page/caption extractions against exactly hash-matched public source snapshots, plus the full typed current Board directory. Jointly checked item 88, the remaining-items call, the eleven named ayes and adoption; membership alone does not establish a vote.",
+    "visits": [
+      {
+        "url": "https://www.sf.gov/documents/72909/LI120826.pdf",
+        "access": "Ordinary anonymous HTTPS returned HTTP 200; three PDF snapshots and the caption file exactly match the reviewed extraction hashes."
+      },
+      {
+        "url": "https://media.api.sf.gov/documents/bag121526_agenda.pdf",
+        "access": "Ordinary anonymous HTTPS returned HTTP 200; three PDF snapshots and the caption file exactly match the reviewed extraction hashes."
+      },
+      {
+        "url": "https://media.api.sf.gov/documents/bag_121526_item88_261368.pdf",
+        "access": "Ordinary anonymous HTTPS returned HTTP 200; three PDF snapshots and the caption file exactly match the reviewed extraction hashes."
+      },
+      {
+        "url": "https://sanfrancisco.granicus.com/videos/53799/captions.vtt",
+        "access": "Ordinary anonymous HTTPS returned HTTP 200; three PDF snapshots and the caption file exactly match the reviewed extraction hashes."
+      },
+      {
+        "url": "https://www.sf.gov/departments--board-supervisors",
+        "access": "Ordinary anonymous HTTPS returned HTTP 200; three PDF snapshots and the caption file exactly match the reviewed extraction hashes."
+      }
+    ],
+    "accessGaps": [
+      "No full video, complete platform history, unlisted individual speech, later mayoral approval or comprehensive negative-response search is claimed."
+    ],
+    "notes": "The supplied collection cutoff is retained. Later public-source confirmations do not extend negative-search coverage or create a common last-feed time. Recording offsets are not local speaking clocks.",
+    "reviewer": "Copilot-assisted official document, named sponsorship, roll-call and current-roster review; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "scan-dec17-checkpoint-2-matt-dorsey",
+    "personId": "matt-dorsey",
+    "checkedOn": "2026-12-18",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-17",
+    "scope": "Positive-only review of the named sponsorship list, full filed resolution, agenda mapping, actual bundled roll call and typed current government roster. This verifies selected legislative participation, not complete source or public-platform histories.",
+    "queries": [],
+    "checkedUrls": [
+      "https://www.sf.gov/documents/72909/LI120826.pdf",
+      "https://media.api.sf.gov/documents/bag121526_agenda.pdf",
+      "https://media.api.sf.gov/documents/bag_121526_item88_261368.pdf",
+      "https://sanfrancisco.granicus.com/videos/53799/captions.vtt",
+      "https://www.sf.gov/departments--board-supervisors"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec17-sf-dec8-official-introduced-list",
+      "dec17-sf-dec15-official-agenda",
+      "dec17-sf-liang-resolution-261368-text",
+      "dec17-sf-dec15-official-recording-captions",
+      "dec17-sf-current-board-roster"
+    ],
+    "discovery": "Read the provided official page/caption extractions against exactly hash-matched public source snapshots, plus the full typed current Board directory. Jointly checked item 88, the remaining-items call, the eleven named ayes and adoption; membership alone does not establish a vote.",
+    "visits": [
+      {
+        "url": "https://www.sf.gov/documents/72909/LI120826.pdf",
+        "access": "Ordinary anonymous HTTPS returned HTTP 200; three PDF snapshots and the caption file exactly match the reviewed extraction hashes."
+      },
+      {
+        "url": "https://media.api.sf.gov/documents/bag121526_agenda.pdf",
+        "access": "Ordinary anonymous HTTPS returned HTTP 200; three PDF snapshots and the caption file exactly match the reviewed extraction hashes."
+      },
+      {
+        "url": "https://media.api.sf.gov/documents/bag_121526_item88_261368.pdf",
+        "access": "Ordinary anonymous HTTPS returned HTTP 200; three PDF snapshots and the caption file exactly match the reviewed extraction hashes."
+      },
+      {
+        "url": "https://sanfrancisco.granicus.com/videos/53799/captions.vtt",
+        "access": "Ordinary anonymous HTTPS returned HTTP 200; three PDF snapshots and the caption file exactly match the reviewed extraction hashes."
+      },
+      {
+        "url": "https://www.sf.gov/departments--board-supervisors",
+        "access": "Ordinary anonymous HTTPS returned HTTP 200; three PDF snapshots and the caption file exactly match the reviewed extraction hashes."
+      }
+    ],
+    "accessGaps": [
+      "No full video, complete platform history, unlisted individual speech, later mayoral approval or comprehensive negative-response search is claimed."
+    ],
+    "notes": "The supplied collection cutoff is retained. Later public-source confirmations do not extend negative-search coverage or create a common last-feed time. Recording offsets are not local speaking clocks.",
+    "reviewer": "Copilot-assisted official document, named sponsorship, roll-call and current-roster review; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "scan-dec17-checkpoint-2-myrna-melgar",
+    "personId": "myrna-melgar",
+    "checkedOn": "2026-12-18",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-17",
+    "scope": "Positive-only review of the named sponsorship list, full filed resolution, agenda mapping, actual bundled roll call and typed current government roster. This verifies selected legislative participation, not complete source or public-platform histories.",
+    "queries": [],
+    "checkedUrls": [
+      "https://www.sf.gov/documents/72909/LI120826.pdf",
+      "https://media.api.sf.gov/documents/bag121526_agenda.pdf",
+      "https://media.api.sf.gov/documents/bag_121526_item88_261368.pdf",
+      "https://sanfrancisco.granicus.com/videos/53799/captions.vtt",
+      "https://www.sf.gov/departments--board-supervisors"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec17-sf-dec8-official-introduced-list",
+      "dec17-sf-dec15-official-agenda",
+      "dec17-sf-liang-resolution-261368-text",
+      "dec17-sf-dec15-official-recording-captions",
+      "dec17-sf-current-board-roster"
+    ],
+    "discovery": "Read the provided official page/caption extractions against exactly hash-matched public source snapshots, plus the full typed current Board directory. Jointly checked item 88, the remaining-items call, the eleven named ayes and adoption; membership alone does not establish a vote.",
+    "visits": [
+      {
+        "url": "https://www.sf.gov/documents/72909/LI120826.pdf",
+        "access": "Ordinary anonymous HTTPS returned HTTP 200; three PDF snapshots and the caption file exactly match the reviewed extraction hashes."
+      },
+      {
+        "url": "https://media.api.sf.gov/documents/bag121526_agenda.pdf",
+        "access": "Ordinary anonymous HTTPS returned HTTP 200; three PDF snapshots and the caption file exactly match the reviewed extraction hashes."
+      },
+      {
+        "url": "https://media.api.sf.gov/documents/bag_121526_item88_261368.pdf",
+        "access": "Ordinary anonymous HTTPS returned HTTP 200; three PDF snapshots and the caption file exactly match the reviewed extraction hashes."
+      },
+      {
+        "url": "https://sanfrancisco.granicus.com/videos/53799/captions.vtt",
+        "access": "Ordinary anonymous HTTPS returned HTTP 200; three PDF snapshots and the caption file exactly match the reviewed extraction hashes."
+      },
+      {
+        "url": "https://www.sf.gov/departments--board-supervisors",
+        "access": "Ordinary anonymous HTTPS returned HTTP 200; three PDF snapshots and the caption file exactly match the reviewed extraction hashes."
+      }
+    ],
+    "accessGaps": [
+      "No full video, complete platform history, unlisted individual speech, later mayoral approval or comprehensive negative-response search is claimed."
+    ],
+    "notes": "The supplied collection cutoff is retained. Later public-source confirmations do not extend negative-search coverage or create a common last-feed time. Recording offsets are not local speaking clocks.",
+    "reviewer": "Copilot-assisted official document, named sponsorship, roll-call and current-roster review; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "scan-dec17-checkpoint-2-rafael-mandelman",
+    "personId": "rafael-mandelman",
+    "checkedOn": "2026-12-18",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-17",
+    "scope": "Positive-only review of the named sponsorship list, full filed resolution, agenda mapping, actual bundled roll call and typed current government roster. This verifies selected legislative participation, not complete source or public-platform histories.",
+    "queries": [],
+    "checkedUrls": [
+      "https://www.sf.gov/documents/72909/LI120826.pdf",
+      "https://media.api.sf.gov/documents/bag121526_agenda.pdf",
+      "https://media.api.sf.gov/documents/bag_121526_item88_261368.pdf",
+      "https://sanfrancisco.granicus.com/videos/53799/captions.vtt",
+      "https://www.sf.gov/departments--board-supervisors"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec17-sf-dec8-official-introduced-list",
+      "dec17-sf-dec15-official-agenda",
+      "dec17-sf-liang-resolution-261368-text",
+      "dec17-sf-dec15-official-recording-captions",
+      "dec17-sf-current-board-roster"
+    ],
+    "discovery": "Read the provided official page/caption extractions against exactly hash-matched public source snapshots, plus the full typed current Board directory. Jointly checked item 88, the remaining-items call, the eleven named ayes and adoption; membership alone does not establish a vote.",
+    "visits": [
+      {
+        "url": "https://www.sf.gov/documents/72909/LI120826.pdf",
+        "access": "Ordinary anonymous HTTPS returned HTTP 200; three PDF snapshots and the caption file exactly match the reviewed extraction hashes."
+      },
+      {
+        "url": "https://media.api.sf.gov/documents/bag121526_agenda.pdf",
+        "access": "Ordinary anonymous HTTPS returned HTTP 200; three PDF snapshots and the caption file exactly match the reviewed extraction hashes."
+      },
+      {
+        "url": "https://media.api.sf.gov/documents/bag_121526_item88_261368.pdf",
+        "access": "Ordinary anonymous HTTPS returned HTTP 200; three PDF snapshots and the caption file exactly match the reviewed extraction hashes."
+      },
+      {
+        "url": "https://sanfrancisco.granicus.com/videos/53799/captions.vtt",
+        "access": "Ordinary anonymous HTTPS returned HTTP 200; three PDF snapshots and the caption file exactly match the reviewed extraction hashes."
+      },
+      {
+        "url": "https://www.sf.gov/departments--board-supervisors",
+        "access": "Ordinary anonymous HTTPS returned HTTP 200; three PDF snapshots and the caption file exactly match the reviewed extraction hashes."
+      }
+    ],
+    "accessGaps": [
+      "No full video, complete platform history, unlisted individual speech, later mayoral approval or comprehensive negative-response search is claimed."
+    ],
+    "notes": "The supplied collection cutoff is retained. Later public-source confirmations do not extend negative-search coverage or create a common last-feed time. Recording offsets are not local speaking clocks.",
+    "reviewer": "Copilot-assisted official document, named sponsorship, roll-call and current-roster review; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "scan-dec17-checkpoint-2-jackie-fielder",
+    "personId": "jackie-fielder",
+    "checkedOn": "2026-12-18",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-17",
+    "scope": "Positive-only review of the named sponsorship list, full filed resolution, agenda mapping, actual bundled roll call and typed current government roster. This verifies selected legislative participation, not complete source or public-platform histories.",
+    "queries": [],
+    "checkedUrls": [
+      "https://www.sf.gov/documents/72909/LI120826.pdf",
+      "https://media.api.sf.gov/documents/bag121526_agenda.pdf",
+      "https://media.api.sf.gov/documents/bag_121526_item88_261368.pdf",
+      "https://sanfrancisco.granicus.com/videos/53799/captions.vtt",
+      "https://www.sf.gov/departments--board-supervisors"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec17-sf-dec8-official-introduced-list",
+      "dec17-sf-dec15-official-agenda",
+      "dec17-sf-liang-resolution-261368-text",
+      "dec17-sf-dec15-official-recording-captions",
+      "dec17-sf-current-board-roster"
+    ],
+    "discovery": "Read the provided official page/caption extractions against exactly hash-matched public source snapshots, plus the full typed current Board directory. Jointly checked item 88, the remaining-items call, the eleven named ayes and adoption; membership alone does not establish a vote.",
+    "visits": [
+      {
+        "url": "https://www.sf.gov/documents/72909/LI120826.pdf",
+        "access": "Ordinary anonymous HTTPS returned HTTP 200; three PDF snapshots and the caption file exactly match the reviewed extraction hashes."
+      },
+      {
+        "url": "https://media.api.sf.gov/documents/bag121526_agenda.pdf",
+        "access": "Ordinary anonymous HTTPS returned HTTP 200; three PDF snapshots and the caption file exactly match the reviewed extraction hashes."
+      },
+      {
+        "url": "https://media.api.sf.gov/documents/bag_121526_item88_261368.pdf",
+        "access": "Ordinary anonymous HTTPS returned HTTP 200; three PDF snapshots and the caption file exactly match the reviewed extraction hashes."
+      },
+      {
+        "url": "https://sanfrancisco.granicus.com/videos/53799/captions.vtt",
+        "access": "Ordinary anonymous HTTPS returned HTTP 200; three PDF snapshots and the caption file exactly match the reviewed extraction hashes."
+      },
+      {
+        "url": "https://www.sf.gov/departments--board-supervisors",
+        "access": "Ordinary anonymous HTTPS returned HTTP 200; three PDF snapshots and the caption file exactly match the reviewed extraction hashes."
+      }
+    ],
+    "accessGaps": [
+      "No full video, complete platform history, unlisted individual speech, later mayoral approval or comprehensive negative-response search is claimed."
+    ],
+    "notes": "The supplied collection cutoff is retained. Later public-source confirmations do not extend negative-search coverage or create a common last-feed time. Recording offsets are not local speaking clocks.",
+    "reviewer": "Copilot-assisted official document, named sponsorship, roll-call and current-roster review; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "scan-dec17-checkpoint-2-shamann-walton",
+    "personId": "shamann-walton",
+    "checkedOn": "2026-12-18",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-17",
+    "scope": "Positive-only review of the named sponsorship list, full filed resolution, agenda mapping, actual bundled roll call and typed current government roster. This verifies selected legislative participation, not complete source or public-platform histories.",
+    "queries": [],
+    "checkedUrls": [
+      "https://www.sf.gov/documents/72909/LI120826.pdf",
+      "https://media.api.sf.gov/documents/bag121526_agenda.pdf",
+      "https://media.api.sf.gov/documents/bag_121526_item88_261368.pdf",
+      "https://sanfrancisco.granicus.com/videos/53799/captions.vtt",
+      "https://www.sf.gov/departments--board-supervisors"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec17-sf-dec8-official-introduced-list",
+      "dec17-sf-dec15-official-agenda",
+      "dec17-sf-liang-resolution-261368-text",
+      "dec17-sf-dec15-official-recording-captions",
+      "dec17-sf-current-board-roster"
+    ],
+    "discovery": "Read the provided official page/caption extractions against exactly hash-matched public source snapshots, plus the full typed current Board directory. Jointly checked item 88, the remaining-items call, the eleven named ayes and adoption; membership alone does not establish a vote.",
+    "visits": [
+      {
+        "url": "https://www.sf.gov/documents/72909/LI120826.pdf",
+        "access": "Ordinary anonymous HTTPS returned HTTP 200; three PDF snapshots and the caption file exactly match the reviewed extraction hashes."
+      },
+      {
+        "url": "https://media.api.sf.gov/documents/bag121526_agenda.pdf",
+        "access": "Ordinary anonymous HTTPS returned HTTP 200; three PDF snapshots and the caption file exactly match the reviewed extraction hashes."
+      },
+      {
+        "url": "https://media.api.sf.gov/documents/bag_121526_item88_261368.pdf",
+        "access": "Ordinary anonymous HTTPS returned HTTP 200; three PDF snapshots and the caption file exactly match the reviewed extraction hashes."
+      },
+      {
+        "url": "https://sanfrancisco.granicus.com/videos/53799/captions.vtt",
+        "access": "Ordinary anonymous HTTPS returned HTTP 200; three PDF snapshots and the caption file exactly match the reviewed extraction hashes."
+      },
+      {
+        "url": "https://www.sf.gov/departments--board-supervisors",
+        "access": "Ordinary anonymous HTTPS returned HTTP 200; three PDF snapshots and the caption file exactly match the reviewed extraction hashes."
+      }
+    ],
+    "accessGaps": [
+      "No full video, complete platform history, unlisted individual speech, later mayoral approval or comprehensive negative-response search is claimed."
+    ],
+    "notes": "The supplied collection cutoff is retained. Later public-source confirmations do not extend negative-search coverage or create a common last-feed time. Recording offsets are not local speaking clocks.",
+    "reviewer": "Copilot-assisted official document, named sponsorship, roll-call and current-roster review; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "scan-dec17-checkpoint-2-chyanne-chen",
+    "personId": "chyanne-chen",
+    "checkedOn": "2026-12-18",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-17",
+    "scope": "Positive-only review of the named sponsorship list, full filed resolution, agenda mapping, actual bundled roll call and typed current government roster. This verifies selected legislative participation, not complete source or public-platform histories.",
+    "queries": [],
+    "checkedUrls": [
+      "https://www.sf.gov/documents/72909/LI120826.pdf",
+      "https://media.api.sf.gov/documents/bag121526_agenda.pdf",
+      "https://media.api.sf.gov/documents/bag_121526_item88_261368.pdf",
+      "https://sanfrancisco.granicus.com/videos/53799/captions.vtt",
+      "https://www.sf.gov/departments--board-supervisors"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec17-sf-dec8-official-introduced-list",
+      "dec17-sf-dec15-official-agenda",
+      "dec17-sf-liang-resolution-261368-text",
+      "dec17-sf-dec15-official-recording-captions",
+      "dec17-sf-current-board-roster"
+    ],
+    "discovery": "Read the provided official page/caption extractions against exactly hash-matched public source snapshots, plus the full typed current Board directory. Jointly checked item 88, the remaining-items call, the eleven named ayes and adoption; membership alone does not establish a vote.",
+    "visits": [
+      {
+        "url": "https://www.sf.gov/documents/72909/LI120826.pdf",
+        "access": "Ordinary anonymous HTTPS returned HTTP 200; three PDF snapshots and the caption file exactly match the reviewed extraction hashes."
+      },
+      {
+        "url": "https://media.api.sf.gov/documents/bag121526_agenda.pdf",
+        "access": "Ordinary anonymous HTTPS returned HTTP 200; three PDF snapshots and the caption file exactly match the reviewed extraction hashes."
+      },
+      {
+        "url": "https://media.api.sf.gov/documents/bag_121526_item88_261368.pdf",
+        "access": "Ordinary anonymous HTTPS returned HTTP 200; three PDF snapshots and the caption file exactly match the reviewed extraction hashes."
+      },
+      {
+        "url": "https://sanfrancisco.granicus.com/videos/53799/captions.vtt",
+        "access": "Ordinary anonymous HTTPS returned HTTP 200; three PDF snapshots and the caption file exactly match the reviewed extraction hashes."
+      },
+      {
+        "url": "https://www.sf.gov/departments--board-supervisors",
+        "access": "Ordinary anonymous HTTPS returned HTTP 200; three PDF snapshots and the caption file exactly match the reviewed extraction hashes."
+      }
+    ],
+    "accessGaps": [
+      "No full video, complete platform history, unlisted individual speech, later mayoral approval or comprehensive negative-response search is claimed."
+    ],
+    "notes": "The supplied collection cutoff is retained. Later public-source confirmations do not extend negative-search coverage or create a common last-feed time. Recording offsets are not local speaking clocks.",
+    "reviewer": "Copilot-assisted official document, named sponsorship, roll-call and current-roster review; maintainer review pending",
+    "humanReviewed": false
   }
 ]

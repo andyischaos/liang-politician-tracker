@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { dataset } from "../src/lib/dataset";
+import { integrityErrors } from "../src/lib/integrity";
 import { calculateLiangIndex } from "../src/lib/liang-index";
 import { earliestDocumentedResponse } from "../src/lib/response-summary";
 import { emptyFilters, statementCounts } from "../src/lib/tracker";
@@ -12,6 +13,131 @@ const index = (id: string) =>
   calculateLiangIndex(id, dataset, dataset.indexEvidence!.rules!);
 
 describe("December 17 selected-source refresh", () => {
+  describe("San Francisco formal sponsorship and adoption", () => {
+    const legislation = researchBatch(
+      "public-rescan-2026-12-17-sf-legislation",
+    );
+
+    it("attributes one bundled adoption to eleven actual voters without inventing speeches or a request bonus", () => {
+      const adoption = dataset.meta.sharedEvidence!.find(
+        (record) => record.id === "sf-dec15-liang-resolution-adoption",
+      )!;
+      const votes = dataset.events.filter(
+        (record) => record.sharedEvidenceId === adoption.id,
+      );
+      expect(votes).toHaveLength(11);
+      expect(new Set(votes.map((record) => record.personId))).toEqual(
+        new Set(adoption.personIds),
+      );
+      for (const vote of votes) {
+        expect(vote).toMatchObject({
+          date: "2026-12-15",
+          publicStatement: false,
+          evidence: "primary",
+        });
+        expect(vote.occurredAt).toBeUndefined();
+        expect(vote.sourceIds).toContain(adoption.sourceId);
+        expect(
+          dataset.indexEvidence!.contentReviews.find(
+            (review) => review.eventId === vote.id,
+          )!.supportsJusticeOrAccountability,
+        ).toBe(false);
+      }
+      expect(index("connie-chan")).toMatchObject({
+        score: 2,
+        dimensions: { content: { points: 0 } },
+      });
+      expect(
+        statementCounts(dataset, { ...emptyFilters, query: "Connie Chan" }),
+      ).toEqual({});
+      expect(legislation.note).toContain(
+        "Board adoption does not prove later mayoral approval",
+      );
+    });
+
+    it("credits named sponsorship while retaining the earlier introduction and later attendance as distinct evidence", () => {
+      const document = dataset.meta.sharedStatements!.find(
+        (record) => record.id === "sf-dec8-liang-resolution-261368",
+      )!;
+      const sponsors = dataset.events.filter(
+        (record) => record.sharedStatementId === document.id,
+      );
+      expect(sponsors).toHaveLength(8);
+      expect(new Set(sponsors.map((record) => record.personId))).toEqual(
+        new Set(document.signerPersonIds),
+      );
+      expect(legislation.eventIds).not.toContain(
+        "alan-wong-dec8-sf-liang-remarks",
+      );
+      expect(legislation.upgradedEventIds).toEqual([
+        "alan-wong-dec8-sf-liang-remarks",
+      ]);
+      const wong = event("alan-wong-dec8-sf-liang-remarks");
+      expect(wong.sharedEvidenceId).toBe("sf-dec8-liang-memorial-business");
+      expect(wong.sharedStatementId).toBe(document.id);
+      expect(wong.publicStatement).toBe(true);
+      expect(wong.sourceIds).toContain("dec10-sf-dec8-official-captions");
+      expect(
+        earliestDocumentedResponse("rafael-mandelman", dataset.events)?.id,
+      ).toBe("rafael-mandelman-dec8-liang-resolution-cosponsorship");
+      expect(event("rafael-mandelman-dec12-reported-sf-remembrance").date).toBe(
+        "2026-12-12",
+      );
+      expect(index("rafael-mandelman")).toMatchObject({
+        score: 3,
+        dimensions: { content: { points: 1 } },
+      });
+      expect(index("matt-dorsey")).toMatchObject({
+        score: 3,
+        dimensions: { content: { points: 1 } },
+      });
+      expect(
+        statementCounts(dataset, { ...emptyFilters, query: "Matt Dorsey" }),
+      ).toEqual({});
+      for (const id of legislation.profileIds) {
+        const person = dataset.people.find((record) => record.id === id)!;
+        expect(person.identity.category).toBe("unverified");
+        expect(person.showAsianTag).toBeUndefined();
+        expect(person.offices[0].status).toBe("current");
+        expect(person.offices[0].sourceIds).toContain(
+          "dec17-sf-current-board-roster",
+        );
+      }
+    });
+
+    it("allows a sourced same-day occurrence and shared document but rejects conflicting double attribution", () => {
+      expect(integrityErrors(dataset)).toEqual([]);
+      const wong = event("alan-wong-dec8-sf-liang-remarks");
+      const wrongKind = {
+        ...dataset,
+        meta: {
+          ...dataset.meta,
+          sharedEvidence: dataset.meta.sharedEvidence!.map((record) =>
+            record.id === wong.sharedEvidenceId
+              ? { ...record, kind: "document" as const }
+              : record,
+          ),
+        },
+      };
+      expect(integrityErrors(wrongKind)).toContain(
+        `${wong.id}: invalid shared-evidence attribution`,
+      );
+      const wrongDate = {
+        ...dataset,
+        meta: {
+          ...dataset.meta,
+          sharedStatements: dataset.meta.sharedStatements!.map((record) =>
+            record.id === wong.sharedStatementId
+              ? { ...record, date: "2026-12-09" }
+              : record,
+          ),
+        },
+      };
+      expect(integrityErrors(wrongDate)).toContain(
+        `${wong.id}: invalid shared-evidence attribution`,
+      );
+    });
+  });
   it("adds a later justice request without replacing Mamdani's earlier date or penalizing blue", () => {
     const interview = event("mamdani-dec13-meet-the-press-liang");
     expect(interview).toMatchObject({

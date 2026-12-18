@@ -2,9 +2,9 @@
   "checkedOn": "2026-12-18",
   "rules": {
     "id": "liang-index-v2",
-    "cutoff": "2026-12-18T02:03:44.322364+00:00"
+    "cutoff": "2026-12-18T02:28:25.909154+00:00"
   },
-  "note": "The December 17 refresh has begun with selected positive-source checks, including later justice requests, named San Francisco participation and separate Milwaukee remarks. These checks do not complete the retained-roster rescan or public-platform histories. Earlier review dates and unresolved gaps remain explicit; missing evidence stays provisional, not proof of silence.",
+  "note": "The December 17 refresh includes selected statements, named San Francisco participation and official resolution sponsorship and adoption records. A vote alone is not a speech or an explicit-request bonus. Only these listed positive-source checks are fresh; the retained-roster rescan and complete public-platform histories remain unfinished. Earlier review dates and unresolved gaps remain explicit.",
   "cohort": [
     {
       "personId": "katie-wilson",
@@ -9063,6 +9063,258 @@
       "review": {
         "checkedOn": "2026-12-18",
         "reviewer": "Copilot-assisted selected public-source and office review; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "connie-chan-dec15-liang-resolution-adoption-vote",
+      "supportsJusticeOrAccountability": false,
+      "sourceIds": [
+        "dec17-sf-dec15-official-recording-captions",
+        "dec17-sf-dec15-official-agenda"
+      ],
+      "rationale": "The actual roll call establishes an affirmative bundled legislative vote only, not a separately attributed explicit request. Any independently verified co-sponsorship/request record remains separate; no claim of empty words or no request elsewhere.",
+      "review": {
+        "checkedOn": "2026-12-18",
+        "reviewer": "Copilot-assisted official document, named sponsorship, roll-call and current-roster review; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "stephen-sherrill-dec8-liang-resolution-cosponsorship",
+      "supportsJusticeOrAccountability": true,
+      "sourceIds": [
+        "dec17-sf-dec8-official-introduced-list",
+        "dec17-sf-liang-resolution-261368-text"
+      ],
+      "rationale": "This is an explicitly named sponsor of the full actual document calling for accountability and fair evidence-based investigation. It is not a bonus inferred from mere voting, a speech title, party membership or an action tag.",
+      "review": {
+        "checkedOn": "2026-12-18",
+        "reviewer": "Copilot-assisted official document, named sponsorship, roll-call and current-roster review; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "stephen-sherrill-dec15-liang-resolution-adoption-vote",
+      "supportsJusticeOrAccountability": false,
+      "sourceIds": [
+        "dec17-sf-dec15-official-recording-captions",
+        "dec17-sf-dec15-official-agenda"
+      ],
+      "rationale": "The actual roll call establishes an affirmative bundled legislative vote only, not a separately attributed explicit request. Any independently verified co-sponsorship/request record remains separate; no claim of empty words or no request elsewhere.",
+      "review": {
+        "checkedOn": "2026-12-18",
+        "reviewer": "Copilot-assisted official document, named sponsorship, roll-call and current-roster review; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "danny-sauter-dec8-liang-resolution-cosponsorship",
+      "supportsJusticeOrAccountability": true,
+      "sourceIds": [
+        "dec17-sf-dec8-official-introduced-list",
+        "dec17-sf-liang-resolution-261368-text"
+      ],
+      "rationale": "This is an explicitly named sponsor of the full actual document calling for accountability and fair evidence-based investigation. It is not a bonus inferred from mere voting, a speech title, party membership or an action tag.",
+      "review": {
+        "checkedOn": "2026-12-18",
+        "reviewer": "Copilot-assisted official document, named sponsorship, roll-call and current-roster review; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "danny-sauter-dec15-liang-resolution-adoption-vote",
+      "supportsJusticeOrAccountability": false,
+      "sourceIds": [
+        "dec17-sf-dec15-official-recording-captions",
+        "dec17-sf-dec15-official-agenda"
+      ],
+      "rationale": "The actual roll call establishes an affirmative bundled legislative vote only, not a separately attributed explicit request. Any independently verified co-sponsorship/request record remains separate; no claim of empty words or no request elsewhere.",
+      "review": {
+        "checkedOn": "2026-12-18",
+        "reviewer": "Copilot-assisted official document, named sponsorship, roll-call and current-roster review; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "alan-wong-dec15-liang-resolution-adoption-vote",
+      "supportsJusticeOrAccountability": false,
+      "sourceIds": [
+        "dec17-sf-dec15-official-recording-captions",
+        "dec17-sf-dec15-official-agenda"
+      ],
+      "rationale": "The actual roll call establishes an affirmative bundled legislative vote only, not a separately attributed explicit request. Any independently verified co-sponsorship/request record remains separate; no claim of empty words or no request elsewhere.",
+      "review": {
+        "checkedOn": "2026-12-18",
+        "reviewer": "Copilot-assisted official document, named sponsorship, roll-call and current-roster review; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "bilal-mahmood-dec8-liang-resolution-cosponsorship",
+      "supportsJusticeOrAccountability": true,
+      "sourceIds": [
+        "dec17-sf-dec8-official-introduced-list",
+        "dec17-sf-liang-resolution-261368-text"
+      ],
+      "rationale": "This is an explicitly named sponsor of the full actual document calling for accountability and fair evidence-based investigation. It is not a bonus inferred from mere voting, a speech title, party membership or an action tag.",
+      "review": {
+        "checkedOn": "2026-12-18",
+        "reviewer": "Copilot-assisted official document, named sponsorship, roll-call and current-roster review; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "bilal-mahmood-dec15-liang-resolution-adoption-vote",
+      "supportsJusticeOrAccountability": false,
+      "sourceIds": [
+        "dec17-sf-dec15-official-recording-captions",
+        "dec17-sf-dec15-official-agenda"
+      ],
+      "rationale": "The actual roll call establishes an affirmative bundled legislative vote only, not a separately attributed explicit request. Any independently verified co-sponsorship/request record remains separate; no claim of empty words or no request elsewhere.",
+      "review": {
+        "checkedOn": "2026-12-18",
+        "reviewer": "Copilot-assisted official document, named sponsorship, roll-call and current-roster review; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "matt-dorsey-dec8-liang-resolution-cosponsorship",
+      "supportsJusticeOrAccountability": true,
+      "sourceIds": [
+        "dec17-sf-dec8-official-introduced-list",
+        "dec17-sf-liang-resolution-261368-text"
+      ],
+      "rationale": "This is an explicitly named sponsor of the full actual document calling for accountability and fair evidence-based investigation. It is not a bonus inferred from mere voting, a speech title, party membership or an action tag.",
+      "review": {
+        "checkedOn": "2026-12-18",
+        "reviewer": "Copilot-assisted official document, named sponsorship, roll-call and current-roster review; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "matt-dorsey-dec15-liang-resolution-adoption-vote",
+      "supportsJusticeOrAccountability": false,
+      "sourceIds": [
+        "dec17-sf-dec15-official-recording-captions",
+        "dec17-sf-dec15-official-agenda"
+      ],
+      "rationale": "The actual roll call establishes an affirmative bundled legislative vote only, not a separately attributed explicit request. Any independently verified co-sponsorship/request record remains separate; no claim of empty words or no request elsewhere.",
+      "review": {
+        "checkedOn": "2026-12-18",
+        "reviewer": "Copilot-assisted official document, named sponsorship, roll-call and current-roster review; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "myrna-melgar-dec15-liang-resolution-adoption-vote",
+      "supportsJusticeOrAccountability": false,
+      "sourceIds": [
+        "dec17-sf-dec15-official-recording-captions",
+        "dec17-sf-dec15-official-agenda"
+      ],
+      "rationale": "The actual roll call establishes an affirmative bundled legislative vote only, not a separately attributed explicit request. Any independently verified co-sponsorship/request record remains separate; no claim of empty words or no request elsewhere.",
+      "review": {
+        "checkedOn": "2026-12-18",
+        "reviewer": "Copilot-assisted official document, named sponsorship, roll-call and current-roster review; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "rafael-mandelman-dec8-liang-resolution-cosponsorship",
+      "supportsJusticeOrAccountability": true,
+      "sourceIds": [
+        "dec17-sf-dec8-official-introduced-list",
+        "dec17-sf-liang-resolution-261368-text"
+      ],
+      "rationale": "This is an explicitly named sponsor of the full actual document calling for accountability and fair evidence-based investigation. It is not a bonus inferred from mere voting, a speech title, party membership or an action tag.",
+      "review": {
+        "checkedOn": "2026-12-18",
+        "reviewer": "Copilot-assisted official document, named sponsorship, roll-call and current-roster review; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "rafael-mandelman-dec15-liang-resolution-adoption-vote",
+      "supportsJusticeOrAccountability": false,
+      "sourceIds": [
+        "dec17-sf-dec15-official-recording-captions",
+        "dec17-sf-dec15-official-agenda"
+      ],
+      "rationale": "The actual roll call establishes an affirmative bundled legislative vote only, not a separately attributed explicit request. Any independently verified co-sponsorship/request record remains separate; no claim of empty words or no request elsewhere.",
+      "review": {
+        "checkedOn": "2026-12-18",
+        "reviewer": "Copilot-assisted official document, named sponsorship, roll-call and current-roster review; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "jackie-fielder-dec8-liang-resolution-cosponsorship",
+      "supportsJusticeOrAccountability": true,
+      "sourceIds": [
+        "dec17-sf-dec8-official-introduced-list",
+        "dec17-sf-liang-resolution-261368-text"
+      ],
+      "rationale": "This is an explicitly named sponsor of the full actual document calling for accountability and fair evidence-based investigation. It is not a bonus inferred from mere voting, a speech title, party membership or an action tag.",
+      "review": {
+        "checkedOn": "2026-12-18",
+        "reviewer": "Copilot-assisted official document, named sponsorship, roll-call and current-roster review; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "jackie-fielder-dec15-liang-resolution-adoption-vote",
+      "supportsJusticeOrAccountability": false,
+      "sourceIds": [
+        "dec17-sf-dec15-official-recording-captions",
+        "dec17-sf-dec15-official-agenda"
+      ],
+      "rationale": "The actual roll call establishes an affirmative bundled legislative vote only, not a separately attributed explicit request. Any independently verified co-sponsorship/request record remains separate; no claim of empty words or no request elsewhere.",
+      "review": {
+        "checkedOn": "2026-12-18",
+        "reviewer": "Copilot-assisted official document, named sponsorship, roll-call and current-roster review; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "shamann-walton-dec8-liang-resolution-cosponsorship",
+      "supportsJusticeOrAccountability": true,
+      "sourceIds": [
+        "dec17-sf-dec8-official-introduced-list",
+        "dec17-sf-liang-resolution-261368-text"
+      ],
+      "rationale": "This is an explicitly named sponsor of the full actual document calling for accountability and fair evidence-based investigation. It is not a bonus inferred from mere voting, a speech title, party membership or an action tag.",
+      "review": {
+        "checkedOn": "2026-12-18",
+        "reviewer": "Copilot-assisted official document, named sponsorship, roll-call and current-roster review; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "shamann-walton-dec15-liang-resolution-adoption-vote",
+      "supportsJusticeOrAccountability": false,
+      "sourceIds": [
+        "dec17-sf-dec15-official-recording-captions",
+        "dec17-sf-dec15-official-agenda"
+      ],
+      "rationale": "The actual roll call establishes an affirmative bundled legislative vote only, not a separately attributed explicit request. Any independently verified co-sponsorship/request record remains separate; no claim of empty words or no request elsewhere.",
+      "review": {
+        "checkedOn": "2026-12-18",
+        "reviewer": "Copilot-assisted official document, named sponsorship, roll-call and current-roster review; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "chyanne-chen-dec15-liang-resolution-adoption-vote",
+      "supportsJusticeOrAccountability": false,
+      "sourceIds": [
+        "dec17-sf-dec15-official-recording-captions",
+        "dec17-sf-dec15-official-agenda"
+      ],
+      "rationale": "The actual roll call establishes an affirmative bundled legislative vote only, not a separately attributed explicit request. Any independently verified co-sponsorship/request record remains separate; no claim of empty words or no request elsewhere.",
+      "review": {
+        "checkedOn": "2026-12-18",
+        "reviewer": "Copilot-assisted official document, named sponsorship, roll-call and current-roster review; maintainer review pending",
         "humanReviewed": false
       }
     }
