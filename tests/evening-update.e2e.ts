@@ -311,7 +311,7 @@ for (const width of [390, 1280]) {
       "3 days before Liang’s death",
     );
     await card.locator("a.politician-card").click();
-    await expect(entries).toHaveCount(12);
+    await expect(entries).toHaveCount(13);
     const oral = entries.filter({
       has: page.getByRole("heading", {
         name: "Led the House tribute and delivered remarks",
@@ -394,7 +394,7 @@ for (const width of [390, 1280]) {
       "3 days before Liang’s death",
     );
     await card.locator("a.politician-card").click();
-    await expect(dialog.locator(".timeline-entry")).toHaveCount(12);
+    await expect(dialog.locator(".timeline-entry")).toHaveCount(13);
     const caption = dialog.locator(".timeline-entry").filter({
       has: page.getByRole("heading", {
         name: "Renewed a call for a federal response and prevention funding",

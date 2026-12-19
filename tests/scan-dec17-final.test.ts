@@ -194,7 +194,7 @@ describe("final bounded December 17 refresh", () => {
     expect(fresh).toHaveLength(198);
     expect(paired).toHaveLength(198);
     expect(new Set(fresh.map((review) => review.personId))).toEqual(
-      new Set(dataset.people.map((person) => person.id)),
+      new Set(batch.responsePersonIds),
     );
     for (const review of [...fresh, ...paired]) {
       expect(review.outcome).not.toBe("no-response-found");

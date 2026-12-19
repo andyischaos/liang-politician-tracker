@@ -8033,5 +8033,257 @@
       "reviewer": "Copilot-assisted named public-source review; maintainer review pending",
       "humanReviewed": false
     }
+  },
+  {
+    "id": "grace-meng-dec18-liang-funeral",
+    "personId": "grace-meng",
+    "date": "2026-12-18",
+    "dateNote": "Personally named in completed reporting of the December 18 Brooklyn public funeral. No individual arrival, interview, speaking or departure clock is assigned. Later publication metadata is recorded separately.",
+    "kind": "action",
+    "publicStatement": false,
+    "actions": [
+      "other"
+    ],
+    "dateBasis": "new-york",
+    "sharedEvidenceId": "brooklyn-dec18-liang-funeral",
+    "title": "Attended the public funeral",
+    "summary": "Gothamist expressly names Representative Grace Meng among the mourners at the completed Brooklyn funeral. This establishes personal presence, not a podium speech, separate written tribute or private burial attendance.",
+    "evidence": "reported",
+    "sourceIds": [
+      "dec18-gothamist-completed-funeral",
+      "dec18-aljazeera-completed-funeral"
+    ],
+    "originalUrl": "https://gothamist.com/news/nyc-mourns-funeral-services-begin-for-chinese-chef-beaten-on-brooklyn-subway-platform",
+    "timeZone": "America/New_York",
+    "review": {
+      "checkedOn": "2026-12-19",
+      "reviewer": "Copilot-assisted named caption, interview and political-role review; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "eric-gonzalez-dec18-liang-funeral",
+    "personId": "eric-gonzalez",
+    "date": "2026-12-18",
+    "dateNote": "Personally named in completed reporting of the December 18 Brooklyn public funeral. No individual arrival, interview, speaking or departure clock is assigned. Later publication metadata is recorded separately. The matching authored recap was published December 19 at 04:31:47.551 UTC (December 18, 11:31:47.551 PM New York); that is not an attendance or speaking clock.",
+    "kind": "action",
+    "publicStatement": true,
+    "actions": [
+      "other",
+      "statement"
+    ],
+    "dateBasis": "new-york",
+    "sharedEvidenceId": "brooklyn-dec18-liang-funeral",
+    "title": "Attended and shared personal condolences",
+    "summary": "Gothamist names Brooklyn District Attorney Eric Gonzalez himself among mourners. His later native social recap says they gathered earlier that day to pay their respects and expresses personal condolences. These sources document one appearance with its written recap; they do not establish that he gave podium remarks.",
+    "evidence": "reported",
+    "sourceIds": [
+      "dec18-gothamist-completed-funeral",
+      "dec18-aljazeera-completed-funeral",
+      "dec18-gonzalez-native-funeral-recap"
+    ],
+    "originalUrl": "https://gothamist.com/news/nyc-mourns-funeral-services-begin-for-chinese-chef-beaten-on-brooklyn-subway-platform",
+    "timeZone": "America/New_York",
+    "review": {
+      "checkedOn": "2026-12-19",
+      "reviewer": "Copilot-assisted named caption, interview and political-role review; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "steve-chan-dec18-liang-funeral",
+    "personId": "stephen-t-chan",
+    "date": "2026-12-18",
+    "dateNote": "Personally named in completed reporting of the December 18 Brooklyn public funeral. No individual arrival, interview, speaking or departure clock is assigned. Later publication metadata is recorded separately.",
+    "kind": "action",
+    "publicStatement": true,
+    "actions": [
+      "other",
+      "statement"
+    ],
+    "dateBasis": "new-york",
+    "sharedEvidenceId": "brooklyn-dec18-liang-funeral",
+    "title": "Attended and gave an on-the-record interview",
+    "summary": "Attended the public funeral and gave attributed interviews condemning the killing, advocating stronger legal accountability through S9938A and more visible transit policing. His discussion of prospective penalties is advocacy, not an actual sentencing result. The already recorded December 16 amendment remains a separate earlier action; no new filing or podium speech is inferred.",
+    "evidence": "reported",
+    "sourceIds": [
+      "dec18-gothamist-completed-funeral",
+      "dec18-aljazeera-completed-funeral",
+      "dec18-voa-completed-funeral-and-chao-tribute"
+    ],
+    "originalUrl": "https://gothamist.com/news/nyc-mourns-funeral-services-begin-for-chinese-chef-beaten-on-brooklyn-subway-platform",
+    "timeZone": "America/New_York",
+    "review": {
+      "checkedOn": "2026-12-19",
+      "reviewer": "Copilot-assisted named caption, interview and political-role review; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "curtis-sliwa-dec18-liang-funeral",
+    "personId": "curtis-sliwa",
+    "date": "2026-12-18",
+    "dateNote": "Personally named in completed reporting of the December 18 Brooklyn public funeral. No individual arrival, interview, speaking or departure clock is assigned. Later publication metadata is recorded separately.",
+    "kind": "action",
+    "publicStatement": true,
+    "actions": [
+      "other",
+      "statement"
+    ],
+    "dateBasis": "new-york",
+    "sharedEvidenceId": "brooklyn-dec18-liang-funeral",
+    "title": "Attended and spoke to a reporter about subway safety",
+    "summary": "Al Jazeera personally quotes former mayoral candidate Curtis Sliwa at the funeral. He said he came to pay his respects and advocated a more visible subway security presence. The interview does not establish a podium speech, a new completed patrol program or attendance at private burial stages.",
+    "evidence": "reported",
+    "sourceIds": [
+      "dec18-aljazeera-completed-funeral"
+    ],
+    "originalUrl": "https://www.aljazeera.com/news/2026/12/18/we-are-one-hundreds-gather-in-nyc-to-mourn-chinese-immigrant-jacky-liang",
+    "timeZone": "America/New_York",
+    "review": {
+      "checkedOn": "2026-12-19",
+      "reviewer": "Copilot-assisted named caption, interview and political-role review; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "rachel-storch-dec18-liang-funeral",
+    "personId": "rachel-storch",
+    "date": "2026-12-18",
+    "dateNote": "Personally named in completed reporting of the December 18 Brooklyn public funeral. No individual arrival, interview, speaking or departure clock is assigned. Later publication metadata is recorded separately.",
+    "kind": "action",
+    "publicStatement": true,
+    "actions": [
+      "other",
+      "statement"
+    ],
+    "dateBasis": "new-york",
+    "sharedEvidenceId": "brooklyn-dec18-liang-funeral",
+    "title": "Attended and gave a solidarity interview",
+    "summary": "Al Jazeera names and quotes Rachel Storch of New York Solidarity Network as attending to support Asian New Yorkers. Her independently verified former Missouri elected role establishes political eligibility. The reported interview does not establish funeral-stage remarks or attendance at private services.",
+    "evidence": "reported",
+    "sourceIds": [
+      "dec18-aljazeera-completed-funeral"
+    ],
+    "originalUrl": "https://www.aljazeera.com/news/2026/12/18/we-are-one-hundreds-gather-in-nyc-to-mourn-chinese-immigrant-jacky-liang",
+    "timeZone": "America/New_York",
+    "review": {
+      "checkedOn": "2026-12-19",
+      "reviewer": "Copilot-assisted named caption, interview and political-role review; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "susan-zhuang-dec18-liang-funeral",
+    "personId": "susan-zhuang",
+    "date": "2026-12-18",
+    "dateNote": "The named caption explicitly dates the public Brooklyn funeral attendance or on-site interview to December 18. No personal arrival, speech or departure clock is inferred. Source publication/update clocks remain separate.",
+    "kind": "action",
+    "publicStatement": true,
+    "actions": [
+      "other",
+      "statement"
+    ],
+    "dateBasis": "new-york",
+    "sharedEvidenceId": "brooklyn-dec18-liang-funeral",
+    "title": "Attended the funeral and gave a public-safety interview",
+    "summary": "A named AP caption documents Susan Zhuang at the December 18 funeral. In a separately attributed post-funeral interview, she called for concrete public-safety plans, policing and community resources, and stronger supervision. These are her reported views, not a verified podium speech, a completed government program or a legal motive finding.",
+    "evidence": "reported",
+    "sourceIds": [
+      "dec18-zhuang-ap-named-funeral-caption",
+      "dec18-newsweek-zhuang-post-funeral-interview",
+      "dec18-aljazeera-completed-funeral"
+    ],
+    "originalUrl": "https://www.alamy.com/new-york-city-council-member-susan-zhuang-embraces-gov-kathy-hochul-as-she-arrives-for-the-funeral-of-chinese-chef-liang-jiecai-in-the-brooklyn-borough-of-new-york-friday-dec-18-2026-friday-dec-18-2026-ap-photoadam-gray-image764829377.html",
+    "timeZone": "America/New_York",
+    "review": {
+      "checkedOn": "2026-12-19",
+      "reviewer": "Copilot-assisted named caption, interview and political-role review; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "lester-chang-dec18-liang-funeral",
+    "personId": "lester-chang",
+    "date": "2026-12-18",
+    "dateNote": "The named caption explicitly dates the public Brooklyn funeral attendance or on-site interview to December 18. No personal arrival, speech or departure clock is inferred. Source publication/update clocks remain separate.",
+    "kind": "action",
+    "publicStatement": true,
+    "actions": [
+      "other",
+      "statement"
+    ],
+    "dateBasis": "new-york",
+    "sharedEvidenceId": "brooklyn-dec18-liang-funeral",
+    "title": "Spoke to media outside the funeral home",
+    "summary": "A named ZUMA caption expressly places Lester Chang speaking to media outside the funeral home during the services. Phoenix separately reports his transit-safety interview and his statement that he had written to federal, state and city leaders. The letters' dates and delivery are not independently verified, and no separate new letter event is manufactured.",
+    "evidence": "reported",
+    "sourceIds": [
+      "dec18-lester-chang-zuma-named-funeral-interview-caption",
+      "dec18-phoenix-completed-funeral",
+      "dec18-aljazeera-completed-funeral"
+    ],
+    "originalUrl": "https://www.alamy.com/brooklyn-new-york-usa-18th-dec-2026-republican-new-york-state-assemblyman-lester-chang-representing-the-49th-assembly-district-in-brooklyn-speaks-to-the-media-outside-wan-shou-funeral-home-during-funeral-services-for-jie-cai-jacky-liang-credit-image-mark-j-sullivanzuma-press-wire-editorial-usage-only!-not-for-commercial-usage!-image764850506.html",
+    "timeZone": "America/New_York",
+    "review": {
+      "checkedOn": "2026-12-19",
+      "reviewer": "Copilot-assisted named caption, interview and political-role review; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "john-liu-dec18-liang-funeral",
+    "personId": "john-liu",
+    "date": "2026-12-18",
+    "dateNote": "The named caption explicitly dates the public Brooklyn funeral attendance or on-site interview to December 18. No personal arrival, speech or departure clock is inferred. Source publication/update clocks remain separate.",
+    "kind": "action",
+    "publicStatement": false,
+    "actions": [
+      "other"
+    ],
+    "dateBasis": "new-york",
+    "sharedEvidenceId": "brooklyn-dec18-liang-funeral",
+    "title": "Attended the public funeral",
+    "summary": "A named Lev Radin caption expressly identifies State Senator John Liu attending Liang's funeral on December 18. It does not establish that he spoke or personally led the crowd's chants.",
+    "evidence": "reported",
+    "sourceIds": [
+      "dec18-john-liu-named-funeral-caption",
+      "dec18-aljazeera-completed-funeral"
+    ],
+    "originalUrl": "https://www.alamy.com/state-senator-john-liu-attends-funeral-for-jie-cai-jacky-liang-at-wan-shou-funeral-service-in-new-york-ny-on-december-18-2026-jie-cai-jacky-liang-chinese-chef-was-brutally-beaten-during-his-ride-home-on-subway-by-3-teenagers-and-later-died-in-the-hospital-funeral-was-attended-by-his-family-members-including-his-11-years-old-son-elected-officials-and-hundreds-of-people-who-chanted-slogans-demanded-justice-for-liang-and-change-the-law-to-make-sure-that-teenagers-will-be-held-accountable-image764860734.html",
+    "timeZone": "America/New_York",
+    "review": {
+      "checkedOn": "2026-12-19",
+      "reviewer": "Copilot-assisted named caption, interview and political-role review; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "mark-levine-dec18-liang-funeral",
+    "personId": "mark-levine",
+    "date": "2026-12-18",
+    "dateNote": "The named caption explicitly dates the public Brooklyn funeral attendance or on-site interview to December 18. No personal arrival, speech or departure clock is inferred. Source publication/update clocks remain separate.",
+    "kind": "action",
+    "publicStatement": false,
+    "actions": [
+      "other"
+    ],
+    "dateBasis": "new-york",
+    "sharedEvidenceId": "brooklyn-dec18-liang-funeral",
+    "title": "Reported funeral attendance, with a caption spelling caveat",
+    "summary": "A Sipa caption names the city comptroller among funeral attendees but spells his surname Levin. The official current NYC comptroller biography identifies Mark Levine, corroborating the uniquely specified office. This is reported attendance with the spelling caveat preserved, not face identification, a podium speech or a claim about the unrelated commentator.",
+    "evidence": "reported",
+    "sourceIds": [
+      "dec18-levine-sipa-funeral-caption-spelling-caveat",
+      "dec18-levine-current-office-name-check",
+      "dec18-aljazeera-completed-funeral"
+    ],
+    "originalUrl": "https://www.alamy.com/congresswoman-grace-meng-city-comptroller-mark-levin-city-council-speaker-julie-menin-and-brooklyn-district-attorney-eric-gonzales-attend-funeral-for-jie-cai-jacky-liang-at-wan-shou-funeral-service-in-new-york-ny-on-december-18-2026-jie-cai-jacky-liang-chinese-chef-was-brutally-beaten-during-his-ride-home-on-subway-by-3-teenagers-and-later-died-in-the-hospital-funeral-was-attended-by-his-family-members-including-his-11-years-old-son-elected-officials-and-hundreds-of-people-who-chanted-slogans-demanded-justice-for-liang-and-change-the-law-to-make-sure-that-teenagers-will-be-held-acc-image764874870.html",
+    "timeZone": "America/New_York",
+    "review": {
+      "checkedOn": "2026-12-19",
+      "reviewer": "Copilot-assisted named caption, interview and political-role review; maintainer review pending",
+      "humanReviewed": false
+    }
   }
 ]

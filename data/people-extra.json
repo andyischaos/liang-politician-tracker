@@ -3970,5 +3970,63 @@
     ],
     "inclusion": "Former elected county prosecutor and current appointed federal prosecutor with specifically documented public responses.",
     "website": "https://www.justice.gov/usao-dc/staff-profile/meet-us-attorney"
+  },
+  {
+    "id": "curtis-sliwa",
+    "name": "Curtis Sliwa",
+    "aliases": [
+      "Curtis A. Sliwa"
+    ],
+    "identity": {
+      "category": "unverified",
+      "heritage": "Ancestry not verified in this source review.",
+      "sourceIds": [],
+      "note": "No ancestry category or display marker is inferred from a name, photograph, organization or funeral attendance."
+    },
+    "offices": [
+      {
+        "title": "New York City mayoral candidate · 2025",
+        "region": "NY",
+        "level": "local",
+        "status": "past-candidate",
+        "asOf": "2026-12-19",
+        "sourceIds": [
+          "dec18-sliwa-official-2025-mayoral-return",
+          "dec18-aljazeera-completed-funeral"
+        ],
+        "note": "Official 2025 election return records his mayoral candidacy; the completed December 18, 2026 report calls him a former candidate. He is not described as an elected mayor.",
+        "campaignYear": 2025
+      }
+    ],
+    "inclusion": "Former mayoral candidate personally identified and interviewed at Liang's completed public funeral; not included merely as a broadcaster or civic volunteer."
+  },
+  {
+    "id": "rachel-storch",
+    "name": "Rachel Storch",
+    "aliases": [
+      "Rachel J Storch",
+      "Rachel J. Storch"
+    ],
+    "identity": {
+      "category": "unverified",
+      "heritage": "Ancestry not verified in this source review.",
+      "sourceIds": [],
+      "note": "No ancestry category or display marker is inferred from a name, photograph, organization or funeral attendance."
+    },
+    "offices": [
+      {
+        "title": "Missouri State Representative · District 64",
+        "region": "MO",
+        "level": "state",
+        "status": "former",
+        "asOf": "2026-12-19",
+        "sourceIds": [
+          "dec18-storch-former-missouri-official-archive",
+          "dec18-storch-nysn-former-office-identity-link"
+        ],
+        "note": "The official 2010 District 064 archive expressly identifies her as a former member. A current public institutional biography explicitly links the same former legislator to her NYSN role. No current Missouri seat, exact term-boundary day or current elected NYC office is invented."
+      }
+    ],
+    "inclusion": "Verified former elected legislator personally identified and quoted attending Liang's funeral in her current civic role; former elected status is independently established rather than inferred from that civic role."
   }
 ]

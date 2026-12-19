@@ -17,8 +17,8 @@ describe("December 18 public funeral evidence", () => {
     )!;
     expect(records).toHaveLength(5);
     expect(records.filter((event) => event.publicStatement)).toHaveLength(4);
-    expect(new Set(records.map((event) => event.personId))).toEqual(
-      new Set(occurrence.personIds),
+    expect(occurrence.personIds).toEqual(
+      expect.arrayContaining(records.map((event) => event.personId)),
     );
     for (const event of records) {
       expect(event.sharedEvidenceId).toBe(occurrence.id);
@@ -39,6 +39,94 @@ describe("December 18 public funeral evidence", () => {
     expect(governor.actions).not.toContain("family-assistance");
     expect(governor.actions).not.toContain("policy");
     expect(governor.summary).toContain("pledged");
+  });
+
+  describe("named funeral expansion and former-office eligibility", () => {
+    const expansion = researchBatch(
+      "public-rescan-2026-12-18-funeral-expansion-v2-v3",
+    );
+
+    it("adds former/candidate political roles without treating interviews or a written recap as podium speeches", () => {
+      const former = dataset.people.find(
+        (person) => person.id === "rachel-storch",
+      )!;
+      const candidate = dataset.people.find(
+        (person) => person.id === "curtis-sliwa",
+      )!;
+      expect(former.offices[0]).toMatchObject({
+        title: "Missouri State Representative · District 64",
+        status: "former",
+        region: "MO",
+      });
+      expect(candidate.offices[0]).toMatchObject({
+        status: "past-candidate",
+        campaignYear: 2025,
+        region: "NY",
+      });
+      for (const person of [former, candidate]) {
+        expect(person.showAsianTag).toBeUndefined();
+        expect(person.identity.category).toBe("unverified");
+        expect(
+          dataset.indexEvidence!.contentReviews.some(
+            (review) => review.eventId === `${person.id}-dec18-liang-funeral`,
+          ),
+        ).toBe(false);
+      }
+      const gonzalez = dataset.events.find(
+        (event) => event.id === "eric-gonzalez-dec18-liang-funeral",
+      )!;
+      expect(gonzalez.publicStatement).toBe(true);
+      expect(gonzalez.occurredAt).toBeUndefined();
+      expect(gonzalez.dateNote).toContain("04:31:47.551 UTC");
+      expect(gonzalez.summary).toContain("written recap");
+      expect(gonzalez.summary).toContain("do not establish");
+      expect(
+        dataset.events.filter((event) => event.id === gonzalez.id),
+      ).toHaveLength(1);
+      expect(
+        dataset.events.find(
+          (event) => event.id === "steve-chan-dec18-liang-funeral",
+        )!.sourceIds,
+      ).toContain("dec18-voa-completed-funeral-and-chao-tribute");
+      expect(
+        dataset.events.find(
+          (event) => event.id === "chan-dec16-s9938a-formal-amendment",
+        )!.date,
+      ).toBe("2026-12-16");
+    });
+
+    it("retains one fourteen-person occurrence and reported spelling caveats without inferring speech from attendance", () => {
+      const all = dataset.events.filter(
+        (event) => event.sharedEvidenceId === "brooklyn-dec18-liang-funeral",
+      );
+      expect(all).toHaveLength(14);
+      expect(expansion.eventIds).toHaveLength(9);
+      expect(new Set(all.map((event) => event.personId)).size).toBe(14);
+      const levine = all.find((event) => event.personId === "mark-levine")!;
+      expect(levine.summary).toContain("spells his surname Levin");
+      expect(levine.summary).toContain("official current NYC comptroller");
+      for (const id of ["mark-levine", "john-liu", "grace-meng"]) {
+        const attendance = all.find((event) => event.personId === id)!;
+        expect(attendance.publicStatement).toBe(false);
+        expect(attendance.actions).not.toContain("rally");
+        expect(attendance.sourceIds).toContain(
+          "dec18-aljazeera-completed-funeral",
+        );
+        expect(attendance.occurredAt).toBeUndefined();
+      }
+      expect(
+        dataset.events.filter(
+          (event) => event.id === "letitia-james-dec18-liang-funeral",
+        ),
+      ).toHaveLength(1);
+      expect(
+        dataset.sources.filter(
+          (source) =>
+            source.url ===
+            "https://nymag.com/intelligencer/article/funeral-for-jacky-liang-doubles-as-call-to-action.html",
+        ),
+      ).toHaveLength(1);
+    });
   });
 
   it("credits attributed request language without moving earlier dates or filling unknown speech content", () => {

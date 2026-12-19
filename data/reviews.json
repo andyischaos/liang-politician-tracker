@@ -27700,5 +27700,334 @@
     "notes": "The packet's original collection cutoff is retained in batch provenance. This selected-source confirmation has its actual later request clock; source publication and request times are not physical speaking times. Earlier records and comparison-review clocks remain unchanged.",
     "reviewer": "Copilot-assisted named public-source review; maintainer review pending",
     "humanReviewed": false
+  },
+  {
+    "id": "dec18-funeral-expansion-grace-meng",
+    "personId": "grace-meng",
+    "checkedOn": "2026-12-19",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-18",
+    "scope": "Selected positive-source review of this individually named funeral participant, caption, interview or written recap, with political-role verification for two new profiles. This is not a full attendee census, complete original interview or public-platform history.",
+    "queries": [],
+    "checkedUrls": [
+      "https://gothamist.com/news/nyc-mourns-funeral-services-begin-for-chinese-chef-beaten-on-brooklyn-subway-platform",
+      "https://www.aljazeera.com/news/2026/12/18/we-are-one-hundreds-gather-in-nyc-to-mourn-chinese-immigrant-jacky-liang"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec18-gothamist-completed-funeral",
+      "dec18-aljazeera-completed-funeral"
+    ],
+    "checkedAt": "2026-12-19T06:27:20.002280+00:00",
+    "discovery": "Read the expressly named public reports and contributor caption text, not faces or stock photographs. Checked official election/archive roles and the institutional identity link for past candidate Sliwa and former legislator Storch. Matched Gonzalez's native written recap to the same personal appearance; no podium speech or new letter delivery is inferred.",
+    "visits": [
+      {
+        "url": "https://gothamist.com/news/nyc-mourns-funeral-services-begin-for-chinese-chef-beaten-on-brooklyn-subway-platform",
+        "access": "Ordinary anonymous HTTPS returned 200 at 2026-12-19T06:27:20.002280+00:00. Separate successful public web reads are distinguished from transport failures."
+      }
+    ],
+    "accessGaps": [
+      "No full attendee roll, complete platform history, private funeral-stage or burial attendance is claimed.",
+      "Partial reporter interviews and uninspected complete speeches retain unknown request content. Wire captions are reported identification, not face recognition; the comptroller caption's Levin/Levine spelling caveat is preserved.",
+      "The institutional Storch identity-link and Newsweek interview text were readable through the public web tool, while later anonymous transports returned 403 and 429 respectively."
+    ],
+    "reviewer": "Copilot-assisted named caption, interview and political-role review; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec18-funeral-expansion-eric-gonzalez",
+    "personId": "eric-gonzalez",
+    "checkedOn": "2026-12-19",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-18",
+    "scope": "Selected positive-source review of this individually named funeral participant, caption, interview or written recap, with political-role verification for two new profiles. This is not a full attendee census, complete original interview or public-platform history.",
+    "queries": [],
+    "checkedUrls": [
+      "https://gothamist.com/news/nyc-mourns-funeral-services-begin-for-chinese-chef-beaten-on-brooklyn-subway-platform",
+      "https://www.aljazeera.com/news/2026/12/18/we-are-one-hundreds-gather-in-nyc-to-mourn-chinese-immigrant-jacky-liang",
+      "https://bsky.app/profile/brooklynda.org/post/3n4yoh6fiss2t"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec18-gothamist-completed-funeral",
+      "dec18-aljazeera-completed-funeral",
+      "dec18-gonzalez-native-funeral-recap"
+    ],
+    "checkedAt": "2026-12-19T06:27:20.349934+00:00",
+    "discovery": "Read the expressly named public reports and contributor caption text, not faces or stock photographs. Checked official election/archive roles and the institutional identity link for past candidate Sliwa and former legislator Storch. Matched Gonzalez's native written recap to the same personal appearance; no podium speech or new letter delivery is inferred.",
+    "visits": [
+      {
+        "url": "https://gothamist.com/news/nyc-mourns-funeral-services-begin-for-chinese-chef-beaten-on-brooklyn-subway-platform",
+        "access": "Ordinary anonymous HTTPS returned 200 at 2026-12-19T06:27:20.002280+00:00. Separate successful public web reads are distinguished from transport failures."
+      },
+      {
+        "url": "https://bsky.app/profile/brooklynda.org/post/3n4yoh6fiss2t",
+        "access": "Ordinary anonymous HTTPS returned 200 at 2026-12-19T06:27:20.349934+00:00. Separate successful public web reads are distinguished from transport failures."
+      }
+    ],
+    "accessGaps": [
+      "No full attendee roll, complete platform history, private funeral-stage or burial attendance is claimed.",
+      "Partial reporter interviews and uninspected complete speeches retain unknown request content. Wire captions are reported identification, not face recognition; the comptroller caption's Levin/Levine spelling caveat is preserved.",
+      "The institutional Storch identity-link and Newsweek interview text were readable through the public web tool, while later anonymous transports returned 403 and 429 respectively."
+    ],
+    "reviewer": "Copilot-assisted named caption, interview and political-role review; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec18-funeral-expansion-stephen-t-chan",
+    "personId": "stephen-t-chan",
+    "checkedOn": "2026-12-19",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-18",
+    "scope": "Selected positive-source review of this individually named funeral participant, caption, interview or written recap, with political-role verification for two new profiles. This is not a full attendee census, complete original interview or public-platform history.",
+    "queries": [],
+    "checkedUrls": [
+      "https://gothamist.com/news/nyc-mourns-funeral-services-begin-for-chinese-chef-beaten-on-brooklyn-subway-platform",
+      "https://www.aljazeera.com/news/2026/12/18/we-are-one-hundreds-gather-in-nyc-to-mourn-chinese-immigrant-jacky-liang",
+      "https://www.voachinese.com/a/mourners-honor-liang-jacky-jie-cai-chinese-immigrant-chef-killed-in-a-new-york-city-subway-attack-20261218/8237597.html"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec18-gothamist-completed-funeral",
+      "dec18-aljazeera-completed-funeral",
+      "dec18-voa-completed-funeral-and-chao-tribute"
+    ],
+    "checkedAt": "2026-12-19T06:27:23.272423+00:00",
+    "discovery": "Read the expressly named public reports and contributor caption text, not faces or stock photographs. Checked official election/archive roles and the institutional identity link for past candidate Sliwa and former legislator Storch. Matched Gonzalez's native written recap to the same personal appearance; no podium speech or new letter delivery is inferred.",
+    "visits": [
+      {
+        "url": "https://gothamist.com/news/nyc-mourns-funeral-services-begin-for-chinese-chef-beaten-on-brooklyn-subway-platform",
+        "access": "Ordinary anonymous HTTPS returned 200 at 2026-12-19T06:27:20.002280+00:00. Separate successful public web reads are distinguished from transport failures."
+      },
+      {
+        "url": "https://www.voachinese.com/a/mourners-honor-liang-jacky-jie-cai-chinese-immigrant-chef-killed-in-a-new-york-city-subway-attack-20261218/8237597.html",
+        "access": "Ordinary anonymous HTTPS returned 200 at 2026-12-19T06:27:23.272423+00:00. Separate successful public web reads are distinguished from transport failures."
+      }
+    ],
+    "accessGaps": [
+      "No full attendee roll, complete platform history, private funeral-stage or burial attendance is claimed.",
+      "Partial reporter interviews and uninspected complete speeches retain unknown request content. Wire captions are reported identification, not face recognition; the comptroller caption's Levin/Levine spelling caveat is preserved.",
+      "The institutional Storch identity-link and Newsweek interview text were readable through the public web tool, while later anonymous transports returned 403 and 429 respectively."
+    ],
+    "reviewer": "Copilot-assisted named caption, interview and political-role review; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec18-funeral-expansion-curtis-sliwa",
+    "personId": "curtis-sliwa",
+    "checkedOn": "2026-12-19",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-18",
+    "scope": "Selected positive-source review of this individually named funeral participant, caption, interview or written recap, with political-role verification for two new profiles. This is not a full attendee census, complete original interview or public-platform history.",
+    "queries": [],
+    "checkedUrls": [
+      "https://www.aljazeera.com/news/2026/12/18/we-are-one-hundreds-gather-in-nyc-to-mourn-chinese-immigrant-jacky-liang",
+      "https://www.vote.nyc/sites/default/files/pdf/election_results/2025/20251104General%20Election/00300100000Kings%20Mayor%20Citywide%20Recap.pdf"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec18-aljazeera-completed-funeral",
+      "dec18-sliwa-official-2025-mayoral-return"
+    ],
+    "checkedAt": "2026-12-19T06:27:20.402822+00:00",
+    "discovery": "Read the expressly named public reports and contributor caption text, not faces or stock photographs. Checked official election/archive roles and the institutional identity link for past candidate Sliwa and former legislator Storch. Matched Gonzalez's native written recap to the same personal appearance; no podium speech or new letter delivery is inferred.",
+    "visits": [
+      {
+        "url": "https://www.vote.nyc/sites/default/files/pdf/election_results/2025/20251104General%20Election/00300100000Kings%20Mayor%20Citywide%20Recap.pdf",
+        "access": "Ordinary anonymous HTTPS returned 200 at 2026-12-19T06:27:20.402822+00:00. Separate successful public web reads are distinguished from transport failures."
+      }
+    ],
+    "accessGaps": [
+      "No full attendee roll, complete platform history, private funeral-stage or burial attendance is claimed.",
+      "Partial reporter interviews and uninspected complete speeches retain unknown request content. Wire captions are reported identification, not face recognition; the comptroller caption's Levin/Levine spelling caveat is preserved.",
+      "The institutional Storch identity-link and Newsweek interview text were readable through the public web tool, while later anonymous transports returned 403 and 429 respectively."
+    ],
+    "reviewer": "Copilot-assisted named caption, interview and political-role review; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec18-funeral-expansion-rachel-storch",
+    "personId": "rachel-storch",
+    "checkedOn": "2026-12-19",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-18",
+    "scope": "Selected positive-source review of this individually named funeral participant, caption, interview or written recap, with political-role verification for two new profiles. This is not a full attendee census, complete original interview or public-platform history.",
+    "queries": [],
+    "checkedUrls": [
+      "https://www.aljazeera.com/news/2026/12/18/we-are-one-hundreds-gather-in-nyc-to-mourn-chinese-immigrant-jacky-liang",
+      "https://archive.house.mo.gov/memberdetails.aspx?district=064&year=2010&code=R",
+      "https://www.ramaz.org/ramaz-news/~board/ms-news/post/students-explore-the-voting-and-prayer-on-election-day-with-politician-and-nysn-ceo-rachel-storch"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec18-aljazeera-completed-funeral",
+      "dec18-storch-former-missouri-official-archive",
+      "dec18-storch-nysn-former-office-identity-link"
+    ],
+    "checkedAt": "2026-12-19T06:27:20.630941+00:00",
+    "discovery": "Read the expressly named public reports and contributor caption text, not faces or stock photographs. Checked official election/archive roles and the institutional identity link for past candidate Sliwa and former legislator Storch. Matched Gonzalez's native written recap to the same personal appearance; no podium speech or new letter delivery is inferred.",
+    "visits": [
+      {
+        "url": "https://archive.house.mo.gov/memberdetails.aspx?district=064&year=2010&code=R",
+        "access": "Ordinary anonymous HTTPS returned 200 at 2026-12-19T06:27:20.630941+00:00. Separate successful public web reads are distinguished from transport failures."
+      },
+      {
+        "url": "https://www.ramaz.org/ramaz-news/~board/ms-news/post/students-explore-the-voting-and-prayer-on-election-day-with-politician-and-nysn-ceo-rachel-storch",
+        "access": "Ordinary anonymous HTTPS returned 403 at 2026-12-19T06:27:19.967065+00:00. Separate successful public web reads are distinguished from transport failures."
+      }
+    ],
+    "accessGaps": [
+      "No full attendee roll, complete platform history, private funeral-stage or burial attendance is claimed.",
+      "Partial reporter interviews and uninspected complete speeches retain unknown request content. Wire captions are reported identification, not face recognition; the comptroller caption's Levin/Levine spelling caveat is preserved.",
+      "The institutional Storch identity-link and Newsweek interview text were readable through the public web tool, while later anonymous transports returned 403 and 429 respectively."
+    ],
+    "reviewer": "Copilot-assisted named caption, interview and political-role review; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec18-funeral-expansion-susan-zhuang",
+    "personId": "susan-zhuang",
+    "checkedOn": "2026-12-19",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-18",
+    "scope": "Selected positive-source review of this individually named funeral participant, caption, interview or written recap, with political-role verification for two new profiles. This is not a full attendee census, complete original interview or public-platform history.",
+    "queries": [],
+    "checkedUrls": [
+      "https://www.alamy.com/new-york-city-council-member-susan-zhuang-embraces-gov-kathy-hochul-as-she-arrives-for-the-funeral-of-chinese-chef-liang-jiecai-in-the-brooklyn-borough-of-new-york-friday-dec-18-2026-friday-dec-18-2026-ap-photoadam-gray-image764829377.html",
+      "https://www.yahoo.com/news/us/articles/jacky-liang-fundraiser-approaches-13-082500290.html",
+      "https://www.aljazeera.com/news/2026/12/18/we-are-one-hundreds-gather-in-nyc-to-mourn-chinese-immigrant-jacky-liang"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec18-zhuang-ap-named-funeral-caption",
+      "dec18-newsweek-zhuang-post-funeral-interview",
+      "dec18-aljazeera-completed-funeral"
+    ],
+    "checkedAt": "2026-12-19T06:27:22.386182+00:00",
+    "discovery": "Read the expressly named public reports and contributor caption text, not faces or stock photographs. Checked official election/archive roles and the institutional identity link for past candidate Sliwa and former legislator Storch. Matched Gonzalez's native written recap to the same personal appearance; no podium speech or new letter delivery is inferred.",
+    "visits": [
+      {
+        "url": "https://www.alamy.com/new-york-city-council-member-susan-zhuang-embraces-gov-kathy-hochul-as-she-arrives-for-the-funeral-of-chinese-chef-liang-jiecai-in-the-brooklyn-borough-of-new-york-friday-dec-18-2026-friday-dec-18-2026-ap-photoadam-gray-image764829377.html",
+        "access": "Ordinary anonymous HTTPS returned 200 at 2026-12-19T06:27:21.639714+00:00. Separate successful public web reads are distinguished from transport failures."
+      },
+      {
+        "url": "https://www.yahoo.com/news/us/articles/jacky-liang-fundraiser-approaches-13-082500290.html",
+        "access": "Ordinary anonymous HTTPS returned 429 at 2026-12-19T06:27:22.386182+00:00. Separate successful public web reads are distinguished from transport failures."
+      }
+    ],
+    "accessGaps": [
+      "No full attendee roll, complete platform history, private funeral-stage or burial attendance is claimed.",
+      "Partial reporter interviews and uninspected complete speeches retain unknown request content. Wire captions are reported identification, not face recognition; the comptroller caption's Levin/Levine spelling caveat is preserved.",
+      "The institutional Storch identity-link and Newsweek interview text were readable through the public web tool, while later anonymous transports returned 403 and 429 respectively."
+    ],
+    "reviewer": "Copilot-assisted named caption, interview and political-role review; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec18-funeral-expansion-lester-chang",
+    "personId": "lester-chang",
+    "checkedOn": "2026-12-19",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-18",
+    "scope": "Selected positive-source review of this individually named funeral participant, caption, interview or written recap, with political-role verification for two new profiles. This is not a full attendee census, complete original interview or public-platform history.",
+    "queries": [],
+    "checkedUrls": [
+      "https://www.alamy.com/brooklyn-new-york-usa-18th-dec-2026-republican-new-york-state-assemblyman-lester-chang-representing-the-49th-assembly-district-in-brooklyn-speaks-to-the-media-outside-wan-shou-funeral-home-during-funeral-services-for-jie-cai-jacky-liang-credit-image-mark-j-sullivanzuma-press-wire-editorial-usage-only!-not-for-commercial-usage!-image764850506.html",
+      "https://news.qq.com/rain/a/20261219A07VEN00",
+      "https://www.aljazeera.com/news/2026/12/18/we-are-one-hundreds-gather-in-nyc-to-mourn-chinese-immigrant-jacky-liang"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec18-lester-chang-zuma-named-funeral-interview-caption",
+      "dec18-phoenix-completed-funeral",
+      "dec18-aljazeera-completed-funeral"
+    ],
+    "checkedAt": "2026-12-19T06:27:21.847820+00:00",
+    "discovery": "Read the expressly named public reports and contributor caption text, not faces or stock photographs. Checked official election/archive roles and the institutional identity link for past candidate Sliwa and former legislator Storch. Matched Gonzalez's native written recap to the same personal appearance; no podium speech or new letter delivery is inferred.",
+    "visits": [
+      {
+        "url": "https://www.alamy.com/brooklyn-new-york-usa-18th-dec-2026-republican-new-york-state-assemblyman-lester-chang-representing-the-49th-assembly-district-in-brooklyn-speaks-to-the-media-outside-wan-shou-funeral-home-during-funeral-services-for-jie-cai-jacky-liang-credit-image-mark-j-sullivanzuma-press-wire-editorial-usage-only!-not-for-commercial-usage!-image764850506.html",
+        "access": "Ordinary anonymous HTTPS returned 200 at 2026-12-19T06:27:21.847820+00:00. Separate successful public web reads are distinguished from transport failures."
+      }
+    ],
+    "accessGaps": [
+      "No full attendee roll, complete platform history, private funeral-stage or burial attendance is claimed.",
+      "Partial reporter interviews and uninspected complete speeches retain unknown request content. Wire captions are reported identification, not face recognition; the comptroller caption's Levin/Levine spelling caveat is preserved.",
+      "The institutional Storch identity-link and Newsweek interview text were readable through the public web tool, while later anonymous transports returned 403 and 429 respectively."
+    ],
+    "reviewer": "Copilot-assisted named caption, interview and political-role review; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec18-funeral-expansion-john-liu",
+    "personId": "john-liu",
+    "checkedOn": "2026-12-19",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-18",
+    "scope": "Selected positive-source review of this individually named funeral participant, caption, interview or written recap, with political-role verification for two new profiles. This is not a full attendee census, complete original interview or public-platform history.",
+    "queries": [],
+    "checkedUrls": [
+      "https://www.alamy.com/state-senator-john-liu-attends-funeral-for-jie-cai-jacky-liang-at-wan-shou-funeral-service-in-new-york-ny-on-december-18-2026-jie-cai-jacky-liang-chinese-chef-was-brutally-beaten-during-his-ride-home-on-subway-by-3-teenagers-and-later-died-in-the-hospital-funeral-was-attended-by-his-family-members-including-his-11-years-old-son-elected-officials-and-hundreds-of-people-who-chanted-slogans-demanded-justice-for-liang-and-change-the-law-to-make-sure-that-teenagers-will-be-held-accountable-image764860734.html",
+      "https://www.aljazeera.com/news/2026/12/18/we-are-one-hundreds-gather-in-nyc-to-mourn-chinese-immigrant-jacky-liang"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec18-john-liu-named-funeral-caption",
+      "dec18-aljazeera-completed-funeral"
+    ],
+    "checkedAt": "2026-12-19T06:27:22.166503+00:00",
+    "discovery": "Read the expressly named public reports and contributor caption text, not faces or stock photographs. Checked official election/archive roles and the institutional identity link for past candidate Sliwa and former legislator Storch. Matched Gonzalez's native written recap to the same personal appearance; no podium speech or new letter delivery is inferred.",
+    "visits": [
+      {
+        "url": "https://www.alamy.com/state-senator-john-liu-attends-funeral-for-jie-cai-jacky-liang-at-wan-shou-funeral-service-in-new-york-ny-on-december-18-2026-jie-cai-jacky-liang-chinese-chef-was-brutally-beaten-during-his-ride-home-on-subway-by-3-teenagers-and-later-died-in-the-hospital-funeral-was-attended-by-his-family-members-including-his-11-years-old-son-elected-officials-and-hundreds-of-people-who-chanted-slogans-demanded-justice-for-liang-and-change-the-law-to-make-sure-that-teenagers-will-be-held-accountable-image764860734.html",
+        "access": "Ordinary anonymous HTTPS returned 200 at 2026-12-19T06:27:22.166503+00:00. Separate successful public web reads are distinguished from transport failures."
+      }
+    ],
+    "accessGaps": [
+      "No full attendee roll, complete platform history, private funeral-stage or burial attendance is claimed.",
+      "Partial reporter interviews and uninspected complete speeches retain unknown request content. Wire captions are reported identification, not face recognition; the comptroller caption's Levin/Levine spelling caveat is preserved.",
+      "The institutional Storch identity-link and Newsweek interview text were readable through the public web tool, while later anonymous transports returned 403 and 429 respectively."
+    ],
+    "reviewer": "Copilot-assisted named caption, interview and political-role review; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec18-funeral-expansion-mark-levine",
+    "personId": "mark-levine",
+    "checkedOn": "2026-12-19",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-18",
+    "scope": "Selected positive-source review of this individually named funeral participant, caption, interview or written recap, with political-role verification for two new profiles. This is not a full attendee census, complete original interview or public-platform history.",
+    "queries": [],
+    "checkedUrls": [
+      "https://www.alamy.com/congresswoman-grace-meng-city-comptroller-mark-levin-city-council-speaker-julie-menin-and-brooklyn-district-attorney-eric-gonzales-attend-funeral-for-jie-cai-jacky-liang-at-wan-shou-funeral-service-in-new-york-ny-on-december-18-2026-jie-cai-jacky-liang-chinese-chef-was-brutally-beaten-during-his-ride-home-on-subway-by-3-teenagers-and-later-died-in-the-hospital-funeral-was-attended-by-his-family-members-including-his-11-years-old-son-elected-officials-and-hundreds-of-people-who-chanted-slogans-demanded-justice-for-liang-and-change-the-law-to-make-sure-that-teenagers-will-be-held-acc-image764874870.html",
+      "https://comptroller.nyc.gov/about/about-mark-levine/",
+      "https://www.aljazeera.com/news/2026/12/18/we-are-one-hundreds-gather-in-nyc-to-mourn-chinese-immigrant-jacky-liang"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec18-levine-sipa-funeral-caption-spelling-caveat",
+      "dec18-levine-current-office-name-check",
+      "dec18-aljazeera-completed-funeral"
+    ],
+    "checkedAt": "2026-12-19T06:27:23.273448+00:00",
+    "discovery": "Read the expressly named public reports and contributor caption text, not faces or stock photographs. Checked official election/archive roles and the institutional identity link for past candidate Sliwa and former legislator Storch. Matched Gonzalez's native written recap to the same personal appearance; no podium speech or new letter delivery is inferred.",
+    "visits": [
+      {
+        "url": "https://www.alamy.com/congresswoman-grace-meng-city-comptroller-mark-levin-city-council-speaker-julie-menin-and-brooklyn-district-attorney-eric-gonzales-attend-funeral-for-jie-cai-jacky-liang-at-wan-shou-funeral-service-in-new-york-ny-on-december-18-2026-jie-cai-jacky-liang-chinese-chef-was-brutally-beaten-during-his-ride-home-on-subway-by-3-teenagers-and-later-died-in-the-hospital-funeral-was-attended-by-his-family-members-including-his-11-years-old-son-elected-officials-and-hundreds-of-people-who-chanted-slogans-demanded-justice-for-liang-and-change-the-law-to-make-sure-that-teenagers-will-be-held-acc-image764874870.html",
+        "access": "Ordinary anonymous HTTPS returned 200 at 2026-12-19T06:27:23.273448+00:00. Separate successful public web reads are distinguished from transport failures."
+      },
+      {
+        "url": "https://comptroller.nyc.gov/about/about-mark-levine/",
+        "access": "Ordinary anonymous HTTPS returned 200 at 2026-12-19T06:27:23.216333+00:00. Separate successful public web reads are distinguished from transport failures."
+      }
+    ],
+    "accessGaps": [
+      "No full attendee roll, complete platform history, private funeral-stage or burial attendance is claimed.",
+      "Partial reporter interviews and uninspected complete speeches retain unknown request content. Wire captions are reported identification, not face recognition; the comptroller caption's Levin/Levine spelling caveat is preserved.",
+      "The institutional Storch identity-link and Newsweek interview text were readable through the public web tool, while later anonymous transports returned 403 and 429 respectively."
+    ],
+    "reviewer": "Copilot-assisted named caption, interview and political-role review; maintainer review pending",
+    "humanReviewed": false
   }
 ]

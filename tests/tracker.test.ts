@@ -112,13 +112,13 @@ describe("sourced starter data", () => {
   });
   it("derives totals from data rather than treating missing records as silence", () => {
     const totals = summarize(dataset);
-    expect(dataset.people).toHaveLength(198);
+    expect(dataset.people).toHaveLength(200);
     expect(totals).toMatchObject({
-      people: 185,
-      documented: 163,
+      people: 187,
+      documented: 165,
       unresearched: 0,
       researchIncomplete: 22,
-      events: 337,
+      events: 346,
     });
     expect(
       totals.documented + totals.unresearched + totals.researchIncomplete,
@@ -376,7 +376,7 @@ describe("individual display flags and public membership", () => {
 describe("map and GitHub fallback", () => {
   it("counts distinct politicians with sourced statements, not posts, actions or all profiles", () => {
     const counts = statementCounts(dataset, emptyFilters);
-    expect(counts.NY).toBe(61);
+    expect(counts.NY).toBe(62);
     expect(counts.NJ).toBe(3);
     expect(counts.US).toBe(2);
     expect(counts.CA).toBe(18);

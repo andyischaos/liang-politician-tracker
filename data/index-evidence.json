@@ -2,9 +2,9 @@
   "checkedOn": "2026-12-19",
   "rules": {
     "id": "liang-index-v2",
-    "cutoff": "2026-12-19T06:03:56.811420+00:00"
+    "cutoff": "2026-12-19T06:27:23.273448+00:00"
   },
-  "note": "The December 18 funeral checkpoint adds five individually attributed public memorial records, with attendance and remarks distinguished. These selected positive-source checks do not complete the ongoing retained-roster rescan or an attendee census. Earlier response dates and comparison-review scopes remain as recorded. Promises are not completed aid, and source publication or request clocks are not speaking times.",
+  "note": "The December 18 funeral record now includes fourteen individually supported participants, including a past mayoral candidate and a former state legislator. Public speeches, reporter interviews, written recaps and attendance are distinguished; no private-stage attendance or completed policy follows from presence. These selected positive checks are not a complete attendee roll or retained-roster refresh. Earlier source and comparison-review dates remain explicit.",
   "cohort": [
     {
       "personId": "katie-wilson",
@@ -16349,6 +16349,58 @@
       "review": {
         "checkedOn": "2026-12-19",
         "reviewer": "Copilot-assisted named public-source review; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "grace-meng-dec18-liang-funeral",
+      "supportsJusticeOrAccountability": false,
+      "sourceIds": [
+        "dec18-gothamist-completed-funeral"
+      ],
+      "rationale": "This specific event establishes attendance only. No speech or request is inferred from presence.",
+      "review": {
+        "checkedOn": "2026-12-19",
+        "reviewer": "Copilot-assisted named caption, interview and political-role review; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "eric-gonzalez-dec18-liang-funeral",
+      "supportsJusticeOrAccountability": false,
+      "sourceIds": [
+        "dec18-gonzalez-native-funeral-recap"
+      ],
+      "rationale": "The complete native authored recap conveys grief and condolences. It does not contain an explicit justice, accountability or investigation request, and the independent attendance report does not establish additional oral remarks.",
+      "review": {
+        "checkedOn": "2026-12-19",
+        "reviewer": "Copilot-assisted named caption, interview and political-role review; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "john-liu-dec18-liang-funeral",
+      "supportsJusticeOrAccountability": false,
+      "sourceIds": [
+        "dec18-john-liu-named-funeral-caption"
+      ],
+      "rationale": "This specific record establishes named attendance only. Crowd chants, organizational associations and others' remarks are not attributed to this person.",
+      "review": {
+        "checkedOn": "2026-12-19",
+        "reviewer": "Copilot-assisted named caption, interview and political-role review; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "mark-levine-dec18-liang-funeral",
+      "supportsJusticeOrAccountability": false,
+      "sourceIds": [
+        "dec18-levine-sipa-funeral-caption-spelling-caveat"
+      ],
+      "rationale": "This specific record establishes named attendance only. Crowd chants, organizational associations and others' remarks are not attributed to this person.",
+      "review": {
+        "checkedOn": "2026-12-19",
+        "reviewer": "Copilot-assisted named caption, interview and political-role review; maintainer review pending",
         "humanReviewed": false
       }
     }

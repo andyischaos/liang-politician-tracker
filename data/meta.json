@@ -4090,6 +4090,68 @@
         "julie-menin"
       ],
       "note": "Five existing politicians receive one individually supported entry each at a single December 18 public funeral memorial: four speakers and Menin's attendance only. The original source packet cutoff is 2026-12-19T05:57:45.063593+00:00; the separately forwarded Intelligencer quotation and actual later transport confirmations establish this increment's 2026-12-19T06:03:56.811420+00:00 source checkpoint, not a common last-feed or speaking clock. James's direct reported justice quotation enriches the same funeral entry; the mayor's Phoenix justice attribution is a paraphrase. Research read the governor's full syndicated text, while the integrator's later transport remained inaccessible. Future family support and safety measures are not recorded as performed aid, new deployments or appropriations. Tong's full speech content remains unknown. These five selected positive checks do not complete the ongoing retained-roster rescan or a funeral attendee census. Every earlier timeline, planned attendance, office/status, source/review clock, marker, shared SF/House anchor, correction, all eight hold archives, Parker's clock, Sheffield's documented-by bound and Ted's real single admission remain preserved. Former officials remain eligible; Clinton's existing statement is not reimported. No new Milwaukee source review is claimed; stored comparison coverage stays unchanged."
+    },
+    {
+      "id": "public-rescan-2026-12-18-funeral-expansion-v2-v3",
+      "stage": "partial-checkpoint",
+      "researchedOn": "2026-12-19",
+      "cutoff": "2026-12-19T06:27:23.273448+00:00",
+      "packetSha256": "2cc649e681d27c4b80bd163f2e4c8d84ee08a562218b9839c8794cbbc4daea4d",
+      "projectionSha256": "05b4fcb57febb202bf1d5db70f192c91bb9539497ec96e1df21828be6d6f3134",
+      "profileIds": [
+        "curtis-sliwa",
+        "rachel-storch"
+      ],
+      "eventIds": [
+        "grace-meng-dec18-liang-funeral",
+        "eric-gonzalez-dec18-liang-funeral",
+        "steve-chan-dec18-liang-funeral",
+        "curtis-sliwa-dec18-liang-funeral",
+        "rachel-storch-dec18-liang-funeral",
+        "susan-zhuang-dec18-liang-funeral",
+        "lester-chang-dec18-liang-funeral",
+        "john-liu-dec18-liang-funeral",
+        "mark-levine-dec18-liang-funeral"
+      ],
+      "upgradedEventIds": [],
+      "sourceIds": [
+        "dec18-gothamist-completed-funeral",
+        "dec18-intelligencer-funeral-james-justice",
+        "dec18-sliwa-official-2025-mayoral-return",
+        "dec18-storch-former-missouri-official-archive",
+        "dec18-storch-nysn-former-office-identity-link",
+        "dec18-gonzalez-native-funeral-recap",
+        "dec18-zhuang-ap-named-funeral-caption",
+        "dec18-lester-chang-zuma-named-funeral-interview-caption",
+        "dec18-john-liu-named-funeral-caption",
+        "dec18-levine-sipa-funeral-caption-spelling-caveat",
+        "dec18-levine-current-office-name-check",
+        "dec18-newsweek-zhuang-post-funeral-interview",
+        "dec18-voa-completed-funeral-and-chao-tribute"
+      ],
+      "reviewIds": [
+        "dec18-funeral-expansion-grace-meng",
+        "dec18-funeral-expansion-eric-gonzalez",
+        "dec18-funeral-expansion-stephen-t-chan",
+        "dec18-funeral-expansion-curtis-sliwa",
+        "dec18-funeral-expansion-rachel-storch",
+        "dec18-funeral-expansion-susan-zhuang",
+        "dec18-funeral-expansion-lester-chang",
+        "dec18-funeral-expansion-john-liu",
+        "dec18-funeral-expansion-mark-levine"
+      ],
+      "responsePersonIds": [
+        "grace-meng",
+        "eric-gonzalez",
+        "stephen-t-chan",
+        "curtis-sliwa",
+        "rachel-storch",
+        "susan-zhuang",
+        "lester-chang",
+        "john-liu",
+        "mark-levine"
+      ],
+      "note": "The next two source packets add nine personal funeral records and two independently role-verified profiles after the published first five. They expand the SAME shared public funeral occurrence to fourteen, not fourteen speeches or independent events. Sliwa is a past 2025 mayoral candidate, not an elected mayor; Storch is a former Missouri legislator, not a current NYC officeholder. Named reporters' interviews are distinct from podium remarks, Gonzalez's later written recap is merged into his one appearance without assigning its clock to the funeral, and Liu/Meng/Levine attendance alone supplies no speech or request. Explicit wire captions identify people textually; no stock photograph was copied or face-identified, and the Levin/Levine near-spelling is retained with the unique municipal office and official biography. Chan's VOA interview enriches the same funeral appearance, not another amendment or dated letter action. James's already published Intelligencer justice quotation and canonical source are deduplicated without rewriting her earlier entry or review. Original packet cutoffs remain in the pinned artifacts; this increment records the actual later selected-source request cutoff, not a full-roster freshness claim. No new Milwaukee source coverage is claimed. All earlier records, roles, markers, review clocks, corrections, hold archives, shared anchors, Parker/Sheffield precision and Ted's real single admission remain preserved."
     }
   ],
   "sharedStatements": [
@@ -4720,9 +4782,18 @@
         "kathy-hochul",
         "letitia-james",
         "william-tong",
-        "julie-menin"
+        "julie-menin",
+        "grace-meng",
+        "eric-gonzalez",
+        "stephen-t-chan",
+        "curtis-sliwa",
+        "rachel-storch",
+        "susan-zhuang",
+        "lester-chang",
+        "john-liu",
+        "mark-levine"
       ],
-      "note": "One public December 18 Brooklyn funeral memorial, with four individually named speakers and Menin's separately sourced attendance. Al Jazeera is the common occurrence anchor, not proof of Menin's presence; VINnews supplies her personal attribution. No private service or burial attendance is inferred."
+      "note": "One public December 18 Brooklyn funeral memorial with fourteen individually supported participants. Four original public speakers are distinguished from reporter interviews, a later authored recap and attendance-only records. Per-person sources establish participation; the common Al Jazeera anchor is event context, not a complete attendee roll. Contributor caption identification is textual, not facial; the comptroller spelling caveat remains explicit. No private service, burial attendance, letter-delivery date or completed policy measure is inferred."
     }
   ],
   "researchHoldResolutions": [
