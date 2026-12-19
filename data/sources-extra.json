@@ -4327,5 +4327,65 @@
     "accessedOn": "2026-12-18",
     "publishedOn": "2026-12-12",
     "note": "The full inspected report expressly identifies and quotes Sheffield's own three-paragraph statement, separately from Detroit and Dearborn police statements. Originally published December 12 at 8:52 PM ET and updated December 13 at 4:31 PM ET. This establishes a response after the December 11 attack and documented by December 13, not its exact response day or time. Police patrols are not credited to the mayor."
+  },
+  {
+    "id": "dec18-aljazeera-completed-funeral",
+    "title": "Completed funeral report with four named speakers",
+    "publisher": "Al Jazeera · Catherine Nouhan",
+    "url": "https://www.aljazeera.com/news/2026/12/18/we-are-one-hundreds-gather-in-nyc-to-mourn-chinese-immigrant-jacky-liang",
+    "type": "reporting",
+    "accessedOn": "2026-12-19",
+    "publishedOn": "2026-12-18",
+    "note": "The complete report explicitly names Mamdani, Hochul, James and Tong as addressing mourners on December 18. It supplies common public-funeral context for the shared occurrence, not Menin's personal attendance proof or private-service/burial attendance. Its publication field has no exposed timezone; no speaking clock is inferred."
+  },
+  {
+    "id": "dec18-vinnews-completed-funeral",
+    "title": "Completed Brooklyn funeral report naming Julie Menin",
+    "publisher": "VINnews · Joseph Feldman",
+    "url": "https://vinnews.com/2026/12/18/mamdani-hochul-and-top-officials-attend-high-profile-brooklyn-funeral-for-slain-chinese-chef/",
+    "type": "reporting",
+    "accessedOn": "2026-12-19",
+    "publishedOn": "2026-12-18",
+    "note": "The complete report specifically names Menin among the officials present and separately identifies the four speakers. It does not establish a speech by Menin or attendance at private stages. Both a complete public web read and a later anonymous HTTP 200 capture succeeded; an earlier research transport returned 403."
+  },
+  {
+    "id": "dec18-phoenix-completed-funeral",
+    "title": "Phoenix's completed funeral report and named official interviews",
+    "publisher": "Phoenix TV official account via Tencent News",
+    "url": "https://news.qq.com/rain/a/20261219A07VEN00",
+    "type": "reporting",
+    "accessedOn": "2026-12-19",
+    "publishedOn": "2026-12-19",
+    "note": "Phoenix TV's full Chinese report via Tencent paraphrases a case-linked call for justice by Mamdani; this is reported attribution, not a verbatim mayoral quote or primary-transcript verification. The page's December 19 Asia/Shanghai publication clock is not the December 18 New York funeral clock. The full public web read succeeded; the later separate transport returned 501."
+  },
+  {
+    "id": "dec18-abc7-completed-funeral",
+    "title": "Completed funeral report with attributed Mamdani and Hochul remarks",
+    "publisher": "WABC / ABC7 New York",
+    "url": "https://abc7ny.com/post/jacky-liang-funeral-brooklyn-family-city-leaders-gather-mourn-subway-attack-victim/20174423/",
+    "type": "reporting",
+    "accessedOn": "2026-12-19",
+    "publishedOn": "2026-12-18",
+    "note": "WABC's completed-event report directly attributes funeral remarks to Mamdani and Hochul. Crowd chants and relatives' remarks are not reassigned to politicians. Report publication times do not establish when an official spoke."
+  },
+  {
+    "id": "dec18-hochul-syndicated-full-funeral-transcript",
+    "title": "Full governor-authored funeral rush transcript, syndicated copy",
+    "publisher": "New York State Office of the Governor via EIN Presswire",
+    "url": "https://www.einnews.com/pr_news/963603254/video-audio-photos-rush-transcript-governor-hochul-attends-and-delivers-remarks-at-the-funeral-service-for-jacky-liang",
+    "type": "reporting",
+    "accessedOn": "2026-12-19",
+    "publishedOn": "2026-12-18",
+    "note": "Research read the complete governor-authored rush transcript on this syndicated page; the integrator's later web and anonymous transport requests returned 403. This is reported source evidence, not a claim that the government-hosted original or complete video was accessible. Family-support and safety pledges are not independently completed actions."
+  },
+  {
+    "id": "dec18-intelligencer-funeral-james-justice",
+    "title": "Funeral report directly quoting James's justice appeal",
+    "publisher": "New York Magazine / Intelligencer · Nia Prater",
+    "url": "https://nymag.com/intelligencer/article/funeral-for-jacky-liang-doubles-as-call-to-action.html",
+    "type": "reporting",
+    "accessedOn": "2026-12-19",
+    "publishedOn": "2026-12-18",
+    "note": "The complete article directly quotes Letitia James seeking justice for Jacky during the public remarks following the services. This enriches her same funeral entry, not a second appearance. Other officials' pledges are not completed aid, private stages are not inferred, and unrelated mourners' details are not reproduced."
   }
 ]

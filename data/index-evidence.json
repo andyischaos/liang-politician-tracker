@@ -1,10 +1,10 @@
 {
-  "checkedOn": "2026-12-18",
+  "checkedOn": "2026-12-19",
   "rules": {
     "id": "liang-index-v2",
-    "cutoff": "2026-12-18T03:11:01.621581+00:00"
+    "cutoff": "2026-12-19T06:03:56.811420+00:00"
   },
-  "note": "The December 17 refresh reconciles bounded checks for all 198 retained profiles: the original 172-person request scope and 26 narrower source-led additions. This is not a nationwide census, complete public-platform history or proof of silence. Ten new entries retain content gaps. Individual source, publication and request clocks remain distinct; the fixed collection cutoff is not the build or publication time. Two selected personal Milwaukee responses were confirmed in a separately timed local supplement after the sealed v7 handoff. Their actual request clocks are retained; Sheffield's exact response day remains unknown with a documented-by bound. These checks do not refresh anyone else's source scope or change the original collection cutoff.",
+  "note": "The December 18 funeral checkpoint adds five individually attributed public memorial records, with attendance and remarks distinguished. These selected positive-source checks do not complete the ongoing retained-roster rescan or an attendee census. Earlier response dates and comparison-review scopes remain as recorded. Promises are not completed aid, and source publication or request clocks are not speaking times.",
   "cohort": [
     {
       "personId": "katie-wilson",
@@ -16297,6 +16297,58 @@
       "review": {
         "checkedOn": "2026-12-17",
         "reviewer": "Copilot-assisted actual original text, native publication metadata, official current-role and specific quoted-source review; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "mamdani-dec18-liang-funeral",
+      "supportsJusticeOrAccountability": true,
+      "sourceIds": [
+        "dec18-phoenix-completed-funeral"
+      ],
+      "rationale": "Phoenix's complete report paraphrases a case-linked justice appeal by Mamdani. This is reported attribution, not a verbatim quotation, verification of the inaccessible primary transcript or a specific prosecution instruction.",
+      "review": {
+        "checkedOn": "2026-12-19",
+        "reviewer": "Copilot-assisted named public-source review; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "hochul-dec18-liang-funeral",
+      "supportsJusticeOrAccountability": false,
+      "sourceIds": [
+        "dec18-hochul-syndicated-full-funeral-transcript"
+      ],
+      "rationale": "The complete syndicated official remarks were read. They offer condolences, family support and public-safety commitments; no explicit Liang-specific justice, accountability or investigation request is established in that complete text. General implementation of laws and safety measures is not automatically a case-specific request.",
+      "review": {
+        "checkedOn": "2026-12-19",
+        "reviewer": "Copilot-assisted named public-source review; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "julie-menin-dec18-liang-funeral",
+      "supportsJusticeOrAccountability": false,
+      "sourceIds": [
+        "dec18-vinnews-completed-funeral"
+      ],
+      "rationale": "This event records named attendance only. No oral remarks, authored request or justice-language bonus is inferred from presence.",
+      "review": {
+        "checkedOn": "2026-12-19",
+        "reviewer": "Copilot-assisted named public-source review; maintainer review pending",
+        "humanReviewed": false
+      }
+    },
+    {
+      "eventId": "letitia-james-dec18-liang-funeral",
+      "supportsJusticeOrAccountability": true,
+      "sourceIds": [
+        "dec18-intelligencer-funeral-james-justice"
+      ],
+      "rationale": "Intelligencer directly quotes James saying that seeking justice for Jacky will keep his spirit alive. This supplies a case-linked justice appeal in her own attributed remarks, not an inference from attendance, crowd chants or a new legal action.",
+      "review": {
+        "checkedOn": "2026-12-19",
+        "reviewer": "Copilot-assisted named public-source review; maintainer review pending",
         "humanReviewed": false
       }
     }

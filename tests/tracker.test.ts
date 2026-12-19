@@ -118,7 +118,7 @@ describe("sourced starter data", () => {
       documented: 163,
       unresearched: 0,
       researchIncomplete: 22,
-      events: 332,
+      events: 337,
     });
     expect(
       totals.documented + totals.unresearched + totals.researchIncomplete,

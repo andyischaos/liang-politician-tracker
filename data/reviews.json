@@ -27496,5 +27496,209 @@
     "notes": " The dated review uses the UTC day of the logged request when a timestamp is available. That clock is not an invented separate manual-reading, full-media-inspection or complete-feed time. Grouped search descriptions are summaries, not exposed verbatim tool arguments.",
     "reviewer": "Copilot-assisted actual public-source review; maintainer review pending",
     "humanReviewed": false
+  },
+  {
+    "id": "dec18-funeral-checkpoint-1-zohran-kwame-mamdani",
+    "personId": "zohran-kwame-mamdani",
+    "checkedOn": "2026-12-19",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-18",
+    "scope": "Selected positive-source review of completed December 18 funeral reporting and individually attributed personal participation or remarks. This is not a complete attendee roll, full speech/video inspection or refreshed public-platform history.",
+    "queries": [],
+    "checkedUrls": [
+      "https://www.aljazeera.com/news/2026/12/18/we-are-one-hundreds-gather-in-nyc-to-mourn-chinese-immigrant-jacky-liang",
+      "https://news.qq.com/rain/a/20261219A07VEN00",
+      "https://abc7ny.com/post/jacky-liang-funeral-brooklyn-family-city-leaders-gather-mourn-subway-attack-victim/20174423/"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec18-aljazeera-completed-funeral",
+      "dec18-abc7-completed-funeral",
+      "dec18-phoenix-completed-funeral"
+    ],
+    "checkedAt": "2026-12-19T06:03:46.499311+00:00",
+    "discovery": "Read the specifically named completed-event reports and source attributions. An added Intelligencer quotation enriches James's same event. One common funeral occurrence is retained; plans, staff, wreaths, private stages and unnamed attendees do not establish personal participation.",
+    "visits": [
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/18/we-are-one-hundreds-gather-in-nyc-to-mourn-chinese-immigrant-jacky-liang",
+        "access": "Later ordinary anonymous HTTPS returned 200 at 2026-12-19T06:03:44.940817+00:00; separately successful full public web reads and research-only complete-transcript access are distinguished in the linked source notes."
+      },
+      {
+        "url": "https://news.qq.com/rain/a/20261219A07VEN00",
+        "access": "Later ordinary anonymous HTTPS returned 501 at 2026-12-19T06:03:44.263592+00:00; separately successful full public web reads and research-only complete-transcript access are distinguished in the linked source notes."
+      },
+      {
+        "url": "https://abc7ny.com/post/jacky-liang-funeral-brooklyn-family-city-leaders-gather-mourn-subway-attack-victim/20174423/",
+        "access": "Later ordinary anonymous HTTPS returned 200 at 2026-12-19T06:03:46.499311+00:00; separately successful full public web reads and research-only complete-transcript access are distinguished in the linked source notes."
+      }
+    ],
+    "accessGaps": [
+      "No full attendee census, complete public-platform history, private funeral-stage or burial attendance is claimed.",
+      "The mayoral primary transcript was inaccessible; Phoenix supplies a paraphrase, not a direct quotation. The governor's complete syndicated transcript was read in research; the integrator's later source transport returned 403."
+    ],
+    "notes": "The packet's original collection cutoff is retained in batch provenance. This selected-source confirmation has its actual later request clock; source publication and request times are not physical speaking times. Earlier records and comparison-review clocks remain unchanged.",
+    "reviewer": "Copilot-assisted named public-source review; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec18-funeral-checkpoint-1-kathy-hochul",
+    "personId": "kathy-hochul",
+    "checkedOn": "2026-12-19",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-18",
+    "scope": "Selected positive-source review of completed December 18 funeral reporting and individually attributed personal participation or remarks. This is not a complete attendee roll, full speech/video inspection or refreshed public-platform history.",
+    "queries": [],
+    "checkedUrls": [
+      "https://www.aljazeera.com/news/2026/12/18/we-are-one-hundreds-gather-in-nyc-to-mourn-chinese-immigrant-jacky-liang",
+      "https://abc7ny.com/post/jacky-liang-funeral-brooklyn-family-city-leaders-gather-mourn-subway-attack-victim/20174423/",
+      "https://www.einnews.com/pr_news/963603254/video-audio-photos-rush-transcript-governor-hochul-attends-and-delivers-remarks-at-the-funeral-service-for-jacky-liang"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec18-aljazeera-completed-funeral",
+      "dec18-abc7-completed-funeral",
+      "dec18-hochul-syndicated-full-funeral-transcript"
+    ],
+    "checkedAt": "2026-12-19T06:03:47.415754+00:00",
+    "discovery": "Read the specifically named completed-event reports and source attributions. An added Intelligencer quotation enriches James's same event. One common funeral occurrence is retained; plans, staff, wreaths, private stages and unnamed attendees do not establish personal participation.",
+    "visits": [
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/18/we-are-one-hundreds-gather-in-nyc-to-mourn-chinese-immigrant-jacky-liang",
+        "access": "Later ordinary anonymous HTTPS returned 200 at 2026-12-19T06:03:44.940817+00:00; separately successful full public web reads and research-only complete-transcript access are distinguished in the linked source notes."
+      },
+      {
+        "url": "https://abc7ny.com/post/jacky-liang-funeral-brooklyn-family-city-leaders-gather-mourn-subway-attack-victim/20174423/",
+        "access": "Later ordinary anonymous HTTPS returned 200 at 2026-12-19T06:03:46.499311+00:00; separately successful full public web reads and research-only complete-transcript access are distinguished in the linked source notes."
+      },
+      {
+        "url": "https://www.einnews.com/pr_news/963603254/video-audio-photos-rush-transcript-governor-hochul-attends-and-delivers-remarks-at-the-funeral-service-for-jacky-liang",
+        "access": "Later ordinary anonymous HTTPS returned 403 at 2026-12-19T06:03:47.415754+00:00; separately successful full public web reads and research-only complete-transcript access are distinguished in the linked source notes."
+      }
+    ],
+    "accessGaps": [
+      "No full attendee census, complete public-platform history, private funeral-stage or burial attendance is claimed.",
+      "The mayoral primary transcript was inaccessible; Phoenix supplies a paraphrase, not a direct quotation. The governor's complete syndicated transcript was read in research; the integrator's later source transport returned 403."
+    ],
+    "notes": "The packet's original collection cutoff is retained in batch provenance. This selected-source confirmation has its actual later request clock; source publication and request times are not physical speaking times. Earlier records and comparison-review clocks remain unchanged.",
+    "reviewer": "Copilot-assisted named public-source review; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec18-funeral-checkpoint-1-letitia-james",
+    "personId": "letitia-james",
+    "checkedOn": "2026-12-19",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-18",
+    "scope": "Selected positive-source review of completed December 18 funeral reporting and individually attributed personal participation or remarks. This is not a complete attendee roll, full speech/video inspection or refreshed public-platform history.",
+    "queries": [],
+    "checkedUrls": [
+      "https://www.aljazeera.com/news/2026/12/18/we-are-one-hundreds-gather-in-nyc-to-mourn-chinese-immigrant-jacky-liang",
+      "https://vinnews.com/2026/12/18/mamdani-hochul-and-top-officials-attend-high-profile-brooklyn-funeral-for-slain-chinese-chef/",
+      "https://nymag.com/intelligencer/article/funeral-for-jacky-liang-doubles-as-call-to-action.html"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec18-aljazeera-completed-funeral",
+      "dec18-vinnews-completed-funeral",
+      "dec18-intelligencer-funeral-james-justice"
+    ],
+    "checkedAt": "2026-12-19T06:03:56.811420+00:00",
+    "discovery": "Read the specifically named completed-event reports and source attributions. An added Intelligencer quotation enriches James's same event. One common funeral occurrence is retained; plans, staff, wreaths, private stages and unnamed attendees do not establish personal participation.",
+    "visits": [
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/18/we-are-one-hundreds-gather-in-nyc-to-mourn-chinese-immigrant-jacky-liang",
+        "access": "Later ordinary anonymous HTTPS returned 200 at 2026-12-19T06:03:44.940817+00:00; separately successful full public web reads and research-only complete-transcript access are distinguished in the linked source notes."
+      },
+      {
+        "url": "https://vinnews.com/2026/12/18/mamdani-hochul-and-top-officials-attend-high-profile-brooklyn-funeral-for-slain-chinese-chef/",
+        "access": "Later ordinary anonymous HTTPS returned 200 at 2026-12-19T06:03:45.718325+00:00; separately successful full public web reads and research-only complete-transcript access are distinguished in the linked source notes."
+      },
+      {
+        "url": "https://nymag.com/intelligencer/article/funeral-for-jacky-liang-doubles-as-call-to-action.html",
+        "access": "Later ordinary anonymous HTTPS returned 200 at 2026-12-19T06:03:56.811420+00:00; separately successful full public web reads and research-only complete-transcript access are distinguished in the linked source notes."
+      }
+    ],
+    "accessGaps": [
+      "No full attendee census, complete public-platform history, private funeral-stage or burial attendance is claimed.",
+      "The mayoral primary transcript was inaccessible; Phoenix supplies a paraphrase, not a direct quotation. The governor's complete syndicated transcript was read in research; the integrator's later source transport returned 403."
+    ],
+    "notes": "The packet's original collection cutoff is retained in batch provenance. This selected-source confirmation has its actual later request clock; source publication and request times are not physical speaking times. Earlier records and comparison-review clocks remain unchanged.",
+    "reviewer": "Copilot-assisted named public-source review; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec18-funeral-checkpoint-1-william-tong",
+    "personId": "william-tong",
+    "checkedOn": "2026-12-19",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-18",
+    "scope": "Selected positive-source review of completed December 18 funeral reporting and individually attributed personal participation or remarks. This is not a complete attendee roll, full speech/video inspection or refreshed public-platform history.",
+    "queries": [],
+    "checkedUrls": [
+      "https://www.aljazeera.com/news/2026/12/18/we-are-one-hundreds-gather-in-nyc-to-mourn-chinese-immigrant-jacky-liang",
+      "https://vinnews.com/2026/12/18/mamdani-hochul-and-top-officials-attend-high-profile-brooklyn-funeral-for-slain-chinese-chef/"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec18-aljazeera-completed-funeral",
+      "dec18-vinnews-completed-funeral"
+    ],
+    "checkedAt": "2026-12-19T06:03:45.718325+00:00",
+    "discovery": "Read the specifically named completed-event reports and source attributions. An added Intelligencer quotation enriches James's same event. One common funeral occurrence is retained; plans, staff, wreaths, private stages and unnamed attendees do not establish personal participation.",
+    "visits": [
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/18/we-are-one-hundreds-gather-in-nyc-to-mourn-chinese-immigrant-jacky-liang",
+        "access": "Later ordinary anonymous HTTPS returned 200 at 2026-12-19T06:03:44.940817+00:00; separately successful full public web reads and research-only complete-transcript access are distinguished in the linked source notes."
+      },
+      {
+        "url": "https://vinnews.com/2026/12/18/mamdani-hochul-and-top-officials-attend-high-profile-brooklyn-funeral-for-slain-chinese-chef/",
+        "access": "Later ordinary anonymous HTTPS returned 200 at 2026-12-19T06:03:45.718325+00:00; separately successful full public web reads and research-only complete-transcript access are distinguished in the linked source notes."
+      }
+    ],
+    "accessGaps": [
+      "No full attendee census, complete public-platform history, private funeral-stage or burial attendance is claimed.",
+      "The mayoral primary transcript was inaccessible; Phoenix supplies a paraphrase, not a direct quotation. The governor's complete syndicated transcript was read in research; the integrator's later source transport returned 403.",
+      "The complete personal speech was not inspected; additional request content remains unknown."
+    ],
+    "notes": "The packet's original collection cutoff is retained in batch provenance. This selected-source confirmation has its actual later request clock; source publication and request times are not physical speaking times. Earlier records and comparison-review clocks remain unchanged.",
+    "reviewer": "Copilot-assisted named public-source review; maintainer review pending",
+    "humanReviewed": false
+  },
+  {
+    "id": "dec18-funeral-checkpoint-1-julie-menin",
+    "personId": "julie-menin",
+    "checkedOn": "2026-12-19",
+    "searchedFrom": "2026-11-25",
+    "searchedThrough": "2026-12-18",
+    "scope": "Selected positive-source review of completed December 18 funeral reporting and individually attributed personal participation or remarks. This is not a complete attendee roll, full speech/video inspection or refreshed public-platform history.",
+    "queries": [],
+    "checkedUrls": [
+      "https://www.aljazeera.com/news/2026/12/18/we-are-one-hundreds-gather-in-nyc-to-mourn-chinese-immigrant-jacky-liang",
+      "https://vinnews.com/2026/12/18/mamdani-hochul-and-top-officials-attend-high-profile-brooklyn-funeral-for-slain-chinese-chef/"
+    ],
+    "outcome": "response-found",
+    "sourceIds": [
+      "dec18-vinnews-completed-funeral",
+      "dec18-aljazeera-completed-funeral"
+    ],
+    "checkedAt": "2026-12-19T06:03:45.718325+00:00",
+    "discovery": "Read the specifically named completed-event reports and source attributions. An added Intelligencer quotation enriches James's same event. One common funeral occurrence is retained; plans, staff, wreaths, private stages and unnamed attendees do not establish personal participation.",
+    "visits": [
+      {
+        "url": "https://www.aljazeera.com/news/2026/12/18/we-are-one-hundreds-gather-in-nyc-to-mourn-chinese-immigrant-jacky-liang",
+        "access": "Later ordinary anonymous HTTPS returned 200 at 2026-12-19T06:03:44.940817+00:00; separately successful full public web reads and research-only complete-transcript access are distinguished in the linked source notes."
+      },
+      {
+        "url": "https://vinnews.com/2026/12/18/mamdani-hochul-and-top-officials-attend-high-profile-brooklyn-funeral-for-slain-chinese-chef/",
+        "access": "Later ordinary anonymous HTTPS returned 200 at 2026-12-19T06:03:45.718325+00:00; separately successful full public web reads and research-only complete-transcript access are distinguished in the linked source notes."
+      }
+    ],
+    "accessGaps": [
+      "No full attendee census, complete public-platform history, private funeral-stage or burial attendance is claimed.",
+      "The mayoral primary transcript was inaccessible; Phoenix supplies a paraphrase, not a direct quotation. The governor's complete syndicated transcript was read in research; the integrator's later source transport returned 403."
+    ],
+    "notes": "The packet's original collection cutoff is retained in batch provenance. This selected-source confirmation has its actual later request clock; source publication and request times are not physical speaking times. Earlier records and comparison-review clocks remain unchanged.",
+    "reviewer": "Copilot-assisted named public-source review; maintainer review pending",
+    "humanReviewed": false
   }
 ]

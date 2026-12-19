@@ -1,4 +1,25 @@
+import { readFileSync } from "node:fs";
 import { expect, test } from "@playwright/test";
+import { indexEvidenceSchema } from "../src/lib/schema";
+
+const indexEvidence = indexEvidenceSchema.parse(
+  JSON.parse(
+    readFileSync(
+      new URL("../data/index-evidence.json", import.meta.url),
+      "utf8",
+    ),
+  ),
+);
+
+const currentCutoffLabel = new Intl.DateTimeFormat("en-US", {
+  timeZone: "America/New_York",
+  month: "short",
+  day: "numeric",
+  year: "numeric",
+  hour: "numeric",
+  minute: "2-digit",
+  timeZoneName: "short",
+}).format(new Date(indexEvidence.rules!.cutoff));
 
 for (const width of [390, 1280]) {
   test(`supplemental personal comparisons preserve an unknown response day at ${width}px`, async ({
@@ -18,7 +39,7 @@ for (const width of [390, 1280]) {
     await expect(details).toContainText(
       "Separate police patrol statements are not credited to her",
     );
-    await expect(details).toContainText("separately timed local supplement");
+    await expect(details).toContainText(indexEvidence.note!);
     await page.keyboard.press("Escape");
     await page.getByLabel("Search politicians or offices").fill("Parker");
     const card = page.locator(".politician-row");
@@ -29,7 +50,7 @@ for (const width of [390, 1280]) {
     await card.locator("a.politician-card").click();
     await expect(dialog.locator(".timeline-entry")).toHaveCount(0);
     await expect(details).toContainText("6:00 PM CST");
-    await expect(details).toContainText("Dec 17, 2026, 10:11 PM EST");
+    await expect(details).toContainText(currentCutoffLabel);
     expect(
       await page.evaluate(
         () => document.documentElement.scrollWidth <= innerWidth,

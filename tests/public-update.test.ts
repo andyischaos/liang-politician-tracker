@@ -230,7 +230,7 @@ describe("partial public update checkpoint", () => {
     expect(summarize(dataset)).toMatchObject({
       people: 185,
       documented: 163,
-      events: 332,
+      events: 337,
       researchIncomplete: 22,
     });
     expect(dataset.people).toHaveLength(198);
@@ -287,7 +287,7 @@ describe("completed finite public update review", () => {
     expect(summarize(dataset)).toMatchObject({
       people: 185,
       documented: 163,
-      events: 332,
+      events: 337,
       researchIncomplete: 22,
     });
   });

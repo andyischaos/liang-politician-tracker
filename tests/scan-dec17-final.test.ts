@@ -204,10 +204,11 @@ describe("final bounded December 17 refresh", () => {
     }
     expect(dataset.meta.researchAsOf).toBe("2026-12-07");
     expect(batch.note).toContain("not 172 individual news searches");
-    expect(dataset.indexEvidence!.rules).toEqual({
-      id: "liang-index-v2",
-      cutoff: "2026-12-18T03:11:01.621581+00:00",
-    });
+    expect(batch.cutoff).toBe("2026-12-18T03:11:01.621581+00:00");
+    expect(dataset.indexEvidence!.rules!.id).toBe("liang-index-v2");
+    expect(
+      Date.parse(dataset.indexEvidence!.rules!.cutoff),
+    ).toBeGreaterThanOrEqual(Date.parse(batch.cutoff!));
     expect(
       dataset.events.filter((record) => record.personId === "michelle-wu"),
     ).toHaveLength(1);

@@ -325,7 +325,7 @@ describe("completed additional response-search batch", () => {
     expect(summarize(dataset)).toMatchObject({
       people: 185,
       documented: 163,
-      events: 332,
+      events: 337,
       researchIncomplete: 22,
     });
     expect(statementCounts(dataset, emptyFilters)).toEqual({

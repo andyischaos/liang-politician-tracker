@@ -7889,5 +7889,149 @@
       "reviewer": "Copilot-assisted actual original text, native publication metadata, official current-role and specific quoted-source review; maintainer review pending",
       "humanReviewed": false
     }
+  },
+  {
+    "id": "mamdani-dec18-liang-funeral",
+    "personId": "zohran-kwame-mamdani",
+    "date": "2026-12-18",
+    "dateNote": "Completed reporting expressly dates this public funeral to Friday, December 18 in Brooklyn. No individual arrival, speaking or departure time is assigned. Article publication times are separate source metadata.",
+    "kind": "action",
+    "publicStatement": true,
+    "actions": [
+      "other",
+      "statement",
+      "accountability"
+    ],
+    "dateBasis": "new-york",
+    "sharedEvidenceId": "brooklyn-dec18-liang-funeral",
+    "title": "Spoke at Liang's Brooklyn funeral",
+    "summary": "Mamdani attended the public funeral memorial and spoke about Liang's devotion to his family and adopted city. Phoenix separately paraphrases his appeal for justice for Liang. This confirms personal participation, not a private burial visit or new visa action; his earlier plan remains a separate record.",
+    "evidence": "reported",
+    "sourceIds": [
+      "dec18-aljazeera-completed-funeral",
+      "dec18-abc7-completed-funeral",
+      "dec18-phoenix-completed-funeral"
+    ],
+    "originalUrl": "https://www.aljazeera.com/news/2026/12/18/we-are-one-hundreds-gather-in-nyc-to-mourn-chinese-immigrant-jacky-liang",
+    "timeZone": "America/New_York",
+    "review": {
+      "checkedOn": "2026-12-19",
+      "reviewer": "Copilot-assisted named public-source review; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "hochul-dec18-liang-funeral",
+    "personId": "kathy-hochul",
+    "date": "2026-12-18",
+    "dateNote": "Completed reporting expressly dates this public funeral to Friday, December 18 in Brooklyn. No individual arrival, speaking or departure time is assigned. Article publication times are separate source metadata.",
+    "kind": "action",
+    "publicStatement": true,
+    "actions": [
+      "other",
+      "statement"
+    ],
+    "dateBasis": "new-york",
+    "sharedEvidenceId": "brooklyn-dec18-liang-funeral",
+    "title": "Delivered funeral remarks and pledged support",
+    "summary": "Hochul addressed mourners, offered condolences and pledged continuing family support and safer subways. These are funeral remarks and promises, not independently verified new assistance, deployments, appropriations or completed safety measures.",
+    "evidence": "reported",
+    "sourceIds": [
+      "dec18-aljazeera-completed-funeral",
+      "dec18-abc7-completed-funeral",
+      "dec18-hochul-syndicated-full-funeral-transcript"
+    ],
+    "originalUrl": "https://www.aljazeera.com/news/2026/12/18/we-are-one-hundreds-gather-in-nyc-to-mourn-chinese-immigrant-jacky-liang",
+    "timeZone": "America/New_York",
+    "review": {
+      "checkedOn": "2026-12-19",
+      "reviewer": "Copilot-assisted named public-source review; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "letitia-james-dec18-liang-funeral",
+    "personId": "letitia-james",
+    "date": "2026-12-18",
+    "dateNote": "Completed reporting expressly dates this public funeral to Friday, December 18 in Brooklyn. No individual arrival, speaking or departure time is assigned. Article publication times are separate source metadata.",
+    "kind": "action",
+    "publicStatement": true,
+    "actions": [
+      "other",
+      "statement",
+      "accountability"
+    ],
+    "dateBasis": "new-york",
+    "sharedEvidenceId": "brooklyn-dec18-liang-funeral",
+    "title": "Addressed mourners at the public funeral",
+    "summary": "James attended and addressed the public funeral memorial. Intelligencer directly quotes her appeal to seek justice for Jacky. That quotation supports a case-linked justice request without implying a new investigation or a completed prosecution.",
+    "evidence": "reported",
+    "sourceIds": [
+      "dec18-aljazeera-completed-funeral",
+      "dec18-vinnews-completed-funeral",
+      "dec18-intelligencer-funeral-james-justice"
+    ],
+    "originalUrl": "https://nymag.com/intelligencer/article/funeral-for-jacky-liang-doubles-as-call-to-action.html",
+    "timeZone": "America/New_York",
+    "review": {
+      "checkedOn": "2026-12-19",
+      "reviewer": "Copilot-assisted named public-source review; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "william-tong-dec18-liang-funeral",
+    "personId": "william-tong",
+    "date": "2026-12-18",
+    "dateNote": "Completed reporting expressly dates this public funeral to Friday, December 18 in Brooklyn. No individual arrival, speaking or departure time is assigned. Article publication times are separate source metadata.",
+    "kind": "action",
+    "publicStatement": true,
+    "actions": [
+      "other",
+      "statement"
+    ],
+    "dateBasis": "new-york",
+    "sharedEvidenceId": "brooklyn-dec18-liang-funeral",
+    "title": "Spoke at Liang's funeral about immigrant families",
+    "summary": "Tong spoke at the public funeral memorial, connecting Liang's work and aspirations with his own family's immigrant restaurant history. The report attributes an appeal to carry forward Liang's dream; his complete speech and any additional legal request remain unreviewed.",
+    "evidence": "reported",
+    "sourceIds": [
+      "dec18-aljazeera-completed-funeral",
+      "dec18-vinnews-completed-funeral"
+    ],
+    "originalUrl": "https://www.aljazeera.com/news/2026/12/18/we-are-one-hundreds-gather-in-nyc-to-mourn-chinese-immigrant-jacky-liang",
+    "timeZone": "America/New_York",
+    "review": {
+      "checkedOn": "2026-12-19",
+      "reviewer": "Copilot-assisted named public-source review; maintainer review pending",
+      "humanReviewed": false
+    }
+  },
+  {
+    "id": "julie-menin-dec18-liang-funeral",
+    "personId": "julie-menin",
+    "date": "2026-12-18",
+    "dateNote": "Completed reporting expressly dates this public funeral to Friday, December 18 in Brooklyn. No individual arrival, speaking or departure time is assigned. Article publication times are separate source metadata. Al Jazeera supplies common occurrence context only; VINnews specifically establishes her presence.",
+    "kind": "action",
+    "publicStatement": false,
+    "actions": [
+      "other"
+    ],
+    "dateBasis": "new-york",
+    "sharedEvidenceId": "brooklyn-dec18-liang-funeral",
+    "title": "Attended the public funeral",
+    "summary": "VINnews specifically names Menin among the officials attending the public funeral memorial. The report does not establish that she spoke or attended a private service or burial.",
+    "evidence": "reported",
+    "sourceIds": [
+      "dec18-vinnews-completed-funeral",
+      "dec18-aljazeera-completed-funeral"
+    ],
+    "originalUrl": "https://vinnews.com/2026/12/18/mamdani-hochul-and-top-officials-attend-high-profile-brooklyn-funeral-for-slain-chinese-chef/",
+    "timeZone": "America/New_York",
+    "review": {
+      "checkedOn": "2026-12-19",
+      "reviewer": "Copilot-assisted named public-source review; maintainer review pending",
+      "humanReviewed": false
+    }
   }
 ]

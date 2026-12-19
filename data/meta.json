@@ -1940,6 +1940,7 @@
       "researchedOn": "2026-12-13",
       "cutoff": "2026-12-13T07:45:42.909Z",
       "packetSha256": "879fa56dd7314a257b0537945ec82fa9034774ea731e423e1ee514680bf518e2",
+      "projectionSha256": "b7a7bf61409b7e31601909682f5babd6dfba70f52ea935c9aa50acf3c585c849",
       "profileIds": [
         "al-green",
         "bob-ferguson",
@@ -2223,8 +2224,7 @@
         "marian-ryan-dec12-boston-liang-vigil",
         "brooke-jenkins-dec12-sf-remembrance"
       ],
-      "note": "One scoped partial checkpoint of exactly the 46 remaining v3 and 14 additional v4 Liang records, not a complete national or 105/153-person paired scan. All 28 new profiles have corroborated current roles and default unverified ancestry with no marker flags set. Boston expands the existing occurrence for named, role-verified actors; attendance alone is not speech. Houston adds two actors and enriches the original Whitmire record instead of duplicating it. The ten NAACP coauthor entries refer to one December 11 document. San Francisco segment IDs may describe linked stages of one broader remembrance, not two independently established whole-day events. Unsupported park attribution, untranscribed clips, final cancellation, amended/passed law, incoming-election proof, unverified leadership titles and primary travel verification remain held. Singleton group IDs are omitted. All older events, facts, optional markers, reviews, Wu's withdrawn office-only forecast and the first six entries are preserved except the explicit Whitmire group/source enrichment and Boston shared-source enrichment. Only one coordinator-verified AOC Milwaukee source row is appended as ancillary source support; it adds no Liang event or AOC scan coverage. Index content annotations are a separate session delta, no numeric scores or Index-file edits are made, and Ted remains solely the existing GET /v1/public admission.",
-      "projectionSha256": "b7a7bf61409b7e31601909682f5babd6dfba70f52ea935c9aa50acf3c585c849"
+      "note": "One scoped partial checkpoint of exactly the 46 remaining v3 and 14 additional v4 Liang records, not a complete national or 105/153-person paired scan. All 28 new profiles have corroborated current roles and default unverified ancestry with no marker flags set. Boston expands the existing occurrence for named, role-verified actors; attendance alone is not speech. Houston adds two actors and enriches the original Whitmire record instead of duplicating it. The ten NAACP coauthor entries refer to one December 11 document. San Francisco segment IDs may describe linked stages of one broader remembrance, not two independently established whole-day events. Unsupported park attribution, untranscribed clips, final cancellation, amended/passed law, incoming-election proof, unverified leadership titles and primary travel verification remain held. Singleton group IDs are omitted. All older events, facts, optional markers, reviews, Wu's withdrawn office-only forecast and the first six entries are preserved except the explicit Whitmire group/source enrichment and Boston shared-source enrichment. Only one coordinator-verified AOC Milwaukee source row is appended as ancillary source support; it adds no Liang event or AOC scan coverage. Index content annotations are a separate session delta, no numeric scores or Index-file edits are made, and Ted remains solely the existing GET /v1/public admission."
     },
     {
       "id": "public-rescan-2026-12-12-boston-incoming-v5",
@@ -3527,9 +3527,6 @@
         "nick-lalota",
         "jeanine-pirro"
       ],
-      "updatedProfileIds": [
-        "karen-bass"
-      ],
       "eventIds": [
         "katie-wilson-dec15-original-liang-thread",
         "dave-min-dec12-irvine-remembrance",
@@ -4050,7 +4047,49 @@
         "ziqiang-yuan",
         "zohran-kwame-mamdani"
       ],
+      "updatedProfileIds": [
+        "karen-bass"
+      ],
       "note": "The final validated v7 handoff was reconciled against the actually published 28cb3ee release. Its remaining-only 35 Liang records, 17 profiles, one source-backed former-office correction, five stable-entry upgrades and twelve separate Milwaukee records are integrated without replaying the already published 22 records or nine profiles. All 22 pointer artifacts were hash-verified. The original 172 subjects have 1,651 distinct logged URL/request-time observations: 172 office requests, 637 linked-channel requests, 841 original requests and one source-led supplement. Twenty-nine groups received 58 separately executed incident-specific discovery requests; those are not 172 individual news searches or exposed verbatim arguments. The 26 source-led additions have narrower individually described checks. Fresh case-review views cover all 198 retained IDs, retain actual per-subject request clocks and do not claim complete public-platform histories, content/media coverage or absence of response. Ten new items retain unknown content rather than false annotations. Both Simon statement pages and the full Clinton image were inspected; inaccessible Mejia media remains unknown. The fixed source cutoff is 03:11:01 UTC, not generation, integration or publication time. Canonical source aliases, earlier dates and records, SF/House anchors, all eight hold archives, markers, corrections and Ted's one real admission are preserved. Later Parker/Sheffield evidence is a separate locally timed supplement, not part of this sealed v7 snapshot. Human review remains pending."
+    },
+    {
+      "id": "public-rescan-2026-12-18-funeral-checkpoint-1",
+      "stage": "partial-checkpoint",
+      "researchedOn": "2026-12-19",
+      "cutoff": "2026-12-19T06:03:56.811420+00:00",
+      "packetSha256": "7442196af75ec80262691ecce32cfb263d0cb65ff1092f17c9773ea2137afd25",
+      "profileIds": [],
+      "eventIds": [
+        "mamdani-dec18-liang-funeral",
+        "hochul-dec18-liang-funeral",
+        "letitia-james-dec18-liang-funeral",
+        "william-tong-dec18-liang-funeral",
+        "julie-menin-dec18-liang-funeral"
+      ],
+      "upgradedEventIds": [],
+      "sourceIds": [
+        "dec18-aljazeera-completed-funeral",
+        "dec18-vinnews-completed-funeral",
+        "dec18-phoenix-completed-funeral",
+        "dec18-abc7-completed-funeral",
+        "dec18-hochul-syndicated-full-funeral-transcript",
+        "dec18-intelligencer-funeral-james-justice"
+      ],
+      "reviewIds": [
+        "dec18-funeral-checkpoint-1-zohran-kwame-mamdani",
+        "dec18-funeral-checkpoint-1-kathy-hochul",
+        "dec18-funeral-checkpoint-1-letitia-james",
+        "dec18-funeral-checkpoint-1-william-tong",
+        "dec18-funeral-checkpoint-1-julie-menin"
+      ],
+      "responsePersonIds": [
+        "zohran-kwame-mamdani",
+        "kathy-hochul",
+        "letitia-james",
+        "william-tong",
+        "julie-menin"
+      ],
+      "note": "Five existing politicians receive one individually supported entry each at a single December 18 public funeral memorial: four speakers and Menin's attendance only. The original source packet cutoff is 2026-12-19T05:57:45.063593+00:00; the separately forwarded Intelligencer quotation and actual later transport confirmations establish this increment's 2026-12-19T06:03:56.811420+00:00 source checkpoint, not a common last-feed or speaking clock. James's direct reported justice quotation enriches the same funeral entry; the mayor's Phoenix justice attribution is a paraphrase. Research read the governor's full syndicated text, while the integrator's later transport remained inaccessible. Future family support and safety measures are not recorded as performed aid, new deployments or appropriations. Tong's full speech content remains unknown. These five selected positive checks do not complete the ongoing retained-roster rescan or a funeral attendee census. Every earlier timeline, planned attendance, office/status, source/review clock, marker, shared SF/House anchor, correction, all eight hold archives, Parker's clock, Sheffield's documented-by bound and Ted's real single admission remain preserved. Former officials remain eligible; Clinton's existing statement is not reimported. No new Milwaukee source review is claimed; stored comparison coverage stays unchanged."
     }
   ],
   "sharedStatements": [
@@ -4670,6 +4709,20 @@
         "ellen-kamei"
       ],
       "note": "One official December 15 Mountain View memorial and moment of silence, with Ramos and Kamei individually identified speaking. Other councilmembers' remarks and new program implementation are not inferred; recording offsets are not clocks."
+    },
+    {
+      "id": "brooklyn-dec18-liang-funeral",
+      "kind": "occurrence",
+      "sourceId": "dec18-aljazeera-completed-funeral",
+      "date": "2026-12-18",
+      "personIds": [
+        "zohran-kwame-mamdani",
+        "kathy-hochul",
+        "letitia-james",
+        "william-tong",
+        "julie-menin"
+      ],
+      "note": "One public December 18 Brooklyn funeral memorial, with four individually named speakers and Menin's separately sourced attendance. Al Jazeera is the common occurrence anchor, not proof of Menin's presence; VINnews supplies her personal attribution. No private service or burial attendance is inferred."
     }
   ],
   "researchHoldResolutions": [

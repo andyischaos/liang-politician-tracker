@@ -267,7 +267,7 @@ describe("partial evening response checkpoint", () => {
       expect(guard.kind).toBe("commitment");
       expect(guard.occurredAt).toBeUndefined();
       expect(guard.summary).toContain("self-reported past contact");
-      expect(eventsFor("kathy-hochul", dataset.events)).toHaveLength(3);
+      expect(eventsFor("kathy-hochul", dataset.events)).toHaveLength(4);
       expect(
         earliestDocumentedResponse("kathy-hochul", dataset.events)!.date,
       ).toBe("2026-12-02");
