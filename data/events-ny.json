@@ -920,7 +920,7 @@
     "id": "reynoso-reported-condolences-date-unresolved",
     "personId": "antonio-reynoso",
     "date": null,
-    "dateNote": "The actual article was read, but its link does not identify this original post. X profile metadata and selected Instagram posts were reviewed without locating it. The article was published December 5 and updated December 6; neither publication nor update time is assigned as the statement time.",
+    "dateNote": "The actual article was read, but its link does not identify this original post. X profile metadata and selected Instagram posts were reviewed without locating it. The article was published December 5 and updated December 6; neither publication nor update time is assigned as the statement time. The matching first-party original corroborates his statement, but its displayed day lacks a verified timezone on the timing boundary; the original New York date remains unknown.",
     "kind": "statement",
     "publicStatement": true,
     "actions": [
@@ -931,13 +931,15 @@
     "summary": "Nexstar/PIX11 quoted Reynoso mourning Liang, expressing sympathy for the family and saying the city must urgently pursue justice.",
     "evidence": "reported",
     "sourceIds": [
-      "nexstar-accountability-dec5"
+      "nexstar-accountability-dec5",
+      "dec18-reynoso-matching-first-party-liang-original"
     ],
     "review": {
-      "checkedOn": "2026-12-07",
-      "reviewer": "Copilot-assisted completed bounded New York source review; maintainer human review pending",
+      "checkedOn": "2026-12-19",
+      "reviewer": "Copilot-assisted exact first-party originals, named attribution and current/former role review; maintainer review pending",
       "humanReviewed": false
-    }
+    },
+    "additionalEvidenceUrls": []
   },
   {
     "id": "wong-reported-enforcement-statement-date-unresolved",

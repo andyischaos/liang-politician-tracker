@@ -121,10 +121,11 @@ for (const width of [390, 1280]) {
     await search.fill("Doris Matsui");
     await expect(card.locator("time")).toHaveText("4 days after Liang’s death");
     await card.locator("a.politician-card").click();
-    await expect(dialog.locator(".timeline-entry")).toHaveCount(2);
+    await expect(dialog.locator(".timeline-entry")).toHaveCount(3);
     await expect(dialog.locator(".timeline-entry time")).toHaveText([
       "Dec 8, 2026",
       "Dec 9, 2026 · 8:10 PM EST",
+      "Dec 18, 2026 · 2:02 PM EST",
     ]);
     expect(
       await page.evaluate(
@@ -151,10 +152,11 @@ for (const width of [390, 1280]) {
     await expect(card.locator(".response-badge")).toHaveText("Responded");
     await expect(card.locator("time")).toHaveText("4 days after Liang’s death");
     await card.locator("a.politician-card").click();
-    await expect(dialog.locator(".timeline-entry")).toHaveCount(2);
+    await expect(dialog.locator(".timeline-entry")).toHaveCount(3);
     await expect(dialog.locator(".timeline-entry time")).toHaveText([
       "Dec 8, 2026",
       "Dec 9, 2026 · 8:10 PM EST",
+      "Dec 18, 2026 · 2:02 PM EST",
     ]);
     await expect(
       dialog.locator(".timeline-entry").first().locator(".statement-note"),
@@ -250,7 +252,7 @@ test("the NY evidence keeps source dates accessible without counting attendance 
   );
   await expect(
     page.getByRole("button", {
-      name: "Select New York, 0 politicians with a sourced public statement",
+      name: "Select New York, 1 politician with a sourced public statement",
       exact: true,
     }),
   ).toBeVisible();
@@ -400,7 +402,7 @@ for (const width of [390, 1280]) {
         query: "Jumaane",
         delay: "1 day before Liang’s death",
         date: "Dec 3, 2026 · 12:23 PM EST",
-        entries: 6,
+        entries: 7,
       },
     ]) {
       await search.fill(person.query);

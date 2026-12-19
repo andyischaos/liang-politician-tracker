@@ -4498,5 +4498,839 @@
     "type": "reporting",
     "accessedOn": "2026-12-19",
     "note": "Actual full report read. Explicitly places Chan at the December 18 funeral and attributes his S9938A and policing comments. Descriptions of possible juvenile penalties are his advocacy, not a sentence imposed. Separately dates Chao's own online tribute to Friday morning, not personal funeral presence. This source is not proof of a new bill filing or another governor deployment."
+  },
+  {
+    "id": "dec18-yang-authentic-site-links",
+    "title": "Andrew Yang's authentic political website and linked accounts",
+    "publisher": "Andrew Yang",
+    "url": "https://www.andrewyang.com/",
+    "type": "official",
+    "accessedOn": "2026-12-19",
+    "note": "Actual public HTML read. The website directly links @AndrewYang on X and blog.andrewyang.com. No Bluesky platform badge or direct off-site Bluesky backlink is claimed."
+  },
+  {
+    "id": "dec18-yang-fec-past-presidential-candidacy",
+    "title": "Official Andrew Yang presidential-candidate record",
+    "publisher": "Federal Election Commission",
+    "url": "https://www.fec.gov/data/candidate/P00006486/",
+    "type": "registry",
+    "accessedOn": "2026-12-19",
+    "note": "Actual candidate header and exposed window.context metadata read. Name YANG, ANDREW MR.; candidate P00006486; election cycle 2020, cycles 2018 and 2020. A historical candidacy is not an elected presidency."
+  },
+  {
+    "id": "dec18-yang-official-2021-mayoral-result",
+    "title": "Certified 2021 NYC mayoral primary records Yang's candidacy",
+    "publisher": "New York City Board of Elections",
+    "url": "https://www.vote.nyc/sites/default/files/pdf/election_results/2021/20210622Primary%20Election/rcv/024306_1.html",
+    "type": "registry",
+    "accessedOn": "2026-12-19",
+    "note": "Actual certified ranked-choice return read. Identifies Andrew Yang as a candidate eliminated in the 2021 mayoral primary, not an elected mayor."
+  },
+  {
+    "id": "dec18-yang-dec6-authored-liang-essay",
+    "title": "Yang's complete authored essay about Liang",
+    "publisher": "Andrew Yang",
+    "url": "https://blog.andrewyang.com/p/jacky-liang",
+    "type": "official",
+    "accessedOn": "2026-12-19",
+    "publishedOn": "2026-12-06",
+    "note": "Complete authored essay read through the normal web-reading tool, excluding reader comments from authorship. Native datePublished 2026-12-06T13:51:54+00:00 verified by ordinary curl after a separate urllib 403. His own explicit Asian American self-description supports the profile category, not a new display marker."
+  },
+  {
+    "id": "dec18-chao-authored-cabinet-biography",
+    "title": "Elaine Chao's former appointed Cabinet roles",
+    "publisher": "Elaine Chao",
+    "url": "https://www.elainechao.com/biography/",
+    "type": "biography",
+    "accessedOn": "2026-12-19",
+    "note": "Actual biography read; expressly says two presidential Cabinet appointments, Labor and Transportation. No elected office, state constituency or exclusive ancestry conclusion is inferred from its AAPI umbrella language."
+  },
+  {
+    "id": "dec18-chao-official-former-labor-secretary",
+    "title": "Official former Labor Secretary Elaine L. Chao biography",
+    "publisher": "U.S. Department of Labor",
+    "url": "https://beta.dol.gov/about/history/past-secretaries/elaine-chao",
+    "type": "biography",
+    "accessedOn": "2026-12-19",
+    "note": "Actual historical biography read; tenure January 29, 2001 to January 20, 2009. Senior appointed federal political office, not an elected Kentucky office."
+  },
+  {
+    "id": "dec18-sharpton-fec-past-presidential-candidacy",
+    "title": "Official Al Sharpton historical presidential-candidate record",
+    "publisher": "Federal Election Commission",
+    "url": "https://www.fec.gov/data/candidate/P40002404/",
+    "type": "registry",
+    "accessedOn": "2026-12-19",
+    "note": "Actual candidate header and exposed window.context metadata read. SHARPTON, REV ALFRED C, P40002404, cycle 2004 and cycles 2002/2004. This verifies political candidacy independently of clergy or broadcaster status."
+  },
+  {
+    "id": "dec18-abc7-harlem-sharpton-personal-remarks",
+    "title": "Completed Harlem report personally quotes Sharpton",
+    "publisher": "WABC / ABC7 New York",
+    "url": "https://abc7ny.com/post/jacky-liang-day-nation-rallies-honor-slain-brooklyn-chef/20151887/",
+    "type": "reporting",
+    "accessedOn": "2026-12-19",
+    "publishedOn": "2026-12-12",
+    "note": "Actual full relevant completed-event report read. Explicitly identifies and quotes Sharpton at National Action Network, with Meng and James. Generic crowd requests and an unnamed speaker are not assigned to Sharpton; existing Harlem appearances are not re-added."
+  },
+  {
+    "id": "dec18-yang-cnn-original-interview-clip",
+    "title": "CNN's Yang interview clip about Liang",
+    "publisher": "CNN",
+    "url": "https://www.cnn.com/2026/12/08/us/video/andrew-yang-on-nyc-subway-attack-my-hope-is-his-death-is-not-in-vain-lcl",
+    "type": "reporting",
+    "accessedOn": "2026-12-19",
+    "publishedOn": "2026-12-08",
+    "note": "Actual publisher description read. December 8 clip publication is not the December 7 original airing. Complete video was not inspected."
+  },
+  {
+    "id": "dec18-yang-cnn-dec7-broadcast-caption-provenance",
+    "title": "Original December 7 CNN broadcast with Yang guest segment",
+    "publisher": "CNN via Internet Archive TV News",
+    "url": "https://archive.org/details/CNNW_20261208_040000_Laura_Coates_Live",
+    "type": "reporting",
+    "accessedOn": "2026-12-19",
+    "publishedOn": "2026-12-07",
+    "note": "Actual program header and relevant caption blocks read: December 7, 8–9 p.m. Pacific, Yang introduced at displayed 8:34 p.m. Pacific and speaks in subsequent blocks. That is December 7 in New York, not a decoded post ID or December 8 upload. A relayed family request is not automatically Yang's own request; complete video and final segment remain uninspected."
+  },
+  {
+    "id": "dec18-yang-newsnation-personal-interview-report",
+    "title": "NewsNation's separate CUOMO interview with Yang",
+    "publisher": "NewsNation via Yahoo News",
+    "url": "https://www.yahoo.com/news/videos/fear-real-andrew-yang-asian-120000688.html",
+    "type": "reporting",
+    "accessedOn": "2026-12-19",
+    "publishedOn": "2026-12-10",
+    "note": "Actual publisher description and attributed quote read. The clip is documented by December 10, 12:00 UTC; its exact interview/recording day and clock are not independently established."
+  },
+  {
+    "id": "dec18-yang-newsnation-native-publisher-clip",
+    "title": "Native NewsNation CUOMO clip and publisher metadata",
+    "publisher": "NewsNation",
+    "url": "https://www.youtube.com/watch?v=6hCHSeNL4uU",
+    "type": "reporting",
+    "accessedOn": "2026-12-19",
+    "publishedOn": "2026-12-11",
+    "note": "Actual ytInitialPlayerResponse description and microformat metadata read. Published 2026-12-11T01:07:18-08:00, later than the Yahoo copy; this does not create another interview or overwrite its earlier documented publication. Video uninspected."
+  },
+  {
+    "id": "dec18-yang-dec5-native-liang-message",
+    "title": "Condolences for Liang's loved ones",
+    "publisher": "andrew-yang.bsky.social",
+    "url": "https://bsky.app/profile/andrew-yang.bsky.social/post/3n3wia7osl226",
+    "type": "official",
+    "accessedOn": "2026-12-19",
+    "publishedOn": "2026-12-05",
+    "note": "Actual public native feed/root text and publication date read. Public profile identifies Andrew Yang and links his authentic website; relevant posts consistently link his authored essay and publisher appearances. The native profile has no exposed platform verification badge, which is not claimed. A caption does not establish personal event attendance or inspected photo/video content."
+  },
+  {
+    "id": "dec18-yang-dec13-native-liang-message",
+    "title": "Personal message reflecting on community grief",
+    "publisher": "andrew-yang.bsky.social",
+    "url": "https://bsky.app/profile/andrew-yang.bsky.social/post/3n4khctuai22r",
+    "type": "official",
+    "accessedOn": "2026-12-19",
+    "publishedOn": "2026-12-13",
+    "note": "Actual public native feed/root text and publication date read. Public profile identifies Andrew Yang and links his authentic website; relevant posts consistently link his authored essay and publisher appearances. The native profile has no exposed platform verification badge, which is not claimed. A caption does not establish personal event attendance or inspected photo/video content."
+  },
+  {
+    "id": "dec18-yang-dec18-native-liang-message",
+    "title": "New funeral-day comment linking the existing essay",
+    "publisher": "andrew-yang.bsky.social",
+    "url": "https://bsky.app/profile/andrew-yang.bsky.social/post/3n4xm6opuk22n",
+    "type": "official",
+    "accessedOn": "2026-12-19",
+    "publishedOn": "2026-12-18",
+    "note": "Actual public native feed/root text and publication date read. Public profile identifies Andrew Yang and links his authentic website; relevant posts consistently link his authored essay and publisher appearances. The native profile has no exposed platform verification badge, which is not claimed. A caption does not establish personal event attendance or inspected photo/video content."
+  },
+  {
+    "id": "dec18-yang-dec5-authentic-x-condolences",
+    "title": "Yang's personal X condolences in the official public embed",
+    "publisher": "Andrew Yang",
+    "url": "https://x.com/AndrewYang/status/2129088964481196152",
+    "type": "official",
+    "accessedOn": "2026-12-19",
+    "publishedOn": "2026-12-05",
+    "note": "Own website authenticates @AndrewYang. Official public X oEmbed supplies actual personal condolences and displays December 5 without a time zone. Matching-day Bluesky condolences are coalesced as one first-day response, not asserted verbatim or precisely simultaneous. Native X presentation is a shell; no ID-derived clock is used."
+  },
+  {
+    "id": "dec18-hillary-dec15-matching-native-copy",
+    "title": "Confirmed native copy of Clinton's existing statement",
+    "publisher": "hillaryclinton.bsky.social",
+    "url": "https://bsky.app/profile/hillaryclinton.bsky.social/post/3n4q4rbxxek2b",
+    "type": "official",
+    "accessedOn": "2026-12-19",
+    "publishedOn": "2026-12-15",
+    "note": "Actual native root read, createdAt 2026-12-15T18:54:01.586Z, with account verification metadata on the native author. The complete text matches the already reviewed Instagram image. This is one existing reaction, not another statement or an inferred original Instagram clock."
+  },
+  {
+    "id": "dec18-khanna-dec14-personal-milwaukee-original",
+    "title": "Khanna's own Milwaukee-attack condemnation",
+    "publisher": "Ro Khanna",
+    "url": "https://x.com/RoKhanna/status/2132298644208648257",
+    "type": "official",
+    "accessedOn": "2026-12-19",
+    "publishedOn": "2026-12-14",
+    "note": "Actual official public X oEmbed read. It quotes his own condemnation of the Wisconsin mosque attack and a demand for moral clarity. Displayed December 14 lacks a time zone; no exact Chicago publication clock or video inspection is claimed."
+  },
+  {
+    "id": "dec18-khanna-milwaukee-attributed-report",
+    "title": "Report identifies the Milwaukee event and quotes Khanna's original",
+    "publisher": "The Nerd Stash",
+    "url": "https://thenerdstash.com/terror-against-anyone-in-america-is-terror-california-rep-ro-khannas-call-to-label-mosque-attack-domestic-terrorism-sparks-demands-for-consistency/",
+    "type": "reporting",
+    "accessedOn": "2026-12-19",
+    "publishedOn": "2026-12-14",
+    "note": "Actual full relevant report read; identifies the Milwaukee Islamic Dawah Center attack and embeds/links the exact first-party original. Commenters' demands and other cases are not attributed to Khanna. His domestic-terrorism characterization is attributed advocacy, not a court finding."
+  },
+  {
+    "id": "dec18-cupertino-dec12-completed-named-report",
+    "title": "Completed Cupertino report names seven political speakers",
+    "publisher": "The Epic · Joanna Chen and Tristan Lo",
+    "url": "https://lhsepic.com/59484/web-exclusive/bay-area-community-rallies-in-cupertino-for-jacky-liang-protest/",
+    "type": "reporting",
+    "accessedOn": "2026-12-19",
+    "publishedOn": "2026-12-12",
+    "note": "Actual full relevant completed-event report read. Names Ahrens, Abe-Koga, Stanley Kou, Liang Chao, Gilbert Wong, Kitty Moore and J.R. Fruen as speakers. Ro Khanna's staff member is explicitly distinguished from the congressman himself. Students and private attendees are not made politician profiles."
+  },
+  {
+    "id": "dec18-cupertino-official-mayoral-history",
+    "title": "Official Cupertino mayoral history",
+    "publisher": "City of Cupertino",
+    "url": "https://www.cupertino.gov/Your-City/City-Council/Cupertino-Mayors",
+    "type": "registry",
+    "accessedOn": "2026-12-19",
+    "note": "Actual official history read: Liang Chao mayor 2024–2025; Gilbert Wong 2010–2011 and 2013–2014; Kitty Moore 2025–2026. Its older top listing is reconciled with the explicit December 10, 2026 rotation announcement, not mistaken for current mayoralty."
+  },
+  {
+    "id": "dec18-cupertino-dec10-sworn-current-council",
+    "title": "Official December 10 Cupertino swearing-in and mayoral selection",
+    "publisher": "City of Cupertino",
+    "url": "https://www.cupertino.gov/News-articles/New-City-Council-Swears-In-Elects-First-LGBTQ-Mayor-J.R.-Fruen",
+    "type": "official",
+    "accessedOn": "2026-12-19",
+    "publishedOn": "2026-12-14",
+    "note": "Actual announcement read. J.R. Fruen was selected mayor at the December 10 ceremony; Kitty Moore remains on Council but is outgoing mayor; Liang Chao is outgoing vice mayor and not in the new five-member Council. Leadership selection is not a new direct public mayoral election."
+  },
+  {
+    "id": "dec18-stanley-kou-current-official-trustee-roster",
+    "title": "Official trustee roster identifies Stanley Kou",
+    "publisher": "Fremont Union High School District",
+    "url": "https://www.fuhsd.org/about-us/board-of-trustees",
+    "type": "registry",
+    "accessedOn": "2026-12-19",
+    "note": "Actual current board roster read. Stanley Kou, Trustee Area 1, second term expires 2030. No other board members are added as event participants merely from this roster."
+  },
+  {
+    "id": "dec18-ahrens-current-official-biography",
+    "title": "Current Assembly District 26 biography",
+    "publisher": "California State Assembly",
+    "url": "https://ahrens.asmdc.org/biography",
+    "type": "biography",
+    "accessedOn": "2026-12-19",
+    "note": "Actual complete relevant official biography read. Patrick Ahrens represents Assembly District 26; not an incoming official or former college trustee substituted for his current role."
+  },
+  {
+    "id": "dec18-millbrae-dec13-completed-named-report",
+    "title": "Completed Millbrae rally report names five political participants",
+    "publisher": "The Epoch Times · Nathan Su",
+    "url": "https://www.theepochtimes.com/us/millbrae-rally-honors-jacky-liang-calls-for-accountability-and-community-safety-6137839",
+    "type": "reporting",
+    "accessedOn": "2026-12-19",
+    "publishedOn": "2026-12-16",
+    "note": "Actual freely accessible full relevant article read, without paid access. Names personal-capacity organizers Yam and Riley, speaker Rainaldi as a resident, opening speaker former mayor Wayne Lee and attendee/interviewee Anders Fung. No official city sponsorship, police-chief political role or unverified letter-send date is inferred."
+  },
+  {
+    "id": "dec18-millbrae-current-official-council-roster",
+    "title": "Current Millbrae Council roles and districts",
+    "publisher": "City of Millbrae",
+    "url": "https://www.ci.millbrae.ca.us/380/City-Council",
+    "type": "registry",
+    "accessedOn": "2026-12-19",
+    "note": "Actual current official roster read: Mayor Stephen Rainaldi D1, Vice Mayor Albert Yam D4, Sissy Riley D2 and Anders Fung D5. Visible current titles prevail over legacy Vice-Mayor/Mayor URL slugs."
+  },
+  {
+    "id": "dec18-millbrae-dec11-official-reorganization",
+    "title": "Official report confirms the new Millbrae roles were already sworn",
+    "publisher": "City of Millbrae",
+    "url": "https://www.ci.millbrae.ca.us/CivicSend/ViewMessage/message/308404",
+    "type": "official",
+    "accessedOn": "2026-12-19",
+    "publishedOn": "2026-12-11",
+    "note": "Actual December 11 city newsletter read. It says Yam and Gámez were sworn for the first time at that week's reorganization and names the new mayor/vice mayor; the heading 2027 Council is not treated as an unfulfilled future inauguration."
+  },
+  {
+    "id": "dec18-wayne-lee-official-political-biography",
+    "title": "Official Wayne Lee former mayor and current trustee biography",
+    "publisher": "San Mateo County Community College District",
+    "url": "https://www.smccd.edu/boardoftrustees/documents/Wayne%20Lee%20Bio%20-%20updated.pdf",
+    "type": "biography",
+    "accessedOn": "2026-12-19",
+    "note": "Actual official PDF read and hashed. It expressly gives Millbrae Council service and mayoral service in 2011/2015, prior board appointment and election to the college board in November 2024. Only political-role sentences are retained; personal family/residence details are excluded. No unlisted trustee area or exact term boundaries are invented."
+  },
+  {
+    "id": "dec18-woo-official-former-council-archive",
+    "title": "Official Seattle archive identifies former Councilmember Tanya Woo",
+    "publisher": "City of Seattle",
+    "url": "https://www.seattle.gov/elected-officials/2017---present-elected-officials",
+    "type": "registry",
+    "accessedOn": "2026-12-19",
+    "note": "Actual official former-office archive read; Woo listed among former councilmembers for 2024, not a current officeholder."
+  },
+  {
+    "id": "dec18-woo-municipal-archive-office-history",
+    "title": "Municipal archival biography establishes Woo's appointed council service",
+    "publisher": "Seattle Municipal Archives via Archives West",
+    "url": "https://archiveswest.orbiscascade.org/ark:80444/xv757699",
+    "type": "biography",
+    "accessedOn": "2026-12-19",
+    "note": "Actual public archival biography read. Appointed to Position 8 in January 2024, defeated in November 2024; also documents the earlier District 2 campaign and explicitly Chinese-American family heritage. Former appointed council service is political eligibility, not current incumbency or a new ethnicity-marker instruction."
+  },
+  {
+    "id": "dec18-native-andy-kim-3n4x65sodf224",
+    "title": "Complete personal native message and own continuations",
+    "publisher": "kim.senate.gov",
+    "url": "https://bsky.app/profile/kim.senate.gov/post/3n4x65sodf224",
+    "type": "official",
+    "accessedOn": "2026-12-19",
+    "publishedOn": "2026-12-18",
+    "note": "Actually retrieved root and same-author context, with native createdAt 2026-12-18T14:07:33.659Z. Request assignment is not authorship: cross-listed Meng/Mamdani content is attributed only to its actual account author. Gallery/video content is not falsely marked inspected."
+  },
+  {
+    "id": "dec18-native-jumaane-williams-3n4xhf5fftt2v",
+    "title": "Complete personal native message and own continuations",
+    "publisher": "advocate.nyc.gov",
+    "url": "https://bsky.app/profile/advocate.nyc.gov/post/3n4xhf5fftt2v",
+    "type": "official",
+    "accessedOn": "2026-12-19",
+    "publishedOn": "2026-12-18",
+    "note": "Actually retrieved root and same-author context, with native createdAt 2026-12-18T16:52:42.971287495Z. Request assignment is not authorship: cross-listed Meng/Mamdani content is attributed only to its actual account author. Gallery/video content is not falsely marked inspected."
+  },
+  {
+    "id": "dec18-native-doris-matsui-3n4xonzhem22w",
+    "title": "Complete personal native message and own continuations",
+    "publisher": "dorismatsui.bsky.social",
+    "url": "https://bsky.app/profile/dorismatsui.bsky.social/post/3n4xonzhem22w",
+    "type": "official",
+    "accessedOn": "2026-12-19",
+    "publishedOn": "2026-12-18",
+    "note": "Actually retrieved root and same-author context, with native createdAt 2026-12-18T19:02:57.513Z. Request assignment is not authorship: cross-listed Meng/Mamdani content is attributed only to its actual account author. Gallery/video content is not falsely marked inspected."
+  },
+  {
+    "id": "dec18-native-andy-kim-3n4yiss7f6k2o",
+    "title": "Complete personal native message and own continuations",
+    "publisher": "kim.senate.gov",
+    "url": "https://bsky.app/profile/kim.senate.gov/post/3n4yiss7f6k2o",
+    "type": "official",
+    "accessedOn": "2026-12-19",
+    "publishedOn": "2026-12-19",
+    "note": "Actually retrieved root and same-author context, with native createdAt 2026-12-19T02:50:54.968Z. Request assignment is not authorship: cross-listed Meng/Mamdani content is attributed only to its actual account author. Gallery/video content is not falsely marked inspected."
+  },
+  {
+    "id": "dec18-hochul-dec15-fare-gate-official-release",
+    "title": "Official December 15 supplemental fare-gate funding announcement",
+    "publisher": "New York State Governor",
+    "url": "https://www.governor.ny.gov/news/safer-more-accessible-subways-governor-hochul-announces-50-additional-stations-receive-modern",
+    "type": "official",
+    "accessedOn": "2026-12-19",
+    "publishedOn": "2026-12-15",
+    "note": "Actual full official release read. Supplemental $350 million commitment is part of the 2027 agenda for 50 additional stations, not already completed installations, a newly proven safety effect or a duplicate December 8 Guard action."
+  },
+  {
+    "id": "dec18-hochul-dec15-fare-gate-full-transcript",
+    "title": "Complete December 15 prepared remarks explicitly referencing Liang",
+    "publisher": "New York State Governor",
+    "url": "https://www.governor.ny.gov/news/video-audio-photos-rush-transcript-safer-more-accessible-subways-governor-hochul-announces-50",
+    "type": "official",
+    "accessedOn": "2026-12-19",
+    "publishedOn": "2026-12-15",
+    "note": "Actual complete official prepared transcript read, including the explicit Liang reference and action-under-state-control language. Prepared remarks and CNN's separately reported Q&A are distinguished; no claim that an untranscribed full video/Q&A was inspected."
+  },
+  {
+    "id": "dec18-cnn-dec15-hochul-liu-case-followthrough",
+    "title": "CNN quotes Hochul's case attribution and John Liu's response",
+    "publisher": "CNN",
+    "url": "https://www.cnn.com/2026/12/15/us/ny-hochul-subway-safety-announcement",
+    "type": "reporting",
+    "accessedOn": "2026-12-19",
+    "publishedOn": "2026-12-15",
+    "note": "Actual full relevant report read. Hochul explicitly says Liang's death highly motivated the announcement. It separately directly quotes John Liu welcoming the measures; an interview/reporting date is not a personal attendance or speaking clock."
+  },
+  {
+    "id": "dec18-fine-dec8-attributed-authored-repost",
+    "title": "Dated report quotes Fine's distinct authored Liang-news repost",
+    "publisher": "Primetimer / Shayari Roy via NewsBreak",
+    "url": "https://www.newsbreak.com/prime-timer-378674882/5057954109105-mamdanistan-is-getting-worse-randy-fine-reacts-to-post-about-nyc-subway-homicide-stats-following-the-death-of-jie-cai-liang",
+    "type": "reporting",
+    "accessedOn": "2026-12-19",
+    "note": "Actual full relevant article section read. It expressly dates and quotes Fine's December 8 authored repost of a report about Liang. The direct Primetimer page returned HTTP 405; original repost permalink/clock is not exposed here. Other unrelated posts and commenters' claims are not attributed to this response."
+  },
+  {
+    "id": "dec18-native-zohran-kwame-mamdani-3n4xyue2xxc2h",
+    "title": "Complete personal native message and own continuations",
+    "publisher": "mayor.nyc.gov",
+    "url": "https://bsky.app/profile/mayor.nyc.gov/post/3n4xyue2xxc2h",
+    "type": "official",
+    "accessedOn": "2026-12-19",
+    "publishedOn": "2026-12-18",
+    "note": "Actually retrieved root and same-author context, with native createdAt 2026-12-18T22:05:27.383Z. Request assignment is not authorship: cross-listed Meng/Mamdani content is attributed only to its actual account author. Gallery/video content is not falsely marked inspected."
+  },
+  {
+    "id": "dec18-native-grace-meng-3n4y3hnzgjk2w",
+    "title": "Complete personal native message and own continuations",
+    "publisher": "meng.house.gov",
+    "url": "https://bsky.app/profile/meng.house.gov/post/3n4y3hnzgjk2w",
+    "type": "official",
+    "accessedOn": "2026-12-19",
+    "publishedOn": "2026-12-18",
+    "note": "Actually retrieved root and same-author context, with native createdAt 2026-12-18T22:52:02.819Z. Request assignment is not authorship: cross-listed Meng/Mamdani content is attributed only to its actual account author. Gallery/video content is not falsely marked inspected."
+  },
+  {
+    "id": "dec18-native-letitia-james-3n4xxew3jvc23",
+    "title": "Complete personal native message and own continuations",
+    "publisher": "newyorkstateag.bsky.social",
+    "url": "https://bsky.app/profile/newyorkstateag.bsky.social/post/3n4xxew3jvc23",
+    "type": "official",
+    "accessedOn": "2026-12-19",
+    "publishedOn": "2026-12-18",
+    "note": "Actually retrieved root and same-author context, with native createdAt 2026-12-18T21:38:55.664Z. Request assignment is not authorship: cross-listed Meng/Mamdani content is attributed only to its actual account author. Gallery/video content is not falsely marked inspected."
+  },
+  {
+    "id": "dec18-abe-koga-primary-role-confirmation",
+    "title": "Official Santa Clara County supervisor biography",
+    "publisher": "Santa Clara County",
+    "url": "https://d5.santaclaracounty.gov/about-margaret/margaret-abe-koga",
+    "type": "biography",
+    "accessedOn": "2026-12-19",
+    "note": "The complete public government biography was read through the normal web tool before the frozen collection cutoff and explicitly names Abe-Koga as District 5 supervisor, with earlier Mountain View council and mayoral service. Separate machine transport requests returned 403; they are not rewritten as successful captures. No exact biography publication date is claimed."
+  },
+  {
+    "id": "dec18-role-jerry-nadler",
+    "title": "Jerry Nadler current government office",
+    "publisher": "U.S. House",
+    "url": "https://nadler.house.gov/",
+    "type": "biography",
+    "accessedOn": "2026-12-19",
+    "note": "Actual current official role text, header or office/account links read. Office status is not inferred solely from an X handle, campaign year or surname."
+  },
+  {
+    "id": "dec18-role-nydia-velazquez",
+    "title": "Nydia Velázquez current government office",
+    "publisher": "U.S. House",
+    "url": "https://velazquez.house.gov/",
+    "type": "biography",
+    "accessedOn": "2026-12-19",
+    "note": "Actual current official role text, header or office/account links read. Office status is not inferred solely from an X handle, campaign year or surname."
+  },
+  {
+    "id": "dec18-role-gregory-meeks",
+    "title": "Gregory Meeks current government office",
+    "publisher": "U.S. House",
+    "url": "https://meeks.house.gov/",
+    "type": "biography",
+    "accessedOn": "2026-12-19",
+    "note": "Actual current official role text, header or office/account links read. Office status is not inferred solely from an X handle, campaign year or surname."
+  },
+  {
+    "id": "dec18-role-sydney-kamlager-dove",
+    "title": "Sydney Kamlager-Dove current government office",
+    "publisher": "U.S. House",
+    "url": "https://kamlager-dove.house.gov/",
+    "type": "biography",
+    "accessedOn": "2026-12-19",
+    "note": "Actual current official role text, header or office/account links read. Office status is not inferred solely from an X handle, campaign year or surname."
+  },
+  {
+    "id": "dec18-role-josh-gottheimer",
+    "title": "Josh Gottheimer current government office",
+    "publisher": "U.S. House",
+    "url": "https://gottheimer.house.gov/",
+    "type": "biography",
+    "accessedOn": "2026-12-19",
+    "note": "Actual current official role text, header or office/account links read. Office status is not inferred solely from an X handle, campaign year or surname."
+  },
+  {
+    "id": "dec18-role-anna-paulina-luna",
+    "title": "Anna Paulina Luna current government office",
+    "publisher": "U.S. House",
+    "url": "https://luna.house.gov/",
+    "type": "biography",
+    "accessedOn": "2026-12-19",
+    "note": "Actual current official role text, header or office/account links read. Office status is not inferred solely from an X handle, campaign year or surname."
+  },
+  {
+    "id": "dec18-role-vanessa-gibson",
+    "title": "Current Bronx Borough President Vanessa L. Gibson",
+    "publisher": "Office of the Bronx Borough President",
+    "url": "https://bronxboropres.nyc.gov/about_us/borough_president.php",
+    "type": "biography",
+    "accessedOn": "2026-12-19",
+    "note": "Actual current official role text, header or office/account links read. Office status is not inferred solely from an X handle, campaign year or surname."
+  },
+  {
+    "id": "dec18-role-joann-ariola",
+    "title": "Current Councilmember Joann Ariola, District 32",
+    "publisher": "New York City Council",
+    "url": "https://council.nyc.gov/district-32/",
+    "type": "biography",
+    "accessedOn": "2026-12-19",
+    "note": "Actual current official role text, header or office/account links read. Office status is not inferred solely from an X handle, campaign year or surname."
+  },
+  {
+    "id": "dec18-role-bruce-blakeman",
+    "title": "Current Nassau County Executive Bruce Blakeman",
+    "publisher": "Nassau County",
+    "url": "https://www.nassaucountyny.gov/481/County-Executive",
+    "type": "biography",
+    "accessedOn": "2026-12-19",
+    "note": "Actual current official role text, header or office/account links read. Office status is not inferred solely from an X handle, campaign year or surname."
+  },
+  {
+    "id": "dec18-role-edward-ra",
+    "title": "Current Assembly Minority Leader Edward P. Ra, District 19",
+    "publisher": "New York State Assembly",
+    "url": "https://nyassembly.gov/mem/Edward-P-Ra/bio/",
+    "type": "biography",
+    "accessedOn": "2026-12-19",
+    "note": "Actual current official role text, header or office/account links read. Office status is not inferred solely from an X handle, campaign year or surname."
+  },
+  {
+    "id": "dec18-role-kalman-yeger",
+    "title": "Official header identifies Kalman Yeger, Assembly District 41",
+    "publisher": "New York State Assembly",
+    "url": "https://nyassembly.gov/mem/Kalman-Yeger/",
+    "type": "biography",
+    "accessedOn": "2026-12-19",
+    "note": "Actual current official role text, header or office/account links read. Office status is not inferred solely from an X handle, campaign year or surname. The biography body is empty, but the actually retrieved native page title explicitly gives Assembly District 41; this is not decoding an opaque image path."
+  },
+  {
+    "id": "dec18-role-julia-salazar",
+    "title": "Current Senator Julia Salazar, District 18",
+    "publisher": "New York State Senate",
+    "url": "https://www.nysenate.gov/senators/julia-salazar/about",
+    "type": "biography",
+    "accessedOn": "2026-12-19",
+    "note": "Actual current official role text, header or office/account links read. Office status is not inferred solely from an X handle, campaign year or surname."
+  },
+  {
+    "id": "dec18-role-eric-dinowitz",
+    "title": "Current Councilmember Eric Dinowitz, District 11",
+    "publisher": "New York City Council",
+    "url": "https://council.nyc.gov/district-11/",
+    "type": "biography",
+    "accessedOn": "2026-12-19",
+    "note": "Actual current official role text, header or office/account links read. Office status is not inferred solely from an X handle, campaign year or surname."
+  },
+  {
+    "id": "dec18-role-michael-mcmahon",
+    "title": "Current District Attorney Michael E. McMahon and authentic account",
+    "publisher": "Richmond County District Attorney",
+    "url": "https://www.statenislandda.org/",
+    "type": "biography",
+    "accessedOn": "2026-12-19",
+    "note": "Actual current official role text, header or office/account links read. Office status is not inferred solely from an X handle, campaign year or surname."
+  },
+  {
+    "id": "dec18-role-suleman-lalani",
+    "title": "Current Representative Suleman Lalani, Texas District 76",
+    "publisher": "Texas House",
+    "url": "https://house.texas.gov/members/4285/biography",
+    "type": "biography",
+    "accessedOn": "2026-12-19",
+    "note": "Actual current official role text, header or office/account links read. Office status is not inferred solely from an X handle, campaign year or surname."
+  },
+  {
+    "id": "dec18-role-lindsey-horvath",
+    "title": "Official native page identifies County Supervisor Lindsey P. Horvath, District 3",
+    "publisher": "Los Angeles County",
+    "url": "https://lindseyhorvath.lacounty.gov/",
+    "type": "biography",
+    "accessedOn": "2026-12-19",
+    "note": "Actual current official role text, header or office/account links read. Office status is not inferred solely from an X handle, campaign year or surname. Normal simplified content omits navigation; the actual accessible raw government HTML title, description and WebSite metadata explicitly name the supervisor and 3rd Supervisorial District. Raw urllib's separate 403 remains an access gap."
+  },
+  {
+    "id": "dec18-role-sam-pirozzolo",
+    "title": "Current Assemblymember Sam Pirozzolo, District 63",
+    "publisher": "New York State Assembly",
+    "url": "https://nyassembly.gov/mem/Sam-Pirozzolo/bio/",
+    "type": "biography",
+    "accessedOn": "2026-12-19",
+    "note": "Actual current official role text, header or office/account links read. Office status is not inferred solely from an X handle, campaign year or surname."
+  },
+  {
+    "id": "dec18-role-matt-mahan-current-civic-biography",
+    "title": "Current mayoral biography with dated San José public-role reporting",
+    "publisher": "San Francisco Bay Hispanic Chamber of Commerce",
+    "url": "https://www.sfbayhcc.com/civic/leaders/matt-mahan",
+    "type": "biography",
+    "accessedOn": "2026-12-19",
+    "note": "Actual full relevant civic biography read, including December 2026 updates and direct local-news citations identifying Mahan as current San José mayor. The government mayor-office request returned 403; a government biography read is not falsely claimed. No future VTA chairmanship is treated as already begun."
+  },
+  {
+    "id": "dec18-si-official-completed-liang-rally",
+    "title": "Official completed rally report names Fossella, Pirozzolo and McMahon",
+    "publisher": "Staten Island Borough President",
+    "url": "https://www.statenislandusa.com/news/we-are-jacky-demanding-justice-for-jacky-liang",
+    "type": "official",
+    "accessedOn": "2026-12-19",
+    "publishedOn": "2026-12-17",
+    "note": "Actual full relevant official report read. Names the three actual officials at Borough Hall and directly quotes Fossella personally calling for justice. Publication December 17 is not the earlier event date. The contemporary personal post embedded on the DA's own official site displays 12 Dec and says today; the separately attempted SILive report returned 403."
+  },
+  {
+    "id": "dec18-fields-former-borough-president-institutional-biography",
+    "title": "Institutional oral-history biography confirms Fields's former borough presidency",
+    "publisher": "The HistoryMakers",
+    "url": "https://www.thehistorymakers.org/biography/c-virginia-fields",
+    "type": "biography",
+    "accessedOn": "2026-12-19",
+    "note": "Actual complete relevant institutional biography read. Confirms two terms as Manhattan borough president ending in 2005 and past Council service. The official NYC archival agent page separately returned 403; no inaccessible primary-body read is claimed. Ancillary personal information and an unrelated campaign-year inconsistency are not imported."
+  },
+  {
+    "id": "dec18-grio-complete-signed-liang-letter",
+    "title": "Full letter and printed signer list explicitly include former Borough President Fields",
+    "publisher": "TheGrio · Brandon Caldwell",
+    "url": "https://thegrio.com/2026/12/11/black-leaders-new-york-jacky-liang-statement/",
+    "type": "reporting",
+    "accessedOn": "2026-12-19",
+    "publishedOn": "2026-12-11",
+    "note": "Actual full relevant statement and printed signer list read. Explicit entry Hon. C. Virginia Fields, Former Manhattan Borough President, establishes personal coauthorship; generic Black-leader membership does not establish Heastie or other unnamed officials as signers. Private/nonpolitician signatories are not imported."
+  },
+  {
+    "id": "dec18-x-original-mark-pocan-2131127315945980351",
+    "title": "Actual personal case-linked words in the first-party public X embed",
+    "publisher": "Rep. Mark Pocan",
+    "url": "https://x.com/RepMarkPocan/status/2131127315945980351",
+    "type": "official",
+    "accessedOn": "2026-12-19",
+    "note": "Actual official public X oEmbed content read, rather than a third-party index label. The native presentation separately returned an empty HTTP 200 shell. Displayed date lacks verified time zone; no post-ID clock is decoded. Ellipses before a t.co/pic link count as truncation; source images/videos and unreturned continuations remain gaps."
+  },
+  {
+    "id": "dec18-x-original-jerry-nadler-2130675128023347476",
+    "title": "Actual personal case-linked words in the first-party public X embed",
+    "publisher": "Rep. Nadler",
+    "url": "https://x.com/RepJerryNadler/status/2130675128023347476",
+    "type": "official",
+    "accessedOn": "2026-12-19",
+    "note": "Actual official public X oEmbed content read, rather than a third-party index label. The native presentation separately returned an empty HTTP 200 shell. Displayed date lacks verified time zone; no post-ID clock is decoded. Ellipses before a t.co/pic link count as truncation; source images/videos and unreturned continuations remain gaps."
+  },
+  {
+    "id": "dec18-x-original-nydia-velazquez-2130530172411498937",
+    "title": "Actual personal case-linked words in the first-party public X embed",
+    "publisher": "Rep. Nydia Velazquez",
+    "url": "https://x.com/NydiaVelazquez/status/2130530172411498937",
+    "type": "official",
+    "accessedOn": "2026-12-19",
+    "note": "Actual official public X oEmbed content read, rather than a third-party index label. The native presentation separately returned an empty HTTP 200 shell. Displayed date lacks verified time zone; no post-ID clock is decoded. Ellipses before a t.co/pic link count as truncation; source images/videos and unreturned continuations remain gaps."
+  },
+  {
+    "id": "dec18-x-original-gregory-meeks-2130485458295468217",
+    "title": "Actual personal case-linked words in the first-party public X embed",
+    "publisher": "Rep. Gregory Meeks",
+    "url": "https://x.com/RepGregoryMeeks/status/2130485458295468217",
+    "type": "official",
+    "accessedOn": "2026-12-19",
+    "note": "Actual official public X oEmbed content read, rather than a third-party index label. The native presentation separately returned an empty HTTP 200 shell. Displayed date lacks verified time zone; no post-ID clock is decoded. Ellipses before a t.co/pic link count as truncation; source images/videos and unreturned continuations remain gaps."
+  },
+  {
+    "id": "dec18-x-original-sydney-kamlager-dove-2130775512909803873",
+    "title": "Actual personal case-linked words in the first-party public X embed",
+    "publisher": "Congresswoman Sydney Kamlager-Dove",
+    "url": "https://x.com/RepKamlagerDove/status/2130775512909803873",
+    "type": "official",
+    "accessedOn": "2026-12-19",
+    "note": "Actual official public X oEmbed content read, rather than a third-party index label. The native presentation separately returned an empty HTTP 200 shell. Displayed date lacks verified time zone; no post-ID clock is decoded. Ellipses before a t.co/pic link count as truncation; source images/videos and unreturned continuations remain gaps."
+  },
+  {
+    "id": "dec18-x-original-josh-gottheimer-2131149772535030221",
+    "title": "Actual personal case-linked words in the first-party public X embed",
+    "publisher": "Rep Josh Gottheimer",
+    "url": "https://x.com/RepJoshG/status/2131149772535030221",
+    "type": "official",
+    "accessedOn": "2026-12-19",
+    "note": "Actual official public X oEmbed content read, rather than a third-party index label. The native presentation separately returned an empty HTTP 200 shell. Displayed date lacks verified time zone; no post-ID clock is decoded. Ellipses before a t.co/pic link count as truncation; source images/videos and unreturned continuations remain gaps."
+  },
+  {
+    "id": "dec18-x-original-anna-paulina-luna-2130492055785017462",
+    "title": "Actual personal case-linked words in the first-party public X embed",
+    "publisher": "Rep. Anna Paulina Luna",
+    "url": "https://x.com/RepLuna/status/2130492055785017462",
+    "type": "official",
+    "accessedOn": "2026-12-19",
+    "note": "Actual official public X oEmbed content read, rather than a third-party index label. The native presentation separately returned an empty HTTP 200 shell. Displayed date lacks verified time zone; no post-ID clock is decoded. Ellipses before a t.co/pic link count as truncation; source images/videos and unreturned continuations remain gaps."
+  },
+  {
+    "id": "dec18-x-original-vanessa-gibson-2130139387878907931",
+    "title": "Actual personal case-linked words in the first-party public X embed",
+    "publisher": "Hon. Vanessa L. Gibson, MPA (She, Her, Hers)",
+    "url": "https://x.com/BPGibson2025/status/2130139387878907931",
+    "type": "official",
+    "accessedOn": "2026-12-19",
+    "note": "Actual official public X oEmbed content read, rather than a third-party index label. The native presentation separately returned an empty HTTP 200 shell. Displayed date lacks verified time zone; no post-ID clock is decoded. Ellipses before a t.co/pic link count as truncation; source images/videos and unreturned continuations remain gaps."
+  },
+  {
+    "id": "dec18-x-original-joann-ariola-2129987366484050156",
+    "title": "Actual personal case-linked words in the first-party public X embed",
+    "publisher": "Joann Ariola NYC Council District 32",
+    "url": "https://x.com/JoannAriola32/status/2129987366484050156",
+    "type": "official",
+    "accessedOn": "2026-12-19",
+    "note": "Actual official public X oEmbed content read, rather than a third-party index label. The native presentation separately returned an empty HTTP 200 shell. Displayed date lacks verified time zone; no post-ID clock is decoded. Ellipses before a t.co/pic link count as truncation; source images/videos and unreturned continuations remain gaps."
+  },
+  {
+    "id": "dec18-x-original-bruce-blakeman-2130647062572376130",
+    "title": "Actual personal case-linked words in the first-party public X embed",
+    "publisher": "Bruce Blakeman",
+    "url": "https://x.com/NassauExec/status/2130647062572376130",
+    "type": "official",
+    "accessedOn": "2026-12-19",
+    "note": "Actual official public X oEmbed content read, rather than a third-party index label. The native presentation separately returned an empty HTTP 200 shell. Displayed date lacks verified time zone; no post-ID clock is decoded. Ellipses before a t.co/pic link count as truncation; source images/videos and unreturned continuations remain gaps."
+  },
+  {
+    "id": "dec18-x-original-edward-ra-2130036373721956380",
+    "title": "Actual personal case-linked words in the first-party public X embed",
+    "publisher": "Republican Leader Ed Ra",
+    "url": "https://x.com/EdwardRa19/status/2130036373721956380",
+    "type": "official",
+    "accessedOn": "2026-12-19",
+    "note": "Actual official public X oEmbed content read, rather than a third-party index label. The native presentation separately returned an empty HTTP 200 shell. Displayed date lacks verified time zone; no post-ID clock is decoded. Ellipses before a t.co/pic link count as truncation; source images/videos and unreturned continuations remain gaps."
+  },
+  {
+    "id": "dec18-x-original-edward-ra-2130738726548492304",
+    "title": "Actual personal case-linked words in the first-party public X embed",
+    "publisher": "Republican Leader Ed Ra",
+    "url": "https://x.com/EdwardRa19/status/2130738726548492304",
+    "type": "official",
+    "accessedOn": "2026-12-19",
+    "note": "Actual official public X oEmbed content read, rather than a third-party index label. The native presentation separately returned an empty HTTP 200 shell. Displayed date lacks verified time zone; no post-ID clock is decoded. Ellipses before a t.co/pic link count as truncation; source images/videos and unreturned continuations remain gaps."
+  },
+  {
+    "id": "dec18-x-original-kalman-yeger-2129397934919680040",
+    "title": "Actual personal case-linked words in the first-party public X embed",
+    "publisher": "Kalman Yeger",
+    "url": "https://x.com/KalmanYeger/status/2129397934919680040",
+    "type": "official",
+    "accessedOn": "2026-12-19",
+    "note": "Actual official public X oEmbed content read, rather than a third-party index label. The native presentation separately returned an empty HTTP 200 shell. Displayed date lacks verified time zone; no post-ID clock is decoded. Ellipses before a t.co/pic link count as truncation; source images/videos and unreturned continuations remain gaps."
+  },
+  {
+    "id": "dec18-x-original-julia-salazar-2129361088873369747",
+    "title": "Actual personal case-linked words in the first-party public X embed",
+    "publisher": "NYS Senator Julia Salazar",
+    "url": "https://x.com/SalazarSenate/status/2129361088873369747",
+    "type": "official",
+    "accessedOn": "2026-12-19",
+    "note": "Actual official public X oEmbed content read, rather than a third-party index label. The native presentation separately returned an empty HTTP 200 shell. Displayed date lacks verified time zone; no post-ID clock is decoded. Ellipses before a t.co/pic link count as truncation; source images/videos and unreturned continuations remain gaps."
+  },
+  {
+    "id": "dec18-x-original-eric-dinowitz-2130056301556412886",
+    "title": "Actual personal case-linked words in the first-party public X embed",
+    "publisher": "Council Member Eric Dinowitz",
+    "url": "https://x.com/EricDinowitzNYC/status/2130056301556412886",
+    "type": "official",
+    "accessedOn": "2026-12-19",
+    "note": "Actual official public X oEmbed content read, rather than a third-party index label. The native presentation separately returned an empty HTTP 200 shell. Displayed date lacks verified time zone; no post-ID clock is decoded. Ellipses before a t.co/pic link count as truncation; source images/videos and unreturned continuations remain gaps."
+  },
+  {
+    "id": "dec18-x-original-michael-mcmahon-2131869072078127146",
+    "title": "Actual personal case-linked words in the first-party public X embed",
+    "publisher": "Michael E. McMahon",
+    "url": "https://x.com/StatenIslandDA/status/2131869072078127146",
+    "type": "official",
+    "accessedOn": "2026-12-19",
+    "note": "Actual official public X oEmbed content read, rather than a third-party index label. The native presentation separately returned an empty HTTP 200 shell. Displayed date lacks verified time zone; no post-ID clock is decoded. Ellipses before a t.co/pic link count as truncation; source images/videos and unreturned continuations remain gaps."
+  },
+  {
+    "id": "dec18-x-original-matt-mahan-2131906051704492453",
+    "title": "Actual personal case-linked words in the first-party public X embed",
+    "publisher": "Mayor Matt Mahan",
+    "url": "https://x.com/MattMahanSJ/status/2131906051704492453",
+    "type": "official",
+    "accessedOn": "2026-12-19",
+    "note": "Actual official public X oEmbed content read, rather than a third-party index label. The native presentation separately returned an empty HTTP 200 shell. Displayed date lacks verified time zone; no post-ID clock is decoded. Ellipses before a t.co/pic link count as truncation; source images/videos and unreturned continuations remain gaps."
+  },
+  {
+    "id": "dec18-x-original-suleman-lalani-2131981305411756296",
+    "title": "Actual personal case-linked words in the first-party public X embed",
+    "publisher": "Rep. Suleman Lalani, M.D.",
+    "url": "https://x.com/DoctorLalani/status/2131981305411756296",
+    "type": "official",
+    "accessedOn": "2026-12-19",
+    "note": "Actual official public X oEmbed content read, rather than a third-party index label. The native presentation separately returned an empty HTTP 200 shell. Displayed date lacks verified time zone; no post-ID clock is decoded. Ellipses before a t.co/pic link count as truncation; source images/videos and unreturned continuations remain gaps."
+  },
+  {
+    "id": "dec18-x-original-lindsey-horvath-2131804744817791255",
+    "title": "Actual personal case-linked words in the first-party public X embed",
+    "publisher": "Lindsey P. Horvath",
+    "url": "https://x.com/LindseyPHorvath/status/2131804744817791255",
+    "type": "official",
+    "accessedOn": "2026-12-19",
+    "note": "Actual official public X oEmbed content read, rather than a third-party index label. The native presentation separately returned an empty HTTP 200 shell. Displayed date lacks verified time zone; no post-ID clock is decoded. Ellipses before a t.co/pic link count as truncation; source images/videos and unreturned continuations remain gaps."
+  },
+  {
+    "id": "dec18-bsky-original-mark-pocan-3n4dqhs7ddi2x",
+    "title": "Actual complete native root and own continuation",
+    "publisher": "pocan.house.gov",
+    "url": "https://bsky.app/profile/pocan.house.gov/post/3n4dqhs7ddi2x",
+    "type": "official",
+    "accessedOn": "2026-12-19",
+    "publishedOn": "2026-12-10",
+    "note": "Actual public native root and same-author continuations read; full text and native createdAt are not inferred from another author's embed or a search snippet. Complete physical speech/video is not implied."
+  },
+  {
+    "id": "dec18-bsky-original-jerry-nadler-3n4aqnkytnc25",
+    "title": "Actual complete native root and own continuation",
+    "publisher": "nadler.house.gov",
+    "url": "https://bsky.app/profile/nadler.house.gov/post/3n4aqnkytnc25",
+    "type": "official",
+    "accessedOn": "2026-12-19",
+    "publishedOn": "2026-12-09",
+    "note": "Actual public native root and same-author continuations read; full text and native createdAt are not inferred from another author's embed or a search snippet. Complete physical speech/video is not implied."
+  },
+  {
+    "id": "dec18-bsky-original-sydney-kamlager-dove-3n4bcn6kyec24",
+    "title": "Actual complete native root and own continuation",
+    "publisher": "kamlager-dove.house.gov",
+    "url": "https://bsky.app/profile/kamlager-dove.house.gov/post/3n4bcn6kyec24",
+    "type": "official",
+    "accessedOn": "2026-12-19",
+    "publishedOn": "2026-12-09",
+    "note": "Actual public native root and same-author continuations read; full text and native createdAt are not inferred from another author's embed or a search snippet. Complete physical speech/video is not implied."
+  },
+  {
+    "id": "dec18-bsky-original-gregory-meeks-3n47c5t6jic2a",
+    "title": "Actual complete native root and own continuation",
+    "publisher": "meeks.house.gov",
+    "url": "https://bsky.app/profile/meeks.house.gov/post/3n47c5t6jic2a",
+    "type": "official",
+    "accessedOn": "2026-12-19",
+    "publishedOn": "2026-12-09",
+    "note": "Actual public native root and same-author continuations read; full text and native createdAt are not inferred from another author's embed or a search snippet. Complete physical speech/video is not implied."
+  },
+  {
+    "id": "dec18-cspan-specific-house-liang-clip",
+    "title": "Specific C-SPAN House moment-of-silence post linked by the new self-reports",
+    "publisher": "C-SPAN",
+    "url": "https://x.com/cspan/status/2130458114163941419",
+    "type": "reporting",
+    "accessedOn": "2026-12-19",
+    "note": "Actual first-party public embed identifies Meng leading the House moment of silence for Liang. The exact links in Nadler and Velázquez's own posts resolve to this same C-SPAN clip. Nadler's native December 9 last-night account and the official Clerk floor log establish the shared December 8 occurrence, not an X display-day or an inferred extra ceremony."
+  },
+  {
+    "id": "dec18-dinapoli-first-party-liang-condolences",
+    "title": "DiNapoli's own visible condolences and accountability appeal",
+    "publisher": "Thomas P. DiNapoli",
+    "url": "https://x.com/NYSComptroller/status/2129276012114440289",
+    "type": "official",
+    "accessedOn": "2026-12-19",
+    "note": "Actual official public X embed read. Displays December 5 without a verified zone; the New York December 4/5 boundary is unresolved. The ending is truncated, but the visible personal clause expressly hopes those responsible will be held accountable. No full post, media or exact clock is fabricated."
+  },
+  {
+    "id": "dec18-reynoso-matching-first-party-liang-original",
+    "title": "Matching first-party original for Reynoso's existing undated message",
+    "publisher": "Antonio Reynoso",
+    "url": "https://x.com/BKBPReynoso/status/2129003064598392914",
+    "type": "official",
+    "accessedOn": "2026-12-19",
+    "note": "Actual official public X embed matches the already accepted undated condolences/justice text. It displays December 5 without a zone, potentially December 4 in New York; no scoring band or exact timestamp is imposed. This is one existing response, not another event."
   }
 ]

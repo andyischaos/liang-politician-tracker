@@ -121,7 +121,7 @@ describe("third partial native rescan checkpoint", () => {
     expect(matsui.occurredAt).toBe("2026-12-10T01:10:13.000Z");
     expect(matsui.dateNote).toContain("01:11:59.604Z");
     expect(matsui.dateNote).toContain("106.604");
-    expect(eventsFor("doris-matsui", dataset.events)).toHaveLength(2);
+    expect(eventsFor("doris-matsui", dataset.events)).toHaveLength(3);
     expect(
       earliestDocumentedResponse("doris-matsui", dataset.events)!.date,
     ).toBe("2026-12-08");

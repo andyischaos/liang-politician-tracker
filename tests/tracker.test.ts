@@ -107,18 +107,23 @@ describe("sourced starter data", () => {
         "lateefah-simon",
         "nick-lalota",
         "russell-fry",
+        "andrew-yang",
+        "gregory-meeks",
+        "jerry-nadler",
+        "mark-pocan",
+        "sydney-kamlager-dove",
       ]),
     );
   });
   it("derives totals from data rather than treating missing records as silence", () => {
     const totals = summarize(dataset);
-    expect(dataset.people).toHaveLength(200);
+    expect(dataset.people).toHaveLength(236);
     expect(totals).toMatchObject({
-      people: 187,
-      documented: 165,
+      people: 225,
+      documented: 203,
       unresearched: 0,
       researchIncomplete: 22,
-      events: 346,
+      events: 401,
     });
     expect(
       totals.documented + totals.unresearched + totals.researchIncomplete,
@@ -376,10 +381,10 @@ describe("individual display flags and public membership", () => {
 describe("map and GitHub fallback", () => {
   it("counts distinct politicians with sourced statements, not posts, actions or all profiles", () => {
     const counts = statementCounts(dataset, emptyFilters);
-    expect(counts.NY).toBe(62);
-    expect(counts.NJ).toBe(3);
-    expect(counts.US).toBe(2);
-    expect(counts.CA).toBe(18);
+    expect(counts.NY).toBe(78);
+    expect(counts.NJ).toBe(4);
+    expect(counts.US).toBe(5);
+    expect(counts.CA).toBe(33);
     expect(counts.HI).toBe(2);
     expect(
       statementCounts(dataset, { ...emptyFilters, query: "Mamdani" }).NY,
@@ -387,7 +392,7 @@ describe("map and GitHub fallback", () => {
     expect(
       statementCounts(dataset, { ...emptyFilters, officeStatus: "former" })
         .NY ?? 0,
-    ).toBe(2);
+    ).toBe(3);
     expect(statementColor(0, 5)).toBe("rgb(210, 210, 210)");
     expect(statementColor(5, 5)).toBe("rgb(255, 219, 58)");
     expect(statementColor(1, 5)).not.toBe(statementColor(5, 5));

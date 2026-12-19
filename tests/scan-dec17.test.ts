@@ -265,7 +265,11 @@ describe("December 17 selected-source refresh", () => {
       expect(review.xAudit).toBeUndefined();
     }
     expect(dataset.meta.researchAsOf).toBe("2026-12-07");
-    expect(dataset.meta.researchHoldResolutions).toHaveLength(8);
+    expect(
+      dataset.meta.researchHoldResolutions!.filter(
+        (resolution) => resolution.resolvedOn < "2026-12-19",
+      ),
+    ).toHaveLength(8);
     expect(
       dataset.events.some((record) => record.personId === "ted-lieu"),
     ).toBe(false);

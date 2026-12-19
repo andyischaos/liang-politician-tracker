@@ -4028,5 +4028,1009 @@
       }
     ],
     "inclusion": "Verified former elected legislator personally identified and quoted attending Liang's funeral in her current civic role; former elected status is independently established rather than inferred from that civic role."
+  },
+  {
+    "id": "andrew-yang",
+    "name": "Andrew Yang",
+    "identity": {
+      "category": "asian",
+      "heritage": "Asian American, explicitly self-described",
+      "sourceIds": [
+        "dec18-yang-dec6-authored-liang-essay"
+      ],
+      "note": "The actual authored essay explicitly describes him as an Asian American. No additional ancestry, NHPI classification or display marker is inferred."
+    },
+    "offices": [
+      {
+        "title": "Presidential candidate · 2020",
+        "region": "US",
+        "level": "federal",
+        "status": "past-candidate",
+        "asOf": "2026-12-19",
+        "sourceIds": [
+          "dec18-yang-fec-past-presidential-candidacy"
+        ],
+        "note": "Official historical FEC election-cycle metadata identifies 2020 candidacy; not an elected office.",
+        "campaignYear": 2020
+      },
+      {
+        "title": "New York City mayoral candidate · 2021",
+        "region": "NY",
+        "level": "local",
+        "status": "past-candidate",
+        "asOf": "2026-12-19",
+        "sourceIds": [
+          "dec18-yang-official-2021-mayoral-result"
+        ],
+        "note": "Certified 2021 primary return identifies his candidacy and elimination, not mayoral service.",
+        "campaignYear": 2021
+      }
+    ],
+    "inclusion": "Political officeholder or former candidate with a personally attributed response or individually supported participation, and separate office evidence.",
+    "website": "https://www.andrewyang.com/"
+  },
+  {
+    "id": "elaine-chao",
+    "name": "Elaine L. Chao",
+    "aliases": [
+      "Elaine Chao",
+      "赵小兰"
+    ],
+    "identity": {
+      "category": "unverified",
+      "heritage": "Exclusive ancestry category not established in this source review.",
+      "sourceIds": [],
+      "note": "No ancestry or display-marker choice is inferred from a name, photograph, job, religion or umbrella caucus label."
+    },
+    "offices": [
+      {
+        "title": "U.S. Secretary of Labor",
+        "region": "US",
+        "level": "federal",
+        "status": "former",
+        "asOf": "2026-12-19",
+        "sourceIds": [
+          "dec18-chao-official-former-labor-secretary",
+          "dec18-chao-authored-cabinet-biography"
+        ],
+        "note": "Former senior appointed Cabinet political role, not an elected office. Exact Labor tenure is explicit in the official history.",
+        "start": "2001-01-29",
+        "end": "2009-01-20"
+      },
+      {
+        "title": "U.S. Secretary of Transportation",
+        "region": "US",
+        "level": "federal",
+        "status": "former",
+        "asOf": "2026-12-19",
+        "sourceIds": [
+          "dec18-chao-authored-cabinet-biography"
+        ],
+        "note": "The personal political biography expressly verifies the second former presidential Cabinet appointment; exact dates are not invented."
+      }
+    ],
+    "inclusion": "Former appointed Cabinet political officeholder with a documented personal online tribute; neither election nor funeral attendance is inferred.",
+    "website": "https://www.elainechao.com/"
+  },
+  {
+    "id": "al-sharpton",
+    "name": "Al Sharpton",
+    "aliases": [
+      "Alfred C. Sharpton",
+      "Rev. Al Sharpton"
+    ],
+    "identity": {
+      "category": "unverified",
+      "heritage": "Exclusive ancestry category not established in this source review.",
+      "sourceIds": [],
+      "note": "No ancestry or display-marker choice is inferred from a name, photograph, job, religion or umbrella caucus label."
+    },
+    "offices": [
+      {
+        "title": "Presidential candidate · 2004",
+        "region": "US",
+        "level": "federal",
+        "status": "past-candidate",
+        "asOf": "2026-12-19",
+        "sourceIds": [
+          "dec18-sharpton-fec-past-presidential-candidacy"
+        ],
+        "note": "Actual FEC candidate metadata establishes the 2004 political candidacy independently of a religious or media role; no elected presidency is claimed.",
+        "campaignYear": 2004
+      }
+    ],
+    "inclusion": "Political officeholder or former candidate with a personally attributed response or individually supported participation, and separate office evidence."
+  },
+  {
+    "id": "tanya-woo",
+    "name": "Tanya Woo",
+    "identity": {
+      "category": "asian",
+      "heritage": "Chinese American, explicitly identified in the municipal archival biography",
+      "sourceIds": [
+        "dec18-woo-municipal-archive-office-history"
+      ],
+      "note": "The source expressly describes family heritage. No NHPI ancestry or display-marker choice is inferred."
+    },
+    "offices": [
+      {
+        "title": "Seattle City Councilmember · Position 8",
+        "region": "WA",
+        "level": "local",
+        "status": "former",
+        "asOf": "2026-12-19",
+        "sourceIds": [
+          "dec18-woo-official-former-council-archive",
+          "dec18-woo-municipal-archive-office-history"
+        ],
+        "note": "Former appointed Position 8 member in 2024, not serving now; candidacy/election outcomes are not recast as current elected status."
+      }
+    ],
+    "inclusion": "Political officeholder or former candidate with a personally attributed response or individually supported participation, and separate office evidence."
+  },
+  {
+    "id": "liang-chao",
+    "name": "Liang Chao",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Ancestry not established by the reviewed role and event sources.",
+      "sourceIds": [],
+      "note": "No ancestry category or display marker is inferred from a name, photo, language, office or caucus."
+    },
+    "offices": [
+      {
+        "title": "Mayor of Cupertino",
+        "region": "CA",
+        "level": "local",
+        "status": "former",
+        "asOf": "2026-12-19",
+        "sourceIds": [
+          "dec18-cupertino-official-mayoral-history",
+          "dec18-cupertino-dec10-sworn-current-council"
+        ],
+        "note": "Current or former status is supported by the actual cited official role source; no future term is treated as already seated."
+      },
+      {
+        "title": "Cupertino City Councilmember",
+        "region": "CA",
+        "level": "local",
+        "status": "former",
+        "asOf": "2026-12-19",
+        "sourceIds": [
+          "dec18-cupertino-dec10-sworn-current-council"
+        ],
+        "note": "The December 10, 2026 reorganization expressly identifies the outgoing vice mayor; the new five-member Council does not include Chao. Not an incumbent at the December 12 rally."
+      }
+    ],
+    "inclusion": "Political officeholder or former candidate with a personally attributed response or individually supported participation, and separate office evidence."
+  },
+  {
+    "id": "gilbert-wong",
+    "name": "Gilbert Wong",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Ancestry not established by the reviewed role and event sources.",
+      "sourceIds": [],
+      "note": "No ancestry category or display marker is inferred from a name, photo, language, office or caucus."
+    },
+    "offices": [
+      {
+        "title": "Mayor of Cupertino",
+        "region": "CA",
+        "level": "local",
+        "status": "former",
+        "asOf": "2026-12-19",
+        "sourceIds": [
+          "dec18-cupertino-official-mayoral-history"
+        ],
+        "note": "Official city history explicitly lists mayoral service in 2010–2011 and 2013–2014. No unverified present office is invented."
+      }
+    ],
+    "inclusion": "Political officeholder or former candidate with a personally attributed response or individually supported participation, and separate office evidence."
+  },
+  {
+    "id": "kitty-moore",
+    "name": "Kitty Moore",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Ancestry not established by the reviewed role and event sources.",
+      "sourceIds": [],
+      "note": "No ancestry category or display marker is inferred from a name, photo, language, office or caucus."
+    },
+    "offices": [
+      {
+        "title": "Cupertino City Councilmember",
+        "region": "CA",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-19",
+        "sourceIds": [
+          "dec18-cupertino-dec10-sworn-current-council"
+        ],
+        "note": "Current or former status is supported by the actual cited official role source; no future term is treated as already seated."
+      },
+      {
+        "title": "Mayor of Cupertino",
+        "region": "CA",
+        "level": "local",
+        "status": "former",
+        "asOf": "2026-12-19",
+        "sourceIds": [
+          "dec18-cupertino-official-mayoral-history",
+          "dec18-cupertino-dec10-sworn-current-council"
+        ],
+        "note": "Outgoing mayor at the December 10 ceremony, while remaining a current councilmember. The old mayoral-history heading alone is not used as current mayor proof."
+      }
+    ],
+    "inclusion": "Political officeholder or former candidate with a personally attributed response or individually supported participation, and separate office evidence."
+  },
+  {
+    "id": "jr-fruen",
+    "name": "J.R. Fruen",
+    "aliases": [
+      "J. R. Fruen",
+      "JR Fruen"
+    ],
+    "identity": {
+      "category": "unverified",
+      "heritage": "Ancestry not established by the reviewed role and event sources.",
+      "sourceIds": [],
+      "note": "No ancestry category or display marker is inferred from a name, photo, language, office or caucus."
+    },
+    "offices": [
+      {
+        "title": "Mayor of Cupertino",
+        "region": "CA",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-19",
+        "sourceIds": [
+          "dec18-cupertino-dec10-sworn-current-council"
+        ],
+        "note": "Actually selected mayor by the Council at its December 10 ceremony, not merely mayor-elect or a directly elected separate mayoral mandate."
+      }
+    ],
+    "inclusion": "Political officeholder or former candidate with a personally attributed response or individually supported participation, and separate office evidence."
+  },
+  {
+    "id": "patrick-ahrens",
+    "name": "Patrick Ahrens",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Ancestry not established by the reviewed role and event sources.",
+      "sourceIds": [],
+      "note": "No ancestry category or display marker is inferred from a name, photo, language, office or caucus."
+    },
+    "offices": [
+      {
+        "title": "California State Assemblymember · District 26",
+        "region": "CA",
+        "level": "state",
+        "status": "current",
+        "asOf": "2026-12-19",
+        "sourceIds": [
+          "dec18-ahrens-current-official-biography"
+        ],
+        "note": "Current or former status is supported by the actual cited official role source; no future term is treated as already seated."
+      }
+    ],
+    "inclusion": "Political officeholder or former candidate with a personally attributed response or individually supported participation, and separate office evidence."
+  },
+  {
+    "id": "stanley-kou",
+    "name": "Stanley Kou",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Ancestry not established by the reviewed role and event sources.",
+      "sourceIds": [],
+      "note": "No ancestry category or display marker is inferred from a name, photo, language, office or caucus."
+    },
+    "offices": [
+      {
+        "title": "Trustee, Fremont Union High School District · Area 1",
+        "region": "CA",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-19",
+        "sourceIds": [
+          "dec18-stanley-kou-current-official-trustee-roster"
+        ],
+        "note": "Current official roster identifies Area 1 and a second term expiring in 2030; no additional board members' participation is inferred."
+      }
+    ],
+    "inclusion": "Political officeholder or former candidate with a personally attributed response or individually supported participation, and separate office evidence."
+  },
+  {
+    "id": "margaret-abe-koga",
+    "name": "Margaret Abe-Koga",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Ancestry not established by the reviewed role and event sources.",
+      "sourceIds": [],
+      "note": "No ancestry category or display marker is inferred from a name, photo, language, office or caucus."
+    },
+    "offices": [
+      {
+        "title": "Santa Clara County Supervisor · District 5",
+        "region": "CA",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-19",
+        "sourceIds": [
+          "dec18-cupertino-dec12-completed-named-report",
+          "dec18-abe-koga-primary-role-confirmation"
+        ],
+        "note": "The contemporaneous rally report identifies the District 5 role, and the complete current official county biography independently confirms it. Public web reads succeeded while separate machine requests returned 403; no successful raw capture or exact new term-start date is invented."
+      }
+    ],
+    "inclusion": "Current county supervisor personally named speaking at the Cupertino remembrance, with independent official role confirmation."
+  },
+  {
+    "id": "wayne-lee",
+    "name": "Wayne Lee",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Ancestry not established by the reviewed role and event sources.",
+      "sourceIds": [],
+      "note": "No ancestry category or display marker is inferred from a name, photo, language, office or caucus."
+    },
+    "offices": [
+      {
+        "title": "Trustee, San Mateo County Community College District",
+        "region": "CA",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-19",
+        "sourceIds": [
+          "dec18-wayne-lee-official-political-biography"
+        ],
+        "note": "The live official trustee biography expressly records election to the board in November 2024. No unlisted area or exact start/end day is inferred."
+      },
+      {
+        "title": "Mayor of Millbrae",
+        "region": "CA",
+        "level": "local",
+        "status": "former",
+        "asOf": "2026-12-19",
+        "sourceIds": [
+          "dec18-wayne-lee-official-political-biography"
+        ],
+        "note": "The official biography expressly records mayoral service in 2011 and 2015."
+      }
+    ],
+    "inclusion": "Political officeholder or former candidate with a personally attributed response or individually supported participation, and separate office evidence."
+  },
+  {
+    "id": "albert-yam",
+    "name": "Albert Yam",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Ancestry not established by the reviewed role and event sources.",
+      "sourceIds": [],
+      "note": "No ancestry category or display marker is inferred from a name, photo, language, office or caucus."
+    },
+    "offices": [
+      {
+        "title": "Vice Mayor and Councilmember, Millbrae · District 4",
+        "region": "CA",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-19",
+        "sourceIds": [
+          "dec18-millbrae-current-official-council-roster",
+          "dec18-millbrae-dec11-official-reorganization"
+        ],
+        "note": "The December 11 city newsletter confirms the reorganization and actual swearing-in already occurred before the rally, despite its 2027 Council heading."
+      }
+    ],
+    "inclusion": "Political officeholder or former candidate with a personally attributed response or individually supported participation, and separate office evidence."
+  },
+  {
+    "id": "sissy-riley",
+    "name": "Sissy Riley",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Ancestry not established by the reviewed role and event sources.",
+      "sourceIds": [],
+      "note": "No ancestry category or display marker is inferred from a name, photo, language, office or caucus."
+    },
+    "offices": [
+      {
+        "title": "Millbrae City Councilmember · District 2",
+        "region": "CA",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-19",
+        "sourceIds": [
+          "dec18-millbrae-current-official-council-roster",
+          "dec18-millbrae-dec11-official-reorganization"
+        ],
+        "note": "Current or former status is supported by the actual cited official role source; no future term is treated as already seated."
+      }
+    ],
+    "inclusion": "Political officeholder or former candidate with a personally attributed response or individually supported participation, and separate office evidence."
+  },
+  {
+    "id": "stephen-rainaldi",
+    "name": "Stephen Rainaldi",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Ancestry not established by the reviewed role and event sources.",
+      "sourceIds": [],
+      "note": "No ancestry category or display marker is inferred from a name, photo, language, office or caucus."
+    },
+    "offices": [
+      {
+        "title": "Mayor and Councilmember, Millbrae · District 1",
+        "region": "CA",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-19",
+        "sourceIds": [
+          "dec18-millbrae-current-official-council-roster",
+          "dec18-millbrae-dec11-official-reorganization"
+        ],
+        "note": "Current visible official roster and December 11 reorganization identify the mayor; a legacy Vice-Mayor URL slug does not change the current title."
+      }
+    ],
+    "inclusion": "Political officeholder or former candidate with a personally attributed response or individually supported participation, and separate office evidence."
+  },
+  {
+    "id": "anders-fung",
+    "name": "Anders Fung",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Ancestry not established by the reviewed role and event sources.",
+      "sourceIds": [],
+      "note": "No ancestry category or display marker is inferred from a name, photo, language, office or caucus."
+    },
+    "offices": [
+      {
+        "title": "Millbrae City Councilmember · District 5",
+        "region": "CA",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-19",
+        "sourceIds": [
+          "dec18-millbrae-current-official-council-roster"
+        ],
+        "note": "Current roster identifies District 5; a legacy Mayor URL does not establish current mayoralty."
+      }
+    ],
+    "inclusion": "Political officeholder or former candidate with a personally attributed response or individually supported participation, and separate office evidence."
+  },
+  {
+    "id": "jerry-nadler",
+    "name": "Jerrold Nadler",
+    "aliases": [
+      "Jerry Nadler"
+    ],
+    "identity": {
+      "category": "unverified",
+      "heritage": "Ancestry not independently classified in this source review.",
+      "sourceIds": [],
+      "note": "No ancestry category or display marker is inferred from a name, face, language, party, caucus, religion or shared event."
+    },
+    "offices": [
+      {
+        "title": "U.S. Representative · NY-12",
+        "region": "NY",
+        "level": "federal",
+        "status": "current",
+        "seniorRole": "congress",
+        "asOf": "2026-12-19",
+        "sourceIds": [
+          "house-2026",
+          "dec18-role-jerry-nadler"
+        ],
+        "note": "Actual cited current or historical public-office evidence matches this person; no future term is treated as already seated."
+      }
+    ],
+    "inclusion": "Political officeholder or former candidate with a personally attributed response or individually supported participation, and separate office evidence."
+  },
+  {
+    "id": "nydia-velazquez",
+    "name": "Nydia M. Velázquez",
+    "aliases": [
+      "Nydia Velazquez",
+      "Nydia Velázquez"
+    ],
+    "identity": {
+      "category": "unverified",
+      "heritage": "Ancestry not independently classified in this source review.",
+      "sourceIds": [],
+      "note": "No ancestry category or display marker is inferred from a name, face, language, party, caucus, religion or shared event."
+    },
+    "offices": [
+      {
+        "title": "U.S. Representative · NY-7",
+        "region": "NY",
+        "level": "federal",
+        "status": "current",
+        "seniorRole": "congress",
+        "asOf": "2026-12-19",
+        "sourceIds": [
+          "house-2026",
+          "dec18-role-nydia-velazquez"
+        ],
+        "note": "Actual cited current or historical public-office evidence matches this person; no future term is treated as already seated."
+      }
+    ],
+    "inclusion": "Political officeholder or former candidate with a personally attributed response or individually supported participation, and separate office evidence."
+  },
+  {
+    "id": "gregory-meeks",
+    "name": "Gregory W. Meeks",
+    "aliases": [
+      "Gregory Meeks"
+    ],
+    "identity": {
+      "category": "unverified",
+      "heritage": "Ancestry not independently classified in this source review.",
+      "sourceIds": [],
+      "note": "No ancestry category or display marker is inferred from a name, face, language, party, caucus, religion or shared event."
+    },
+    "offices": [
+      {
+        "title": "U.S. Representative · NY-5",
+        "region": "NY",
+        "level": "federal",
+        "status": "current",
+        "seniorRole": "congress",
+        "asOf": "2026-12-19",
+        "sourceIds": [
+          "house-2026",
+          "dec18-role-gregory-meeks"
+        ],
+        "note": "Actual cited current or historical public-office evidence matches this person; no future term is treated as already seated."
+      }
+    ],
+    "inclusion": "Political officeholder or former candidate with a personally attributed response or individually supported participation, and separate office evidence."
+  },
+  {
+    "id": "sydney-kamlager-dove",
+    "name": "Sydney Kamlager-Dove",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Ancestry not independently classified in this source review.",
+      "sourceIds": [],
+      "note": "No ancestry category or display marker is inferred from a name, face, language, party, caucus, religion or shared event."
+    },
+    "offices": [
+      {
+        "title": "U.S. Representative · CA-37",
+        "region": "CA",
+        "level": "federal",
+        "status": "current",
+        "seniorRole": "congress",
+        "asOf": "2026-12-19",
+        "sourceIds": [
+          "house-2026",
+          "dec18-role-sydney-kamlager-dove"
+        ],
+        "note": "Actual cited current or historical public-office evidence matches this person; no future term is treated as already seated."
+      }
+    ],
+    "inclusion": "Political officeholder or former candidate with a personally attributed response or individually supported participation, and separate office evidence."
+  },
+  {
+    "id": "josh-gottheimer",
+    "name": "Josh Gottheimer",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Ancestry not independently classified in this source review.",
+      "sourceIds": [],
+      "note": "No ancestry category or display marker is inferred from a name, face, language, party, caucus, religion or shared event."
+    },
+    "offices": [
+      {
+        "title": "U.S. Representative · NJ-5",
+        "region": "NJ",
+        "level": "federal",
+        "status": "current",
+        "seniorRole": "congress",
+        "asOf": "2026-12-19",
+        "sourceIds": [
+          "house-2026",
+          "dec18-role-josh-gottheimer"
+        ],
+        "note": "Actual cited current or historical public-office evidence matches this person; no future term is treated as already seated."
+      }
+    ],
+    "inclusion": "Political officeholder or former candidate with a personally attributed response or individually supported participation, and separate office evidence."
+  },
+  {
+    "id": "anna-paulina-luna",
+    "name": "Anna Paulina Luna",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Ancestry not independently classified in this source review.",
+      "sourceIds": [],
+      "note": "No ancestry category or display marker is inferred from a name, face, language, party, caucus, religion or shared event."
+    },
+    "offices": [
+      {
+        "title": "U.S. Representative · FL-13",
+        "region": "FL",
+        "level": "federal",
+        "status": "current",
+        "seniorRole": "congress",
+        "asOf": "2026-12-19",
+        "sourceIds": [
+          "house-2026",
+          "dec18-role-anna-paulina-luna"
+        ],
+        "note": "Actual cited current or historical public-office evidence matches this person; no future term is treated as already seated."
+      }
+    ],
+    "inclusion": "Political officeholder or former candidate with a personally attributed response or individually supported participation, and separate office evidence."
+  },
+  {
+    "id": "vanessa-gibson",
+    "name": "Vanessa L. Gibson",
+    "aliases": [
+      "Vanessa Gibson"
+    ],
+    "identity": {
+      "category": "unverified",
+      "heritage": "Ancestry not independently classified in this source review.",
+      "sourceIds": [],
+      "note": "No ancestry category or display marker is inferred from a name, face, language, party, caucus, religion or shared event."
+    },
+    "offices": [
+      {
+        "title": "Bronx Borough President",
+        "region": "NY",
+        "level": "local",
+        "status": "current",
+        "seniorRole": "borough-president",
+        "asOf": "2026-12-19",
+        "sourceIds": [
+          "dec18-role-vanessa-gibson"
+        ],
+        "note": "Actual cited current or historical public-office evidence matches this person; no future term is treated as already seated."
+      }
+    ],
+    "inclusion": "Political officeholder or former candidate with a personally attributed response or individually supported participation, and separate office evidence."
+  },
+  {
+    "id": "joann-ariola",
+    "name": "Joann Ariola",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Ancestry not independently classified in this source review.",
+      "sourceIds": [],
+      "note": "No ancestry category or display marker is inferred from a name, face, language, party, caucus, religion or shared event."
+    },
+    "offices": [
+      {
+        "title": "New York City Councilmember · District 32",
+        "region": "NY",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-19",
+        "sourceIds": [
+          "dec18-role-joann-ariola"
+        ],
+        "note": "Actual cited current or historical public-office evidence matches this person; no future term is treated as already seated."
+      }
+    ],
+    "inclusion": "Political officeholder or former candidate with a personally attributed response or individually supported participation, and separate office evidence."
+  },
+  {
+    "id": "bruce-blakeman",
+    "name": "Bruce Blakeman",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Ancestry not independently classified in this source review.",
+      "sourceIds": [],
+      "note": "No ancestry category or display marker is inferred from a name, face, language, party, caucus, religion or shared event."
+    },
+    "offices": [
+      {
+        "title": "Nassau County Executive",
+        "region": "NY",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-19",
+        "sourceIds": [
+          "dec18-role-bruce-blakeman"
+        ],
+        "note": "Actual cited current or historical public-office evidence matches this person; no future term is treated as already seated."
+      }
+    ],
+    "inclusion": "Political officeholder or former candidate with a personally attributed response or individually supported participation, and separate office evidence."
+  },
+  {
+    "id": "edward-ra",
+    "name": "Edward P. Ra",
+    "aliases": [
+      "Ed Ra",
+      "Edward Ra"
+    ],
+    "identity": {
+      "category": "unverified",
+      "heritage": "Ancestry not independently classified in this source review.",
+      "sourceIds": [],
+      "note": "No ancestry category or display marker is inferred from a name, face, language, party, caucus, religion or shared event."
+    },
+    "offices": [
+      {
+        "title": "Minority Leader, New York State Assembly · District 19",
+        "region": "NY",
+        "level": "state",
+        "status": "current",
+        "seniorRole": "legislative-leader",
+        "asOf": "2026-12-19",
+        "sourceIds": [
+          "dec18-role-edward-ra"
+        ],
+        "note": "Actual cited current or historical public-office evidence matches this person; no future term is treated as already seated."
+      }
+    ],
+    "inclusion": "Political officeholder or former candidate with a personally attributed response or individually supported participation, and separate office evidence."
+  },
+  {
+    "id": "kalman-yeger",
+    "name": "Kalman Yeger",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Ancestry not independently classified in this source review.",
+      "sourceIds": [],
+      "note": "No ancestry category or display marker is inferred from a name, face, language, party, caucus, religion or shared event."
+    },
+    "offices": [
+      {
+        "title": "New York State Assemblymember · District 41",
+        "region": "NY",
+        "level": "state",
+        "status": "current",
+        "asOf": "2026-12-19",
+        "sourceIds": [
+          "dec18-role-kalman-yeger"
+        ],
+        "note": "Actual cited current or historical public-office evidence matches this person; no future term is treated as already seated."
+      }
+    ],
+    "inclusion": "Political officeholder or former candidate with a personally attributed response or individually supported participation, and separate office evidence."
+  },
+  {
+    "id": "julia-salazar",
+    "name": "Julia Salazar",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Ancestry not independently classified in this source review.",
+      "sourceIds": [],
+      "note": "No ancestry category or display marker is inferred from a name, face, language, party, caucus, religion or shared event."
+    },
+    "offices": [
+      {
+        "title": "New York State Senator · District 18",
+        "region": "NY",
+        "level": "state",
+        "status": "current",
+        "asOf": "2026-12-19",
+        "sourceIds": [
+          "dec18-role-julia-salazar"
+        ],
+        "note": "Actual cited current or historical public-office evidence matches this person; no future term is treated as already seated."
+      }
+    ],
+    "inclusion": "Political officeholder or former candidate with a personally attributed response or individually supported participation, and separate office evidence."
+  },
+  {
+    "id": "eric-dinowitz",
+    "name": "Eric Dinowitz",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Ancestry not independently classified in this source review.",
+      "sourceIds": [],
+      "note": "No ancestry category or display marker is inferred from a name, face, language, party, caucus, religion or shared event."
+    },
+    "offices": [
+      {
+        "title": "New York City Councilmember · District 11",
+        "region": "NY",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-19",
+        "sourceIds": [
+          "dec18-role-eric-dinowitz"
+        ],
+        "note": "Actual cited current or historical public-office evidence matches this person; no future term is treated as already seated."
+      }
+    ],
+    "inclusion": "Political officeholder or former candidate with a personally attributed response or individually supported participation, and separate office evidence."
+  },
+  {
+    "id": "michael-mcmahon",
+    "name": "Michael E. McMahon",
+    "aliases": [
+      "Michael McMahon"
+    ],
+    "identity": {
+      "category": "unverified",
+      "heritage": "Ancestry not independently classified in this source review.",
+      "sourceIds": [],
+      "note": "No ancestry category or display marker is inferred from a name, face, language, party, caucus, religion or shared event."
+    },
+    "offices": [
+      {
+        "title": "Richmond County / Staten Island District Attorney",
+        "region": "NY",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-19",
+        "sourceIds": [
+          "dec18-role-michael-mcmahon"
+        ],
+        "note": "Actual cited current or historical public-office evidence matches this person; no future term is treated as already seated."
+      }
+    ],
+    "inclusion": "Political officeholder or former candidate with a personally attributed response or individually supported participation, and separate office evidence."
+  },
+  {
+    "id": "matt-mahan",
+    "name": "Matt Mahan",
+    "aliases": [
+      "Matt Mahan, San Jose"
+    ],
+    "identity": {
+      "category": "unverified",
+      "heritage": "Ancestry not independently classified in this source review.",
+      "sourceIds": [],
+      "note": "No ancestry category or display marker is inferred from a name, face, language, party, caucus, religion or shared event."
+    },
+    "offices": [
+      {
+        "title": "Mayor of San José",
+        "region": "CA",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-19",
+        "sourceIds": [
+          "dec18-role-matt-mahan-current-civic-biography"
+        ],
+        "note": "Actual cited current or historical public-office evidence matches this person; no future term is treated as already seated."
+      }
+    ],
+    "inclusion": "Political officeholder or former candidate with a personally attributed response or individually supported participation, and separate office evidence."
+  },
+  {
+    "id": "suleman-lalani",
+    "name": "Suleman Lalani",
+    "aliases": [
+      "Dr. Suleman Lalani"
+    ],
+    "identity": {
+      "category": "asian",
+      "heritage": "South Asian, explicitly identified in the official biography",
+      "sourceIds": [
+        "dec18-role-suleman-lalani"
+      ],
+      "note": "The source expressly identifies South Asian heritage. No religion-based inference, NHPI classification or display-marker instruction is made."
+    },
+    "offices": [
+      {
+        "title": "Texas State Representative · District 76",
+        "region": "TX",
+        "level": "state",
+        "status": "current",
+        "asOf": "2026-12-19",
+        "sourceIds": [
+          "dec18-role-suleman-lalani"
+        ],
+        "note": "Actual cited current or historical public-office evidence matches this person; no future term is treated as already seated."
+      }
+    ],
+    "inclusion": "Political officeholder or former candidate with a personally attributed response or individually supported participation, and separate office evidence."
+  },
+  {
+    "id": "lindsey-horvath",
+    "name": "Lindsey P. Horvath",
+    "aliases": [
+      "Lindsey Horvath"
+    ],
+    "identity": {
+      "category": "unverified",
+      "heritage": "Ancestry not independently classified in this source review.",
+      "sourceIds": [],
+      "note": "No ancestry category or display marker is inferred from a name, face, language, party, caucus, religion or shared event."
+    },
+    "offices": [
+      {
+        "title": "Los Angeles County Supervisor · District 3",
+        "region": "CA",
+        "level": "local",
+        "status": "current",
+        "asOf": "2026-12-19",
+        "sourceIds": [
+          "dec18-role-lindsey-horvath"
+        ],
+        "note": "Actual cited current or historical public-office evidence matches this person; no future term is treated as already seated."
+      }
+    ],
+    "inclusion": "Political officeholder or former candidate with a personally attributed response or individually supported participation, and separate office evidence."
+  },
+  {
+    "id": "vito-fossella",
+    "name": "Vito Fossella",
+    "aliases": [
+      "Vito J. Fossella"
+    ],
+    "identity": {
+      "category": "unverified",
+      "heritage": "Ancestry not independently classified in this source review.",
+      "sourceIds": [],
+      "note": "No ancestry category or display marker is inferred from a name, face, language, party, caucus, religion or shared event."
+    },
+    "offices": [
+      {
+        "title": "Staten Island Borough President",
+        "region": "NY",
+        "level": "local",
+        "status": "current",
+        "seniorRole": "borough-president",
+        "asOf": "2026-12-19",
+        "sourceIds": [
+          "dec18-si-official-completed-liang-rally"
+        ],
+        "note": "Actual cited current or historical public-office evidence matches this person; no future term is treated as already seated."
+      }
+    ],
+    "inclusion": "Political officeholder or former candidate with a personally attributed response or individually supported participation, and separate office evidence."
+  },
+  {
+    "id": "sam-pirozzolo",
+    "name": "Sam Pirozzolo",
+    "identity": {
+      "category": "unverified",
+      "heritage": "Ancestry not independently classified in this source review.",
+      "sourceIds": [],
+      "note": "No ancestry category or display marker is inferred from a name, face, language, party, caucus, religion or shared event."
+    },
+    "offices": [
+      {
+        "title": "New York State Assemblymember · District 63",
+        "region": "NY",
+        "level": "state",
+        "status": "current",
+        "asOf": "2026-12-19",
+        "sourceIds": [
+          "dec18-role-sam-pirozzolo"
+        ],
+        "note": "Actual cited current or historical public-office evidence matches this person; no future term is treated as already seated."
+      }
+    ],
+    "inclusion": "Political officeholder or former candidate with a personally attributed response or individually supported participation, and separate office evidence."
+  },
+  {
+    "id": "c-virginia-fields",
+    "name": "C. Virginia Fields",
+    "aliases": [
+      "C Virginia Fields"
+    ],
+    "identity": {
+      "category": "unverified",
+      "heritage": "Ancestry not independently classified in this source review.",
+      "sourceIds": [],
+      "note": "No ancestry category or display marker is inferred from a name, face, language, party, caucus, religion or shared event."
+    },
+    "offices": [
+      {
+        "title": "Manhattan Borough President",
+        "region": "NY",
+        "level": "local",
+        "status": "former",
+        "seniorRole": "borough-president",
+        "asOf": "2026-12-19",
+        "sourceIds": [
+          "dec18-fields-former-borough-president-institutional-biography",
+          "dec18-grio-complete-signed-liang-letter"
+        ],
+        "note": "Institutional oral-history biography verifies two former borough-presidential terms ending in 2005. No current borough presidency, precise term-boundary day or unsupported campaign date is invented."
+      }
+    ],
+    "inclusion": "Political officeholder or former candidate with a personally attributed response or individually supported participation, and separate office evidence."
   }
 ]

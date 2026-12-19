@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { dataset } from "../src/lib/dataset";
 import { integrityErrors } from "../src/lib/integrity";
-import { reviewsThrough } from "./research-fixtures";
+import { eventsThroughBatch, reviewsThrough } from "./research-fixtures";
 import {
   earliestDocumentedResponse,
   responseCardStatus,
@@ -191,7 +191,7 @@ describe("completed additional response-search batch", () => {
 
   it("does not borrow article dates for Fine, Fallon or Chan's reported intent, or turn prior bills into new laws", () => {
     for (const personId of ["randy-fine"]) {
-      const event = eventsFor(personId, dataset.events)[0];
+      const event = addedEvents.find((event) => event.personId === personId)!;
       expect(event).toMatchObject({
         date: null,
         evidence: "reported",
@@ -200,7 +200,12 @@ describe("completed additional response-search batch", () => {
         actions: ["statement"],
       });
       expect(event.originalUrl).toBeUndefined();
-      expect(responseCardStatus(personId, dataset)).toMatchObject({
+      expect(
+        responseCardStatus(personId, {
+          ...dataset,
+          events: eventsThroughBatch(batch.id),
+        }),
+      ).toMatchObject({
         responded: true,
         dateUnknown: true,
       });
@@ -321,26 +326,26 @@ describe("completed additional response-search batch", () => {
   });
 
   it("derives current directory and distinct-speaker totals while preserving all individual display choices", () => {
-    expect(dataset.people).toHaveLength(200);
+    expect(dataset.people).toHaveLength(236);
     expect(summarize(dataset)).toMatchObject({
-      people: 187,
-      documented: 165,
-      events: 346,
+      people: 225,
+      documented: 203,
+      events: 401,
       researchIncomplete: 22,
     });
     expect(statementCounts(dataset, emptyFilters)).toEqual({
-      NY: 62,
+      NY: 78,
       MO: 1,
       OH: 1,
-      NJ: 3,
-      CA: 18,
-      US: 2,
+      NJ: 4,
+      CA: 33,
+      US: 5,
       DC: 1,
       MA: 12,
       HI: 2,
-      TX: 5,
-      WA: 8,
-      FL: 1,
+      TX: 6,
+      WA: 9,
+      FL: 2,
       CT: 2,
       AZ: 2,
       IL: 2,
@@ -349,6 +354,7 @@ describe("completed additional response-search batch", () => {
       MD: 2,
       VT: 1,
       NV: 2,
+      WI: 1,
     });
     expect(dataset.people.filter(hasAsianTag)).toHaveLength(28);
     expect(

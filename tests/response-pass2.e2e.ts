@@ -145,7 +145,7 @@ for (const width of [390, 1280]) {
       { name: "Inna Vernikov", delay: "1 day after Liang’s death" },
       { name: "Ed Flynn", delay: "1 day after Liang’s death" },
       { name: "Erin J. Murphy", delay: "2 days after Liang’s death" },
-      { name: "Randy Fine", delay: "Date unknown" },
+      { name: "Randy Fine", delay: "4 days after Liang’s death" },
       { name: "Pat Fallon", delay: "3 days after Liang’s death" },
     ]) {
       await search.fill(person.name);
@@ -192,11 +192,21 @@ for (const width of [390, 1280]) {
 
     await search.fill("Randy Fine");
     await page.getByRole("link", { name: "Randy Fine", exact: true }).click();
-    await expect(dialog.locator(".timeline-entry time")).toHaveCount(0);
-    await expect(dialog.locator(".event-date")).toHaveText("Date unknown");
-    await dialog.getByText("Evidence & date notes", { exact: true }).click();
-    await expect(dialog).toContainText("Attributed news reporting");
-    await expect(dialog).toContainText("publication time is not event time");
+    await expect(dialog.locator(".timeline-entry")).toHaveCount(2);
+    const interview = dialog.locator(".timeline-entry").filter({
+      has: page.getByRole("heading", {
+        name: "Commented on Liang's death and criminal-justice policy",
+        exact: true,
+      }),
+    });
+    await expect(interview.locator("time")).toHaveCount(0);
+    await expect(interview.locator(".event-date")).toHaveText("Date unknown");
+    await interview.getByText("Evidence & date notes", { exact: true }).click();
+    await expect(interview).toContainText("Attributed news reporting");
+    await expect(interview).toContainText("publication time is not event time");
+    await expect(dialog.locator(".timeline-entry time")).toHaveText(
+      "Dec 8, 2026",
+    );
     await page.keyboard.press("Escape");
 
     await search.fill("");
@@ -208,7 +218,7 @@ for (const width of [390, 1280]) {
     ).toHaveCount(1);
     await expect(
       page.getByRole("button", {
-        name: "Select New York, 62 politicians with a sourced public statement",
+        name: "Select New York, 78 politicians with a sourced public statement",
         exact: true,
       }),
     ).toHaveCount(1);

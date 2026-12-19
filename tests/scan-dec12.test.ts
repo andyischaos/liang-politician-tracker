@@ -63,7 +63,7 @@ describe("first source-verified December 12 rally checkpoint", () => {
 
   it("includes only the researched comparison cohort without making Milwaukee-only evidence a Liang response", () => {
     expect(dataset.indexEvidence!.rules!.id).toBe("liang-index-v2");
-    expect(dataset.indexEvidence!.cohort).toHaveLength(25);
+    expect(dataset.indexEvidence!.cohort).toHaveLength(26);
     const checkpointDate = researchBatch(
       "public-rescan-2026-12-13-paired-v6",
     ).researchedOn;

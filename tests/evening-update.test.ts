@@ -267,7 +267,7 @@ describe("partial evening response checkpoint", () => {
       expect(guard.kind).toBe("commitment");
       expect(guard.occurredAt).toBeUndefined();
       expect(guard.summary).toContain("self-reported past contact");
-      expect(eventsFor("kathy-hochul", dataset.events)).toHaveLength(4);
+      expect(eventsFor("kathy-hochul", dataset.events)).toHaveLength(5);
       expect(
         earliestDocumentedResponse("kathy-hochul", dataset.events)!.date,
       ).toBe("2026-12-02");
@@ -287,7 +287,7 @@ describe("partial evening response checkpoint", () => {
       expect(event("andy-kim-dec8-solidarity-followup").actions).toEqual([
         "statement",
       ]);
-      expect(eventsFor("andy-kim", dataset.events)).toHaveLength(5);
+      expect(eventsFor("andy-kim", dataset.events)).toHaveLength(7);
       expect(earliestDocumentedResponse("andy-kim", dataset.events)!.date).toBe(
         "2026-12-04",
       );

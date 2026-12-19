@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { dataset } from "../src/lib/dataset";
 import { integrityErrors } from "../src/lib/integrity";
-import { reviewsThrough } from "./research-fixtures";
+import { eventsThroughBatch, reviewsThrough } from "./research-fixtures";
 import {
   earliestDocumentedResponse,
   responseCardStatus,
@@ -23,9 +23,14 @@ const batch = dataset.meta.researchBatches!.find(
 )!;
 const ids = new Set(batch.eventIds);
 const additions = dataset.events.filter((event) => ids.has(event.id));
-const before = {
+const checkpoint = {
   ...dataset,
-  events: dataset.events.filter((event) => !ids.has(event.id)),
+  events: eventsThroughBatch(batch.id),
+  reviews: reviewsThrough(batch.cutoff!),
+};
+const before = {
+  ...checkpoint,
+  events: checkpoint.events.filter((event) => !ids.has(event.id)),
   reviews: reviewsThrough(batch.cutoff!).filter(
     (review) => !batch.reviewIds!.includes(review.id),
   ),
@@ -43,12 +48,12 @@ describe("first partial December 10 rescan checkpoint", () => {
       new Set(additions.map((item) => item.personId)),
     );
     const prior = summarize(before);
-    expect(summarize(dataset)).toMatchObject({
+    expect(summarize(checkpoint)).toMatchObject({
       people: prior.people + 1,
       documented: prior.documented + 2,
       events: prior.events + 9,
     });
-    const current = summarize(dataset);
+    const current = summarize(checkpoint);
     expect(current.unresearched + current.researchIncomplete).toBe(
       prior.unresearched + prior.researchIncomplete - 1,
     );
@@ -320,14 +325,14 @@ describe("first partial December 10 rescan checkpoint", () => {
       timeText: "8:10 PM EST",
       calendarDays: 5,
     });
-    expect(eventsFor("doris-matsui", dataset.events)).toHaveLength(2);
+    expect(eventsFor("doris-matsui", dataset.events)).toHaveLength(3);
     expect(earliestDocumentedResponse("doris-matsui", dataset.events)!.id).toBe(
       participation.id,
     );
     const house = dataset.meta.sharedEvidence!.find(
       (item) => item.id === participation.sharedEvidenceId,
     )!;
-    expect(house.personIds).toHaveLength(8);
+    expect(house.personIds).toHaveLength(11);
     expect(house.personIds).toContain("doris-matsui");
     expect(
       statementCounts(dataset, { ...emptyFilters, query: "Doris Matsui" }).CA,
@@ -371,7 +376,7 @@ describe("first partial December 10 rescan checkpoint", () => {
     expect(statement.actions).toEqual(["statement"]);
     for (const id of batch.eventIds)
       expect(dataset.events.filter((item) => item.id === id)).toHaveLength(1);
-    expect(statementCounts(dataset, emptyFilters)).toEqual({
+    expect(statementCounts(checkpoint, emptyFilters)).toEqual({
       ...statementCounts(before, emptyFilters),
       CA: statementCounts(before, emptyFilters).CA + 1,
       MI: 1,
